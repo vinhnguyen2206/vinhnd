@@ -9,6 +9,7 @@
 
 const CHUYEN_MUC_BAI_VIET = [
   "Tất cả",
+  "Báo giá Chữ ký số",
   "Thuế & Kê khai",
   "BHXH & Lao động",
   "Hóa đơn điện tử",
@@ -16,6 +17,153 @@ const CHUYEN_MUC_BAI_VIET = [
 ];
 
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 8,
+    tieuDe: "Báo giá Chữ ký số Viettel-CA (Cấp mới & Gia hạn) chiết khấu cao nhất 2026",
+    chuDe: "Báo giá Chữ ký số",
+    ngayDang: "29/11/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/logo.svg",
+    tomTat: "Bảng giá Chữ ký số Viettel-CA dành cho Doanh nghiệp và Cá nhân (Gói 1 năm, 2 năm, 3 năm) đã có VAT và kèm thiết bị Token. Hỗ trợ kích hoạt cấp tốc 15 phút, cài đặt thuế, BHXH, hóa đơn 24/7.",
+    noiDungChiTiet: `
+      <p style="font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.25rem;">
+        <strong>Chữ ký số Viettel-CA</strong> là dịch vụ chứng thư số hàng đầu của Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), được tin dùng bởi hơn 500.000 doanh nghiệp trên cả nước nhờ tính bảo mật quân sự, hạ tầng ổn định và khả năng tương thích 100% với hệ thống Thuế điện tử (eTax), Hải quan, BHXH, Đấu thầu và Cổng Dịch vụ công Quốc gia.
+      </p>
+
+      <div style="background: rgba(43, 212, 174, 0.1); border-left: 4px solid var(--mint); padding: 12px 16px; border-radius: 6px; margin-bottom: 20px;">
+        <span style="font-weight: 700; color: var(--navy);">⭐ ƯU ĐÃI ĐỘC QUYỀN TỪ ĐẠI LÝ VINHND:</span>
+        <span style="font-size: 0.95rem;"> Giá thanh toán dưới đây là <strong>giá thực thu (ĐÃ BAO GỒM 10% VAT & THIẾT BỊ USB TOKEN)</strong>. Cam kết không phát sinh thêm bất kỳ chi phí nào!</span>
+      </div>
+
+      <h3 style="color: var(--brand); margin-top: 24px; margin-bottom: 12px;">1. BẢNG GIÁ VIETTEL-CA CHO TỔ CHỨC / DOANH NGHIỆP</h3>
+      <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 10px;"><em>(Phù hợp cho Doanh nghiệp, Hộ kinh doanh, Chi nhánh, Đơn vị hành chính sự nghiệp)</em></p>
+
+      <div style="overflow-x: auto; margin-bottom: 24px;">
+        <table style="width: 100%; border-collapse: collapse; min-width: 550px; font-size: 0.95rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: left;">Gói Cước Viettel-CA</th>
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: right;">Giá Niêm Yết</th>
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: right;">Giảm Giá</th>
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: var(--mint); font-weight: 700;">Thanh Toán (Có VAT)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Cấp mới 1 năm (Kèm USB Token)</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">1.792.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-711.704đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">1.080.296đ</td>
+            </tr>
+            <tr style="background: var(--bg);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Cấp mới 2 năm (Kèm USB Token)</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">2.691.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-1.119.417đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">1.571.583đ</td>
+            </tr>
+            <tr style="background: rgba(8, 127, 112, 0.05);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 700; color: var(--brand);">Cấp mới 3 năm (Kèm USB Token) 🔥</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">3.052.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-1.243.370đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.1rem;">1.808.630đ</td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Gia hạn 1 năm</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">1.252.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-376.704đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">875.296đ</td>
+            </tr>
+            <tr style="background: var(--bg);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Gia hạn 2 năm</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">2.151.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-834.417đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">1.316.583đ</td>
+            </tr>
+            <tr style="background: rgba(8, 127, 112, 0.05);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 700; color: var(--brand);">Gia hạn 3 năm 🔥</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">2.856.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-1.121.778đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.1rem;">1.734.222đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="color: var(--brand); margin-top: 24px; margin-bottom: 12px;">2. BẢNG GIÁ VIETTEL-CA CHO CÁ NHÂN</h3>
+      <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 10px;"><em>(Dành cho Cá nhân, Giám đốc, Kế toán trưởng ký văn bản, hợp đồng, chứng từ điện tử cá nhân)</em></p>
+
+      <div style="overflow-x: auto; margin-bottom: 24px;">
+        <table style="width: 100%; border-collapse: collapse; min-width: 550px; font-size: 0.95rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: left;">Gói Cước Cá Nhân</th>
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: right;">Giá Niêm Yết</th>
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: right;">Giảm Giá</th>
+              <th style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: var(--mint); font-weight: 700;">Thanh Toán (Có VAT)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Cấp mới 1 năm</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">1.026.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-239.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">787.000đ</td>
+            </tr>
+            <tr style="background: var(--bg);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Cấp mới 2 năm</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">1.366.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-334.185đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">1.031.815đ</td>
+            </tr>
+            <tr style="background: rgba(8, 127, 112, 0.05);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 700; color: var(--brand);">Cấp mới 3 năm 🔥</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">1.544.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-336.370đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.1rem;">1.207.630đ</td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Gia hạn 1 năm</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">486.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-79.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">407.000đ</td>
+            </tr>
+            <tr style="background: var(--bg);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 600;">Gia hạn 2 năm</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">826.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-104.185đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.05rem;">721.815đ</td>
+            </tr>
+            <tr style="background: rgba(8, 127, 112, 0.05);">
+              <td style="padding: 10px 12px; border: 1px solid var(--border); font-weight: 700; color: var(--brand);">Gia hạn 3 năm 🔥</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; text-decoration: line-through; color: var(--text-muted);">1.166.000đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; color: #ef4444;">-119.370đ</td>
+              <td style="padding: 10px 12px; border: 1px solid var(--border); text-align: right; font-weight: 700; color: var(--brand); font-size: 1.1rem;">1.046.630đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="color: var(--brand); margin-top: 24px; margin-bottom: 12px;">3. THỦ TỤC & QUY TRÌNH KÍCH HOẠT NHANH TRONG 15 PHÚT</h3>
+      <ul>
+        <li><strong>Hồ sơ Cấp mới:</strong> Bản chụp Giấy phép ĐKKD + Bản chụp CCCD người đại diện pháp luật + Phiếu đăng ký dịch vụ (ký và đóng dấu).</li>
+        <li><strong>Hồ sơ Gia hạn:</strong> Chỉ cần cắm USB Token cũ vào máy tính, kỹ thuật sẽ hỗ trợ ký gia hạn từ xa qua UltraViewer trong 5 phút.</li>
+        <li><strong>Hỗ trợ kỹ thuật toàn diện sau khi cấp/gia hạn:</strong> Kỹ thuật sẽ cập nhật chứng thư số mới lên cổng <strong>Thuế điện tử eTax, Cổng Dịch vụ công, Phần mềm Hóa đơn điện tử, Phần mềm BHXH, Hệ thống Hải quan & Mạng Đấu thầu Quốc gia</strong> đảm bảo việc nộp tờ khai và xuất hóa đơn không bị gián đoạn.</li>
+      </ul>
+
+      <div style="background: var(--navy); color: #fff; padding: 20px; border-radius: 12px; text-align: center; margin-top: 28px;">
+        <h4 style="font-size: 1.2rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN VIETTEL-CA NGAY HÔM NAY</h4>
+        <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 16px;">Xuất hóa đơn VAT đầy đủ của Viettel · Bảo hành thiết bị Token trọn thời gian sử dụng</p>
+        <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding: 10px 24px; font-size: 0.95rem;">
+            <span>💬 Chat Zalo Đặt Mua: 0888 999 637</span>
+          </a>
+          <a href="tel:0888999637" class="btn btn-outline" style="padding: 10px 24px; font-size: 0.95rem;">
+            <span>📞 Hotline: 0888 999 637</span>
+          </a>
+        </div>
+      </div>
+    `
+  },
   {
     id: 7,
     tieuDe: "Hướng dẫn đăng ký Mã số thuế & Người phụ thuộc (Mẫu 05-ĐKT-TH, 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia mới nhất",
