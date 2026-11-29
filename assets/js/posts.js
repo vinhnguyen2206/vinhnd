@@ -20,7 +20,7 @@ const DANH_SACH_BAI_VIET = [
     ngayDang: "29/11/2026",
     tacGia: "VinhND",
     anh: "assets/img/cks/image27.jpg",
-    tomTat: "Bảng so sánh báo giá Chữ ký số 11 nhà mạng tại Việt Nam: Viettel, VNPT, FPT, Fast-CA, Vina-SmartSign, Win-CA, NC-CA, VinCA, Newtel, I-CA, CA2. Đã có VAT và USB Token.",
+    tomTat: "Bảng so sánh báo giá Chữ ký số 11 nhà mạng tại Việt Nam: Viettel, VNPT, FPT, Fast-CA, Vina-CA, Win-CA, NC-CA, VinCA, Newtel, I-CA, CA2. Đã có VAT và USB Token.",
     noiDungChiTiet: `
       <p style="font-size: 1.05rem; line-height: 1.65; margin-bottom: 1.25rem;">
         Tổng hợp bảng so sánh giá dịch vụ Chữ ký số công cộng dành cho Doanh nghiệp, Tổ chức và Hộ kinh doanh của tất cả <strong>11 nhà cung cấp chứng thư số uy tín tại Việt Nam</strong> (Viettel, VNPT, FPT, Fast-CA, Vina-SmartSign, Win-CA, NC-CA, VinCA, Newtel, I-CA, CA2).
@@ -52,11 +52,16 @@ const DANH_SACH_BAI_VIET = [
           </thead>
           <tbody>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=8" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image27.jpg" alt="Viettel-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>Viettel-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image27.jpg" alt="Viettel-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Viettel-CA</div>
+                    <a href="post.html?id=8" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.280.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">2.000.000đ</td>
@@ -64,11 +69,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.930.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=9" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image19.jpg" alt="FPT-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>FPT-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image19.jpg" alt="FPT-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">FPT-CA</div>
+                    <a href="post.html?id=9" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.280.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">2.190.000đ</td>
@@ -76,11 +86,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">2.020.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=10" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image23.png" alt="Vina-CA (SmartSign)" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>Vina-CA (SmartSign) →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image23.png" alt="Vina-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Vina-CA</div>
+                    <a href="post.html?id=10" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.080.296đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.991.246đ</td>
@@ -88,11 +103,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.863.400đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=11" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image9.jpg" alt="Fast-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>Fast-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image9.jpg" alt="Fast-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Fast-CA</div>
+                    <a href="post.html?id=11" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.196.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.710.000đ</td>
@@ -100,11 +120,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.774.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=12" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image1.png" alt="NC-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>NC-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image1.png" alt="NC-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">NC-CA</div>
+                    <a href="post.html?id=12" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.131.800đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.782.500đ</td>
@@ -112,11 +137,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.745.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=13" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image4.jpg" alt="Win-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>Win-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image4.jpg" alt="Win-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Win-CA</div>
+                    <a href="post.html?id=13" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">980.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.700.000đ</td>
@@ -124,11 +154,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.580.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=14" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image7.png" alt="VinCA (LATECH)" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>VinCA (LATECH) →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image7.png" alt="VinCA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">VinCA</div>
+                    <a href="post.html?id=14" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.200.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.790.000đ</td>
@@ -136,11 +171,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.674.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=15" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image17.png" alt="Newtel-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>Newtel-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image17.png" alt="Newtel-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Newtel-CA</div>
+                    <a href="post.html?id=15" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.210.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.650.000đ</td>
@@ -148,11 +188,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.600.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=16" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image13.png" alt="I-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>I-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image13.png" alt="I-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">I-CA</div>
+                    <a href="post.html?id=16" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.170.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">1.570.000đ</td>
@@ -160,11 +205,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.600.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=17" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image24.png" alt="CA2 (Nacencom)" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>CA2 (Nacencom) →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image24.png" alt="CA2" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">CA2</div>
+                    <a href="post.html?id=17" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.602.100đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">2.328.800đ</td>
@@ -172,11 +222,16 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">2.336.300đ</td>
             </tr>
             <tr style="background: #ffffff; ">
-              <td style="padding: 11px 14px; font-weight: 700;">
-                <a href="post.html?id=18" style="display: flex; align-items: center; gap: 10px; color: var(--brand); text-decoration: none;">
-                  <img src="assets/img/cks/image11.png" alt="VNPT-CA" style="height: 28px; width: 68px; object-fit: contain; border-radius: 3px;">
-                  <span>VNPT-CA →</span>
-                </a>
+              <td style="padding: 12px 14px;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <img src="assets/img/cks/image11.png" alt="VNPT-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div>
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">VNPT-CA</div>
+                    <a href="post.html?id=18" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+                      <span>Xem chi tiết ↗</span>
+                    </a>
+                  </div>
+                </div>
               </td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--brand);">1.275.000đ</td>
               <td style="padding: 11px 12px; text-align: center; font-weight: 700; color: #087f70; background: rgba(43, 212, 174, 0.08);">2.515.000đ</td>
@@ -551,18 +606,18 @@ const DANH_SACH_BAI_VIET = [
   },
   {
     id: 10,
-    tieuDe: "Báo giá Chữ ký số Vina-CA (SmartSign) ưu đãi Doanh nghiệp 2026",
+    tieuDe: "Báo giá Chữ ký số Vina-CA (Cấp mới & Gia hạn) chiết khấu cao 2026",
     chuDe: "Báo giá Chữ ký số",
     ngayDang: "29/11/2026",
     tacGia: "VinhND",
     anh: "assets/img/cks/image23.png",
-    tomTat: "Bảng giá Chữ ký số Vina-CA (SmartSign) cấp mới và gia hạn giá ưu đãi nhất thị trường. Đã có VAT 10% và thiết bị Token, hỗ trợ nộp thuế, BHXH, hải quan trọn đời gói cước.",
+    tomTat: "Bảng giá Chữ ký số Vina-CA cấp mới và gia hạn giá ưu đãi nhất thị trường. Đã có VAT 10% và thiết bị Token, hỗ trợ nộp thuế, BHXH, hải quan trọn đời gói cước.",
     noiDungChiTiet: `
       <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; background: #fff; padding: 14px 20px; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
         <div style="display: flex; align-items: center; gap: 16px;">
-          <img src="assets/img/cks/image23.png" alt="Logo Vina-CA (SmartSign)" style="height: 52px; max-width: 150px; object-fit: contain; border-radius: 4px;">
+          <img src="assets/img/cks/image23.png" alt="Logo Vina-CA" style="height: 52px; max-width: 150px; object-fit: contain; border-radius: 4px;">
           <div>
-            <h4 style="margin: 0; font-size: 1.2rem; color: var(--navy); font-weight: 700;">Chữ Ký Số Vina-CA (SmartSign)</h4>
+            <h4 style="margin: 0; font-size: 1.2rem; color: var(--navy); font-weight: 700;">Chữ Ký Số Vina-CA</h4>
             <span style="font-size: 0.88rem; color: var(--text-muted);">Chứng thư số công cộng chính hãng · Đã gồm VAT 10% & Thiết bị USB Token</span>
           </div>
         </div>
@@ -572,7 +627,7 @@ const DANH_SACH_BAI_VIET = [
       </div>
 
       <p style="font-size: 1.05rem; line-height: 1.65; margin-bottom: 1.25rem;">
-        <strong>Chữ ký số Vina-CA (SmartSign)</strong> là một trong những nhà cung cấp chứng thư số công cộng lâu năm và uy tín tại Việt Nam, nổi bật với chính sách giá cực kỳ cạnh tranh và quy trình hỗ trợ kỹ thuật tận tình, nhanh chóng.
+        <strong>Chữ ký số Vina-CA</strong> là một trong những nhà cung cấp chứng thư số công cộng lâu năm và uy tín tại Việt Nam, nổi bật với chính sách giá cực kỳ cạnh tranh và quy trình hỗ trợ kỹ thuật tận tình, nhanh chóng.
       </p>
 
       <div style="background: rgba(43, 212, 174, 0.1); border-left: 4px solid var(--mint); padding: 13px 18px; border-radius: 6px; margin-bottom: 22px;">
@@ -581,7 +636,7 @@ const DANH_SACH_BAI_VIET = [
       </div>
 
       <div style="text-align: center; margin: 18px 0 24px;">
-        <img src="assets/img/cks/image5.png" alt="Bảng giá & Thiết bị Token Vina-CA (SmartSign)" style="max-width: 100%; max-height: 320px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <img src="assets/img/cks/image5.png" alt="Bảng giá & Thiết bị Token Vina-CA" style="max-width: 100%; max-height: 320px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
       </div>
 
       <h3 style="color: var(--brand); margin-top: 26px; margin-bottom: 12px; font-size: 1.15rem; display: flex; align-items: center; gap: 8px;">
@@ -653,7 +708,7 @@ const DANH_SACH_BAI_VIET = [
       </ul>
 
       <div style="background: var(--navy); color: #fff; padding: 22px; border-radius: 12px; text-align: center; margin-top: 28px;">
-        <h4 style="font-size: 1.25rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN VINA-CA (SMARTSIGN) NGAY</h4>
+        <h4 style="font-size: 1.25rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN VINA-CA NGAY</h4>
         <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 18px;">Xuất hóa đơn VAT đầy đủ · USB Token chính hãng · Hỗ trợ kỹ thuật UltraViewer 24/7</p>
         <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
           <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding: 10px 24px; font-size: 0.95rem;">
@@ -1043,18 +1098,18 @@ const DANH_SACH_BAI_VIET = [
   },
   {
     id: 14,
-    tieuDe: "Báo giá Chữ ký số VinCA (LATECH) gói 6 tháng đến 3 năm giá ưu đãi",
+    tieuDe: "Báo giá Chữ ký số VinCA (Gói 6 tháng đến 3 năm) giá ưu đãi 2026",
     chuDe: "Báo giá Chữ ký số",
     ngayDang: "29/11/2026",
     tacGia: "VinhND",
     anh: "assets/img/cks/image7.png",
-    tomTat: "Bảng giá Chữ ký số VinCA (LATECH) gói 6 tháng, 1 năm, 2 năm, 3 năm giá cực tốt. Hỗ trợ kỹ thuật UltraViewer ký tờ khai thuế, nộp bảo hiểm xã hội nhanh chóng.",
+    tomTat: "Bảng giá Chữ ký số VinCA gói 6 tháng, 1 năm, 2 năm, 3 năm giá cực tốt. Hỗ trợ kỹ thuật UltraViewer ký tờ khai thuế, nộp bảo hiểm xã hội nhanh chóng.",
     noiDungChiTiet: `
       <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; background: #fff; padding: 14px 20px; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
         <div style="display: flex; align-items: center; gap: 16px;">
-          <img src="assets/img/cks/image7.png" alt="Logo VinCA (LATECH)" style="height: 52px; max-width: 150px; object-fit: contain; border-radius: 4px;">
+          <img src="assets/img/cks/image7.png" alt="Logo VinCA" style="height: 52px; max-width: 150px; object-fit: contain; border-radius: 4px;">
           <div>
-            <h4 style="margin: 0; font-size: 1.2rem; color: var(--navy); font-weight: 700;">Chữ Ký Số VinCA (LATECH)</h4>
+            <h4 style="margin: 0; font-size: 1.2rem; color: var(--navy); font-weight: 700;">Chữ Ký Số VinCA</h4>
             <span style="font-size: 0.88rem; color: var(--text-muted);">Chứng thư số công cộng chính hãng · Đã gồm VAT 10% & Thiết bị USB Token</span>
           </div>
         </div>
@@ -1064,7 +1119,7 @@ const DANH_SACH_BAI_VIET = [
       </div>
 
       <p style="font-size: 1.05rem; line-height: 1.65; margin-bottom: 1.25rem;">
-        <strong>Chữ ký số VinCA (LATECH)</strong> cung cấp giải pháp xác thực số linh hoạt với các gói cước ngắn hạn từ 6 tháng đến dài hạn 3 năm, phù hợp cho cả dự án ngắn hạn lẫn doanh nghiệp hoạt động lâu năm.
+        <strong>Chữ ký số VinCA</strong> cung cấp giải pháp xác thực số linh hoạt với các gói cước ngắn hạn từ 6 tháng đến dài hạn 3 năm, phù hợp cho cả dự án ngắn hạn lẫn doanh nghiệp hoạt động lâu năm.
       </p>
 
       <div style="background: rgba(43, 212, 174, 0.1); border-left: 4px solid var(--mint); padding: 13px 18px; border-radius: 6px; margin-bottom: 22px;">
@@ -1073,7 +1128,7 @@ const DANH_SACH_BAI_VIET = [
       </div>
 
       <div style="text-align: center; margin: 18px 0 24px;">
-        <img src="assets/img/cks/image18.png" alt="Bảng giá & Thiết bị Token VinCA (LATECH)" style="max-width: 100%; max-height: 320px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <img src="assets/img/cks/image18.png" alt="Bảng giá & Thiết bị Token VinCA" style="max-width: 100%; max-height: 320px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
       </div>
 
       <h3 style="color: var(--brand); margin-top: 26px; margin-bottom: 12px; font-size: 1.15rem; display: flex; align-items: center; gap: 8px;">
@@ -1157,7 +1212,7 @@ const DANH_SACH_BAI_VIET = [
       </ul>
 
       <div style="background: var(--navy); color: #fff; padding: 22px; border-radius: 12px; text-align: center; margin-top: 28px;">
-        <h4 style="font-size: 1.25rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN VINCA (LATECH) NGAY</h4>
+        <h4 style="font-size: 1.25rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN VINCA NGAY</h4>
         <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 18px;">Xuất hóa đơn VAT đầy đủ · USB Token chính hãng · Hỗ trợ kỹ thuật UltraViewer 24/7</p>
         <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
           <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding: 10px 24px; font-size: 0.95rem;">
@@ -1412,18 +1467,18 @@ const DANH_SACH_BAI_VIET = [
   },
   {
     id: 17,
-    tieuDe: "Báo giá Chữ ký số CA2 (Nacencom) chính hãng mới nhất 2026",
+    tieuDe: "Báo giá Chữ ký số CA2 chính hãng chiết khấu tốt nhất 2026",
     chuDe: "Báo giá Chữ ký số",
     ngayDang: "29/11/2026",
     tacGia: "VinhND",
     anh: "assets/img/cks/image24.png",
-    tomTat: "Bảng giá Chữ ký số CA2 (Nacencom) chính hãng 2026. Cấp mới và gia hạn nhanh chóng, hỗ trợ cập nhật chứng thư số lên Thuế eTax, Dịch vụ công, BHXH toàn diện.",
+    tomTat: "Bảng giá Chữ ký số CA2 chính hãng 2026. Cấp mới và gia hạn nhanh chóng, hỗ trợ cập nhật chứng thư số lên Thuế eTax, Dịch vụ công, BHXH toàn diện.",
     noiDungChiTiet: `
       <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; background: #fff; padding: 14px 20px; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
         <div style="display: flex; align-items: center; gap: 16px;">
-          <img src="assets/img/cks/image24.png" alt="Logo CA2 (Nacencom)" style="height: 52px; max-width: 150px; object-fit: contain; border-radius: 4px;">
+          <img src="assets/img/cks/image24.png" alt="Logo CA2" style="height: 52px; max-width: 150px; object-fit: contain; border-radius: 4px;">
           <div>
-            <h4 style="margin: 0; font-size: 1.2rem; color: var(--navy); font-weight: 700;">Chữ Ký Số CA2 (Nacencom)</h4>
+            <h4 style="margin: 0; font-size: 1.2rem; color: var(--navy); font-weight: 700;">Chữ Ký Số CA2</h4>
             <span style="font-size: 0.88rem; color: var(--text-muted);">Chứng thư số công cộng chính hãng · Đã gồm VAT 10% & Thiết bị USB Token</span>
           </div>
         </div>
@@ -1433,7 +1488,7 @@ const DANH_SACH_BAI_VIET = [
       </div>
 
       <p style="font-size: 1.05rem; line-height: 1.65; margin-bottom: 1.25rem;">
-        <strong>Chữ ký số CA2 (Nacencom)</strong> là một trong những nhà cung cấp chứng thực chữ ký số công cộng đầu tiên tại Việt Nam, sở hữu bề dày kinh nghiệm và hạ tầng kỹ thuật đạt chuẩn quốc tế.
+        <strong>Chữ ký số CA2</strong> là một trong những nhà cung cấp chứng thực chữ ký số công cộng đầu tiên tại Việt Nam, sở hữu bề dày kinh nghiệm và hạ tầng kỹ thuật đạt chuẩn quốc tế.
       </p>
 
       <div style="background: rgba(43, 212, 174, 0.1); border-left: 4px solid var(--mint); padding: 13px 18px; border-radius: 6px; margin-bottom: 22px;">
@@ -1510,7 +1565,7 @@ const DANH_SACH_BAI_VIET = [
       </ul>
 
       <div style="background: var(--navy); color: #fff; padding: 22px; border-radius: 12px; text-align: center; margin-top: 28px;">
-        <h4 style="font-size: 1.25rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN CA2 (NACENCOM) NGAY</h4>
+        <h4 style="font-size: 1.25rem; color: var(--mint); margin-bottom: 8px;">ĐĂNG KÝ CẤP MỚI & GIA HẠN CA2 NGAY</h4>
         <p style="font-size: 0.95rem; color: #cbd5e1; margin-bottom: 18px;">Xuất hóa đơn VAT đầy đủ · USB Token chính hãng · Hỗ trợ kỹ thuật UltraViewer 24/7</p>
         <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
           <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding: 10px 24px; font-size: 0.95rem;">
