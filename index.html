@@ -312,7 +312,15 @@
         <span id="modal-post-badge" class="post-badge">Chủ đề</span>
         <span id="modal-post-date" class="post-date">Ngày đăng</span>
       </div>
-      <button id="modal-close-btn" class="modal-close-btn" aria-label="Đóng bài viết">✕</button>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <a id="modal-open-standalone" href="#" target="_blank" class="btn-action-small" title="Mở thành 1 trang riêng">
+          <span>Mở trang riêng ↗</span>
+        </a>
+        <button id="modal-copy-link" class="btn-action-small" title="Sao chép link bài viết">
+          <span>📋 Copy link</span>
+        </button>
+        <button id="modal-close-btn" class="modal-close-btn" aria-label="Đóng bài viết">✕</button>
+      </div>
     </div>
     <div class="modal-content-body">
       <h2 id="modal-post-title" class="modal-post-title">Tiêu đề bài viết</h2>
@@ -324,6 +332,9 @@
       <div id="modal-post-text" class="modal-post-text"></div>
     </div>
   </dialog>
+
+  <!-- Floating Toast Notification -->
+  <div id="toast-msg">✓ Đã sao chép liên kết bài viết!</div>
 
   <!-- Footer -->
   <footer class="ftr">

@@ -195,8 +195,36 @@ document.addEventListener("DOMContentLoaded", () => {
       document.getElementById("modal-post-author").textContent = post.tacGia;
       document.getElementById("modal-post-text").innerHTML = post.noiDungChiTiet;
 
+      // Update Standalone link
+      const openStandaloneBtn = document.getElementById("modal-open-standalone");
+      if (openStandaloneBtn) {
+        openStandaloneBtn.href = `post.html?id=${post.id}`;
+      }
+
+      // Copy link button
+      const copyLinkBtn = document.getElementById("modal-copy-link");
+      if (copyLinkBtn) {
+        copyLinkBtn.onclick = function() {
+          const url = new URL(`post.html?id=${post.id}`, window.location.href).href;
+          navigator.clipboard.writeText(url).then(() => {
+            const toast = document.getElementById("toast-msg");
+            if (toast) {
+              toast.classList.add("show");
+              setTimeout(() => toast.classList.remove("show"), 2500);
+            }
+          });
+        };
+      }
+
       postModal.showModal();
     };
+
+    // Auto-open modal if URL parameter ?id=... is present
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialId = parseInt(urlParams.get("id"), 10);
+    if (!isNaN(initialId)) {
+      setTimeout(() => window.openPostModal(initialId), 150);
+    }
 
     // Close Modal
     modalCloseBtn?.addEventListener("click", () => {

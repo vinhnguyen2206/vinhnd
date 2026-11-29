@@ -1109,3 +1109,50 @@ html {
   margin-bottom: 24px;
   font-style: italic;
 }
+
+
+/* ================= Toast Notification & Action Buttons ================= */
+#toast-msg {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--navy);
+  color: var(--mint);
+  border: 1px solid var(--mint);
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transform: translateY(100px);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 10000;
+}
+
+#toast-msg.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.btn-action-small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: var(--paper);
+  color: var(--text);
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.btn-action-small:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
