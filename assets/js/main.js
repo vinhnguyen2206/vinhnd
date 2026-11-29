@@ -113,12 +113,16 @@ document.addEventListener("DOMContentLoaded", () => {
   if (typeof DANH_SACH_BAI_VIET !== "undefined") {
     let currentCategory = "Tất cả";
     let searchQuery = "";
+    const PAGE_SIZE = 6;
+    let visibleCount = PAGE_SIZE;
 
     const pillsContainer = document.getElementById("category-pills");
     const postsContainer = document.getElementById("posts-container");
     const searchInput = document.getElementById("post-search-input");
     const postModal = document.getElementById("post-modal");
     const modalCloseBtn = document.getElementById("modal-close-btn");
+    const loadMoreWrap = document.getElementById("load-more-wrap");
+    const btnLoadMore = document.getElementById("btn-load-more");
 
     // Render Category Pills
     if (pillsContainer && typeof CHUYEN_MUC_BAI_VIET !== "undefined") {
@@ -133,6 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
           pillsContainer.querySelectorAll(".cat-pill").forEach(p => p.classList.remove("active"));
           pill.classList.add("active");
           currentCategory = pill.getAttribute("data-cat");
+          visibleCount = PAGE_SIZE;
           renderPosts();
         });
       });
@@ -165,10 +170,13 @@ document.addEventListener("DOMContentLoaded", () => {
             <p style="font-size: 0.9rem;">Vui lòng thử tìm với từ khóa khác (ví dụ: eTax, Java, BHXH, XML, hóa đơn)...</p>
           </div>
         `;
+        if (loadMoreWrap) loadMoreWrap.style.display = "none";
         return;
       }
 
-      postsContainer.innerHTML = filtered.map(post => `
+      const toShow = filtered.slice(0, visibleCount);
+
+      postsContainer.innerHTML = toShow.map(post => `
         <article class="post-card">
           <div class="post-header-meta">
             <span class="post-badge">${post.chuDe}</span>
@@ -184,11 +192,30 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
         </article>
       `).join("");
+
+      // Update Load More Button visibility & text
+      if (loadMoreWrap && btnLoadMore) {
+        if (visibleCount < filtered.length) {
+          loadMoreWrap.style.display = "block";
+          const remaining = filtered.length - visibleCount;
+          const nextBatch = Math.min(PAGE_SIZE, remaining);
+          btnLoadMore.innerHTML = `<span>Xem thêm ${nextBatch} bài viết khác (còn ${remaining} bài)</span> <span>↓</span>`;
+        } else {
+          loadMoreWrap.style.display = "none";
+        }
+      }
     }
+
+    // Load More Button Click Listener
+    btnLoadMore?.addEventListener("click", () => {
+      visibleCount += PAGE_SIZE;
+      renderPosts();
+    });
 
     // Search Input Listener
     searchInput?.addEventListener("input", (e) => {
       searchQuery = e.target.value.trim();
+      visibleCount = PAGE_SIZE;
       renderPosts();
     });
 

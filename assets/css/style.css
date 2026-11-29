@@ -980,6 +980,35 @@ html {
   transform: translateX(3px);
 }
 
+/* ================= Load More Button ================= */
+.load-more-wrap {
+  text-align: center;
+  margin-top: 2.75rem;
+}
+
+.btn-load-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--paper);
+  border: 1.5px solid var(--mint);
+  color: var(--mint);
+  padding: 12px 32px;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s ease;
+}
+
+.btn-load-more:hover {
+  background: var(--mint);
+  color: var(--navy);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
 /* ================= Post Reader Modal ================= */
 #post-modal {
   margin: auto;
