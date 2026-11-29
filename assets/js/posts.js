@@ -35,11 +35,11 @@ const DANH_SACH_BAI_VIET = [
       <div style="overflow-x: auto; margin-bottom: 28px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
         <table style="width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.95rem; table-layout: fixed;">
           <colgroup>
-            <col style="width: 26%;">
+            <col style="width: 28%;">
             <col style="width: 18%;">
-            <col style="width: 19%;">
             <col style="width: 18%;">
-            <col style="width: 19%;">
+            <col style="width: 18%;">
+            <col style="width: 18%;">
           </colgroup>
           <thead>
             <tr style="background: var(--navy); color: #fff;">
@@ -52,12 +52,12 @@ const DANH_SACH_BAI_VIET = [
           </thead>
           <tbody>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image27.jpg" alt="Viettel-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Viettel-CA</div>
-                    <a href="post.html?id=8" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image27.jpg" alt="Viettel-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">Viettel-CA</div>
+                    <a href="post.html?id=8" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -69,12 +69,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.930.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image19.jpg" alt="FPT-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">FPT-CA</div>
-                    <a href="post.html?id=9" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image19.jpg" alt="FPT-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">FPT-CA</div>
+                    <a href="post.html?id=9" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -86,12 +86,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">2.020.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image23.png" alt="Vina-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Vina-CA</div>
-                    <a href="post.html?id=10" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image23.png" alt="Vina-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">Vina-CA</div>
+                    <a href="post.html?id=10" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -103,12 +103,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.863.400đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image9.jpg" alt="Fast-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Fast-CA</div>
-                    <a href="post.html?id=11" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image9.jpg" alt="Fast-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">Fast-CA</div>
+                    <a href="post.html?id=11" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -120,12 +120,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.774.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image1.png" alt="NC-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">NC-CA</div>
-                    <a href="post.html?id=12" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image1.png" alt="NC-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">NC-CA</div>
+                    <a href="post.html?id=12" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -137,12 +137,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.745.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image4.jpg" alt="Win-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Win-CA</div>
-                    <a href="post.html?id=13" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image4.jpg" alt="Win-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">Win-CA</div>
+                    <a href="post.html?id=13" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -154,12 +154,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.580.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image7.png" alt="VinCA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">VinCA</div>
-                    <a href="post.html?id=14" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image7.png" alt="VinCA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">VinCA</div>
+                    <a href="post.html?id=14" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -171,12 +171,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.674.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image17.png" alt="Newtel-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">Newtel-CA</div>
-                    <a href="post.html?id=15" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image17.png" alt="Newtel-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">Newtel-CA</div>
+                    <a href="post.html?id=15" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -188,12 +188,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.600.000đ</td>
             </tr>
             <tr style="background: #ffffff; border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image13.png" alt="I-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">I-CA</div>
-                    <a href="post.html?id=16" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image13.png" alt="I-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">I-CA</div>
+                    <a href="post.html?id=16" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -205,12 +205,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">1.600.000đ</td>
             </tr>
             <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image24.png" alt="CA2" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">CA2</div>
-                    <a href="post.html?id=17" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image24.png" alt="CA2" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">CA2</div>
+                    <a href="post.html?id=17" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
@@ -222,12 +222,12 @@ const DANH_SACH_BAI_VIET = [
               <td style="padding: 11px 12px; text-align: center; font-weight: 600; color: var(--navy);">2.336.300đ</td>
             </tr>
             <tr style="background: #ffffff; ">
-              <td style="padding: 12px 14px;">
-                <div style="display: flex; align-items: center; gap: 12px;">
-                  <img src="assets/img/cks/image11.png" alt="VNPT-CA" style="height: 34px; width: 68px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
-                  <div>
-                    <div style="font-weight: 700; color: var(--navy); font-size: 0.95rem; line-height: 1.3;">VNPT-CA</div>
-                    <a href="post.html?id=18" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 4px; border: 1px solid rgba(8, 127, 112, 0.35); padding: 2px 8px; border-radius: 4px; background: rgba(43, 212, 174, 0.1); transition: all 0.2s;">
+              <td style="padding: 10px 14px;">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                  <img src="assets/img/cks/image11.png" alt="VNPT-CA" style="height: 30px; width: 56px; object-fit: contain; border-radius: 4px; flex-shrink: 0;">
+                  <div style="min-width: 0;">
+                    <div style="font-weight: 700; color: var(--navy); font-size: 0.92rem; line-height: 1.25; white-space: nowrap;">VNPT-CA</div>
+                    <a href="post.html?id=18" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 3px; font-size: 0.72rem; font-weight: 600; color: #087f70; text-decoration: none; margin-top: 3px; border: 1px solid rgba(8, 127, 112, 0.3); padding: 1px 7px; border-radius: 3px; background: rgba(43, 212, 174, 0.08); white-space: nowrap; line-height: 1.3;">
                       <span>Xem chi tiết ↗</span>
                     </a>
                   </div>
