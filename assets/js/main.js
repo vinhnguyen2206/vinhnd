@@ -136,6 +136,14 @@ document.addEventListener("DOMContentLoaded", () => {
           renderPosts();
         });
       });
+
+      // Check if URL hash requests specific category
+      if (window.location.hash === "#bao-gia-cks" || window.location.hash === "#bao-gia") {
+        const cksPill = pillsContainer.querySelector('[data-cat="Báo giá Chữ ký số"]');
+        if (cksPill) {
+          cksPill.click();
+        }
+      }
     }
 
     // Render Posts
