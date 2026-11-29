@@ -17,6 +17,81 @@ const CHUYEN_MUC_BAI_VIET = [
 
 const DANH_SACH_BAI_VIET = [
   {
+    id: 7,
+    tieuDe: "Hướng dẫn đăng ký Mã số thuế & Người phụ thuộc (Mẫu 05-ĐKT-TH, 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia mới nhất",
+    chuDe: "Thuế & Kê khai",
+    ngayDang: "29/11/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc/step1.png",
+    tomTat: "Chi tiết các bước thực hiện đăng ký người phụ thuộc (NPT) và mã số thuế (MST) cá nhân tại Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn) theo quy trình mới của cơ quan Thuế kèm hình ảnh minh họa từng bước.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">📢 THÔNG BÁO QUAN TRỌNG TỪ CƠ QUAN THUẾ:</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Hiện nay, cơ quan Thuế đang triển khai chuyển đổi việc đăng ký Người phụ thuộc (NPT) và Mã số thuế (MST) cá nhân có ủy quyền sang thực hiện trực tiếp trên <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>).</p>
+      </div>
+
+      <p>Để giúp các anh chị kế toán và doanh nghiệp không bị bỡ ngỡ trong quá trình thao tác, <strong>VinhND</strong> hướng dẫn chi tiết quy trình kê khai trực tuyến kèm hình ảnh từng bước cụ thể dưới đây:</p>
+
+      <h3>Bước 1: Tra cứu thủ tục hành chính trên Cổng DVC Quốc gia</h3>
+      <ul>
+        <li>Truy cập vào địa chỉ: <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/</strong></a></li>
+        <li>Đăng nhập bằng <strong>Tài khoản Doanh nghiệp</strong> (sử dụng Chữ ký số USB Token hoặc tài khoản VNeID Doanh nghiệp).</li>
+        <li>Vào mục <strong>Thông tin và dịch vụ</strong> → chọn <strong>Thủ tục hành chính</strong>.</li>
+        <li>Tại ô tìm kiếm, nhập một trong hai mã thủ tục sau:
+          <ul>
+            <li><code>1.008498</code> (Đăng ký người phụ thuộc giảm trừ gia cảnh)</li>
+            <li><code>1.008503</code> (Đăng ký mã số thuế cá nhân)</li>
+          </ul>
+        </li>
+        <li>Bấm <strong>Tìm kiếm</strong>. Ở danh sách kết quả, chọn đúng biểu mẫu dành cho doanh nghiệp / cơ quan chi trả thu nhập có ủy quyền:
+          <ul>
+            <li><strong>Mẫu 05-ĐKT-TH:</strong> Tờ khai đăng ký thuế tổng hợp cho cá nhân có thu nhập từ tiền lương, tiền công.</li>
+            <li><strong>Mẫu 20-ĐKT-TH:</strong> Tờ khai đăng ký thuế tổng hợp người phụ thuộc của cá nhân có thu nhập từ tiền lương, tiền công.</li>
+          </ul>
+        </li>
+      </ul>
+      <img src="assets/img/dvc/step1.png" alt="Bước 1: Tra cứu mã thủ tục 1.008498 trên Cổng DVC Quốc gia" class="post-img-step">
+      <p class="img-caption">Hình 1: Nhập mã thủ tục 1.008498 và chọn đúng mẫu 05-ĐKT-TH hoặc 20-ĐKT-TH dành cho Doanh nghiệp</p>
+
+      <h3>Bước 2: Bắt đầu nộp hồ sơ trực tuyến</h3>
+      <ul>
+        <li>Sau khi chọn đúng biểu mẫu (Ví dụ: <em>20-ĐKT-TH - Tờ khai đăng ký người phụ thuộc</em>), hệ thống sẽ hiển thị trang thông tin dịch vụ công trực tuyến toàn trình do <strong>Cục Thuế - Bộ Tài chính</strong> thụ lý.</li>
+        <li>Bấm vào nút màu cam: <strong>Nộp trực tuyến</strong> ở góc phải màn hình.</li>
+      </ul>
+      <img src="assets/img/dvc/step2.png" alt="Bước 2: Nhấn nút Nộp trực tuyến" class="post-img-step">
+      <p class="img-caption">Hình 2: Chọn dịch vụ công và bấm "Nộp trực tuyến"</p>
+
+      <h3>Bước 3: Nhập thông tin người phụ thuộc, Ký số và Nộp hồ sơ</h3>
+      <ul>
+        <li>Hệ thống tự động hiển thị phần <strong>Thông tin doanh nghiệp</strong> (Tên công ty, Mã số thuế).</li>
+        <li>Tại mục <strong>3.1. Người phụ thuộc chưa có MST, đăng ký thuế, giảm trừ gia cảnh lần đầu</strong>:
+          <ul>
+            <li>Bấm <strong>Thêm dòng</strong> để nhập từng người, hoặc bấm <strong>Tải lên</strong> file mẫu Excel để tải danh sách hàng loạt.</li>
+            <li>Điền đầy đủ: Họ và tên, Ngày tháng năm sinh, Quốc tịch, Số CCCD/Mã định danh cá nhân, Mối quan hệ với người nộp thuế, Thời điểm bắt đầu tính giảm trừ (Tháng/Năm).</li>
+          </ul>
+        </li>
+        <li>Tích chọn vào ô cam kết: <em>"Tôi cam đoan số liệu khai trên là đúng và chịu trách nhiệm trước pháp luật về những số liệu đã khai."</em></li>
+        <li>Cắm USB Token chữ ký số vào máy tính → Bấm nút <strong>Ký số và nộp hồ sơ</strong>.</li>
+      </ul>
+      <img src="assets/img/dvc/step3.png" alt="Bước 3: Điền thông tin, ký số và nộp hồ sơ" class="post-img-step">
+      <p class="img-caption">Hình 3: Giao diện nhập liệu tờ khai 20-ĐKT-TH, tích cam kết và nhấn nút "Ký số và nộp hồ sơ"</p>
+
+      <h3>Bước 4: Tra cứu và theo dõi trạng thái tiếp nhận hồ sơ</h3>
+      <ul>
+        <li>Sau khi nộp thành công, bạn vào mục <strong>Dịch vụ công của tôi</strong> (ở góc thông tin tài khoản doanh nghiệp).</li>
+        <li>Chọn tab <strong>Hồ sơ chờ nộp</strong> hoặc <strong>Hồ sơ đang xử lý</strong> để xem mã hồ sơ (Ví dụ: <code>G12.18-...</code>).</li>
+        <li>Tại đây, bạn có thể xem lại tài liệu, kiểm tra thông báo phản hồi của Cục Thuế hoặc chỉnh sửa nếu có yêu cầu bổ sung.</li>
+      </ul>
+      <img src="assets/img/dvc/step4.png" alt="Bước 4: Theo dõi hồ sơ trong mục Dịch vụ công của tôi" class="post-img-step">
+      <p class="img-caption">Hình 4: Quản lý và theo dõi tiến độ giải quyết hồ sơ tại Cục Thuế trên Cổng DVC Quốc gia</p>
+
+      <blockquote>
+        <strong>LƯU Ý TỪ VINHND:</strong> Do Cổng Dịch Vụ Công Quốc Gia vừa được chuyển về Trung Tâm Dữ Liệu Quốc Gia và hệ thống đang trong giai đoạn triển khai thử nghiệm (test), đôi khi có thể xảy ra hiện tượng nghẽn mạng hoặc lỗi ký số.<br><br>
+        Nếu gặp sự cố trong quá trình nộp hồ sơ hoặc cần hỗ trợ cài đặt môi trường chữ ký số, quý doanh nghiệp và kế toán vui lòng liên hệ trực tiếp: <strong>VinhND - Hotline / Zalo: 0888 999 637</strong> để được xử lý nhanh nhất!
+      </blockquote>
+    `
+  },
+  {
     id: 6,
     tieuDe: "Tổng hợp các nhà mạng Chữ ký số uy tín tại Việt Nam & Hướng dẫn cấp mới, gia hạn tối ưu chi phí",
     chuDe: "Chữ ký số & Kỹ thuật",
