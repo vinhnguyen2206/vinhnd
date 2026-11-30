@@ -26,6 +26,9 @@
         <a href="post.html?id=19" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
           <span>🏷️ Báo giá CKS (11 Nhà Mạng)</span>
         </a>
+        <a href="phan-mem.html" class="btn btn-outline" style="border-color: #38bdf8; color: #38bdf8;">
+          <span>💾 Tải Phần Mềm</span>
+        </a>
         <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="btn btn-outline" style="display:none; @media(min-width:920px){display:inline-flex;}">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
           <span>Facebook ↗</span>
@@ -56,8 +59,10 @@
     </div>
 
     <ul class="drawer-links">
+      <li><a href="phan-mem.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>💾 Kho Phần Mềm & Driver (47 File)</span> <span>→</span></a></li>
       <li><a href="post.html?id=19" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo giá Tổng Hợp 11 Nhà Mạng</span> <span>→</span></a></li>
       <li><a href="#bao-gia-cks" class="drawer-link"><span>📋 Xem bảng giá từng nhà mạng</span> <span>→</span></a></li>
+      <li><a href="#phan-mem" class="drawer-link"><span>💾 Tải Driver & Plugin trực tiếp</span> <span>→</span></a></li>
       <li><a href="#dich-vu" class="drawer-link"><span>💼 Lĩnh vực chuyên môn</span> <span>→</span></a></li>
       <li><a href="#bai-viet" class="drawer-link"><span>📚 Thư viện bài viết nghiệp vụ</span> <span>→</span></a></li>
       <li><a href="#cong-cu" class="drawer-link"><span>⚡ Công cụ hóa đơn Online</span> <span>→</span></a></li>
@@ -214,6 +219,54 @@
     </div>
   </section>
 
+  <!-- Section: Software & Drivers Repository -->
+  <section class="sec" id="phan-mem">
+    <div class="sec-inner">
+      <div class="sec-header">
+        <span class="sec-eyebrow">KHO TÀI NGUYÊN CÀI ĐẶT</span>
+        <h2 class="sec-title">Phần Mềm, Driver CKS & Công Cụ Ký Số</h2>
+        <p class="sec-desc">Trọn bộ 47 phần mềm, driver USB Token, Java, .NET Framework và plugin kê khai Thuế, DVC được lưu trữ chuẩn xác trên Google Drive của <strong>VinhND</strong>. Hỗ trợ tải trực tiếp tốc độ cao.</p>
+      </div>
+
+      <!-- Support Banner -->
+      <div class="software-support-banner">
+        <div class="software-support-banner-content">
+          <h3>⚡ Cần hỗ trợ cài đặt & khắc phục lỗi từ xa?</h3>
+          <p>Nếu bạn gặp sự cố không ký được tờ khai thuế, lỗi Java eSigner, máy tính không nhận USB Token... Hãy liên hệ VinhND để được hỗ trợ qua UltraViewer / AnyDesk.</p>
+        </div>
+        <div class="software-support-banner-actions">
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint">
+            <span>Zalo hỗ trợ: 0888 999 637 ↗</span>
+          </a>
+          <a href="phan-mem.html" class="btn btn-outline" style="border-color: #fff; color: #fff;">
+            <span>Mở trang riêng 47 phần mềm ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Filters & Search -->
+      <div class="software-filters">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="software-search-input" class="post-search-input" placeholder="Tìm phần mềm, driver, plugin (ví dụ: Viettel, eSigner, Java 8, Win 11, vSign)...">
+        </div>
+
+        <!-- Software Category Pills -->
+        <div id="software-category-pills" class="category-pills"></div>
+      </div>
+
+      <!-- Software Grid (rendered by JS) -->
+      <div id="software-container" class="software-grid"></div>
+
+      <!-- Standalone Page Link -->
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="phan-mem.html" class="btn btn-brand" style="padding: 12px 28px; font-size: 1rem;">
+          <span>💾 Mở Kho Phần Mềm & Driver Toàn Diện (47 Tệp) ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- Section: Standalone Web Tools -->
   <section class="sec" id="cong-cu">
     <div class="sec-inner">
@@ -357,6 +410,7 @@
 
   <!-- Scripts -->
   <script src="assets/js/posts.js"></script>
+  <script src="assets/js/software.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

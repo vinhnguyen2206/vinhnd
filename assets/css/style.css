@@ -119,6 +119,13 @@ html {
   border-radius: var(--radius-full);
   border: 1px solid rgba(43, 212, 174, 0.3);
   margin-left: 6px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .brand-badge {
+    display: none;
+  }
 }
 
 .hdr-actions {
@@ -1185,3 +1192,241 @@ html {
   border-color: var(--brand);
   color: var(--brand);
 }
+
+/* ==========================================================================
+   Software & Driver Repository Styles (#phan-mem, phan-mem.html)
+   ========================================================================== */
+
+.software-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .software-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.software-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.software-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--mint);
+  box-shadow: var(--shadow-md);
+}
+
+.software-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 0.85rem;
+}
+
+.software-cat-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--brand);
+  background: rgba(8, 127, 112, 0.08);
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.file-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.file-badge-exe {
+  background: #e0f2fe;
+  color: #0284c7;
+  border: 1px solid #bae6fd;
+}
+
+.file-badge-zip {
+  background: #fef3c7;
+  color: #d97706;
+  border: 1px solid #fde68a;
+}
+
+.file-badge-rar {
+  background: #ede9fe;
+  color: #7c3aed;
+  border: 1px solid #ddd6fe;
+}
+
+.file-badge-msi {
+  background: #dcfce7;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+.software-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.software-filename-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg);
+  border: 1px dashed var(--border);
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-bottom: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.software-filename-box svg {
+  flex-shrink: 0;
+  color: var(--brand);
+}
+
+.software-desc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.software-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.btn-download-direct {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
+  color: #ffffff;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 2px 6px rgba(8, 127, 112, 0.25);
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-download-direct:hover {
+  background: linear-gradient(135deg, #0ba593 0%, var(--brand) 100%);
+  box-shadow: 0 4px 12px rgba(8, 127, 112, 0.35);
+  transform: translateY(-1px);
+  color: #ffffff;
+}
+
+.btn-drive-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.btn-drive-view:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--bg);
+}
+
+.software-support-banner {
+  background: linear-gradient(135deg, #0e2744 0%, #087f70 100%);
+  color: #ffffff;
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem;
+  margin-bottom: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-md);
+}
+
+.software-support-banner-content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+}
+
+.software-support-banner-content p {
+  font-size: 0.92rem;
+  color: #e2e8f0;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.software-support-banner-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cat-pill .pill-count {
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 1px 6px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 0, 0, 0.08);
+  margin-left: 4px;
+}
+
+.cat-pill.active .pill-count {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
