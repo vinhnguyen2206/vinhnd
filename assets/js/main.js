@@ -276,14 +276,27 @@ document.addEventListener("DOMContentLoaded", () => {
     renderPosts();
   }
 
-  // 6. Dynamic Software & Driver Library
+  // 6. Dynamic Software & Driver Library (Compact List View & Sorted A-Z)
   if (typeof DANH_SACH_PHAN_MEM !== "undefined") {
     let currentSoftwareCategory = "Tất cả";
     let softwareSearchQuery = "";
+    let softwareViewMode = "list"; // Default: Compact List View
 
     const softwarePills = document.getElementById("software-category-pills");
     const softwareContainer = document.getElementById("software-container");
     const softwareSearch = document.getElementById("software-search-input");
+    const viewCountIndicator = document.getElementById("software-count-indicator");
+    const btnToggleList = document.getElementById("btn-view-list");
+    const btnToggleGrid = document.getElementById("btn-view-grid");
+
+    // Header Dropdown elements
+    const hdrDropdown = document.getElementById("software-dropdown");
+    const hdrDropdownBtn = document.getElementById("software-dropdown-btn");
+    const hdrSoftwareList = document.getElementById("hdr-software-list");
+    const hdrSoftwareSearch = document.getElementById("hdr-software-search");
+
+    // Ensure array is sorted A-Z by name
+    DANH_SACH_PHAN_MEM.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, "vi"));
 
     // Render Category Pills with File Counts
     if (softwarePills && typeof DANH_MUC_PHAN_MEM !== "undefined") {
@@ -308,6 +321,21 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
 
+    // View Mode Toggle Listeners
+    btnToggleList?.addEventListener("click", () => {
+      softwareViewMode = "list";
+      btnToggleList.classList.add("active");
+      btnToggleGrid?.classList.remove("active");
+      renderSoftwareList();
+    });
+
+    btnToggleGrid?.addEventListener("click", () => {
+      softwareViewMode = "grid";
+      btnToggleGrid.classList.add("active");
+      btnToggleList?.classList.remove("active");
+      renderSoftwareList();
+    });
+
     // Render Software Items
     function renderSoftwareList() {
       if (!softwareContainer) return;
@@ -322,9 +350,17 @@ document.addEventListener("DOMContentLoaded", () => {
         return matchCat && matchSearch;
       });
 
+      // Always sort filtered items alphabetically by Vietnamese title
+      filtered.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, "vi"));
+
+      if (viewCountIndicator) {
+        viewCountIndicator.textContent = `Hiển thị ${filtered.length} / ${DANH_SACH_PHAN_MEM.length} phần mềm (A-Z)`;
+      }
+
       if (filtered.length === 0) {
+        softwareContainer.className = "software-list";
         softwareContainer.innerHTML = `
-          <div style="grid-column: 1/-1; text-align: center; padding: 3rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
+          <div style="text-align: center; padding: 3rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
             <p style="font-size: 1.15rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy phần mềm phù hợp với "${softwareSearchQuery}".</p>
             <p style="font-size: 0.9rem; margin-bottom: 16px;">Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, FPT, eSigner, Java, .NET, PDF)...</p>
             <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="display: inline-flex; font-size: 0.85rem;">Liên hệ VinhND gửi link trực tiếp ↗</a>
@@ -333,46 +369,144 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      softwareContainer.innerHTML = filtered.map(item => {
-        const directLink = getDirectDownloadLink(item.idDrive);
-        const driveLink = getDriveViewLink(item.idDrive);
-        const ext = item.loaiFile.toLowerCase();
-        const badgeClass = `file-badge-${ext}`;
+      if (softwareViewMode === "list") {
+        // DẠNG DANH SÁCH (COMPACT LIST VIEW) - Gọn gàng, tối ưu không gian, dễ tra cứu
+        softwareContainer.className = "software-list";
+        softwareContainer.innerHTML = filtered.map(item => {
+          const directLink = getDirectDownloadLink(item.idDrive);
+          const driveLink = getDriveViewLink(item.idDrive);
+          const ext = item.loaiFile.toLowerCase();
+          const badgeClass = `file-badge-${ext}`;
 
-        return `
-          <article class="software-card">
-            <div class="software-card-top">
-              <span class="software-cat-tag">${item.danhMuc}</span>
-              <span class="file-badge ${badgeClass}">.${item.loaiFile.toUpperCase()}</span>
-            </div>
-            <h3 class="software-title">${item.tenHienThi}</h3>
-            <div class="software-filename-box" title="Tên file gốc: ${item.tenFile}">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
-              <span>${item.tenFile}</span>
-            </div>
-            <p class="software-desc">${item.moTa}</p>
-            <div class="software-actions">
-              <a href="${directLink}" target="_blank" rel="noopener" class="btn-download-direct" title="Tải trực tiếp về máy tính">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>Tải trực tiếp</span>
-              </a>
-              <a href="${driveLink}" target="_blank" rel="noopener" class="btn-drive-view" title="Xem trên Google Drive">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
-                <span>Mở Drive ↗</span>
-              </a>
-            </div>
-          </article>
-        `;
-      }).join("");
+          return `
+            <article class="software-list-item">
+              <div class="software-list-left">
+                <span class="file-badge ${badgeClass}">.${item.loaiFile.toUpperCase()}</span>
+              </div>
+              <div class="software-list-main">
+                <div class="software-list-title-row">
+                  <h3 class="software-list-title">${item.tenHienThi}</h3>
+                  <span class="software-cat-tag">${item.danhMuc}</span>
+                  <span class="software-filename-tag" title="Tên tệp gốc">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+                    ${item.tenFile}
+                  </span>
+                </div>
+                <p class="software-list-desc">${item.moTa}</p>
+              </div>
+              <div class="software-list-actions">
+                <a href="${directLink}" target="_blank" rel="noopener" class="btn-download-direct" title="Tải trực tiếp về máy tính">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>Tải trực tiếp</span>
+                </a>
+                <a href="${driveLink}" target="_blank" rel="noopener" class="btn-drive-view" title="Xem trên Google Drive">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+                  <span>Drive ↗</span>
+                </a>
+              </div>
+            </article>
+          `;
+        }).join("");
+      } else {
+        // DẠNG LƯỚI THẺ (GRID CARD VIEW)
+        softwareContainer.className = "software-grid";
+        softwareContainer.innerHTML = filtered.map(item => {
+          const directLink = getDirectDownloadLink(item.idDrive);
+          const driveLink = getDriveViewLink(item.idDrive);
+          const ext = item.loaiFile.toLowerCase();
+          const badgeClass = `file-badge-${ext}`;
+
+          return `
+            <article class="software-card">
+              <div class="software-card-top">
+                <span class="software-cat-tag">${item.danhMuc}</span>
+                <span class="file-badge ${badgeClass}">.${item.loaiFile.toUpperCase()}</span>
+              </div>
+              <h3 class="software-title">${item.tenHienThi}</h3>
+              <div class="software-filename-box" title="Tên file gốc: ${item.tenFile}">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+                <span>${item.tenFile}</span>
+              </div>
+              <p class="software-desc">${item.moTa}</p>
+              <div class="software-actions">
+                <a href="${directLink}" target="_blank" rel="noopener" class="btn-download-direct" title="Tải trực tiếp về máy tính">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>Tải trực tiếp</span>
+                </a>
+                <a href="${driveLink}" target="_blank" rel="noopener" class="btn-drive-view" title="Xem trên Google Drive">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+                  <span>Mở Drive ↗</span>
+                </a>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
     }
 
-    // Search Input Listener
+    // Live Search on Software Input
     softwareSearch?.addEventListener("input", (e) => {
       softwareSearchQuery = e.target.value.trim();
       renderSoftwareList();
     });
 
-    // Initial render
+    // Initial render of software list
     renderSoftwareList();
+
+    // ================= 7. Header Dropdown Menu Logic =================
+    if (hdrSoftwareList) {
+      function renderHdrDropdown(query = "") {
+        const sorted = DANH_SACH_PHAN_MEM.filter(item => {
+          if (!query) return true;
+          return item.tenHienThi.toLowerCase().includes(query.toLowerCase()) ||
+                 item.tenFile.toLowerCase().includes(query.toLowerCase()) ||
+                 item.danhMuc.toLowerCase().includes(query.toLowerCase());
+        });
+
+        if (sorted.length === 0) {
+          hdrSoftwareList.innerHTML = `
+            <div style="padding: 1rem; text-align: center; color: #94a3b8; font-size: 0.8rem;">
+              Không tìm thấy phần mềm phù hợp
+            </div>
+          `;
+          return;
+        }
+
+        hdrSoftwareList.innerHTML = sorted.map(item => {
+          const directLink = getDirectDownloadLink(item.idDrive);
+          const ext = item.loaiFile.toLowerCase();
+          const badgeClass = `file-badge-${ext}`;
+          return `
+            <div class="hdr-dropdown-item">
+              <div class="hdr-dropdown-item-left" title="${item.tenHienThi} (${item.tenFile})">
+                <span class="file-badge ${badgeClass}" style="padding: 1px 5px; font-size: 0.65rem;">.${item.loaiFile.toUpperCase()}</span>
+                <span class="hdr-dropdown-item-name">${item.tenHienThi}</span>
+              </div>
+              <a href="${directLink}" target="_blank" rel="noopener" class="hdr-dropdown-item-dl" title="Tải trực tiếp ${item.tenFile}">
+                ↓
+              </a>
+            </div>
+          `;
+        }).join("");
+      }
+
+      renderHdrDropdown();
+
+      hdrSoftwareSearch?.addEventListener("input", (e) => {
+        renderHdrDropdown(e.target.value.trim());
+      });
+
+      // Toggle dropdown on button click (mobile/touch friendly)
+      hdrDropdownBtn?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        hdrDropdown?.classList.toggle("open");
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!hdrDropdown?.contains(e.target)) {
+          hdrDropdown?.classList.remove("open");
+        }
+      });
+    }
   }
 });

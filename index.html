@@ -26,9 +26,23 @@
         <a href="post.html?id=19" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
           <span>🏷️ Báo giá CKS (11 Nhà Mạng)</span>
         </a>
-        <a href="phan-mem.html" class="btn btn-outline" style="border-color: #38bdf8; color: #38bdf8;">
-          <span>💾 Tải Phần Mềm</span>
-        </a>
+        <div class="hdr-dropdown" id="software-dropdown">
+          <a href="phan-mem.html" class="btn btn-outline hdr-dropdown-btn" id="software-dropdown-btn" style="border-color: #38bdf8; color: #38bdf8;">
+            <span>💾 Tải Phần Mềm ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" id="software-dropdown-menu">
+            <div class="hdr-dropdown-header">
+              <span>Kho 47 Bộ Cài Đặt (A-Z)</span>
+              <a href="phan-mem.html" class="hdr-dropdown-link-all">Xem trang riêng ↗</a>
+            </div>
+            <div class="hdr-dropdown-search">
+              <input type="search" id="hdr-software-search" placeholder="Tìm nhanh phần mềm (A-Z)..." aria-label="Tìm nhanh phần mềm">
+            </div>
+            <div class="hdr-dropdown-list" id="hdr-software-list">
+              <!-- Populated dynamically via main.js -->
+            </div>
+          </div>
+        </div>
         <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="btn btn-outline" style="display:none; @media(min-width:920px){display:inline-flex;}">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
           <span>Facebook ↗</span>
@@ -255,8 +269,21 @@
         <div id="software-category-pills" class="category-pills"></div>
       </div>
 
-      <!-- Software Grid (rendered by JS) -->
-      <div id="software-container" class="software-grid"></div>
+      <!-- Software View Controls & Indicator -->
+      <div class="software-view-header">
+        <span id="software-count-indicator" class="software-count-indicator">Hiển thị 47 / 47 phần mềm (A-Z)</span>
+        <div class="software-view-toggle">
+          <button id="btn-view-list" class="btn-view-toggle active" title="Dạng danh sách gọn gàng">
+            <span>☰ Danh sách gọn</span>
+          </button>
+          <button id="btn-view-grid" class="btn-view-toggle" title="Dạng thẻ lưới">
+            <span>⊞ Dạng thẻ</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Software List / Grid (rendered by JS, default: compact list) -->
+      <div id="software-container" class="software-list"></div>
 
       <!-- Standalone Page Link -->
       <div style="text-align: center; margin-top: 2.5rem;">

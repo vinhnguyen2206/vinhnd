@@ -447,6 +447,9 @@ const DANH_SACH_PHAN_MEM = [
   }
 ];
 
+// Tự động sắp xếp theo tên phần mềm (A-Z) chuẩn tiếng Việt
+DANH_SACH_PHAN_MEM.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, 'vi'));
+
 // Helper functions for direct download and drive links
 function getDirectDownloadLink(idDrive) {
   return `https://drive.usercontent.google.com/download?id=${idDrive}&export=download&authuser=0`;

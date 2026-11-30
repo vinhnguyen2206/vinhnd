@@ -222,8 +222,21 @@
       <div id="software-category-pills" class="category-pills"></div>
     </div>
 
-    <!-- Software Grid Container (Rendered Dynamically via main.js & software.js) -->
-    <div id="software-container" class="software-grid"></div>
+    <!-- Software View Controls & Indicator -->
+    <div class="software-view-header">
+      <span id="software-count-indicator" class="software-count-indicator">Hiển thị 47 / 47 phần mềm (A-Z)</span>
+      <div class="software-view-toggle">
+        <button id="btn-view-list" class="btn-view-toggle active" title="Dạng danh sách gọn gàng">
+          <span>☰ Danh sách gọn</span>
+        </button>
+        <button id="btn-view-grid" class="btn-view-toggle" title="Dạng thẻ lưới">
+          <span>⊞ Dạng thẻ</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Software List / Grid Container (Rendered Dynamically via main.js & software.js) -->
+    <div id="software-container" class="software-list"></div>
 
     <!-- Installation & Troubleshooting Guide -->
     <div class="software-guide-card">
