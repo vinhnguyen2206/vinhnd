@@ -23,7 +23,7 @@
       </a>
 
       <div class="hdr-actions">
-        <a href="post.html?id=19" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
+        <a href="#bao-gia-cks" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
           <span>🏷️ Báo giá CKS (11 Nhà Mạng)</span>
         </a>
         <div class="hdr-dropdown" id="software-dropdown">
@@ -200,11 +200,57 @@
     </div>
   </section>
 
+  <!-- Section: CKS Quotations (Bảng Giá Chữ Ký Số Riêng Biệt) -->
+  <section class="sec" id="bao-gia-cks">
+    <div class="sec-inner">
+      <div class="sec-header">
+        <span class="sec-eyebrow">BẢNG GIÁ ƯU ĐÃI CHÍNH HÃNG</span>
+        <h2 class="sec-title">Báo Giá Chữ Ký Số Tất Cả Các Nhà Mạng</h2>
+        <p class="sec-desc">Đại lý cấp 1 cung cấp mới & gia hạn Token của 11 nhà cung cấp hàng đầu Việt Nam. Bảng giá trọn gói <strong>ĐÃ BAO GỒM 10% VAT & THIẾT BỊ TOKEN</strong>, cài đặt và bảo hành trọn đời.</p>
+      </div>
+
+      <!-- Master Quotation Highlight Banner -->
+      <div class="software-support-banner" style="background: linear-gradient(135deg, #0b1a2b 0%, #087f70 100%); margin-bottom: 1.75rem;">
+        <div class="software-support-banner-content">
+          <h3>⭐ Bảng So Sánh Tổng Hợp Giá 11 Nhà Mạng (Chiết Khấu Cao Nhất 2026)</h3>
+          <p>Xem toàn bộ bảng so sánh chi tiết giá Cấp mới & Gia hạn gói 1 - 2 - 3 năm của Viettel, VNPT, FPT, Fast-CA, Vina-CA, Win-CA, NC-CA, VinCA, Newtel, I-CA, CA2.</p>
+        </div>
+        <div class="software-support-banner-actions">
+          <a href="post.html?id=19" class="btn btn-mint" style="font-weight: 700;">
+            <span>Xem bảng tổng hợp 11 nhà mạng ↗</span>
+          </a>
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-outline" style="border-color: #fff; color: #fff;">
+            <span>Chat Zalo nhận báo giá</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- CKS Filter & Search -->
+      <div class="software-filters">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="cks-search-input" class="post-search-input" placeholder="Tìm kiếm nhà mạng chữ ký số (ví dụ: Viettel, FPT, VNPT, Fast-CA, CA2, VinCA)...">
+        </div>
+      </div>
+
+      <!-- CKS View Controls & Indicator -->
+      <div class="software-view-header">
+        <span id="cks-count-indicator" class="software-count-indicator">Hiển thị 1-5 trong 12 báo giá</span>
+      </div>
+
+      <!-- CKS List Container (rendered by JS) -->
+      <div id="cks-container" class="cks-list"></div>
+
+      <!-- CKS Pagination Controls (1-2-3) -->
+      <nav id="cks-pagination" class="software-pagination" aria-label="Phân trang báo giá chữ ký số"></nav>
+    </div>
+  </section>
+
   <!-- Section: Post Library & Articles (DATA-DRIVEN FROM posts.js) -->
   <section class="sec sec-alt" id="bai-viet">
     <div class="sec-inner">
       <div class="sec-header">
-        <span class="sec-eyebrow">KIẾN THỨC & KINH NGHIỆM</span>
+        <span class="sec-eyebrow">KIẾN THỨC & KINH NGHIỆM THỰC CHIẾN</span>
         <h2 class="sec-title">Thư Viện Bài Viết Hướng Dẫn</h2>
         <p class="sec-desc">Chia sẻ quy trình xử lý thực tế về Thuế, BHXH và Hóa đơn điện tử do <strong>VinhND</strong> trực tiếp biên soạn.</p>
       </div>
@@ -220,16 +266,16 @@
         <div id="category-pills" class="category-pills"></div>
       </div>
 
-      <!-- Posts Grid (rendered by JS) -->
-      <div id="posts-container" class="posts-grid"></div>
-
-      <!-- Load More Button -->
-      <div id="load-more-wrap" class="load-more-wrap">
-        <button id="btn-load-more" class="btn-load-more" aria-label="Tải thêm bài viết">
-          <span>Xem thêm 6 bài viết khác</span>
-          <span>↓</span>
-        </button>
+      <!-- Articles View Controls & Indicator -->
+      <div class="software-view-header">
+        <span id="post-count-indicator" class="software-count-indicator">Hiển thị 1-5 trong 7 bài viết</span>
       </div>
+
+      <!-- Articles List Container (rendered by JS, compact list format) -->
+      <div id="posts-container" class="article-list"></div>
+
+      <!-- Articles Pagination Controls (1-2) -->
+      <nav id="posts-pagination" class="software-pagination" aria-label="Phân trang bài viết hướng dẫn"></nav>
     </div>
   </section>
 

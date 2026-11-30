@@ -5,16 +5,17 @@
 
 const CHUYEN_MUC_BAI_VIET = [
   "Tất cả",
-  "Báo giá Chữ ký số",
   "Thuế & Kê khai",
   "BHXH & Lao động",
   "Hóa đơn điện tử",
   "Chữ ký số & Kỹ thuật"
 ];
 
-const DANH_SACH_BAI_VIET = [
+// ================= BẢNG BÁO GIÁ CHỮ KÝ SỐ 11 NHÀ MẠNG (12 bài viết) =================
+const DANH_SACH_BAO_GIA_CKS = [
   {
     id: 19,
+    nhaCungCap: "Tổng Hợp 11 Nhà Mạng",
     tieuDe: "Bảng tổng hợp Báo giá Chữ ký số tất cả các nhà mạng (Chiết khấu cao nhất 2026)",
     chuDe: "Báo giá Chữ ký số",
     ngayDang: "29/11/2026",
@@ -1690,8 +1691,12 @@ const DANH_SACH_BAI_VIET = [
         </div>
       </div>
 `
-  },
-{
+  }
+];
+
+// ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ (7 bài) =================
+const DANH_SACH_BAI_VIET = [
+  {
     id: 7,
     tieuDe: "Hướng dẫn đăng ký Mã số thuế & Người phụ thuộc (Mẫu 05-ĐKT-TH, 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia mới nhất",
     chuDe: "Thuế & Kê khai",
@@ -1935,3 +1940,11 @@ const DANH_SACH_BAI_VIET = [
     `
   }
 ];
+
+// Tổng hợp tất cả bài viết dùng chung cho modal & trang post.html
+const DANH_SACH_TAT_CA_BAI_VIET = [...DANH_SACH_BAI_VIET, ...DANH_SACH_BAO_GIA_CKS];
+
+function getPostById(id) {
+  const numId = parseInt(id, 10);
+  return DANH_SACH_TAT_CA_BAI_VIET.find(p => p.id === numId);
+}

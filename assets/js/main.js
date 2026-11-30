@@ -109,25 +109,237 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 5. Dynamic Post Library & Modal Reader
+  // Shared Pagination Renderer Function
+  function renderPagination(container, currentPage, totalPages, onPageChange, scrollTargetId) {
+    if (!container) return;
+    if (totalPages <= 1) {
+      container.innerHTML = "";
+      container.style.display = "none";
+      return;
+    }
+
+    container.style.display = "flex";
+    let pagHtml = "";
+
+    // Nút Trước
+    pagHtml += `
+      <button class="software-page-btn" ${currentPage === 1 ? "disabled" : ""} data-page="${currentPage - 1}" title="Trang trước" aria-label="Trang trước">
+        ‹
+      </button>
+    `;
+
+    for (let p = 1; p <= totalPages; p++) {
+      if (totalPages <= 10 || p === 1 || p === totalPages || (p >= currentPage - 2 && p <= currentPage + 2)) {
+        pagHtml += `
+          <button class="software-page-btn ${p === currentPage ? "active" : ""}" data-page="${p}" aria-label="Trang ${p}" ${p === currentPage ? 'aria-current="page"' : ""}>
+            ${p}
+          </button>
+        `;
+      } else if (p === currentPage - 3 || p === currentPage + 3) {
+        pagHtml += `<span class="software-page-dots">...</span>`;
+      }
+    }
+
+    // Nút Sau
+    pagHtml += `
+      <button class="software-page-btn" ${currentPage === totalPages ? "disabled" : ""} data-page="${currentPage + 1}" title="Trang tiếp" aria-label="Trang tiếp">
+        ›
+      </button>
+    `;
+
+    container.innerHTML = pagHtml;
+
+    container.querySelectorAll(".software-page-btn:not(:disabled)").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const targetPage = parseInt(btn.getAttribute("data-page"), 10);
+        if (!isNaN(targetPage) && targetPage !== currentPage) {
+          onPageChange(targetPage);
+          if (scrollTargetId) {
+            const el = document.getElementById(scrollTargetId);
+            if (el) {
+              const top = el.getBoundingClientRect().top + window.pageYOffset - 110;
+              if (window.pageYOffset > top + 150) {
+                window.scrollTo({ top: top, behavior: "smooth" });
+              }
+            }
+          }
+        }
+      });
+    });
+  }
+
+  // Helper to get any post (Articles or CKS Quotations)
+  function findAnyPost(id) {
+    if (typeof getPostById === "function") return getPostById(id);
+    const all = [
+      ...(typeof DANH_SACH_BAI_VIET !== "undefined" ? DANH_SACH_BAI_VIET : []),
+      ...(typeof DANH_SACH_BAO_GIA_CKS !== "undefined" ? DANH_SACH_BAO_GIA_CKS : [])
+    ];
+    return all.find(p => p.id === parseInt(id, 10));
+  }
+
+  // Modal Dialog Elements
+  const postModal = document.getElementById("post-modal");
+  const modalCloseBtn = document.getElementById("modal-close-btn");
+
+  // Global openPostModal
+  window.openPostModal = function(postId) {
+    const post = findAnyPost(postId);
+    if (!post || !postModal) return;
+
+    document.getElementById("modal-post-badge").textContent = post.chuDe;
+    document.getElementById("modal-post-date").textContent = post.ngayDang;
+    document.getElementById("modal-post-title").textContent = post.tieuDe;
+    document.getElementById("modal-post-author").textContent = post.tacGia;
+    document.getElementById("modal-post-text").innerHTML = post.noiDungChiTiet;
+
+    const openStandaloneBtn = document.getElementById("modal-open-standalone");
+    if (openStandaloneBtn) {
+      openStandaloneBtn.href = `post.html?id=${post.id}`;
+    }
+
+    const copyLinkBtn = document.getElementById("modal-copy-link");
+    if (copyLinkBtn) {
+      copyLinkBtn.onclick = function() {
+        const url = new URL(`post.html?id=${post.id}`, window.location.href).href;
+        navigator.clipboard.writeText(url).then(() => {
+          const toast = document.getElementById("toast-msg");
+          if (toast) {
+            toast.classList.add("show");
+            setTimeout(() => toast.classList.remove("show"), 2500);
+          }
+        });
+      };
+    }
+
+    postModal.showModal();
+  };
+
+  modalCloseBtn?.addEventListener("click", () => postModal?.close());
+  postModal?.addEventListener("click", (e) => {
+    if (e.target === postModal) postModal.close();
+  });
+
+  // Auto-open modal if URL parameter ?id=... is present on homepage
+  const urlParams = new URLSearchParams(window.location.search);
+  const initialId = parseInt(urlParams.get("id"), 10);
+  if (!isNaN(initialId)) {
+    setTimeout(() => window.openPostModal(initialId), 150);
+  }
+
+  // ================= 5.1. BẢNG BÁO GIÁ CHỮ KÝ SỐ (Riêng Biệt, Compact List) =================
+  if (typeof DANH_SACH_BAO_GIA_CKS !== "undefined") {
+    let cksSearchQuery = "";
+    let cksCurrentPage = 1;
+    const CKS_PAGE_SIZE = 5;
+
+    const cksContainer = document.getElementById("cks-container");
+    const cksSearchInput = document.getElementById("cks-search-input");
+    const cksCountIndicator = document.getElementById("cks-count-indicator");
+    const cksPagination = document.getElementById("cks-pagination");
+
+    function renderCksList() {
+      if (!cksContainer) return;
+
+      const filtered = DANH_SACH_BAO_GIA_CKS.filter(item => {
+        if (!cksSearchQuery) return true;
+        const q = cksSearchQuery.toLowerCase();
+        return item.tieuDe.toLowerCase().includes(q) ||
+               (item.nhaCungCap && item.nhaCungCap.toLowerCase().includes(q)) ||
+               item.tomTat.toLowerCase().includes(q);
+      });
+
+      const totalItems = filtered.length;
+      const totalPages = Math.ceil(totalItems / CKS_PAGE_SIZE);
+
+      if (cksCurrentPage > totalPages) {
+        cksCurrentPage = Math.max(1, totalPages);
+      }
+
+      const startIndex = (cksCurrentPage - 1) * CKS_PAGE_SIZE;
+      const pagedItems = filtered.slice(startIndex, startIndex + CKS_PAGE_SIZE);
+
+      if (cksCountIndicator) {
+        const start = totalItems > 0 ? startIndex + 1 : 0;
+        const end = Math.min(startIndex + CKS_PAGE_SIZE, totalItems);
+        cksCountIndicator.textContent = `Hiển thị ${start}-${end} trong ${totalItems} báo giá (Trang ${cksCurrentPage}/${totalPages || 1})`;
+      }
+
+      if (totalItems === 0) {
+        cksContainer.innerHTML = `
+          <div style="text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
+            <p style="font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy báo giá phù hợp với "${cksSearchQuery}".</p>
+            <p style="font-size: 0.88rem; margin-bottom: 12px;">Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, FPT, VNPT, Fast-CA, CA2, VinCA)...</p>
+            <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="display: inline-flex; font-size: 0.85rem;">Liên hệ Zalo tư vấn báo giá ngay ↗</a>
+          </div>
+        `;
+        if (cksPagination) {
+          cksPagination.innerHTML = "";
+          cksPagination.style.display = "none";
+        }
+        return;
+      }
+
+      cksContainer.innerHTML = pagedItems.map(item => {
+        const logoImg = item.anh ? `<img src="${item.anh}" alt="${item.nhaCungCap || 'Chữ ký số'}" class="cks-list-logo">` : '';
+        const vendorName = item.nhaCungCap || "Chữ ký số";
+        return `
+          <article class="cks-list-item">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              ${logoImg}
+            </div>
+            <div class="cks-list-main">
+              <h3 class="cks-list-title" onclick="openPostModal(${item.id})">${item.tieuDe}</h3>
+              <div class="cks-list-meta">
+                <span class="software-cat-tag">${vendorName}</span>
+                <span class="software-filename-tag">Đã có 10% VAT & Token</span>
+                <span class="software-filename-tag">Cấp mới & Gia hạn 1-3 năm</span>
+              </div>
+            </div>
+            <div class="cks-list-actions">
+              <button class="btn-download-direct" onclick="openPostModal(${item.id})" title="Xem chi tiết bảng giá">
+                <span>📋 Xem báo giá ↗</span>
+              </button>
+              <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-drive-view" title="Nhận báo giá ưu đãi qua Zalo">
+                <span>💬 Báo giá Zalo</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      renderPagination(cksPagination, cksCurrentPage, totalPages, (newPage) => {
+        cksCurrentPage = newPage;
+        renderCksList();
+      }, "cks-container");
+    }
+
+    cksSearchInput?.addEventListener("input", (e) => {
+      cksSearchQuery = e.target.value.trim();
+      cksCurrentPage = 1;
+      renderCksList();
+    });
+
+    renderCksList();
+  }
+
+  // ================= 5.2. THƯ VIỆN BÀI VIẾT HƯỚNG DẪN (Compact List View & Pagination) =================
   if (typeof DANH_SACH_BAI_VIET !== "undefined") {
-    let currentCategory = "Tất cả";
-    let searchQuery = "";
-    const PAGE_SIZE = 6;
-    let visibleCount = PAGE_SIZE;
+    let postCurrentCategory = "Tất cả";
+    let postSearchQuery = "";
+    let postCurrentPage = 1;
+    const POST_PAGE_SIZE = 5;
 
     const pillsContainer = document.getElementById("category-pills");
     const postsContainer = document.getElementById("posts-container");
     const searchInput = document.getElementById("post-search-input");
-    const postModal = document.getElementById("post-modal");
-    const modalCloseBtn = document.getElementById("modal-close-btn");
-    const loadMoreWrap = document.getElementById("load-more-wrap");
-    const btnLoadMore = document.getElementById("btn-load-more");
+    const postCountIndicator = document.getElementById("post-count-indicator");
+    const postsPagination = document.getElementById("posts-pagination");
 
     // Render Category Pills
     if (pillsContainer && typeof CHUYEN_MUC_BAI_VIET !== "undefined") {
       pillsContainer.innerHTML = CHUYEN_MUC_BAI_VIET.map(cat => `
-        <button class="cat-pill ${cat === currentCategory ? "active" : ""}" data-cat="${cat}">
+        <button class="cat-pill ${cat === postCurrentCategory ? "active" : ""}" data-cat="${cat}">
           ${cat}
         </button>
       `).join("");
@@ -136,140 +348,110 @@ document.addEventListener("DOMContentLoaded", () => {
         pill.addEventListener("click", () => {
           pillsContainer.querySelectorAll(".cat-pill").forEach(p => p.classList.remove("active"));
           pill.classList.add("active");
-          currentCategory = pill.getAttribute("data-cat");
-          visibleCount = PAGE_SIZE;
+          postCurrentCategory = pill.getAttribute("data-cat");
+          postCurrentPage = 1;
           renderPosts();
         });
       });
-
-      // Check if URL hash requests specific category
-      if (window.location.hash === "#bao-gia-cks" || window.location.hash === "#bao-gia") {
-        const cksPill = pillsContainer.querySelector('[data-cat="Báo giá Chữ ký số"]');
-        if (cksPill) {
-          cksPill.click();
-        }
-      }
     }
 
-    // Render Posts
+    // Helper for category badge classes
+    function getCategoryBadgeClass(category) {
+      if (category.includes("Thuế")) return "article-cat-thue";
+      if (category.includes("BHXH")) return "article-cat-bhxh";
+      if (category.includes("Hóa đơn")) return "article-cat-hddt";
+      return "article-cat-cks";
+    }
+
+    function getCategoryIcon(category) {
+      if (category.includes("Thuế")) return "🏛️";
+      if (category.includes("BHXH")) return "🛡️";
+      if (category.includes("Hóa đơn")) return "🧾";
+      return "🔑";
+    }
+
+    // Render Posts as Compact List Rows
     function renderPosts() {
       if (!postsContainer) return;
 
       const filtered = DANH_SACH_BAI_VIET.filter(post => {
-        const matchCat = currentCategory === "Tất cả" || post.chuDe === currentCategory;
-        const matchSearch = searchQuery === "" || 
-          post.tieuDe.toLowerCase().includes(searchQuery.toLowerCase()) || 
-          post.tomTat.toLowerCase().includes(searchQuery.toLowerCase());
+        const matchCat = postCurrentCategory === "Tất cả" || post.chuDe === postCurrentCategory;
+        const matchSearch = postSearchQuery === "" || 
+          post.tieuDe.toLowerCase().includes(postSearchQuery.toLowerCase()) || 
+          post.tomTat.toLowerCase().includes(postSearchQuery.toLowerCase());
         return matchCat && matchSearch;
       });
 
-      if (filtered.length === 0) {
+      const totalItems = filtered.length;
+      const totalPages = Math.ceil(totalItems / POST_PAGE_SIZE);
+
+      if (postCurrentPage > totalPages) {
+        postCurrentPage = Math.max(1, totalPages);
+      }
+
+      const startIndex = (postCurrentPage - 1) * POST_PAGE_SIZE;
+      const pagedItems = filtered.slice(startIndex, startIndex + POST_PAGE_SIZE);
+
+      if (postCountIndicator) {
+        const start = totalItems > 0 ? startIndex + 1 : 0;
+        const end = Math.min(startIndex + POST_PAGE_SIZE, totalItems);
+        postCountIndicator.textContent = `Hiển thị ${start}-${end} trong ${totalItems} bài viết (Trang ${postCurrentPage}/${totalPages || 1})`;
+      }
+
+      if (totalItems === 0) {
         postsContainer.innerHTML = `
-          <div style="grid-column: 1/-1; text-align: center; padding: 3rem 1rem; color: var(--text-muted);">
-            <p style="font-size: 1.1rem; margin-bottom: 8px;">Không tìm thấy bài viết phù hợp với từ khóa "${searchQuery}".</p>
-            <p style="font-size: 0.9rem;">Vui lòng thử tìm với từ khóa khác (ví dụ: eTax, Java, BHXH, XML, hóa đơn)...</p>
+          <div style="text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
+            <p style="font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy bài viết phù hợp với từ khóa "${postSearchQuery}".</p>
+            <p style="font-size: 0.88rem;">Vui lòng thử tìm với từ khóa khác (ví dụ: eTax, Java, BHXH, XML, hóa đơn)...</p>
           </div>
         `;
-        if (loadMoreWrap) loadMoreWrap.style.display = "none";
+        if (postsPagination) {
+          postsPagination.innerHTML = "";
+          postsPagination.style.display = "none";
+        }
         return;
       }
 
-      const toShow = filtered.slice(0, visibleCount);
+      postsContainer.innerHTML = pagedItems.map(post => {
+        const badgeClass = getCategoryBadgeClass(post.chuDe);
+        const icon = getCategoryIcon(post.chuDe);
+        return `
+          <article class="article-list-item">
+            <div>
+              <span class="article-cat-badge ${badgeClass}">
+                ${icon} ${post.chuDe}
+              </span>
+            </div>
+            <div class="article-list-main">
+              <h3 class="article-list-title" onclick="openPostModal(${post.id})">${post.tieuDe}</h3>
+              <div class="article-list-meta">
+                <span class="software-filename-tag">📅 ${post.ngayDang}</span>
+                <span class="software-filename-tag">✍️ ${post.tacGia}</span>
+              </div>
+            </div>
+            <div class="article-list-actions">
+              <button class="btn-download-direct" onclick="openPostModal(${post.id})" title="Đọc bài viết">
+                <span>📖 Đọc bài viết →</span>
+              </button>
+              <a href="post.html?id=${post.id}" target="_blank" rel="noopener" class="btn-drive-view" title="Mở trang bài viết riêng">
+                <span>↗ Trang riêng</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
 
-      postsContainer.innerHTML = toShow.map(post => `
-        <article class="post-card">
-          <div class="post-header-meta">
-            <span class="post-badge">${post.chuDe}</span>
-            <span class="post-date">${post.ngayDang}</span>
-          </div>
-          <h3 class="post-title" onclick="openPostModal(${post.id})">${post.tieuDe}</h3>
-          <p class="post-summary">${post.tomTat}</p>
-          <div class="post-footer">
-            <span class="post-author">✍️ ${post.tacGia}</span>
-            <button class="btn-read-post" onclick="openPostModal(${post.id})">
-              Đọc chi tiết →
-            </button>
-          </div>
-        </article>
-      `).join("");
-
-      // Update Load More Button visibility & text
-      if (loadMoreWrap && btnLoadMore) {
-        if (visibleCount < filtered.length) {
-          loadMoreWrap.style.display = "block";
-          const remaining = filtered.length - visibleCount;
-          const nextBatch = Math.min(PAGE_SIZE, remaining);
-          btnLoadMore.innerHTML = `<span>Xem thêm ${nextBatch} bài viết khác (còn ${remaining} bài)</span> <span>↓</span>`;
-        } else {
-          loadMoreWrap.style.display = "none";
-        }
-      }
+      renderPagination(postsPagination, postCurrentPage, totalPages, (newPage) => {
+        postCurrentPage = newPage;
+        renderPosts();
+      }, "posts-container");
     }
-
-    // Load More Button Click Listener
-    btnLoadMore?.addEventListener("click", () => {
-      visibleCount += PAGE_SIZE;
-      renderPosts();
-    });
 
     // Search Input Listener
     searchInput?.addEventListener("input", (e) => {
-      searchQuery = e.target.value.trim();
-      visibleCount = PAGE_SIZE;
+      postSearchQuery = e.target.value.trim();
+      postCurrentPage = 1;
       renderPosts();
-    });
-
-    // Open Post Modal
-    window.openPostModal = function(postId) {
-      const post = DANH_SACH_BAI_VIET.find(p => p.id === postId);
-      if (!post || !postModal) return;
-
-      document.getElementById("modal-post-badge").textContent = post.chuDe;
-      document.getElementById("modal-post-date").textContent = post.ngayDang;
-      document.getElementById("modal-post-title").textContent = post.tieuDe;
-      document.getElementById("modal-post-author").textContent = post.tacGia;
-      document.getElementById("modal-post-text").innerHTML = post.noiDungChiTiet;
-
-      // Update Standalone link
-      const openStandaloneBtn = document.getElementById("modal-open-standalone");
-      if (openStandaloneBtn) {
-        openStandaloneBtn.href = `post.html?id=${post.id}`;
-      }
-
-      // Copy link button
-      const copyLinkBtn = document.getElementById("modal-copy-link");
-      if (copyLinkBtn) {
-        copyLinkBtn.onclick = function() {
-          const url = new URL(`post.html?id=${post.id}`, window.location.href).href;
-          navigator.clipboard.writeText(url).then(() => {
-            const toast = document.getElementById("toast-msg");
-            if (toast) {
-              toast.classList.add("show");
-              setTimeout(() => toast.classList.remove("show"), 2500);
-            }
-          });
-        };
-      }
-
-      postModal.showModal();
-    };
-
-    // Auto-open modal if URL parameter ?id=... is present
-    const urlParams = new URLSearchParams(window.location.search);
-    const initialId = parseInt(urlParams.get("id"), 10);
-    if (!isNaN(initialId)) {
-      setTimeout(() => window.openPostModal(initialId), 150);
-    }
-
-    // Close Modal
-    modalCloseBtn?.addEventListener("click", () => {
-      postModal?.close();
-    });
-
-    postModal?.addEventListener("click", (e) => {
-      if (e.target === postModal) {
-        postModal.close();
-      }
     });
 
     // Initial Render
@@ -465,61 +647,10 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       // Render Numbered Pagination (1 - 2 - 3 - 4...)
-      if (paginationContainer) {
-        if (totalPages <= 1) {
-          paginationContainer.innerHTML = "";
-          paginationContainer.style.display = "none";
-        } else {
-          paginationContainer.style.display = "flex";
-          let pagHtml = "";
-
-          // Nút Trước
-          pagHtml += `
-            <button class="software-page-btn" ${softwareCurrentPage === 1 ? "disabled" : ""} data-page="${softwareCurrentPage - 1}" title="Trang trước" aria-label="Trang trước">
-              ‹
-            </button>
-          `;
-
-          // Các nút số trang: Hiển thị 1, 2, 3, 4...
-          for (let p = 1; p <= totalPages; p++) {
-            if (totalPages <= 10 || p === 1 || p === totalPages || (p >= softwareCurrentPage - 2 && p <= softwareCurrentPage + 2)) {
-              pagHtml += `
-                <button class="software-page-btn ${p === softwareCurrentPage ? "active" : ""}" data-page="${p}" aria-label="Trang ${p}" ${p === softwareCurrentPage ? 'aria-current="page"' : ""}>
-                  ${p}
-                </button>
-              `;
-            } else if (p === softwareCurrentPage - 3 || p === softwareCurrentPage + 3) {
-              pagHtml += `<span class="software-page-dots">...</span>`;
-            }
-          }
-
-          // Nút Sau
-          pagHtml += `
-            <button class="software-page-btn" ${softwareCurrentPage === totalPages ? "disabled" : ""} data-page="${softwareCurrentPage + 1}" title="Trang tiếp" aria-label="Trang tiếp">
-              ›
-            </button>
-          `;
-
-          paginationContainer.innerHTML = pagHtml;
-
-          // Event listeners cho các nút phân trang
-          paginationContainer.querySelectorAll(".software-page-btn:not(:disabled)").forEach(btn => {
-            btn.addEventListener("click", () => {
-              const targetPage = parseInt(btn.getAttribute("data-page"), 10);
-              if (!isNaN(targetPage) && targetPage !== softwareCurrentPage) {
-                softwareCurrentPage = targetPage;
-                renderSoftwareList();
-
-                // Cuộn mượt về đầu danh sách phần mềm nếu người dùng đang ở quá thấp
-                const containerTop = softwareContainer.getBoundingClientRect().top + window.pageYOffset - 110;
-                if (window.pageYOffset > containerTop + 150) {
-                  window.scrollTo({ top: containerTop, behavior: "smooth" });
-                }
-              }
-            });
-          });
-        }
-      }
+      renderPagination(paginationContainer, softwareCurrentPage, totalPages, (newPage) => {
+        softwareCurrentPage = newPage;
+        renderSoftwareList();
+      }, "software-container");
     }
 
     // Live Search on Software Input

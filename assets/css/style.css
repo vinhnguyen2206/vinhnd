@@ -1799,5 +1799,212 @@ html {
   user-select: none;
 }
 
+/* ==========================================================================
+   CKS Quotations List & Articles List (Compact Format matching #phan-mem)
+   ========================================================================== */
+
+/* CKS Quotations List */
+.cks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.cks-list-item {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1.15rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.25rem;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.cks-list-item:hover {
+  border-color: var(--brand);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+  background: var(--paper-elevated);
+}
+
+.cks-list-logo {
+  width: 60px;
+  height: 32px;
+  object-fit: contain;
+  border-radius: 4px;
+  background: #ffffff;
+  padding: 2px 4px;
+  border: 1px solid var(--border-light);
+  flex-shrink: 0;
+}
+
+.cks-list-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.cks-list-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+  margin: 0;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.cks-list-title:hover {
+  color: var(--brand);
+}
+
+.cks-list-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cks-list-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .cks-list-item {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  .cks-list-actions {
+    width: 100%;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--border-light);
+  }
+  .cks-list-actions .btn-download-direct {
+    flex: 1;
+  }
+}
+
+/* Articles List (Thư Viện Bài Viết Hướng Dẫn) */
+.article-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.article-list-item {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1.15rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.25rem;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.article-list-item:hover {
+  border-color: var(--brand);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+  background: var(--paper-elevated);
+}
+
+.article-cat-badge {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.article-cat-thue {
+  background: rgba(8, 127, 112, 0.12);
+  color: var(--brand);
+  border: 1px solid rgba(8, 127, 112, 0.25);
+}
+
+.article-cat-bhxh {
+  background: rgba(43, 212, 174, 0.15);
+  color: #065b50;
+  border: 1px solid rgba(43, 212, 174, 0.35);
+}
+
+.article-cat-hddt {
+  background: rgba(2, 132, 199, 0.12);
+  color: #0284c7;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+}
+
+.article-cat-cks {
+  background: rgba(124, 58, 237, 0.12);
+  color: #7c3aed;
+  border: 1px solid rgba(124, 58, 237, 0.25);
+}
+
+.article-list-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.article-list-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+  margin: 0;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.article-list-title:hover {
+  color: var(--brand);
+}
+
+.article-list-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.article-list-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .article-list-item {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  .article-list-actions {
+    width: 100%;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--border-light);
+  }
+  .article-list-actions .btn-download-direct {
+    flex: 1;
+  }
+}
+
+
 
 

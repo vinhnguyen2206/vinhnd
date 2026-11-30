@@ -207,6 +207,9 @@
         <a href="index.html" class="btn btn-outline">
           <span>← Về trang chủ</span>
         </a>
+        <a href="index.html#bao-gia-cks" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
+          <span>🏷️ Báo giá CKS</span>
+        </a>
         <a href="phan-mem.html" class="btn btn-outline" style="border-color: #38bdf8; color: #38bdf8;">
           <span>💾 Tải Phần Mềm</span>
         </a>
@@ -316,14 +319,18 @@
       });
 
       // 2. Load Article by Query Parameter (?id=...)
-      if (typeof DANH_SACH_BAI_VIET !== "undefined" && DANH_SACH_BAI_VIET.length > 0) {
+      const allPosts = (typeof DANH_SACH_TAT_CA_BAI_VIET !== "undefined")
+        ? DANH_SACH_TAT_CA_BAI_VIET
+        : (typeof DANH_SACH_BAI_VIET !== "undefined" ? DANH_SACH_BAI_VIET : []);
+
+      if (allPosts.length > 0) {
         const params = new URLSearchParams(window.location.search);
         let postId = parseInt(params.get("id"), 10);
 
         // Default to latest post if missing or invalid
-        let currentPost = DANH_SACH_BAI_VIET.find(p => p.id === postId);
+        let currentPost = allPosts.find(p => p.id === postId);
         if (!currentPost) {
-          currentPost = DANH_SACH_BAI_VIET[0];
+          currentPost = allPosts[0];
           postId = currentPost.id;
         }
 
