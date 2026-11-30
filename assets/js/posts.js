@@ -1784,7 +1784,7 @@ const DANH_SACH_BAI_VIET = [
       <p>Sau khi nộp, hồ sơ sẽ được Cơ quan Thuế thụ lý và kiểm tra dữ liệu với Cơ sở dữ liệu quốc gia về dân cư. Để xem kết quả, bạn vào lại mục <strong>"Tra cứu thông tin người phụ thuộc"</strong> hoặc <strong>"Tra cứu hồ sơ đăng ký thuế"</strong> ngay trên màn hình chính eTax Mobile. Thời gian trả kết quả thông thường từ 1 - 3 ngày làm việc.</p>
 
       <blockquote>
-        <strong>💡 KINH NGHIỆM TỪ CHUYÊN GIA VINHND:</strong><br>
+        <strong>💡 Kinh nghiệm từ Vinh:</strong><br>
         1. Người phụ thuộc chỉ được đăng ký giảm trừ cho <strong>01 người nộp thuế duy nhất</strong> trong cùng một năm tính thuế.<br>
         2. Nếu khai sai số CCCD hoặc ngày sinh, hệ thống xác thực dân cư sẽ từ chối tự động. Hãy đối chiếu thật kỹ số CCCD trên thẻ cứng trước khi bấm gửi.<br>
         3. Cần hỗ trợ tư vấn hồ sơ chứng minh người phụ thuộc, mở khóa tài khoản thuế điện tử hoặc tư vấn quyết toán thuế TNCN: liên hệ ngay <strong>VinhND - Hotline / Zalo: 0888 999 637</strong> để được hướng dẫn trực tiếp!
@@ -1880,7 +1880,7 @@ const DANH_SACH_BAI_VIET = [
       </ul>
 
       <blockquote>
-        <strong>⚠️ LƯU Ý ĐẶC BIỆT TỪ CHUYÊN GIA VINHND:</strong><br>
+        <strong>⚠️ Lưu ý từ Vinh:</strong><br>
         1. <strong>Giai đoạn chuyển giao hệ thống:</strong> Hiện tại Cổng Dịch vụ công Quốc gia đang nâng cấp kết nối Trung tâm Dữ liệu Quốc gia, một số đơn vị có thể gặp tình trạng chức năng <em>"Ký số và nộp hồ sơ"</em> phản hồi chậm hoặc đang thử nghiệm kết nối. Doanh nghiệp và kế toán nên chủ động tìm hiểu và làm quen với quy trình để thao tác ngay khi cổng kích hoạt chính thức toàn diện.<br>
         2. <strong>Chuẩn bị Chữ ký số:</strong> Đảm bảo USB Token hoặc Cloud CA của doanh nghiệp còn hạn sử dụng, máy tính đã cài đặt đúng Driver Token và Plugin ký số DVCQG.<br>
         3. Cần kiểm tra thời hạn chữ ký số, gia hạn nhanh trong 15 phút hoặc hỗ trợ cấu hình ký số DVCQG: Liên hệ trực tiếp <strong>VinhND - Hotline / Zalo: 0888 999 637</strong>!
