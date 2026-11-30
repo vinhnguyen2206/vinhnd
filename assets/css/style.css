@@ -131,7 +131,31 @@ html {
 .hdr-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+}
+
+.hdr-actions .btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 1024px) {
+  .hdr-actions {
+    gap: 7px;
+  }
+  .hdr-actions .btn {
+    padding: 0.45rem 0.82rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hdr-actions {
+    gap: 5px;
+  }
+  .hdr-actions .btn {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.78rem;
+  }
 }
 
 .btn {
