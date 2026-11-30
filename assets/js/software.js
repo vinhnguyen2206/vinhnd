@@ -259,6 +259,15 @@ const DANH_SACH_PHAN_MEM = [
     moTa: "Tiện ích tích hợp chứng thư số ký văn bản trực tiếp trên bộ ứng dụng Microsoft Office.",
     idDrive: "1U2huF02PZmSQPZiRtw-HZ0zj2t7CRyzz"
   },
+  {
+    id: 48,
+    danhMuc: "Plugin Thuế, DVC & Ký Số",
+    tenHienThi: "Phần mềm Ký số MbfsPdfSigner (Cổng DVC Quốc gia dichvucong.gov.vn)",
+    tenFile: "dichvucong.gov.vn_MbfsPDFSigner.zip",
+    loaiFile: "zip",
+    moTa: "Phần mềm ký số bắt buộc khi nộp hồ sơ bằng USB Token trên Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn), khắc phục triệt để lỗi 'Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)'.",
+    idDrive: "1bLrdIwzHk5Vf-ty6TSa4LgJX7p8CJEio"
+  },
 
   // ================= 3. MÔI TRƯỜNG JAVA (THUẾ & HẢI QUAN) (9 files) =================
   {

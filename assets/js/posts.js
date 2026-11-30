@@ -1886,6 +1886,19 @@ const DANH_SACH_BAI_VIET = [
       <img src="assets/img/dvc/step4.png" alt="Bước 4: Tích cam đoan, đính kèm hồ sơ và bấm Ký số và nộp hồ sơ" class="post-img-step">
       <p class="img-caption">Hình 4: Tích cam đoan số liệu, tải hồ sơ đính kèm và thực hiện ký số gửi hồ sơ</p>
 
+      <h4>⚠️ Xử lý lỗi "Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)" khi nộp bằng USB Token</h4>
+      <p>Khi bấm <em>"Ký số và nộp hồ sơ"</em> bằng tab <em>USB Token (Thiết bị phần cứng)</em>, rất nhiều kế toán gặp thông báo cảnh báo: <strong>"Chưa kết nối được phần mềm Ký số (MbfsPdfSigner). Vui lòng đảm bảo thiết bị USB Token đã cắm vào máy tính và phần mềm MbfsPdfSigner đang được bật trên máy của bạn."</strong></p>
+      <img src="assets/img/dvc/mbfspdfsigner-error.jpg" alt="Lỗi chưa kết nối được phần mềm Ký số MbfsPdfSigner trên Cổng DVC Quốc gia" class="post-img-step">
+      <p class="img-caption">Hình 5: Cảnh báo lỗi thiếu phần mềm MbfsPdfSigner khi ký số USB Token trên Cổng DVC Quốc gia</p>
+      <div style="background: rgba(43, 212, 174, 0.1); border-left: 4px solid var(--mint); padding: 14px 18px; border-radius: 6px; margin: 16px 0 24px;">
+        <span style="font-weight: 700; color: var(--navy);">👉 CÁCH XỬ LÝ TRIỆT ĐỂ:</span>
+        <ol style="margin: 8px 0 0 1.25rem; font-size: 0.95rem; line-height: 1.6;">
+          <li>Tải bộ cài đặt phần mềm ký số <strong>MbfsPdfSigner</strong> từ kho công cụ của VinhND: <a href="https://drive.google.com/file/d/1bLrdIwzHk5Vf-ty6TSa4LgJX7p8CJEio/view?usp=drive_link" target="_blank" rel="noopener"><strong>Tải MbfsPdfSigner (Link Google Drive) ↗</strong></a> hoặc tải tại trang <a href="phan-mem.html" target="_blank"><strong>Kho Phần Mềm</strong></a>.</li>
+          <li>Giải nén và cài đặt ứng dụng <code>MbfsPdfSigner</code>, sau đó bật phần mềm chạy nền trên máy tính.</li>
+          <li>Đảm bảo USB Token đã cắm chắc chắn vào cổng USB máy tính. Quay lại màn hình Cổng DVCQG và bấm nút <strong>"Kiểm tra lại kết nối"</strong>. Lúc này nút <strong>"Xác nhận"</strong> sẽ sáng lên để bạn nhập mã PIN Token và hoàn tất ký nộp hồ sơ!</li>
+        </ol>
+      </div>
+
       <h4>Bước 5: Tra cứu mã hồ sơ & Theo dõi tiến độ giải quyết</h4>
       <ul>
         <li>Sau khi gửi thành công, hệ thống cấp một <strong>Mã hồ sơ thủ tục hành chính</strong> (Ví dụ dạng: <code>G12.18-...</code>).</li>
