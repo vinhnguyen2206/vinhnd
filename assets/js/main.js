@@ -282,12 +282,18 @@ document.addEventListener("DOMContentLoaded", () => {
     let softwareSearchQuery = "";
     let softwareViewMode = "list"; // Default: Compact List View
 
+    // Numbered Pagination Config (Homepage strictly 5 tools per page)
+    let softwareCurrentPage = 1;
+    const isPhanMemPage = window.location.pathname.endsWith("phan-mem.html");
+    const ITEMS_PER_PAGE = isPhanMemPage ? 10 : 5; // Homepage: 5 items per page!
+
     const softwarePills = document.getElementById("software-category-pills");
     const softwareContainer = document.getElementById("software-container");
     const softwareSearch = document.getElementById("software-search-input");
     const viewCountIndicator = document.getElementById("software-count-indicator");
     const btnToggleList = document.getElementById("btn-view-list");
     const btnToggleGrid = document.getElementById("btn-view-grid");
+    const paginationContainer = document.getElementById("software-pagination");
 
     // Header Dropdown elements
     const hdrDropdown = document.getElementById("software-dropdown");
@@ -316,6 +322,7 @@ document.addEventListener("DOMContentLoaded", () => {
           softwarePills.querySelectorAll(".cat-pill").forEach(p => p.classList.remove("active"));
           pill.classList.add("active");
           currentSoftwareCategory = pill.getAttribute("data-cat");
+          softwareCurrentPage = 1; // Reset to page 1 on category change
           renderSoftwareList();
         });
       });
@@ -353,11 +360,23 @@ document.addEventListener("DOMContentLoaded", () => {
       // Always sort filtered items alphabetically by Vietnamese title
       filtered.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, "vi"));
 
-      if (viewCountIndicator) {
-        viewCountIndicator.textContent = `Hiển thị ${filtered.length} / ${DANH_SACH_PHAN_MEM.length} phần mềm (A-Z)`;
+      const totalItems = filtered.length;
+      const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
+
+      if (softwareCurrentPage > totalPages) {
+        softwareCurrentPage = Math.max(1, totalPages);
       }
 
-      if (filtered.length === 0) {
+      const startIndex = (softwareCurrentPage - 1) * ITEMS_PER_PAGE;
+      const pagedItems = filtered.slice(startIndex, startIndex + ITEMS_PER_PAGE);
+
+      if (viewCountIndicator) {
+        const startDisplay = totalItems > 0 ? startIndex + 1 : 0;
+        const endDisplay = Math.min(startIndex + ITEMS_PER_PAGE, totalItems);
+        viewCountIndicator.textContent = `Hiển thị ${startDisplay}-${endDisplay} trong ${totalItems} phần mềm (Trang ${softwareCurrentPage}/${totalPages || 1})`;
+      }
+
+      if (totalItems === 0) {
         softwareContainer.className = "software-list";
         softwareContainer.innerHTML = `
           <div style="text-align: center; padding: 3rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
@@ -366,13 +385,17 @@ document.addEventListener("DOMContentLoaded", () => {
             <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="display: inline-flex; font-size: 0.85rem;">Liên hệ VinhND gửi link trực tiếp ↗</a>
           </div>
         `;
+        if (paginationContainer) {
+          paginationContainer.innerHTML = "";
+          paginationContainer.style.display = "none";
+        }
         return;
       }
 
       if (softwareViewMode === "list") {
         // DẠNG DANH SÁCH (COMPACT LIST VIEW) - Gọn gàng, tối ưu không gian, dễ tra cứu
         softwareContainer.className = "software-list";
-        softwareContainer.innerHTML = filtered.map(item => {
+        softwareContainer.innerHTML = pagedItems.map(item => {
           const directLink = getDirectDownloadLink(item.idDrive);
           const driveLink = getDriveViewLink(item.idDrive);
           const ext = item.loaiFile.toLowerCase();
@@ -409,7 +432,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } else {
         // DẠNG LƯỚI THẺ (GRID CARD VIEW)
         softwareContainer.className = "software-grid";
-        softwareContainer.innerHTML = filtered.map(item => {
+        softwareContainer.innerHTML = pagedItems.map(item => {
           const directLink = getDirectDownloadLink(item.idDrive);
           const driveLink = getDriveViewLink(item.idDrive);
           const ext = item.loaiFile.toLowerCase();
@@ -440,11 +463,69 @@ document.addEventListener("DOMContentLoaded", () => {
           `;
         }).join("");
       }
+
+      // Render Numbered Pagination (1 - 2 - 3 - 4...)
+      if (paginationContainer) {
+        if (totalPages <= 1) {
+          paginationContainer.innerHTML = "";
+          paginationContainer.style.display = "none";
+        } else {
+          paginationContainer.style.display = "flex";
+          let pagHtml = "";
+
+          // Nút Trước
+          pagHtml += `
+            <button class="software-page-btn" ${softwareCurrentPage === 1 ? "disabled" : ""} data-page="${softwareCurrentPage - 1}" title="Trang trước" aria-label="Trang trước">
+              ‹
+            </button>
+          `;
+
+          // Các nút số trang: Hiển thị 1, 2, 3, 4...
+          for (let p = 1; p <= totalPages; p++) {
+            if (totalPages <= 10 || p === 1 || p === totalPages || (p >= softwareCurrentPage - 2 && p <= softwareCurrentPage + 2)) {
+              pagHtml += `
+                <button class="software-page-btn ${p === softwareCurrentPage ? "active" : ""}" data-page="${p}" aria-label="Trang ${p}" ${p === softwareCurrentPage ? 'aria-current="page"' : ""}>
+                  ${p}
+                </button>
+              `;
+            } else if (p === softwareCurrentPage - 3 || p === softwareCurrentPage + 3) {
+              pagHtml += `<span class="software-page-dots">...</span>`;
+            }
+          }
+
+          // Nút Sau
+          pagHtml += `
+            <button class="software-page-btn" ${softwareCurrentPage === totalPages ? "disabled" : ""} data-page="${softwareCurrentPage + 1}" title="Trang tiếp" aria-label="Trang tiếp">
+              ›
+            </button>
+          `;
+
+          paginationContainer.innerHTML = pagHtml;
+
+          // Event listeners cho các nút phân trang
+          paginationContainer.querySelectorAll(".software-page-btn:not(:disabled)").forEach(btn => {
+            btn.addEventListener("click", () => {
+              const targetPage = parseInt(btn.getAttribute("data-page"), 10);
+              if (!isNaN(targetPage) && targetPage !== softwareCurrentPage) {
+                softwareCurrentPage = targetPage;
+                renderSoftwareList();
+
+                // Cuộn mượt về đầu danh sách phần mềm nếu người dùng đang ở quá thấp
+                const containerTop = softwareContainer.getBoundingClientRect().top + window.pageYOffset - 110;
+                if (window.pageYOffset > containerTop + 150) {
+                  window.scrollTo({ top: containerTop, behavior: "smooth" });
+                }
+              }
+            });
+          });
+        }
+      }
     }
 
     // Live Search on Software Input
     softwareSearch?.addEventListener("input", (e) => {
       softwareSearchQuery = e.target.value.trim();
+      softwareCurrentPage = 1; // Reset to page 1 on search
       renderSoftwareList();
     });
 
