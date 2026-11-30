@@ -1694,80 +1694,196 @@ const DANH_SACH_BAO_GIA_CKS = [
   }
 ];
 
-// ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ (7 bài) =================
+// ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
-    id: 7,
-    tieuDe: "Hướng dẫn đăng ký Mã số thuế & Người phụ thuộc (Mẫu 05-ĐKT-TH, 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia mới nhất",
+    id: 20,
+    tieuDe: "Hướng dẫn cá nhân tự đăng ký Người phụ thuộc trên ứng dụng eTax Mobile mới nhất 2026",
     chuDe: "Thuế & Kê khai",
-    ngayDang: "29/11/2026",
+    ngayDang: "30/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/dvc/step1.png",
-    tomTat: "Chi tiết các bước thực hiện đăng ký người phụ thuộc (NPT) và mã số thuế (MST) cá nhân tại Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn) theo quy trình mới của cơ quan Thuế kèm hình ảnh minh họa từng bước.",
+    anh: "assets/img/etax/step1.jpg",
+    tomTat: "Quy trình từng bước chi tiết giúp người nộp thuế tự kê khai và nộp hồ sơ đăng ký người phụ thuộc (NPT) trực tiếp trên điện thoại thông minh qua ứng dụng eTax Mobile theo mã TTHC 1.008499 và Tờ khai Mẫu 20-ĐK-TCT.",
     noiDungChiTiet: `
       <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
-        <p style="margin: 0; font-weight: 700; color: var(--brand);">📢 THÔNG BÁO QUAN TRỌNG TỪ CƠ QUAN THUẾ:</p>
-        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Hiện nay, cơ quan Thuế đang triển khai chuyển đổi việc đăng ký Người phụ thuộc (NPT) và Mã số thuế (MST) cá nhân có ủy quyền sang thực hiện trực tiếp trên <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>).</p>
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">📱 ĐIỂM MỚI NỔI BẬT NĂM 2026 CHO NGƯỜI NỘP THUẾ:</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Cá nhân có thu nhập từ tiền lương, tiền công hiện nay hoàn toàn có thể <strong>tự đăng ký người phụ thuộc (NPT) trực tiếp với Cơ quan Thuế</strong> ngay trên điện thoại thông qua ứng dụng <strong>eTax Mobile</strong> mà không bắt buộc phải chờ công ty chi trả thu nhập nộp hộ.</p>
       </div>
 
-      <p>Để giúp các anh chị kế toán và doanh nghiệp không bị bỡ ngỡ trong quá trình thao tác, <strong>VinhND</strong> hướng dẫn chi tiết quy trình kê khai trực tuyến kèm hình ảnh từng bước cụ thể dưới đây:</p>
+      <p>Nhằm giúp người nộp thuế thao tác chuẩn xác, nhanh chóng và không bị trả lại hồ sơ, <strong>VinhND</strong> hướng dẫn chi tiết quy trình đăng ký NPT trực tuyến qua app eTax Mobile mới nhất 2026 kèm hình ảnh trực quan từng bước dưới đây:</p>
 
-      <h3>Bước 1: Tra cứu thủ tục hành chính trên Cổng DVC Quốc gia</h3>
+      <h3>I. Điều kiện & Hồ sơ cần chuẩn bị trước khi thực hiện</h3>
       <ul>
-        <li>Truy cập vào địa chỉ: <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/</strong></a></li>
-        <li>Đăng nhập bằng <strong>Tài khoản Doanh nghiệp</strong> (sử dụng Chữ ký số USB Token hoặc tài khoản VNeID Doanh nghiệp).</li>
-        <li>Vào mục <strong>Thông tin và dịch vụ</strong> → chọn <strong>Thủ tục hành chính</strong>.</li>
-        <li>Tại ô tìm kiếm, nhập một trong hai mã thủ tục sau:
+        <li><strong>Tài khoản giao dịch thuế điện tử:</strong> Đã cài đặt ứng dụng <em>eTax Mobile</em> và đăng nhập bằng Mã số thuế cá nhân hoặc liên thông tài khoản định danh điện tử <em>VNeID mức độ 2</em>.</li>
+        <li><strong>Thông tin người phụ thuộc (NPT):</strong>
           <ul>
-            <li><code>1.008498</code> (Đăng ký người phụ thuộc giảm trừ gia cảnh)</li>
-            <li><code>1.008503</code> (Đăng ký mã số thuế cá nhân)</li>
+            <li>Người phụ thuộc là công dân Việt Nam: Cần chuẩn bị <strong>Số Căn cước công dân (CCCD) hoặc số Định danh cá nhân (12 chữ số)</strong>, họ tên, ngày tháng năm sinh.</li>
+            <li>Người phụ thuộc là người nước ngoài hoặc người Việt Nam định cư ở nước ngoài chưa có số định danh: Chuẩn bị ảnh chụp hoặc tệp PDF <strong>Hộ chiếu (Passport)</strong> còn hiệu lực.</li>
           </ul>
         </li>
-        <li>Bấm <strong>Tìm kiếm</strong>. Ở danh sách kết quả, chọn đúng biểu mẫu dành cho doanh nghiệp / cơ quan chi trả thu nhập có ủy quyền:
+        <li><strong>Quy định tệp đính kèm:</strong> Định dạng <code>PDF</code>, <code>JPG</code>, <code>JPEG</code> hoặc <code>PNG</code> với dung lượng tối đa <strong>không quá 2MB/tệp</strong>.</li>
+        <li><strong>Mẫu tờ khai sử dụng:</strong> <strong>Tờ khai 20-ĐK-TCT</strong> (Tờ khai đăng ký thuế dành cho người phụ thuộc theo Thông tư hướng dẫn của Bộ Tài chính).</li>
+      </ul>
+
+      <h3>II. Quy trình 9 bước đăng ký người phụ thuộc trên app eTax Mobile</h3>
+
+      <h4>Bước 1: Đăng nhập ứng dụng eTax Mobile</h4>
+      <p>Mở app <strong>eTax Mobile</strong> trên điện thoại. Đăng nhập bằng Mã số thuế cá nhân và mật khẩu (hoặc đăng nhập nhanh bằng sinh trắc học vân tay / khuôn mặt / VNeID). Tại màn hình trang chủ, nhấn chọn mục <strong>"Đăng ký thuế"</strong>.</p>
+      <img src="assets/img/etax/step1.jpg" alt="Bước 1: Màn hình chính eTax Mobile, chọn Đăng ký thuế" class="post-img-step">
+      <p class="img-caption">Hình 1: Màn hình chính ứng dụng eTax Mobile – Nhấn chọn mục "Đăng ký thuế"</p>
+
+      <h4>Bước 2: Chọn kê khai hồ sơ đăng ký thuế</h4>
+      <p>Trong menu nhóm chức năng Đăng ký thuế, tiếp tục bấm chọn <strong>"Kê khai hồ sơ đăng ký thuế"</strong>.</p>
+      <img src="assets/img/etax/step2.jpg" alt="Bước 2: Chọn Kê khai hồ sơ đăng ký thuế trên eTax Mobile" class="post-img-step">
+      <p class="img-caption">Hình 2: Chọn chức năng "Kê khai hồ sơ đăng ký thuế"</p>
+
+      <h4>Bước 3: Chọn thủ tục hành chính Mã 1.008499</h4>
+      <p>Cuộn xuống danh sách thủ tục, tìm và chọn đúng mã TTHC: <strong>1.008499</strong> — <em>"Đăng ký thuế lần đầu cho người phụ thuộc để giảm trừ gia cảnh của người nộp thuế TNCN – Trường hợp cá nhân đăng ký thuế trực tiếp với cơ quan thuế"</em> (Dịch vụ công mức độ Toàn trình). Sau đó nhấn nút <strong>"Nộp hồ sơ"</strong>.</p>
+      <img src="assets/img/etax/step3.jpg" alt="Bước 3: Chọn mã TTHC 1.008499 và bấm Nộp hồ sơ" class="post-img-step">
+      <p class="img-caption">Hình 3: Chọn thủ tục 1.008499 dành cho cá nhân nộp trực tiếp và bấm "Nộp hồ sơ"</p>
+
+      <h4>Bước 4: Xác nhận thông báo chuẩn bị hồ sơ</h4>
+      <p>Hệ thống sẽ hiển thị bảng thông báo nhắc nhở về giấy tờ cần chuẩn bị (Hộ chiếu cho người nước ngoài, tệp đính kèm không quá 2MB). Bạn kiểm tra và nhấn <strong>"Đồng ý"</strong> để chuyển sang bước nhập liệu.</p>
+      <img src="assets/img/etax/step4.jpg" alt="Bước 4: Xác nhận thông báo chuẩn bị hồ sơ đính kèm" class="post-img-step">
+      <p class="img-caption">Hình 4: Đọc kỹ quy định về tệp đính kèm và chọn "Đồng ý"</p>
+
+      <h4>Bước 5: Kê khai Tờ khai 20-ĐK-TCT & Lựa chọn Cơ quan thuế quản lý</h4>
+      <ul>
+        <li><strong>Chọn loại hồ sơ:</strong>
           <ul>
-            <li><strong>Mẫu 05-ĐKT-TH:</strong> Tờ khai đăng ký thuế tổng hợp cho cá nhân có thu nhập từ tiền lương, tiền công.</li>
-            <li><strong>Mẫu 20-ĐKT-TH:</strong> Tờ khai đăng ký thuế tổng hợp người phụ thuộc của cá nhân có thu nhập từ tiền lương, tiền công.</li>
+            <li>Tích <strong>"Đăng ký thuế"</strong>: Nếu người phụ thuộc lần đầu đăng ký giảm trừ gia cảnh (chưa có MST người phụ thuộc).</li>
+            <li>Tích <strong>"Thay đổi thông tin đăng ký thuế"</strong>: Nếu người phụ thuộc đã từng được cấp MST hoặc cần điều chỉnh thời gian giảm trừ.</li>
+          </ul>
+        </li>
+        <li><strong>Nơi đăng ký giảm trừ người phụ thuộc:</strong>
+          <ul>
+            <li>Chọn <em>"Cơ quan thuế theo địa chỉ thường trú"</em> (hoặc <em>"tạm trú"</em>). Chọn đúng Tỉnh/Thành phố và Xã/Phường. Hệ thống eTax Mobile sẽ tự động định tuyến Cơ quan Thuế trực tiếp thụ lý hồ sơ của bạn.</li>
+            <li>Nếu đăng ký thông qua cơ quan chi trả thu nhập: Nhập Mã số thuế của cơ quan/doanh nghiệp bạn đang công tác.</li>
           </ul>
         </li>
       </ul>
-      <img src="assets/img/dvc/step1.png" alt="Bước 1: Tra cứu mã thủ tục 1.008498 trên Cổng DVC Quốc gia" class="post-img-step">
-      <p class="img-caption">Hình 1: Nhập mã thủ tục 1.008498 và chọn đúng mẫu 05-ĐKT-TH hoặc 20-ĐKT-TH dành cho Doanh nghiệp</p>
+      <img src="assets/img/etax/step5.jpg" alt="Bước 5: Kê khai Mẫu 20-ĐK-TCT và chọn Cơ quan thuế quản lý" class="post-img-step">
+      <p class="img-caption">Hình 5: Thiết lập Mẫu 20-ĐK-TCT, chọn loại đăng ký và cơ quan thuế thụ lý hồ sơ</p>
 
-      <h3>Bước 2: Bắt đầu nộp hồ sơ trực tuyến</h3>
+      <h4>Bước 6: Thêm mới người phụ thuộc</h4>
+      <p>Nhấn nút <strong>"Thêm mới người phụ thuộc"</strong>. Chọn quốc tịch của NPT (Việt Nam / Nước ngoài). Sau đó nhập đầy đủ và chính xác các trường thông tin:</p>
       <ul>
-        <li>Sau khi chọn đúng biểu mẫu (Ví dụ: <em>20-ĐKT-TH - Tờ khai đăng ký người phụ thuộc</em>), hệ thống sẽ hiển thị trang thông tin dịch vụ công trực tuyến toàn trình do <strong>Cục Thuế - Bộ Tài chính</strong> thụ lý.</li>
-        <li>Bấm vào nút màu cam: <strong>Nộp trực tuyến</strong> ở góc phải màn hình.</li>
+        <li>Họ và tên người phụ thuộc (viết hoa có dấu theo đúng CCCD/Khai sinh).</li>
+        <li>Ngày, tháng, năm sinh.</li>
+        <li>Số CCCD / Số định danh cá nhân (12 chữ số).</li>
+        <li>Quan hệ với người nộp thuế: Con đẻ, con nuôi, cha đẻ, mẹ đẻ, vợ/chồng, hoặc các cá nhân khác theo quy định.</li>
       </ul>
-      <img src="assets/img/dvc/step2.png" alt="Bước 2: Nhấn nút Nộp trực tuyến" class="post-img-step">
-      <p class="img-caption">Hình 2: Chọn dịch vụ công và bấm "Nộp trực tuyến"</p>
 
-      <h3>Bước 3: Nhập thông tin người phụ thuộc, Ký số và Nộp hồ sơ</h3>
-      <ul>
-        <li>Hệ thống tự động hiển thị phần <strong>Thông tin doanh nghiệp</strong> (Tên công ty, Mã số thuế).</li>
-        <li>Tại mục <strong>3.1. Người phụ thuộc chưa có MST, đăng ký thuế, giảm trừ gia cảnh lần đầu</strong>:
-          <ul>
-            <li>Bấm <strong>Thêm dòng</strong> để nhập từng người, hoặc bấm <strong>Tải lên</strong> file mẫu Excel để tải danh sách hàng loạt.</li>
-            <li>Điền đầy đủ: Họ và tên, Ngày tháng năm sinh, Quốc tịch, Số CCCD/Mã định danh cá nhân, Mối quan hệ với người nộp thuế, Thời điểm bắt đầu tính giảm trừ (Tháng/Năm).</li>
-          </ul>
-        </li>
-        <li>Tích chọn vào ô cam kết: <em>"Tôi cam đoan số liệu khai trên là đúng và chịu trách nhiệm trước pháp luật về những số liệu đã khai."</em></li>
-        <li>Cắm USB Token chữ ký số vào máy tính → Bấm nút <strong>Ký số và nộp hồ sơ</strong>.</li>
-      </ul>
-      <img src="assets/img/dvc/step3.png" alt="Bước 3: Điền thông tin, ký số và nộp hồ sơ" class="post-img-step">
-      <p class="img-caption">Hình 3: Giao diện nhập liệu tờ khai 20-ĐKT-TH, tích cam kết và nhấn nút "Ký số và nộp hồ sơ"</p>
+      <h4>Bước 7: Thiết lập thời điểm tính giảm trừ gia cảnh</h4>
+      <p>Điền mốc thời gian bắt đầu được tính giảm trừ tại mục <strong>"Thời điểm bắt đầu tính giảm trừ"</strong> (Định dạng: <code>Tháng/Năm</code>, ví dụ: <code>01/2026</code>). Nếu đăng ký cắt giảm NPT đã đến tuổi lao động hoặc không còn phụ thuộc, nhập thêm <strong>"Thời điểm kết thúc giảm trừ"</strong>. Nhập mã captcha xác nhận và bấm <strong>"Thêm mới"</strong>.</p>
 
-      <h3>Bước 4: Tra cứu và theo dõi trạng thái tiếp nhận hồ sơ</h3>
-      <ul>
-        <li>Sau khi nộp thành công, bạn vào mục <strong>Dịch vụ công của tôi</strong> (ở góc thông tin tài khoản doanh nghiệp).</li>
-        <li>Chọn tab <strong>Hồ sơ chờ nộp</strong> hoặc <strong>Hồ sơ đang xử lý</strong> để xem mã hồ sơ (Ví dụ: <code>G12.18-...</code>).</li>
-        <li>Tại đây, bạn có thể xem lại tài liệu, kiểm tra thông báo phản hồi của Cục Thuế hoặc chỉnh sửa nếu có yêu cầu bổ sung.</li>
-      </ul>
-      <img src="assets/img/dvc/step4.png" alt="Bước 4: Theo dõi hồ sơ trong mục Dịch vụ công của tôi" class="post-img-step">
-      <p class="img-caption">Hình 4: Quản lý và theo dõi tiến độ giải quyết hồ sơ tại Cục Thuế trên Cổng DVC Quốc gia</p>
+      <h4>Bước 8: Kiểm tra tờ khai, Ký số và Gửi hồ sơ</h4>
+      <p>Sau khi thêm NPT thành công, hệ thống tổng hợp thông tin lên Tờ khai 20-ĐK-TCT. Bạn rà soát lại toàn bộ dữ liệu, tải đính kèm giấy tờ chứng minh quan hệ phụ thuộc (nếu hệ thống yêu cầu), nhấn <strong>"Tiếp tục"</strong> và nhập <strong>mã xác thực OTP</strong> gửi về số điện thoại đăng ký để hoàn tất việc ký nộp hồ sơ.</p>
+
+      <h4>Bước 9: Tra cứu kết quả phê duyệt hồ sơ</h4>
+      <p>Sau khi nộp, hồ sơ sẽ được Cơ quan Thuế thụ lý và kiểm tra dữ liệu với Cơ sở dữ liệu quốc gia về dân cư. Để xem kết quả, bạn vào lại mục <strong>"Tra cứu thông tin người phụ thuộc"</strong> hoặc <strong>"Tra cứu hồ sơ đăng ký thuế"</strong> ngay trên màn hình chính eTax Mobile. Thời gian trả kết quả thông thường từ 1 - 3 ngày làm việc.</p>
 
       <blockquote>
-        <strong>LƯU Ý TỪ VINHND:</strong> Do Cổng Dịch Vụ Công Quốc Gia vừa được chuyển về Trung Tâm Dữ Liệu Quốc Gia và hệ thống đang trong giai đoạn triển khai thử nghiệm (test), đôi khi có thể xảy ra hiện tượng nghẽn mạng hoặc lỗi ký số.<br><br>
-        Nếu gặp sự cố trong quá trình nộp hồ sơ hoặc cần hỗ trợ cài đặt môi trường chữ ký số, quý doanh nghiệp và kế toán vui lòng liên hệ trực tiếp: <strong>VinhND - Hotline / Zalo: 0888 999 637</strong> để được xử lý nhanh nhất!
+        <strong>💡 KINH NGHIỆM TỪ CHUYÊN GIA VINHND:</strong><br>
+        1. Người phụ thuộc chỉ được đăng ký giảm trừ cho <strong>01 người nộp thuế duy nhất</strong> trong cùng một năm tính thuế.<br>
+        2. Nếu khai sai số CCCD hoặc ngày sinh, hệ thống xác thực dân cư sẽ từ chối tự động. Hãy đối chiếu thật kỹ số CCCD trên thẻ cứng trước khi bấm gửi.<br>
+        3. Cần hỗ trợ tư vấn hồ sơ chứng minh người phụ thuộc, mở khóa tài khoản thuế điện tử hoặc tư vấn quyết toán thuế TNCN: liên hệ ngay <strong>VinhND - Hotline / Zalo: 0888 999 637</strong> để được hướng dẫn trực tiếp!
+      </blockquote>
+    `
+  },
+  {
+    id: 7,
+    tieuDe: "Hướng dẫn Doanh nghiệp & Kế toán đăng ký Người phụ thuộc (Mẫu 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia 2026",
+    chuDe: "Thuế & Kê khai",
+    ngayDang: "30/11/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc/step1.png",
+    tomTat: "Chi tiết các bước thực hiện đăng ký người phụ thuộc (Mẫu 20-ĐKT-TH) và mã số thuế cá nhân có ủy quyền tại Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn) theo quy trình mới nhất 2026, xử lý lỗi cam đoan và lưu ý ký số.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">📢 THÔNG BÁO QUAN TRỌNG DÀNH CHO KẾ TOÁN & DOANH NGHIỆP:</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Hiện nay, cơ quan Thuế đang triển khai lộ trình chuyển đổi việc đăng ký Người phụ thuộc (NPT) và Mã số thuế (MST) cá nhân có ủy quyền sang thực hiện trực tiếp trên <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>) tích hợp Trung tâm Dữ liệu Quốc gia theo các văn bản quy định mới (Thông tư số 90/2026/TT-BTC và Thông tư số 86/2024/TT-BTC của Bộ Tài chính).</p>
+      </div>
+
+      <p>Để giúp các anh chị kế toán và doanh nghiệp không bị bỡ ngỡ trong quá trình thao tác và tránh các lỗi form thường gặp, <strong>VinhND</strong> hướng dẫn chi tiết quy trình kê khai trực tuyến kèm hình ảnh từng bước cụ thể dưới đây:</p>
+
+      <h3>I. Phân loại mã thủ tục & Biểu mẫu tương ứng</h3>
+      <p>Trên Cổng Dịch vụ công Quốc gia, kế toán cần tra cứu đúng mã thủ tục và chọn chính xác biểu mẫu theo đối tượng:</p>
+      <ul>
+        <li><strong>Mã TTHC:</strong> <code>1.008503</code> hoặc <code>1.008498</code> (Thủ tục: <em>Đăng ký thay đổi thông tin đăng ký thuế không làm thay đổi cơ quan thuế quản lý trực tiếp</em>).</li>
+        <li><strong>Dành cho Doanh nghiệp (Cơ quan chi trả thu nhập đăng ký thay):</strong>
+          <ul>
+            <li><strong>Mẫu 20-ĐKT-TH:</strong> Dùng cho cơ quan chi trả thu nhập đăng ký / thay đổi thông tin người phụ thuộc có ủy quyền.</li>
+            <li><strong>Mẫu 05-ĐKT-TH:</strong> Dùng cho cơ quan chi trả thu nhập đăng ký / thay đổi thông tin của cá nhân có ủy quyền.</li>
+          </ul>
+        </li>
+        <li><strong>Dành cho Cá nhân tự nộp:</strong>
+          <ul>
+            <li><strong>Mẫu 20-ĐKT:</strong> Dùng cho cá nhân trực tiếp thay đổi thông tin người phụ thuộc.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>II. Quy trình 5 bước thực hiện trên Cổng Dịch vụ công Quốc gia</h3>
+
+      <h4>Bước 1: Tra cứu thủ tục hành chính trên Cổng DVC Quốc gia</h4>
+      <ul>
+        <li>Truy cập vào địa chỉ chính thức: <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/</strong></a></li>
+        <li>Đăng nhập bằng <strong>Tài khoản Doanh nghiệp</strong> (sử dụng tài khoản VNeID Doanh nghiệp hoặc tài khoản cấp bởi Cổng DVCQG).</li>
+        <li>Bấm chọn tab <strong>"Dịch vụ công trực tuyến"</strong> (vị trí 1).</li>
+        <li>Tại ô tìm kiếm, nhập mã thủ tục: <code>1.008503</code> (vị trí 2) và bấm nút <strong>"Tìm kiếm"</strong>.</li>
+        <li><strong>Lưu ý quan trọng:</strong> Chuyển sang tab <strong>"Doanh nghiệp"</strong> (bên cạnh tab <em>Công Dân</em>) để hệ thống lọc ra các biểu mẫu dành riêng cho tổ chức (vị trí 3).</li>
+        <li>Chọn đúng thủ tục: <em>"Đăng ký thay đổi thông tin đăng ký thuế... Dùng cho cơ quan chi trả thu nhập thay đổi thông tin người phụ thuộc có ủy quyền (Mẫu 20 ĐKT_TH)"</em>.</li>
+      </ul>
+      <img src="assets/img/dvc/step1.png" alt="Bước 1: Tra cứu mã thủ tục 1.008503 trên Cổng DVC Quốc gia" class="post-img-step">
+      <p class="img-caption">Hình 1: Nhập mã thủ tục 1.008503, chọn tab Doanh nghiệp và chọn đúng mẫu 20 ĐKT_TH</p>
+
+      <h4>Bước 2: Chọn Cơ quan thực hiện & Bắt đầu nộp trực tuyến</h4>
+      <ul>
+        <li>Sau khi chọn thủ tục, hệ thống chuyển sang trang dịch vụ công toàn trình do <strong>Cục Thuế - Bộ Tài chính</strong> thụ lý. Bấm nút màu cam: <strong>"Nộp trực tuyến"</strong>.</li>
+        <li>Tại hộp thoại <em>"Chọn cơ quan thực hiện"</em>: Lựa chọn <strong>Tỉnh/Thành phố</strong> và <strong>Phường/Xã</strong> nơi doanh nghiệp đặt trụ sở chính (lưu ý: hệ thống chỉ hiển thị những cơ quan đã kết nối dịch vụ công trực tuyến).</li>
+        <li>Nhấn <strong>"Đồng ý"</strong> để mở giao diện tờ khai điện tử.</li>
+      </ul>
+      <img src="assets/img/dvc/step2.png" alt="Bước 2: Nhấn nút Nộp trực tuyến và chọn cơ quan thực hiện" class="post-img-step">
+      <p class="img-caption">Hình 2: Chọn cơ quan thực hiện theo địa bàn doanh nghiệp và bấm "Nộp trực tuyến"</p>
+
+      <h4>Bước 3: Kê khai danh sách Người phụ thuộc (Bảng 3.1 & 3.2)</h4>
+      <ul>
+        <li>Hệ thống tự động hiển thị <strong>Thông tin doanh nghiệp</strong> (Tên doanh nghiệp, Mã số thuế).</li>
+        <li>Chọn <strong>Cơ quan thuế tiếp nhận</strong> (Cục Thuế hoặc Chi cục Thuế quản lý trực tiếp doanh nghiệp).</li>
+        <li>Tại phần danh sách người phụ thuộc:
+          <ul>
+            <li><strong>Mục 3.1:</strong> Người phụ thuộc chưa có MST, đăng ký thuế và giảm trừ gia cảnh lần đầu.</li>
+            <li><strong>Mục 3.2:</strong> Người phụ thuộc đã có MST, thay đổi thông tin đăng ký thuế hoặc thay đổi thông tin giảm trừ gia cảnh.</li>
+          </ul>
+        </li>
+        <li>Kế toán có thể bấm <strong>"Thêm dòng"</strong> để nhập trực tiếp từng người lao động (Họ tên, Ngày sinh, CCCD/MST, Quốc tịch, Mối quan hệ, Thời điểm giảm trừ), hoặc bấm <strong>"Tải lên"</strong> file mẫu Excel để import hàng loạt.</li>
+      </ul>
+      <img src="assets/img/dvc/step3.png" alt="Bước 3: Điền thông tin người phụ thuộc vào bảng 3.2" class="post-img-step">
+      <p class="img-caption">Hình 3: Giao diện nhập liệu tờ khai 20-ĐKT-TH, danh sách người phụ thuộc đã có MST hoặc cấp mới</p>
+
+      <h4>Bước 4: Xác nhận cam đoan, đính kèm hồ sơ & Ký số nộp</h4>
+      <ul>
+        <li><strong>BẮT BUỘC TRÁNH LỖI FORM:</strong> Tích chọn vào ô cam kết: <em>"Tôi cam đoan số liệu khai trên là đúng và chịu trách nhiệm trước pháp luật về những số liệu đã khai."</em> (Nếu bỏ sót mục này, hệ thống sẽ báo lỗi đỏ và không thể gửi hồ sơ).</li>
+        <li><strong>Hình thức nhận kết quả:</strong> Chọn <em>"Trả kết quả trên môi trường mạng (kết quả có ký số)"</em>.</li>
+        <li><strong>Thành phần hồ sơ đính kèm:</strong> Tải lên bản sao điện tử (PDF/ảnh) các giấy tờ chứng minh quan hệ phụ thuộc theo Thông tư số 90/2026/TT-BTC hoặc Thông tư số 86/2024/TT-BTC của Bộ Tài chính.</li>
+        <li>Cắm <strong>USB Token Chữ ký số</strong> của doanh nghiệp vào máy tính → Nhấn nút <strong>"Ký số và nộp hồ sơ"</strong>.</li>
+      </ul>
+      <img src="assets/img/dvc/step4.png" alt="Bước 4: Tích cam đoan, đính kèm hồ sơ và bấm Ký số và nộp hồ sơ" class="post-img-step">
+      <p class="img-caption">Hình 4: Tích cam đoan số liệu, tải hồ sơ đính kèm và thực hiện ký số gửi hồ sơ</p>
+
+      <h4>Bước 5: Tra cứu mã hồ sơ & Theo dõi tiến độ giải quyết</h4>
+      <ul>
+        <li>Sau khi gửi thành công, hệ thống cấp một <strong>Mã hồ sơ thủ tục hành chính</strong> (Ví dụ dạng: <code>G12.18-...</code>).</li>
+        <li>Kế toán truy cập vào mục <strong>"Dịch vụ công của tôi"</strong> trên góc phải tài khoản để theo dõi tình trạng xử lý: <em>Chờ tiếp nhận → Đang xử lý → Đã hoàn thành trả kết quả</em>.</li>
+        <li>Kết quả phê duyệt có ký số của Cơ quan Thuế sẽ được gửi trả trực tiếp trên môi trường mạng.</li>
+      </ul>
+
+      <blockquote>
+        <strong>⚠️ LƯU Ý ĐẶC BIỆT TỪ CHUYÊN GIA VINHND:</strong><br>
+        1. <strong>Giai đoạn chuyển giao hệ thống:</strong> Hiện tại Cổng Dịch vụ công Quốc gia đang nâng cấp kết nối Trung tâm Dữ liệu Quốc gia, một số đơn vị có thể gặp tình trạng chức năng <em>"Ký số và nộp hồ sơ"</em> phản hồi chậm hoặc đang thử nghiệm kết nối. Doanh nghiệp và kế toán nên chủ động tìm hiểu và làm quen với quy trình để thao tác ngay khi cổng kích hoạt chính thức toàn diện.<br>
+        2. <strong>Chuẩn bị Chữ ký số:</strong> Đảm bảo USB Token hoặc Cloud CA của doanh nghiệp còn hạn sử dụng, máy tính đã cài đặt đúng Driver Token và Plugin ký số DVCQG.<br>
+        3. Cần kiểm tra thời hạn chữ ký số, gia hạn nhanh trong 15 phút hoặc hỗ trợ cấu hình ký số DVCQG: Liên hệ trực tiếp <strong>VinhND - Hotline / Zalo: 0888 999 637</strong>!
       </blockquote>
     `
   },
