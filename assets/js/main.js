@@ -387,12 +387,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div class="software-list-title-row">
                   <h3 class="software-list-title">${item.tenHienThi}</h3>
                   <span class="software-cat-tag">${item.danhMuc}</span>
-                  <span class="software-filename-tag" title="Tên tệp gốc">
+                  <span class="software-filename-tag" title="Tên tệp gốc: ${item.tenFile}">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
                     ${item.tenFile}
                   </span>
                 </div>
-                <p class="software-list-desc">${item.moTa}</p>
               </div>
               <div class="software-list-actions">
                 <a href="${directLink}" target="_blank" rel="noopener" class="btn-download-direct" title="Tải trực tiếp về máy tính">
@@ -427,7 +426,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
                 <span>${item.tenFile}</span>
               </div>
-              <p class="software-desc">${item.moTa}</p>
               <div class="software-actions">
                 <a href="${directLink}" target="_blank" rel="noopener" class="btn-download-direct" title="Tải trực tiếp về máy tính">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>

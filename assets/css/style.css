@@ -1650,7 +1650,7 @@ html {
   background: var(--paper);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 0.85rem 1.15rem;
+  padding: 0.7rem 1.15rem;
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
