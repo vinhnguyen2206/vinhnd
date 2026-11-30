@@ -1697,6 +1697,79 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 21,
+    tieuDe: "Hướng dẫn cài đặt & khắc phục lỗi 'Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)' trên Cổng DVC Quốc gia",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    ngayDang: "30/11/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc/mbfspdfsigner-error.jpg",
+    tomTat: "Hướng dẫn chi tiết nguyên nhân và cách khắc phục dứt điểm lỗi không kết nối được MbfsPdfSigner khi ký số bằng USB Token trên Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn), kèm link tải bộ cài đặt chính thức.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">⚠️ SỰ CỐ PHỔ BIẾN KHI KÝ SỐ TRÊN CỔNG DỊCH VỤ CÔNG QUỐC GIA:</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Khi thực hiện nộp hồ sơ, đăng ký người phụ thuộc, thay đổi thông tin thuế hoặc giao dịch trực tuyến trên <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>) bằng thiết bị phần cứng USB Token, rất nhiều kế toán và doanh nghiệp gặp thông báo lỗi: <em>"Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)"</em> và nút Xác nhận bị mờ không bấm được.</p>
+      </div>
+
+      <img src="assets/img/dvc/mbfspdfsigner-error.jpg" alt="Lỗi chưa kết nối được phần mềm Ký số MbfsPdfSigner trên Cổng Dịch vụ công Quốc gia" class="post-img-step">
+      <p class="img-caption">Hình ảnh lỗi thực tế: Cảnh báo Chưa kết nối được phần mềm Ký số (MbfsPdfSigner) trên Cổng DVC Quốc gia</p>
+
+      <h3>I. Nguyên nhân gây ra lỗi MbfsPdfSigner</h3>
+      <p>Để bảo đảm an toàn thông tin và tính pháp lý của tài liệu điện tử, Cổng Dịch vụ công Quốc gia yêu cầu một công cụ trung gian (Service ký số nền) chạy trên máy tính người dùng mang tên <strong>MbfsPdfSigner</strong> để giao tiếp giữa trình duyệt web và thiết bị USB Token.</p>
+      <p>Lỗi cảnh báo trên xuất hiện do các nguyên nhân chính sau:</p>
+      <ul>
+        <li><strong>Máy tính chưa cài đặt phần mềm MbfsPdfSigner:</strong> Người dùng lần đầu thực hiện ký số trên Cổng DVCQG hoặc vừa cài lại hệ điều hành Windows.</li>
+        <li><strong>Đã cài đặt nhưng chưa bật ứng dụng:</strong> Phần mềm chưa được khởi chạy hoặc không tự động chạy ngầm dưới khay hệ thống (System Tray).</li>
+        <li><strong>Chưa cắm USB Token hoặc máy tính chưa nhận Driver:</strong> Máy tính chưa cài đặt trình điều khiển của nhà mạng chữ ký số (Viettel, VNPT, FPT, Fast-CA, EasyCA, Bkav-CA...).</li>
+        <li><strong>Trình duyệt chặn kết nối WebSocket nội bộ:</strong> Trình duyệt web (Chrome, Edge) chặn cổng giao tiếp localhost kết nối với phần mềm ký số.</li>
+      </ul>
+
+      <h3>II. Hướng dẫn 4 bước cài đặt và xử lý triệt để lỗi MbfsPdfSigner</h3>
+
+      <h4>Bước 1: Tải bộ cài đặt phần mềm ký số MbfsPdfSigner</h4>
+      <p>Bạn có thể tải trực tiếp bộ cài đặt chính thức tốc độ cao đã được <strong>VinhND</strong> lưu trữ an toàn:</p>
+      <ul>
+        <li>📥 <strong>Link tải trực tiếp từ Google Drive:</strong> <a href="https://drive.google.com/file/d/1bLrdIwzHk5Vf-ty6TSa4LgJX7p8CJEio/view?usp=drive_link" target="_blank" rel="noopener"><strong>Tải dichvucong.gov.vn_MbfsPDFSigner.zip ↗</strong></a></li>
+        <li>📁 Hoặc tải tại kho lưu trữ: <a href="phan-mem.html" target="_blank"><strong>Kho Phần Mềm & Driver Kỹ Thuật VinhND</strong></a> (Mục <em>Plugin Thuế, DVC & Ký Số</em>).</li>
+      </ul>
+
+      <h4>Bước 2: Giải nén và tiến hành cài đặt phần mềm</h4>
+      <ul>
+        <li>Sau khi tải tệp <code>dichvucong.gov.vn_MbfsPDFSigner.zip</code> về máy, bạn nhấp chuột phải chọn <strong>Extract All...</strong> (hoặc <em>Extract to...</em>) để giải nén.</li>
+        <li>Mở thư mục vừa giải nén, nhấp đúp chuột vào file cài đặt <code>MbfsPdfSigner_Setup.exe</code> (hoặc file cài đặt trong thư mục) và chọn <strong>Run as administrator</strong>.</li>
+        <li>Bấm <strong>Next</strong> qua các bước hướng dẫn mặc định của trình cài đặt cho đến khi hoàn tất (Finish).</li>
+      </ul>
+
+      <h4>Bước 3: Khởi chạy phần mềm & Cắm USB Token</h4>
+      <ul>
+        <li>Vào menu Start hoặc biểu tượng ngoài màn hình Desktop, mở phần mềm <strong>MbfsPdfSigner</strong> lên.</li>
+        <li>Quan sát ở góc dưới bên phải màn hình (khay hệ thống Taskbar), bạn sẽ thấy biểu tượng icon của <strong>MbfsPdfSigner</strong> đang chạy nền.</li>
+        <li>Cắm thiết bị <strong>USB Token Chữ ký số</strong> vào cổng USB của máy tính. Mở phần mềm quản lý Token của nhà mạng để đảm bảo máy tính đã nhận chứng thư số và chứng thư số còn hạn sử dụng.</li>
+      </ul>
+
+      <h4>Bước 4: Kiểm tra lại kết nối và hoàn tất ký nộp hồ sơ</h4>
+      <ul>
+        <li>Quay trở lại giao diện ký số trên Cổng Dịch vụ công Quốc gia (tab <em>USB Token - Thiết bị phần cứng</em>).</li>
+        <li>Nhấn vào nút màu cam: <strong>"Kiểm tra lại kết nối"</strong>.</li>
+        <li>Hệ thống sẽ tự động quét và nhận diện phần mềm MbfsPdfSigner đang chạy nền cùng USB Token. Lúc này, nút <strong>"Xác nhận"</strong> sẽ sáng lên.</li>
+        <li>Bấm vào nút <strong>"Xác nhận"</strong>, màn hình sẽ hiển thị cửa sổ nhập mã <strong>PIN của USB Token</strong> ➔ Nhập mã PIN và bấm Đăng nhập để ký số gửi hồ sơ thành công!</li>
+      </ul>
+
+      <h3>III. Một số mẹo nhỏ giúp ký số DVC Quốc gia ổn định</h3>
+      <ul>
+        <li><strong>Bật khởi động cùng Windows:</strong> Nên cấu hình phần mềm MbfsPdfSigner tự khởi động khi mở máy tính để không phải mở thủ công mỗi lần vào dịch vụ công.</li>
+        <li><strong>Trình duyệt khuyên dùng:</strong> Khuyến nghị sử dụng trình duyệt <strong>Google Chrome</strong> hoặc <strong>Microsoft Edge</strong> phiên bản mới nhất trên hệ điều hành Windows 10 hoặc Windows 11 (64-bit).</li>
+        <li><strong>Tránh cắm nhiều USB Token cùng lúc:</strong> Nếu máy tính đang cắm nhiều USB Token khác nhau, hãy rút bớt các Token không liên quan để tránh xung đột cổng nhận diện.</li>
+      </ul>
+
+      <blockquote>
+        <strong>💡 Kinh nghiệm từ Vinh:</strong><br>
+        1. Phần mềm <strong>MbfsPdfSigner</strong> là yêu cầu bắt buộc áp dụng cho toàn bộ các thủ tục ký số USB Token trên Cổng Dịch vụ công Quốc gia theo chuẩn kết nối mới của Trung tâm Dữ liệu Quốc gia.<br>
+        2. Nếu bạn đã cài đặt và bật phần mềm nhưng bấm <em>"Kiểm tra lại kết nối"</em> vẫn báo lỗi, nguyên nhân thường do chứng thư số Token đã hết hạn hoặc xung đột Driver Token cũ.<br>
+        3. Cần kiểm tra thời hạn chữ ký số, gia hạn nhanh trong 15 phút hoặc hỗ trợ cài đặt cấu hình MbfsPdfSigner từ xa qua UltraViewer / AnyDesk: Liên hệ ngay <strong>VinhND - Hotline / Zalo: 0888 999 637</strong> để được xử lý dứt điểm trong 5 phút!
+      </blockquote>
+    `
+  },
+  {
     id: 20,
     tieuDe: "Hướng dẫn cá nhân tự đăng ký Người phụ thuộc trên ứng dụng eTax Mobile mới nhất 2026",
     chuDe: "Thuế & Kê khai",
