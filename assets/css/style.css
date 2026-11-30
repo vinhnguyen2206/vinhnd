@@ -158,6 +158,12 @@ html {
   }
 }
 
+@media (max-width: 680px) {
+  .hdr-actions .btn-brand {
+    display: none;
+  }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
