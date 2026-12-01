@@ -1932,13 +1932,16 @@ const DANH_SACH_BAI_VIET = [
     chuDe: "Chữ ký số & Kỹ thuật",
     ngayDang: "01/12/2026",
     tacGia: "VinhND",
-    anh: "assets/img/seri-dvc-tncn/bai3/MbfsPDFSigner_kiem_tra_ket_noi.png",
-    tomTat: "Bài 3/5 trong Seri DVCQG & TNCN: Hướng dẫn ngắn gọn 4 bước cài đặt MbfsPdfSigner, kiểm tra trạng thái chạy nền và kết nối USB Token ký số thành công trên dichvucong.gov.vn kèm 4 ảnh thực tế.",
+    anh: "assets/img/seri-dvc-tncn/bai3/MbfsPDFSigner_loi_ket_noi.jpg",
+    tomTat: "Bài 3/5 trong Seri DVCQG & TNCN: Hướng dẫn ngắn gọn 4 bước cài đặt MbfsPdfSigner, kiểm tra trạng thái chạy nền và kết nối USB Token ký số thành công trên dichvucong.gov.vn kèm hình ảnh thực tế.",
     noiDungChiTiet: `
       <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
         <p style="margin: 0; font-weight: 700; color: var(--brand);">📂 SERI DOANH NGHIỆP NỘP TỜ KHAI TNCN QUA DVC QUỐC GIA — BÀI 3/5</p>
         <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Khi ký nộp hồ sơ bằng USB Token trên <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>), nếu máy chưa cài hoặc chưa bật <strong>MbfsPdfSigner</strong> thì hệ thống sẽ báo lỗi chưa kết nối và làm mờ nút <em>Xác nhận</em>. Thực hiện gọn 4 bước dưới đây để khắc phục ngay:</p>
       </div>
+
+      <img src="assets/img/seri-dvc-tncn/bai3/MbfsPDFSigner_loi_ket_noi.jpg" alt="Lỗi Chưa kết nối được phần mềm Ký số MbfsPdfSigner trên Cổng Dịch vụ công Quốc gia" class="post-img-step">
+      <p class="img-caption">Hình ảnh lỗi thực tế: Thông báo "Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)" trên Cổng DVC Quốc gia</p>
 
       <h4>Bước 1: Tải và cài đặt phần mềm MbfsPdfSigner</h4>
       <ul>
