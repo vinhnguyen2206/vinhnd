@@ -164,6 +164,13 @@ html {
   }
 }
 
+@media (max-width: 640px) {
+  .hdr-actions > a.btn-outline,
+  .hdr-actions > .hdr-dropdown {
+    display: none;
+  }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -2303,6 +2310,328 @@ html {
     transform: translateY(0) scale(1);
   }
 }
+
+/* ================= Mobile-Friendly Compact Vertical Screenshots ================= */
+.post-img-mobile {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  margin: 14px auto 8px;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .post-img-mobile {
+    max-width: 82%;
+  }
+}
+
+/* ================= Series Folder Banner & Roadmap ================= */
+.seri-folder-banner {
+  background: linear-gradient(135deg, #0b1a2b 0%, #0d4b5a 55%, #087f70 100%);
+  border: 1px solid rgba(43, 212, 174, 0.35);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.65rem;
+  margin-bottom: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.seri-folder-info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.seri-folder-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--mint);
+  background: rgba(43, 212, 174, 0.14);
+  border: 1px solid rgba(43, 212, 174, 0.35);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.seri-folder-info h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 6px;
+  line-height: 1.35;
+}
+
+.seri-folder-info p {
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.seri-folder-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Dedicated Series Page Roadmap Cards */
+.seri-roadmap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.seri-step-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.4rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.seri-step-card:hover {
+  border-color: var(--brand);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.seri-step-num {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--brand) 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(8, 127, 112, 0.25);
+}
+
+.seri-step-num span:first-child {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  opacity: 0.85;
+  line-height: 1;
+}
+
+.seri-step-num span:last-child {
+  font-size: 1.25rem;
+  line-height: 1.15;
+  color: var(--mint);
+}
+
+.seri-step-body {
+  min-width: 0;
+}
+
+.seri-step-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--brand);
+  background: rgba(8, 127, 112, 0.1);
+  border: 1px solid rgba(8, 127, 112, 0.22);
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+  margin-bottom: 6px;
+}
+
+.seri-step-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 6px;
+  line-height: 1.38;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.seri-step-title:hover {
+  color: var(--brand);
+}
+
+.seri-step-summary {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.seri-step-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .seri-step-card {
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    padding: 1.1rem;
+  }
+  .seri-step-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-light);
+  }
+  .seri-step-actions .btn-download-direct {
+    flex: 1;
+  }
+}
+
+/* Series Progress & Prev/Next Box inside post.html */
+.seri-nav-box {
+  margin-top: 2.5rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.seri-nav-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.seri-nav-header h4 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--brand);
+  margin: 0;
+}
+
+.seri-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+
+.seri-nav-list li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  border: 1px solid transparent;
+  transition: var(--transition);
+}
+
+.seri-nav-list li a:hover {
+  background: var(--paper);
+  border-color: var(--border);
+  color: var(--brand);
+}
+
+.seri-nav-list li.is-current a {
+  background: rgba(8, 127, 112, 0.12);
+  border-color: rgba(8, 127, 112, 0.35);
+  color: var(--brand);
+}
+
+.seri-nav-order {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--navy);
+  color: var(--mint);
+  font-size: 0.74rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.seri-prev-next {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.seri-pn-link {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.seri-pn-link:hover {
+  border-color: var(--brand);
+  box-shadow: var(--shadow-sm);
+}
+
+.seri-pn-link.next {
+  text-align: right;
+}
+
+.seri-pn-dir {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--brand);
+  text-transform: uppercase;
+}
+
+.seri-pn-title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+@media (max-width: 640px) {
+  .seri-prev-next {
+    grid-template-columns: 1fr;
+  }
+  .seri-pn-link.next {
+    text-align: left;
+  }
+}
+
 
 
 

@@ -375,12 +375,18 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!postsContainer) return;
 
       const filtered = DANH_SACH_BAI_VIET.filter(post => {
-        const matchCat = postCurrentCategory === "Tất cả" || post.chuDe === postCurrentCategory;
+        const matchCat = postCurrentCategory === "Tất cả" ||
+          post.chuDe === postCurrentCategory ||
+          (postCurrentCategory === "Seri DVCQG & TNCN" && post.seriId === "dvc-tncn");
         const matchSearch = postSearchQuery === "" || 
           post.tieuDe.toLowerCase().includes(postSearchQuery.toLowerCase()) || 
           post.tomTat.toLowerCase().includes(postSearchQuery.toLowerCase());
         return matchCat && matchSearch;
       });
+
+      if (postCurrentCategory === "Seri DVCQG & TNCN") {
+        filtered.sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
+      }
 
       const totalItems = filtered.length;
       const totalPages = Math.ceil(totalItems / POST_PAGE_SIZE);

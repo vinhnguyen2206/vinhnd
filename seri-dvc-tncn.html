@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seri Hướng Dẫn Doanh Nghiệp Nộp Thuế TNCN Trên Cổng DVC Quốc Gia (5 Bài) · VinhND</title>
+  <meta name="description" content="Trọn bộ Seri 5 bài viết hướng dẫn doanh nghiệp từ A đến Z: Định danh tổ chức VNeID cho Giám đốc, phân quyền cho Kế toán, cài phần mềm ký số MbfsPdfSigner, nộp Quyết toán thuế TNCN theo TT89 và đăng ký Người phụ thuộc trên dichvucong.gov.vn.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261201">
+  <style>
+    .seri-page-wrapper {
+      max-width: 1080px;
+      margin: 2rem auto 5rem;
+      padding: 0 1.25rem;
+    }
+
+    .seri-page-hero {
+      background: linear-gradient(135deg, #0b1a2b 0%, #0d4b5a 55%, #087f70 100%);
+      border-radius: var(--radius-lg);
+      padding: 2.75rem 2.25rem;
+      color: #ffffff;
+      margin-bottom: 2.25rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .seri-page-hero::after {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 260px;
+      height: 260px;
+      background: radial-gradient(circle, rgba(43, 212, 174, 0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .seri-page-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 14px;
+      border-radius: var(--radius-full);
+      background: rgba(43, 212, 174, 0.16);
+      border: 1px solid rgba(43, 212, 174, 0.4);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--mint);
+      margin-bottom: 1rem;
+    }
+
+    .seri-page-title {
+      font-size: clamp(1.65rem, 3.6vw, 2.45rem);
+      font-weight: 800;
+      line-height: 1.28;
+      margin-bottom: 0.9rem;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+
+    .seri-page-desc {
+      font-size: 1.02rem;
+      color: #cbd5e1;
+      max-width: 780px;
+      line-height: 1.65;
+      margin-bottom: 1.5rem;
+    }
+
+    .seri-flow-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 1.5rem;
+    }
+
+    .seri-flow-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+    }
+
+    @media (max-width: 640px) {
+      .seri-page-hero {
+        padding: 1.85rem 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="pbar"></div>
+
+  <!-- Sticky Header -->
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo.svg" alt="VinhND Tax Logo" class="brand-logo">
+        <span>VinhND Tax & BHXH</span>
+        <span class="brand-badge">Hotline: 0888 999 637</span>
+      </a>
+
+      <div class="hdr-actions">
+        <a href="index.html" class="btn btn-outline">
+          <span>← Trang chủ</span>
+        </a>
+        <a href="index.html#bao-gia-cks" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
+          <span>🏷️ Báo Giá CKS</span>
+        </a>
+        <a href="bai-viet.html" class="btn btn-outline" style="border-color: #a78bfa; color: #a78bfa;">
+          <span>📚 Bài Viết</span>
+        </a>
+        <div class="hdr-dropdown" id="software-dropdown">
+          <a href="phan-mem.html" class="btn btn-outline hdr-dropdown-btn" id="software-dropdown-btn" style="border-color: #38bdf8; color: #38bdf8;">
+            <span>💾 Phần Mềm ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" id="software-dropdown-menu">
+            <div class="hdr-dropdown-header">
+              <span>Kho 48 Bộ Cài Đặt (A-Z)</span>
+              <a href="phan-mem.html" class="hdr-dropdown-link-all">Xem trang riêng ↗</a>
+            </div>
+            <div class="hdr-dropdown-search">
+              <input type="search" id="hdr-software-search" placeholder="Tìm nhanh phần mềm (A-Z)..." aria-label="Tìm nhanh phần mềm">
+            </div>
+            <div class="hdr-dropdown-list" id="hdr-software-list"></div>
+          </div>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand">
+          <span>Nhắn Zalo ↗</span>
+        </a>
+        <button id="btn-menu-open" class="btn btn-menu" aria-label="Mở Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-over Drawer Navigation -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="drawer" class="drawer">
+    <div class="drawer-header">
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="Logo" class="brand-logo">
+        <span>VinhND Tax & BHXH</span>
+      </div>
+      <button id="btn-menu-close" class="drawer-close" aria-label="Đóng Menu">✕</button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
+      <li><a href="seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG & Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
+      <li><a href="index.html#bao-gia-cks" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>→</span></a></li>
+      <li><a href="bai-viet.html" class="drawer-link" style="color: #a78bfa; font-weight: 700;"><span>📚 Thư Viện Bài Viết Hướng Dẫn</span> <span>→</span></a></li>
+      <li><a href="phan-mem.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>💾 Phần Mềm & Driver (48 File)</span> <span>→</span></a></li>
+      <li><a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="drawer-link"><span>🔵 Facebook: vinhndchukyso</span> <span>↗</span></a></li>
+    </ul>
+
+    <div class="drawer-card">
+      <p style="font-size:0.9rem; font-weight:700; color:#fff; margin-bottom:4px;">Đồng hành: VinhND</p>
+      <p style="font-size:0.85rem; color:#94a3b8; margin-bottom:12px;">Tư vấn Thuế • Kế toán • BHXH</p>
+      <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="width:100%; margin-bottom:8px;">
+        Chat Zalo: 0888 999 637 ↗
+      </a>
+      <a href="tel:0888999637" class="btn btn-outline" style="width:100%;">
+        Gọi điện trực tiếp
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Series Content -->
+  <main class="seri-page-wrapper">
+    <!-- Breadcrumb -->
+    <nav class="single-breadcrumb" style="margin-bottom: 1.5rem;">
+      <a href="index.html">Trang chủ</a>
+      <span>/</span>
+      <a href="bai-viet.html">Thư viện bài viết</a>
+      <span>/</span>
+      <span style="color: var(--brand); font-weight: 600;">Seri DVCQG & Thuế TNCN (5 Bài)</span>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="seri-page-hero">
+      <div class="seri-page-badge">
+        <span>📂 THƯ MỤC SERI CHUYÊN ĐỀ · TRỌN BỘ 5 BÀI (2026)</span>
+      </div>
+      <h1 class="seri-page-title">
+        Seri Hướng Dẫn Doanh Nghiệp Nộp Tờ Khai Thuế TNCN Qua Cổng Dịch Vụ Công Quốc Gia
+      </h1>
+      <p class="seri-page-desc">
+        Lộ trình thực chiến từng bước từ A → Z dành cho <strong>Giám đốc</strong> và <strong>Kế toán</strong>: từ bước đầu đăng ký Định danh tổ chức trên VNeID, phân quyền cho Kế toán, cài phần mềm ký số MbfsPdfSigner đến khi nộp hoàn tất Quyết toán thuế TNCN theo TT89 và Đăng ký Người phụ thuộc trên <strong>dichvucong.gov.vn</strong>.
+      </p>
+      <div class="seri-flow-pills">
+        <span class="seri-flow-pill">1️⃣ Giám đốc Định danh VNeID</span>
+        <span class="seri-flow-pill">2️⃣ Phân quyền Kế toán</span>
+        <span class="seri-flow-pill">3️⃣ Cài MbfsPdfSigner</span>
+        <span class="seri-flow-pill">4️⃣ Nộp Quyết toán TNCN (TT89)</span>
+        <span class="seri-flow-pill">5️⃣ Đăng ký Người phụ thuộc</span>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="post.html?id=22" class="btn btn-mint">
+          <span>🚀 Bắt đầu đọc từ Bài 1 →</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-outline" style="border-color: rgba(255,255,255,0.4); color: #fff;">
+          <span>💬 Cần hỗ trợ trực tiếp: 0888 999 637 ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Series 5-Step Roadmap List (Rendered Dynamically from posts.js) -->
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 0.5rem;">
+      <h2 style="font-size: 1.35rem; font-weight: 800; color: var(--text); margin: 0;">Lộ Trình 5 Bài Viết Hướng Dẫn Chi Tiết</h2>
+      <span style="font-size: 0.86rem; color: var(--text-muted); font-weight: 600;">Làm lần lượt từ Bài 1 đến Bài 5 để tránh lỗi</span>
+    </div>
+
+    <div id="seri-roadmap-container" class="seri-roadmap-list"></div>
+
+    <!-- Bottom Quick Links -->
+    <div style="margin-top: 2.5rem; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+      <a href="bai-viet.html" class="btn btn-outline" style="color: var(--navy); border-color: var(--border);">
+        <span>← Xem toàn bộ Thư viện Bài viết</span>
+      </a>
+      <a href="phan-mem.html" class="btn btn-brand">
+        <span>💾 Tải MbfsPdfSigner & Driver USB Token ↗</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- Post Reader Native Modal Dialog -->
+  <dialog id="post-modal">
+    <div class="modal-header-bar">
+      <div class="modal-badge-info">
+        <span id="modal-post-badge" class="post-badge">Chủ đề</span>
+        <span id="modal-post-date" class="post-date">Ngày đăng</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <a id="modal-open-standalone" href="#" target="_blank" class="btn-action-small" title="Mở thành 1 trang riêng">
+          <span>Mở trang riêng ↗</span>
+        </a>
+        <button id="modal-copy-link" class="btn-action-small" title="Sao chép link bài viết">
+          <span>📋 Copy link</span>
+        </button>
+        <button id="modal-close-btn" class="modal-close-btn" aria-label="Đóng bài viết">✕</button>
+      </div>
+    </div>
+    <div class="modal-content-body">
+      <h2 id="modal-post-title" class="modal-post-title">Tiêu đề bài viết</h2>
+      <div class="modal-post-meta-sub">
+        <span>Tác giả: <strong id="modal-post-author">VinhND</strong></span>
+        <span>•</span>
+        <span>Tư vấn: <strong>0888 999 637</strong></span>
+      </div>
+      <div id="modal-post-text" class="modal-post-text"></div>
+    </div>
+  </dialog>
+
+  <!-- Floating Toast Notification -->
+  <div id="toast-msg">✓ Đã sao chép liên kết bài viết!</div>
+
+  <!-- Floating Bottom Dock -->
+  <div id="dock">
+    <img src="assets/img/logo.svg" alt="Icon" width="24" height="24">
+    <span class="dock-text">VinhND: 0888 999 637</span>
+    <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding:0.4rem 0.9rem; font-size:0.85rem;">Chat Zalo</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="ftr">
+    <div class="ftr-inner">
+      <p style="font-weight:700; color:#fff; font-size:1.15rem; margin-bottom: 6px;">VinhND · Chuyên Cung Cấp & Hỗ Trợ Chữ Ký Số, BHXH, Hóa Đơn Điện Tử</p>
+      <p style="margin: 6px 0; color: #cbd5e1;">Phụ trách chuyên môn: <strong>VinhND</strong> · Hotline / Zalo: <strong>0888 999 637</strong></p>
+      <div style="margin: 14px 0; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 7px 18px; font-size: 0.9rem; border-color: rgba(255,255,255,0.25);">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <span>Facebook: vinhndchukyso ↗</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand" style="padding: 7px 18px; font-size: 0.9rem;">
+          <span>Zalo: 0888 999 637 ↗</span>
+        </a>
+      </div>
+      <p style="font-size:0.8rem; margin-top:1.25rem; opacity:0.75;">
+        © 2026 VinhND. Xuất bản và phân phối trực tiếp qua GitHub Pages.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/posts.js?v=20261201"></script>
+  <script src="assets/js/software.js?v=20261201"></script>
+  <script src="assets/js/main.js?v=20261201"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const container = document.getElementById("seri-roadmap-container");
+      if (container && typeof getSeriDvcTncnPosts === "function") {
+        const seriPosts = getSeriDvcTncnPosts();
+        container.innerHTML = seriPosts.map(post => {
+          const roleText = post.seriRole || "Doanh nghiệp & Kế toán";
+          return `
+            <article class="seri-step-card">
+              <div class="seri-step-num" aria-label="Bài ${post.seriOrder}">
+                <span>Bài</span>
+                <span>0${post.seriOrder}</span>
+              </div>
+              <div class="seri-step-body">
+                <span class="seri-step-role">👤 ${roleText}</span>
+                <h3 class="seri-step-title" onclick="window.location.href='post.html?id=${post.id}'">${post.tieuDe}</h3>
+                <p class="seri-step-summary">${post.tomTat}</p>
+              </div>
+              <div class="seri-step-actions">
+                <a href="post.html?id=${post.id}" class="btn-download-direct" style="text-decoration:none; justify-content:center;">
+                  <span>📖 Đọc bài ${post.seriOrder} →</span>
+                </a>
+                <button class="btn-drive-view" onclick="openPostModal(${post.id})" title="Xem nhanh ngay trên trang">
+                  <span>👁️ Xem nhanh</span>
+                </button>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+    });
+  </script>
+</body>
+</html>

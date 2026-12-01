@@ -5,6 +5,7 @@
 
 const CHUYEN_MUC_BAI_VIET = [
   "Tất cả",
+  "Seri DVCQG & TNCN",
   "Thuế & Kê khai",
   "BHXH & Lao động",
   "Hóa đơn điện tử",
@@ -1697,7 +1698,236 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 22,
+    seriId: "dvc-tncn",
+    seriOrder: 1,
+    seriRole: "Giám đốc / Người đại diện PL",
+    tieuDe: "Hướng dẫn Giám đốc đăng ký Định danh tổ chức trên VNeID (Ngắn gọn trong 6 bước)",
+    chuDe: "Seri DVCQG & TNCN",
+    ngayDang: "01/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/seri-dvc-tncn/bai1/b1_step1.jpg",
+    tomTat: "Bài 1/5 trong Seri DVCQG & TNCN: Hướng dẫn ngắn gọn 6 bước dành riêng cho Giám đốc / Người đại diện theo pháp luật tự đăng ký tài khoản Định danh điện tử tổ chức trên VNeID theo Nghị định 69/2024/NĐ-CP, hình ảnh thu nhỏ dễ xem trực tiếp trên điện thoại.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">📂 SERI DOANH NGHIỆP NỘP TỜ KHAI TNCN QUA DVC QUỐC GIA — BÀI 1/5</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Tài khoản <strong>Định danh tổ chức trên VNeID</strong> (theo Nghị định 69/2024/NĐ-CP) là bước bắt buộc đầu tiên để doanh nghiệp đăng nhập <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>) và phân quyền cho Kế toán nộp tờ khai thuế TNCN.</p>
+      </div>
+
+      <h3>I. Điều kiện bắt buộc trước khi thao tác</h3>
+      <ul>
+        <li>Giám đốc (Người đại diện theo pháp luật) đã có <strong>tài khoản VNeID cá nhân định danh mức độ 2</strong> đang hoạt động.</li>
+        <li>Chuẩn bị sẵn <strong>Giấy chứng nhận đăng ký doanh nghiệp</strong> để nhập chính xác tuyệt đối <em>Tên tổ chức (tiếng Việt)</em> và <em>Mã số doanh nghiệp</em>.</li>
+        <li><em>Lưu ý:</em> Trường hợp công ty có từ 02 người đại diện theo pháp luật trở lên, cần có sự xác nhận đồng ý của các người đại diện còn lại trên VNeID.</li>
+      </ul>
+
+      <h3>II. Quy trình 6 bước thực hiện ngay trên điện thoại của Giám đốc</h3>
+
+      <h4>Bước 1: Mở mục Định danh tổ chức</h4>
+      <p>Đăng nhập ứng dụng <strong>VNeID</strong> (tài khoản mức 2 của Giám đốc) ➔ Tại màn hình trang chủ, nhấn chọn khung màu đỏ <strong>“Định danh tổ chức”</strong> <em>(Nhấn để đổi vai trò sang tổ chức)</em>.</p>
+      <img src="assets/img/seri-dvc-tncn/bai1/b1_step1.jpg" alt="Bước 1: Chọn Định danh tổ chức trên VNeID" class="post-img-mobile">
+      <p class="img-caption">Hình 1: Chọn mục "Định danh tổ chức" tại màn hình chính VNeID</p>
+
+      <h4>Bước 2: Chọn đăng ký mới & Xác thực bảo mật</h4>
+      <p>Tại bảng <em>Đổi tài khoản</em> hiện lên, nhấn <strong>“+ Đăng ký định danh tổ chức”</strong> ➔ Xác thực bằng <strong>Passcode</strong> (hoặc <strong>Face ID / Vân tay</strong> tùy cài đặt trên điện thoại).</p>
+      <img src="assets/img/seri-dvc-tncn/bai1/b1_step2.jpg" alt="Bước 2: Nhấn + Đăng ký định danh tổ chức" class="post-img-mobile">
+      <p class="img-caption">Hình 2: Nhấn "+ Đăng ký định danh tổ chức" và xác thực Passcode / Face ID / Vân tay</p>
+
+      <h4>Bước 3: Bắt đầu tạo hồ sơ tổ chức</h4>
+      <p>Màn hình giới thiệu cấp tài khoản theo Nghị định 69/2024/NĐ-CP hiện ra ➔ Nhấn nút đỏ <strong>“Đăng ký định danh tổ chức”</strong>.</p>
+      <img src="assets/img/seri-dvc-tncn/bai1/b1_step3.jpg" alt="Bước 3: Nhấn nút Đăng ký định danh tổ chức" class="post-img-mobile">
+      <p class="img-caption">Hình 3: Bấm nút đỏ "Đăng ký định danh tổ chức"</p>
+
+      <h4>Bước 4: Chọn đúng vai trò Giám đốc / Người đại diện</h4>
+      <p>Nhấn chọn dòng đầu tiên: <strong>“Người kê khai là người đại diện hợp pháp hoặc người đứng đầu tổ chức”</strong>.</p>
+      <img src="assets/img/seri-dvc-tncn/bai1/b1_step4.jpg" alt="Bước 4: Chọn vai trò Người đại diện hợp pháp" class="post-img-mobile">
+      <p class="img-caption">Hình 4: Chọn đúng đối tượng là Người đại diện hợp pháp / Người đứng đầu tổ chức</p>
+
+      <h4>Bước 5: Nhập thông tin doanh nghiệp & Gửi yêu cầu</h4>
+      <ul>
+        <li><strong>Loại tổ chức *:</strong> Chọn <strong>Doanh nghiệp</strong> <em>(hoặc Hợp tác xã / Có mã số thuế tùy loại hình)</em>.</li>
+        <li><strong>Tên tổ chức (tiếng Việt) *:</strong> Nhập đúng từng ký tự như trên Giấy chứng nhận ĐKKD.</li>
+        <li><strong>Mã số doanh nghiệp *:</strong> Nhập chính xác Mã số thuế công ty.</li>
+        <li>Tích chọn <strong>“Tôi xác nhận các thông tin ở trên là đúng và muốn tạo tài khoản định danh cho cơ quan, tổ chức”</strong> ➔ Nhấn <strong>“Gửi yêu cầu”</strong> ➔ Xác thực lại bằng <strong>Passcode / Face ID / Vân tay</strong>.</li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai1/b1_step5.jpg" alt="Bước 5: Điền thông tin doanh nghiệp và bấm Gửi yêu cầu" class="post-img-mobile">
+      <p class="img-caption">Hình 5: Nhập Tên tổ chức, Mã số doanh nghiệp, tích xác nhận và bấm "Gửi yêu cầu"</p>
+
+      <h4>Bước 6: Hoàn tất & Chờ thông báo phê duyệt</h4>
+      <p>Màn hình báo <strong>“Tạo yêu cầu thành công”</strong>. Kết quả cấp tài khoản định danh tổ chức sẽ được gửi thẳng về mục Thông báo trên ứng dụng VNeID của Giám đốc.</p>
+      <img src="assets/img/seri-dvc-tncn/bai1/b1_step6.jpg" alt="Bước 6: Màn hình tạo yêu cầu định danh tổ chức thành công" class="post-img-mobile">
+      <p class="img-caption">Hình 6: Tạo yêu cầu thành công – Theo dõi thông báo duyệt trên VNeID</p>
+
+      <blockquote>
+        <strong>📌 Nguồn tài liệu:</strong> Phòng Cảnh sát QLHC về TTXH – Công an tỉnh Thanh Hóa.<br><br>
+        <strong>💡 Lưu ý từ Vinh:</strong><br>
+        1. Ngay khi VNeID báo duyệt định danh tổ chức thành công, Giám đốc hãy chuyển sang <a href="post.html?id=23"><strong>Bài 2: Phân quyền cho Kế toán trên VNeID</strong></a> để Kế toán chủ động nộp tờ khai mà không cần mượn điện thoại Giám đốc mỗi lần giao dịch.<br>
+        2. Cần hỗ trợ nhanh về Định danh tổ chức hoặc Chữ ký số: Liên hệ <strong>VinhND – Hotline / Zalo: 0888 999 637</strong>!
+      </blockquote>
+    `
+  },
+  {
+    id: 23,
+    seriId: "dvc-tncn",
+    seriOrder: 2,
+    seriRole: "Giám đốc & Kế toán",
+    tieuDe: "Hướng dẫn phân quyền cho Kế toán trên VNeID để kê khai & nộp tờ khai thuế TNCN",
+    chuDe: "Seri DVCQG & TNCN",
+    ngayDang: "01/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/seri-dvc-tncn/bai2/b2_step2.jpg",
+    tomTat: "Bài 2/5 trong Seri DVCQG & TNCN: Quy trình 5 bước phối hợp giữa Giám đốc và Kế toán để thêm thành viên, bật quyền Quản trị và cấp quyền giao dịch thuế (TCT_TTHC_01, TCT_TTHC_02) trên VNeID.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">📂 SERI DOANH NGHIỆP NỘP TỜ KHAI TNCN QUA DVC QUỐC GIA — BÀI 2/5</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;"><strong>Luồng phối hợp 2 bên cực dễ nhớ:</strong> <code>[Giám đốc: Thêm Kế toán + Bật quyền Quản trị]</code> ➔ <code>[Kế toán: Mở VNeID xác nhận tham gia]</code> ➔ <code>[Giám đốc: Cấp quyền Thuế TCT_TTHC_01 & 02]</code> ➔ <strong>Xong!</strong></p>
+      </div>
+
+      <h4>Bước 1: Giám đốc đăng nhập VNeID</h4>
+      <p>Giám đốc (hoặc người đại diện theo pháp luật) mở ứng dụng <strong>VNeID</strong> và đăng nhập bằng tài khoản định danh cá nhân mức 2.</p>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step1.jpg" alt="Bước 1: Giám đốc đăng nhập VNeID" class="post-img-step">
+      <p class="img-caption">Hình 1: Giám đốc đăng nhập ứng dụng VNeID mức 2</p>
+
+      <h4>Bước 2: Chuyển sang vai trò Định danh tổ chức</h4>
+      <p>Nhấn vào mục <strong>“Định danh tổ chức”</strong> ➔ Chọn tên doanh nghiệp đã được duyệt định danh và cần phân quyền khai thuế. <em>(Nếu chưa đăng ký định danh tổ chức, vui lòng xem lại <a href="post.html?id=22">Bài 1 tại đây</a>).</em></p>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step2.jpg" alt="Bước 2: Đổi vai trò sang Định danh tổ chức" class="post-img-step">
+      <p class="img-caption">Hình 2: Chuyển đổi sang tài khoản Định danh tổ chức của công ty</p>
+
+      <h4>Bước 3: Thêm Kế toán vào tài khoản tổ chức & Bật quyền "Quản trị"</h4>
+      <p>Trong mục <em>Tiện ích, dịch vụ</em> của doanh nghiệp, nhấn chọn <strong>“Thêm thành viên”</strong> ➔ Nhấn biểu tượng <strong>thêm người (góc trên bên phải)</strong>.</p>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step3.jpg" alt="Bước 3: Chọn Thêm thành viên trên VNeID tổ chức" class="post-img-step">
+      <p class="img-caption">Hình 3: Mở chức năng "Thêm thành viên" trong tài khoản tổ chức</p>
+
+      <p><strong>Cách 1 — Nhập thông tin thủ công (Khuyên dùng):</strong></p>
+      <ul>
+        <li>Điền đầy đủ: <strong>Họ tên thành viên *</strong>, <strong>Số định danh cá nhân (CCCD) *</strong>, <strong>Chức vụ *</strong> (ví dụ: <em>Kế toán</em>), <strong>Thời hạn xác nhận trả lời *</strong>.</li>
+        <li>⚠️ <strong>BẮT BUỘC:</strong> Gạt bật nút phân quyền <strong>“Quản trị”</strong> (chuyển sang màu xanh) ➔ Tích chọn đủ 2 ô:
+          <ul>
+            <li><code>Thông tin tổ chức</code></li>
+            <li><code>Phân quyền thực hiện các giao dịch trực tuyến</code></li>
+          </ul>
+        </li>
+        <li>Tích <strong>“Tôi xác nhận thêm thành viên vào trong tổ chức”</strong> ➔ Nhấn <strong>“Xác nhận”</strong>.</li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step4_cach1.jpg" alt="Bước 3 Cách 1: Nhập thông tin và bật quyền Quản trị" class="post-img-step">
+      <p class="img-caption">Hình 4: Nhập thông tin Kế toán, bắt buộc bật nút "Quản trị" và tích 2 quyền giao dịch</p>
+
+      <p><strong>Cách 2 — Quét mã QRCode (Nhanh hơn):</strong> Nhấn biểu tượng quét QR góc trên bên phải để quét mã QR trên CCCD hoặc mã QR VNeID của Kế toán (tự điền Họ tên & Số định danh), sau đó gạt bật quyền <strong>Quản trị</strong> tương tự Cách 1.</p>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step4_cach2.jpg" alt="Bước 3 Cách 2: Quét mã QRCode thêm thành viên" class="post-img-step">
+      <p class="img-caption">Hình 5: Quét mã QRCode VNeID / CCCD để điền tự động thông tin thành viên</p>
+
+      <h4>Bước 4: Kế toán mở VNeID xác nhận tham gia tổ chức</h4>
+      <p>Sau khi Giám đốc gửi yêu cầu, điện thoại của Kế toán sẽ nhận được thông báo. Kế toán đăng nhập tài khoản VNeID cá nhân của mình:</p>
+      <ul>
+        <li>Mở mục <strong>Thông báo</strong> (hoặc bấm <strong>Định danh tổ chức</strong>) ➔ Chọn tổ chức đang chờ xác nhận tham gia.</li>
+        <li>Kiểm tra danh sách quyền được phân ➔ Tích ô <strong>“Tôi đã đọc nội dung yêu cầu tham gia tổ chức”</strong> ➔ Nhấn <strong>“Xác nhận”</strong>.</li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step5_kt.jpg" alt="Bước 4: Kế toán xác nhận tham gia tổ chức trên VNeID" class="post-img-step">
+      <p class="img-caption">Hình 6: Kế toán mở VNeID cá nhân, chọn thông báo mời và bấm "Xác nhận"</p>
+
+      <h4>Bước 5: Giám đốc xác nhận phân quyền Thuế (Bước chốt quan trọng nhất!)</h4>
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 12px 16px; border-radius: 6px; margin-bottom: 14px;">
+        <strong>⚠️ Lưu ý cực kỳ hay bị sót:</strong> Rất nhiều doanh nghiệp làm xong Bước 4 tưởng đã hoàn tất nên Kế toán vẫn không nộp được tờ khai. <strong>Giám đốc bắt buộc phải thực hiện thêm Bước 5 dưới đây!</strong>
+      </div>
+      <ul>
+        <li>Giám đốc đăng nhập lại VNeID ➔ Chuyển sang tài khoản <strong>“Định danh tổ chức”</strong>.</li>
+        <li>Chọn mục <strong>“Phân quyền thực hiện các giao dịch trực tuyến”</strong>.</li>
+        <li>Tại ô <strong>Chọn thành viên *</strong> ➔ Chọn tên Kế toán vừa xác nhận ở Bước 4.</li>
+        <li>Kéo xuống nhóm <strong><code>TCT - Thuế</code></strong>, tích chọn cả 2 ô:
+          <ul>
+            <li>✅ <strong><code>TCT_TTHC_01 - Quyền quản lý</code></strong></li>
+            <li>✅ <strong><code>TCT_TTHC_02 - Quyền thành viên</code></strong></li>
+          </ul>
+        </li>
+        <li>Tích ô <strong>“Tôi xác nhận phân quyền cho thành viên trên”</strong> ➔ Nhấn <strong>“Xác nhận”</strong> để hoàn tất!</li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai2/b2_step6_gd.jpg" alt="Bước 5: Giám đốc cấp quyền TCT_TTHC_01 và TCT_TTHC_02" class="post-img-step">
+      <p class="img-caption">Hình 7: Giám đốc vào Phân quyền giao dịch trực tuyến, chọn nhóm TCT - Thuế và tích đủ 2 quyền</p>
+
+      <blockquote>
+        <strong>📌 Nguồn tài liệu:</strong> Thuế cơ sở 2 tỉnh Tuyên Quang.<br><br>
+        <strong>💡 Kinh nghiệm từ Vinh:</strong><br>
+        1. Phải <strong>bật nút “Quản trị” ở Bước 3</strong> và <strong>tích đủ 2 quyền <code>TCT_TTHC_01</code> + <code>TCT_TTHC_02</code> ở Bước 5</strong> thì Kế toán mới đăng nhập được DVC Quốc gia nộp tờ khai thuế.<br>
+        2. Sau khi phân quyền xong, Kế toán chuyển tiếp sang <a href="post.html?id=21"><strong>Bài 3: Cài đặt phần mềm ký số MbfsPdfSigner</strong></a> để máy tính sẵn sàng ký USB Token trên Cổng DVCQG!<br>
+        3. Cần hỗ trợ kỹ thuật hoặc tư vấn chữ ký số: Liên hệ <strong>VinhND – Hotline / Zalo: 0888 999 637</strong>.
+      </blockquote>
+    `
+  },
+  {
+    id: 24,
+    seriId: "dvc-tncn",
+    seriOrder: 4,
+    seriRole: "Kế toán",
+    tieuDe: "Hướng dẫn nộp Quyết toán thuế TNCN theo Thông tư 89 trên Cổng Dịch vụ công Quốc gia (Nguồn: Cao Thừa)",
+    chuDe: "Seri DVCQG & TNCN",
+    ngayDang: "01/12/2026",
+    tacGia: "VinhND (Nguồn: Cao Thừa)",
+    anh: "assets/img/seri-dvc-tncn/bai4/b4_step1.jpg",
+    tomTat: "Bài 4/5 trong Seri DVCQG & TNCN: Hướng dẫn từng bước nộp Quyết toán thuế TNCN theo Thông tư 89 (TT89) cho doanh nghiệp quyết toán năm và doanh nghiệp giải thể theo mã thủ tục 1.008309 trên dichvucong.gov.vn. Ghi nguồn: Cao Thừa.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">📂 SERI DOANH NGHIỆP NỘP TỜ KHAI TNCN QUA DVC QUỐC GIA — BÀI 4/5 (NGUỒN: CAO THỪA)</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Khi nộp <strong>Quyết toán thuế TNCN theo Thông tư 89 (TT89)</strong> — áp dụng cho cả quyết toán năm và trường hợp <strong>giải thể doanh nghiệp</strong> — nếu hệ thống Thuế điện tử báo chuyển qua Dịch vụ công thì kế toán thực hiện trực tiếp tại <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener">dichvucong.gov.vn</a>) theo mã thủ tục <code>1.008309</code>.</p>
+      </div>
+
+      <h4>Bước 1: Đăng nhập Cổng DVC Quốc gia bằng VNeID doanh nghiệp</h4>
+      <ul>
+        <li>Truy cập địa chỉ chính thức: <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/</strong></a></li>
+        <li>Đăng nhập bằng <strong>tài khoản VNeID của doanh nghiệp</strong>. <em>(Trường hợp Kế toán đăng nhập bằng VNeID cá nhân thì Giám đốc cần thêm thành viên và phân quyền giao dịch trực tuyến theo hướng dẫn tại <a href="post.html?id=23">Bài 2</a>).</em></li>
+      </ul>
+
+      <h4>Bước 2: Tìm kiếm thủ tục theo Mã <code>1.008309</code></h4>
+      <ul>
+        <li>Trên thanh menu <em>Thông tin và dịch vụ</em>, chọn tab <strong>“Dịch vụ công trực tuyến”</strong> <em>(vị trí 1)</em>.</li>
+        <li>Nhập mã thủ tục <strong><code>1.008309</code></strong> vào ô tìm kiếm <em>(vị trí 2)</em>.</li>
+        <li>Bắt buộc chuyển sang tab đối tượng <strong>“Doanh nghiệp”</strong> <em>(vị trí 3)</em>.</li>
+        <li>Bấm nút màu cam <strong>“Tìm kiếm”</strong> <em>(vị trí 4)</em>.</li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai4/b4_step1.jpg" alt="Bước 2: Tra cứu mã thủ tục 1.008309 trên dichvucong.gov.vn" class="post-img-step">
+      <p class="img-caption">Hình 1: Nhập mã thủ tục 1.008309, chọn đối tượng Doanh nghiệp và bấm "Tìm kiếm"</p>
+
+      <h4>Bước 3: Chọn thủ tục Quyết toán thuế TNCN cho Tổ chức & Bấm Nộp trực tuyến</h4>
+      <ul>
+        <li>Trong danh sách kết quả, chọn đúng thủ tục: <strong>“Khai quyết toán thuế thu nhập cá nhân đối với tổ chức, cá nhân trả thu nhập từ tiền lương, tiền công (Dùng cho tổ chức)”</strong> <em>(DVCTT toàn trình – Cục Thuế - Bộ Tài chính)</em>.</li>
+        <li>Nhấn nút màu cam <strong>“Nộp trực tuyến”</strong>. <em>(Nếu bảng Chọn cơ quan thực hiện hiển thị bên phải, chọn Tỉnh/Thành phố và Phường/Xã rồi bấm Đồng ý).</em></li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai4/b4_step2.jpg" alt="Bước 3: Chọn thủ tục 1.008309 và bấm Nộp trực tuyến" class="post-img-step">
+      <p class="img-caption">Hình 2: Chọn đúng thủ tục dành cho Tổ chức và nhấn "Nộp trực tuyến"</p>
+
+      <h4>Bước 4: Kê khai trực tuyến, Ký số và Nộp hồ sơ</h4>
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 12px 16px; border-radius: 6px; margin-bottom: 14px;">
+        <strong>⚠️ LƯU Ý QUAN TRỌNG:</strong> Hiện tại hệ thống <strong>chỉ hỗ trợ hình thức <code>Kê khai trực tuyến</code>, CHƯA hỗ trợ nộp tệp XML</strong> xuất từ HTKK. Kế toán cần nhập trực tiếp dữ liệu trên giao diện web rồi ký số nộp hồ sơ.
+      </div>
+      <ul>
+        <li>Tại mục <strong>HÌNH THỨC NỘP HỒ SƠ:</strong> Tích chọn <strong><code>Kê khai trực tuyến</code></strong>.</li>
+        <li>Tại mục <strong>THÔNG TIN TỜ KHAI:</strong> Kiểm tra và điền đầy đủ:
+          <ul>
+            <li><strong>CQT nộp tờ khai *:</strong> Chọn <em>Nộp về CQT quản lý</em> (hoặc <em>Nộp vãng lai</em>).</li>
+            <li><strong>Cơ quan thuế *:</strong> Chọn đúng Cơ quan thuế quản lý trực tiếp doanh nghiệp.</li>
+            <li><strong>Loại tờ khai:</strong> <em>Tờ khai chính thức</em>.</li>
+            <li><strong>Trường hợp quyết toán *:</strong> Chọn <em>Quyết toán năm</em> (hoặc đúng trường hợp giải thể / chấm dứt hoạt động).</li>
+            <li><strong>Loại kỳ tính thuế *</strong> & <strong>Kỳ tính thuế *:</strong> <em>Năm</em> — <em>2026</em>.</li>
+          </ul>
+        </li>
+        <li>Nhập chi tiết số liệu quyết toán, cắm <strong>USB Token</strong> và đảm bảo phần mềm <strong><code>MbfsPdfSigner</code></strong> đang chạy nền <em>(xem lại <a href="post.html?id=21">Bài 3</a> nếu báo lỗi chưa kết nối)</em> ➔ Nhấn nút <strong>“Ký số và nộp hồ sơ”</strong> để hoàn tất!</li>
+      </ul>
+      <img src="assets/img/seri-dvc-tncn/bai4/b4_step3.jpg" alt="Bước 4: Chọn Kê khai trực tuyến, nhập tờ khai và Ký số nộp hồ sơ" class="post-img-step">
+      <p class="img-caption">Hình 3: Chọn Kê khai trực tuyến, hoàn thiện thông tin tờ khai và bấm "Ký số và nộp hồ sơ"</p>
+
+      <blockquote>
+        <strong>📌 Nguồn bài viết & hình ảnh:</strong> Tổng hợp từ hướng dẫn thực tế của <strong>Cao Thừa</strong> (<em>Hướng dẫn giải thể doanh nghiệp và nộp quyết toán thuế TNCN theo TT89</em>).<br><br>
+        <strong>💡 Lưu ý từ Vinh:</strong><br>
+        1. <strong>Mẹo phân biệt nơi nộp tờ khai:</strong> Khi nộp trên trang Thuế điện tử mà hệ thống hiện thông báo chuyển qua dịch vụ công, kế toán hãy chuyển sang <code>dichvucong.gov.vn</code> tra đúng mã thủ tục để nộp.<br>
+        2. <strong>Bấm "Lưu hồ sơ" thường xuyên:</strong> Vì phải nhập trực tiếp số liệu trên web (chưa tải XML), bạn nên bấm <em>Lưu hồ sơ</em> định kỳ để tránh mất dữ liệu khi hết phiên đăng nhập.<br>
+        3. Cần gia hạn Chữ ký số cấp tốc trong 15 phút hoặc hỗ trợ cấu hình ký số DVCQG từ xa: Liên hệ <strong>VinhND – Hotline / Zalo: 0888 999 637</strong>!
+      </blockquote>
+    `
+  },
+  {
     id: 21,
+    seriId: "dvc-tncn",
+    seriOrder: 3,
+    seriRole: "Kế toán",
     tieuDe: "Hướng dẫn cài đặt & khắc phục lỗi 'Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)' trên Cổng DVC Quốc gia",
     chuDe: "Chữ ký số & Kỹ thuật",
     ngayDang: "30/11/2026",
@@ -1880,6 +2110,9 @@ const DANH_SACH_BAI_VIET = [
   },
   {
     id: 7,
+    seriId: "dvc-tncn",
+    seriOrder: 5,
+    seriRole: "Kế toán",
     tieuDe: "Hướng dẫn Doanh nghiệp & Kế toán đăng ký Người phụ thuộc (Mẫu 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia 2026",
     chuDe: "Thuế & Kê khai",
     ngayDang: "30/11/2026",
@@ -2163,4 +2396,11 @@ const DANH_SACH_TAT_CA_BAI_VIET = [...DANH_SACH_BAI_VIET, ...DANH_SACH_BAO_GIA_C
 function getPostById(id) {
   const numId = parseInt(id, 10);
   return DANH_SACH_TAT_CA_BAI_VIET.find(p => p.id === numId);
+}
+
+// Helper lấy trọn bộ 5 bài trong Seri DVCQG & Thuế TNCN đúng thứ tự Bài 1 -> Bài 5
+function getSeriDvcTncnPosts() {
+  return DANH_SACH_BAI_VIET
+    .filter(p => p.seriId === "dvc-tncn")
+    .sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
 }
