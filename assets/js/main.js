@@ -413,15 +413,8 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       postsContainer.innerHTML = pagedItems.map(post => {
-        const badgeClass = getCategoryBadgeClass(post.chuDe);
-        const icon = getCategoryIcon(post.chuDe);
         return `
           <article class="article-list-item">
-            <div>
-              <span class="article-cat-badge ${badgeClass}">
-                ${icon} ${post.chuDe}
-              </span>
-            </div>
             <div class="article-list-main">
               <h3 class="article-list-title" onclick="openPostModal(${post.id})">${post.tieuDe}</h3>
               <div class="article-list-meta">

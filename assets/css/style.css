@@ -1934,9 +1934,9 @@ html {
   background: var(--paper);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 0.75rem 1.15rem;
+  padding: 0.85rem 1.25rem;
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 1fr auto;
   align-items: center;
   gap: 1.25rem;
   transition: var(--transition);
