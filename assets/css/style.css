@@ -2323,6 +2323,14 @@ html {
   display: block;
 }
 
+.single-content a,
+.single-content code,
+.modal-post-text a,
+.modal-post-text code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 @media (max-width: 480px) {
   .post-img-mobile {
     max-width: 82%;
