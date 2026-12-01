@@ -719,4 +719,119 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
   }
+
+  // 7. Floating Right-Side Quick Navigation Bar (#quick-nav) with Scroll-Spy
+  const quickNav = document.getElementById("quick-nav");
+  if (quickNav) {
+    const quickNavToggle = document.getElementById("quick-nav-toggle");
+    const quickNavItems = Array.from(quickNav.querySelectorAll(".quick-nav-item"));
+    const trackedSections = quickNavItems
+      .map(item => {
+        const secId = item.getAttribute("data-section");
+        const el = secId ? document.getElementById(secId) : null;
+        return el ? { id: secId, el, item } : null;
+      })
+      .filter(Boolean);
+
+    function setActiveQuickNav(sectionId) {
+      quickNavItems.forEach(item => {
+        const isMatch = item.getAttribute("data-section") === sectionId;
+        item.classList.toggle("active", isMatch);
+        if (isMatch) {
+          item.setAttribute("aria-current", "location");
+        } else {
+          item.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    // Update active state on scroll
+    let scrollSpyTicking = false;
+    function updateScrollSpy() {
+      scrollSpyTicking = false;
+      if (trackedSections.length === 0) return;
+
+      const scrollPos = window.scrollY;
+      const viewportHeight = window.innerHeight;
+      const docHeight = document.documentElement.scrollHeight;
+
+      // If near the very bottom of the page, activate the last section
+      if (scrollPos + viewportHeight >= docHeight - 40) {
+        setActiveQuickNav(trackedSections[trackedSections.length - 1].id);
+        return;
+      }
+
+      // Offset accounts for sticky header + breathing room
+      const triggerLine = scrollPos + 150;
+      let currentId = trackedSections[0].id;
+
+      for (const sec of trackedSections) {
+        if (sec.el.offsetTop <= triggerLine) {
+          currentId = sec.id;
+        }
+      }
+
+      setActiveQuickNav(currentId);
+    }
+
+    window.addEventListener("scroll", () => {
+      if (!scrollSpyTicking) {
+        window.requestAnimationFrame(updateScrollSpy);
+        scrollSpyTicking = true;
+      }
+    }, { passive: true });
+
+    // Initial check
+    updateScrollSpy();
+
+    // Smooth scroll + close mobile menu on click
+    quickNavItems.forEach(item => {
+      item.addEventListener("click", (e) => {
+        const secId = item.getAttribute("data-section");
+        if (!secId) return;
+
+        const targetEl = document.getElementById(secId);
+        if (!targetEl) return;
+
+        e.preventDefault();
+        setActiveQuickNav(secId);
+
+        if (secId === "top") {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        } else {
+          targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        // Close mobile popup after selecting
+        if (quickNav.classList.contains("mobile-open")) {
+          quickNav.classList.remove("mobile-open");
+          quickNavToggle?.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+
+    // Toggle button behavior (Desktop expand/collapse & Mobile popup)
+    quickNavToggle?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const width = window.innerWidth;
+      if (width <= 768) {
+        const isOpen = quickNav.classList.toggle("mobile-open");
+        quickNavToggle.setAttribute("aria-expanded", String(isOpen));
+      } else if (width >= 1440) {
+        const isCollapsed = quickNav.classList.toggle("is-collapsed");
+        quickNavToggle.setAttribute("aria-expanded", String(!isCollapsed));
+      } else {
+        const isExpanded = quickNav.classList.toggle("is-expanded");
+        quickNavToggle.setAttribute("aria-expanded", String(isExpanded));
+      }
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener("click", (e) => {
+      if (window.innerWidth <= 768 && !quickNav.contains(e.target)) {
+        quickNav.classList.remove("mobile-open");
+        quickNavToggle?.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
 });
