@@ -195,13 +195,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const openStandaloneBtn = document.getElementById("modal-open-standalone");
     if (openStandaloneBtn) {
-      openStandaloneBtn.href = `post.html?id=${post.id}`;
+      openStandaloneBtn.href = `p/${post.id}.html`;
     }
 
     const copyLinkBtn = document.getElementById("modal-copy-link");
     if (copyLinkBtn) {
       copyLinkBtn.onclick = function() {
-        const url = new URL(`post.html?id=${post.id}`, window.location.href).href;
+        const url = new URL(`p/${post.id}.html`, window.location.href).href;
         navigator.clipboard.writeText(url).then(() => {
           const toast = document.getElementById("toast-msg");
           if (toast) {
@@ -441,7 +441,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <button class="btn-download-direct" onclick="openPostModal(${post.id})" title="Đọc bài viết">
                 <span>📖 Đọc bài viết →</span>
               </button>
-              <a href="post.html?id=${post.id}" target="_blank" rel="noopener" class="btn-drive-view" title="Mở trang bài viết riêng">
+              <a href="p/${post.id}.html" target="_blank" rel="noopener" class="btn-drive-view" title="Mở trang bài viết riêng">
                 <span>↗ Trang riêng</span>
               </a>
             </div>
