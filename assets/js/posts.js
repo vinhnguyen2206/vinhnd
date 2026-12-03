@@ -1699,6 +1699,92 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 26,
+    tieuDe: "Hướng dẫn cài đặt ký số VSS & xử lý lỗi 'Không tìm thấy ứng dụng nền Vietnam Social Security Declaration' trên cổng BHXH Việt Nam",
+    chuDe: "BHXH & Lao động",
+    ngayDang: "03/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/loi-vss.jpg",
+    tomTat: "Hướng dẫn chi tiết 4 bước tải bản cài đặt .exe, cài đặt SSL, tạo mẫu chữ ký mặc định và bật Apps on device để xử lý dứt điểm lỗi 'Không tìm thấy ứng dụng nền Vietnam Social Security Declaration' khi ký nộp hồ sơ tại dichvucong.baohiemxahoi.gov.vn.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(24, 119, 242, 0.1) 0%, rgba(8, 127, 112, 0.1) 100%); border: 1px solid rgba(24, 119, 242, 0.28); border-left: 4px solid #1877f2; padding: 14px 18px; border-radius: 10px; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 700; color: #1877f2; font-size: 0.95rem;">🔵 Theo dõi Fanpage VinhND để cập nhật nhanh hướng dẫn BHXH, Thuế & Chữ ký số!</p>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted);">Chia sẻ thực chiến xử lý lỗi ký số BHXH Việt Nam, Thuế điện tử, Hải quan và Cổng DVC Quốc gia.</p>
+        </div>
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #1877f2; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>Theo dõi Fanpage Facebook ↗</span>
+        </a>
+      </div>
+
+      <div style="background: rgba(239, 68, 68, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 16px; border-left: 4px solid #ef4444;">
+        <p style="margin: 0; font-weight: 700; color: #dc2626;">⚠️ GIỚI THIỆU LỖI THƯỜNG GẶP KHI NỘP HỒ SƠ BHXH ĐIỆN TỬ:</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Khi thực hiện ký nộp hồ sơ trên Cổng Dịch vụ công Bảo hiểm xã hội Việt Nam (<a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener"><strong>dichvucong.baohiemxahoi.gov.vn</strong></a>), nhiều kế toán gặp thông báo đỏ góc trên bên phải: <strong>“Không tìm thấy ứng dụng nền Vietnam Social Security Declaration”</strong> khiến không thể ký số nộp hồ sơ được.</p>
+      </div>
+
+      <img src="assets/img/bhxh-vss/loi-vss.jpg" alt="Lỗi Không tìm thấy ứng dụng nền Vietnam Social Security Declaration trên cổng BHXH Việt Nam" class="post-img-step">
+      <p class="img-caption">Hình ảnh lỗi thực tế: Thông báo "Không tìm thấy ứng dụng nền Vietnam Social Security Declaration"</p>
+
+      <h3>Hướng dẫn xử lý dứt điểm trong 4 bước gọn gàng</h3>
+      <p>Truy cập trực tiếp trang Trợ giúp của Cổng BHXH Việt Nam: <a href="https://dichvucong.baohiemxahoi.gov.vn/#/tro-giup" target="_blank" rel="noopener"><strong>https://dichvucong.baohiemxahoi.gov.vn/#/tro-giup ↗</strong></a></p>
+
+      <h4>Bước 1: Vào Tab “Tải ứng dụng” → Tải bản <code>.exe</code> và cài đặt</h4>
+      <ul>
+        <li>Chọn mục <strong>Tài liệu &amp; ứng dụng</strong> <em>(1)</em> ➔ chuyển sang tab <strong>Tải ứng dụng</strong> <em>(2)</em>.</li>
+        <li>Nhấn vào mục <strong>Tải ứng dụng nền cho ký số ĐĂNG KÝ &amp; KÊ KHAI</strong> <em>(3)</em> ➔ chọn tải <strong>Bản cài đặt .exe</strong> (phiên bản mới nhất) <em>(4)</em>.</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/step1-tai-app.png" alt="Bước 1: Vào Tài liệu & ứng dụng -> Tải ứng dụng -> tải bản cài đặt .exe" class="post-img-step">
+      <p class="img-caption">Hình 1: Tải ứng dụng nền ký số ĐĂNG KÝ &amp; KÊ KHAI (chọn Bản cài đặt .exe)</p>
+
+      <ul>
+        <li>Mở tệp <code>.exe</code> vừa tải về và bấm <strong>Tiếp theo</strong> để cài đặt.</li>
+        <li>Khi hiện màn hình <strong>“Hoàn tất quá trình cài đặt Vietnam Social Security Declaration”</strong>, giữ tích chọn <em>Chạy Vietnam Social Security Declaration sau khi kết thúc</em> ➔ nhấn nút <strong>“Kết thúc”</strong>.</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/step2-cai-dat-xong.jpg" alt="Cài đặt hoàn tất ứng dụng Vietnam Social Security Declaration và nhấn Kết thúc" class="post-img-step">
+      <p class="img-caption">Hình 2: Cài đặt hoàn tất ứng dụng nền BHXH ➔ Nhấn "Kết thúc"</p>
+
+      <h4>Bước 2: Cài đặt SSL cho ứng dụng VSS</h4>
+      <p>Nhìn xuống <strong>góc phải dưới màn hình</strong> (khay hệ thống Taskbar, có thể bấm mũi tên <code>^</code> để mở các icon ẩn) ➔ <strong>Click chuột phải vào biểu tượng VSS</strong> ➔ chọn <strong>“Cài đặt SSL”</strong>.</p>
+      <img src="assets/img/bhxh-vss/step3-cai-dat-ssl.png" alt="Bước 2: Click chuột phải vào icon VSS góc phải dưới màn hình chọn Cài đặt SSL" class="post-img-step" style="max-width: 480px; margin: 14px auto 8px;">
+      <p class="img-caption">Hình 3: Click chuột phải vào icon VSS dưới góc phải màn hình ➔ Chọn "Cài đặt SSL"</p>
+
+      <h4>Bước 3: Cài đặt mẫu chữ ký mặc định</h4>
+      <ul>
+        <li>Tiếp tục click chuột phải vào icon <strong>VSS</strong> ở góc phải dưới màn hình ➔ nhấn chọn <strong>“Cấu hình”</strong>.</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/step4-mo-cau-hinh.png" alt="Bước 3: Click chuột phải vào icon VSS chọn Cấu hình" class="post-img-step" style="max-width: 480px; margin: 14px auto 8px;">
+      <p class="img-caption">Hình 4: Nhấn vào "Cấu hình" để thiết lập mẫu chữ ký số</p>
+
+      <ul>
+        <li>Trong cửa sổ <strong>Cấu hình chữ ký</strong> vừa mở, làm lần lượt 3 thao tác:
+          <ol style="margin: 6px 0 0 1.25rem;">
+            <li>Nhấn nút <strong>“+ Thêm mới”</strong> ở góc dưới bên trái.</li>
+            <li>Nhập tên bất kỳ vào ô <strong>Tên mẫu</strong> (ví dụ: <code>1</code> hoặc tên công ty) và giữ tích chọn <em>Mẫu chữ ký mặc định</em>.</li>
+            <li>Nhấn nút <strong>“Lưu”</strong> ở góc dưới bên phải rồi bấm <em>Đóng</em>.</li>
+          </ol>
+        </li>
+      </ul>
+      <img src="assets/img/bhxh-vss/step5-mau-chu-ky.jpg" alt="Bước 3: Nhấn Thêm mới, đặt tên mẫu chữ ký và nhấn Lưu" class="post-img-step" style="max-width: 640px; margin: 14px auto 8px;">
+      <p class="img-caption">Hình 5: Nhấn Thêm mới (1) ➔ Đặt tên mẫu chữ ký (2) ➔ Nhấn Lưu (3)</p>
+
+      <h4>Bước 4: Bật “Apps on device” trên trình duyệt &amp; Nhấn <code>Ctrl + F5</code></h4>
+      <ul>
+        <li>Một số phiên bản trình duyệt Chrome / Edge yêu cầu cấp quyền mới kết nối được với công cụ ký nền trên máy.</li>
+        <li>Nhấn vào biểu tượng cài đặt bên trái thanh địa chỉ website ➔ gạt bật xanh mục <strong>“Apps on device”</strong>.</li>
+        <li>Quay lại trang Bảo hiểm xã hội (<a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener">dichvucong.baohiemxahoi.gov.vn</a>), nhấn tổ hợp phím <strong><code>Ctrl + F5</code></strong> để tải mới lại trang web rồi thử ký nộp lại hồ sơ!</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/step6-apps-on-device.jpg" alt="Bước 4: Bật Apps on device trên trình duyệt và nhấn Ctrl+F5 tải lại trang" class="post-img-step">
+      <p class="img-caption">Hình 6: Bật quyền "Apps on device" trên trình duyệt rồi nhấn Ctrl + F5 tải lại trang BHXH</p>
+
+      <blockquote>
+        <strong>💡 Lưu ý từ Vinh:</strong><br>
+        1. Nếu làm xong Bước 2 (<em>Cài đặt SSL</em>) mà trình duyệt vẫn chưa nhận công cụ nền, hãy tắt hẳn toàn bộ cửa sổ Chrome/Edge rồi mở lại sau đó nhấn <code>Ctrl + F5</code>.<br>
+        2. Đảm bảo USB Token Chữ ký số đã cắm chắc chắn, cài đủ Driver nhà mạng và chứng thư số còn hạn sử dụng.<br>
+        3. Cần hỗ trợ cài đặt từ xa qua UltraViewer hoặc cấp mới / gia hạn Chữ ký số, phần mềm BHXH điện tử nhanh trong 15 phút: Liên hệ ngay <strong>VinhND – Hotline / Zalo: 0888 999 637</strong>!
+      </blockquote>
+    `
+  },
+  {
     id: 25,
     tieuDe: "Hướng dẫn làm sạch dữ liệu Hải quan (15 bước chi tiết tại dksd.customs.gov.vn)",
     chuDe: "Hải Quan",
