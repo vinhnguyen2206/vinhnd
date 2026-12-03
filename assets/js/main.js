@@ -213,6 +213,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     postModal.showModal();
+
+    // Track modal article view in GA4
+    if (typeof gtag === "function") {
+      gtag("event", "view_article_modal", {
+        article_id: String(post.id),
+        article_title: post.tieuDe,
+        article_category: post.chuDe
+      });
+    }
   };
 
   modalCloseBtn?.addEventListener("click", () => postModal?.close());
@@ -833,4 +842,23 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+
+  // 8. GA4 Outbound Event Tracking (Zalo & Software Direct Downloads)
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("a[href]");
+    if (!link || typeof gtag !== "function") return;
+    const href = link.getAttribute("href") || "";
+
+    if (href.includes("zalo.me/")) {
+      gtag("event", "click_zalo", {
+        link_url: href,
+        page_path: window.location.pathname
+      });
+    } else if (href.includes("drive.usercontent.google.com/download")) {
+      gtag("event", "download_software", {
+        file_label: (link.getAttribute("title") || link.textContent || "").trim(),
+        link_url: href
+      });
+    }
+  });
 });
