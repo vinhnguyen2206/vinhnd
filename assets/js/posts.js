@@ -6,6 +6,7 @@
 const CHUYEN_MUC_BAI_VIET = [
   "Tất cả",
   "Seri DVCQG & TNCN",
+  "Hải Quan",
   "Thuế & Kê khai",
   "BHXH & Lao động",
   "Hóa đơn điện tử",
@@ -1697,6 +1698,124 @@ const DANH_SACH_BAO_GIA_CKS = [
 
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 25,
+    tieuDe: "Hướng dẫn làm sạch dữ liệu Hải quan (15 bước chi tiết tại dksd.customs.gov.vn)",
+    chuDe: "Hải Quan",
+    ngayDang: "03/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/step01.jpg",
+    tomTat: "Quy trình ngắn gọn 15 bước thực hiện làm sạch dữ liệu tài khoản Quản trị và Người khai Hải quan (xác thực CCCD, Email, cập nhật Chữ ký số, lấy lại mật khẩu) tại Hệ thống đăng ký và quản lý người sử dụng Cục Hải quan (dksd.customs.gov.vn).",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(24, 119, 242, 0.1) 0%, rgba(8, 127, 112, 0.1) 100%); border: 1px solid rgba(24, 119, 242, 0.28); border-left: 4px solid #1877f2; padding: 14px 18px; border-radius: 10px; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 700; color: #1877f2; font-size: 0.95rem;">🔵 Theo dõi Fanpage VinhND để nhận hướng dẫn Hải quan, Thuế & Chữ ký số mới nhất!</p>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted);">Cập nhật kịp thời các thay đổi hệ thống Cục Hải quan, Thuế điện tử, DVC Quốc gia và xử lý lỗi ký số thực tế mỗi ngày.</p>
+        </div>
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #1877f2; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>Theo dõi Fanpage Facebook ↗</span>
+        </a>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">🚢 HỆ THỐNG THỰC HIỆN LÀM SẠCH DỮ LIỆU HẢI QUAN:</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Truy cập trực tiếp Cổng Hệ thống đăng ký và quản lý người sử dụng của Cục Hải quan: <a href="https://dksd.customs.gov.vn/client/external" target="_blank" rel="noopener"><strong>https://dksd.customs.gov.vn/client/external ↗</strong></a>. Bài viết dưới đây hướng dẫn gọn <strong>15 bước chuẩn xác</strong> từ lúc cài Plugin đến khi hoàn tất xác thực cho cả Tài khoản Quản trị và Người khai Hải quan.</p>
+      </div>
+
+      <h3>I. Cài Plugin CKS & Đăng nhập Tài khoản Quản trị (Bước 1 – 3)</h3>
+
+      <h4>Bước 1: Truy cập cổng Hải quan, tải Plugin CKS & Chọn Đăng nhập</h4>
+      <p>Mở link <a href="https://dksd.customs.gov.vn/client/external" target="_blank" rel="noopener"><strong>dksd.customs.gov.vn/client/external</strong></a> ➔ Đầu tiên bấm tải và cài đặt <strong>Plugin CKS</strong> ở góc dưới, sau đó nhấn nút <strong>“Đăng nhập”</strong> <em>(Dành cho đơn vị: Bộ/Ban ngành/Doanh nghiệp...)</em>.</p>
+      <img src="assets/img/hai-quan/step01.jpg" alt="Bước 1: Tải Plugin CKS và bấm Đăng nhập tại dksd.customs.gov.vn" class="post-img-step">
+      <p class="img-caption">Hình 1: Tải Plugin CKS cài đặt vào máy, sau đó bấm Đăng nhập</p>
+
+      <h4>Bước 2: Đăng nhập bằng tài khoản Hải quan VNACCS</h4>
+      <p>Nhập <strong>Tên đăng nhập</strong> và <strong>Mật khẩu</strong> tài khoản Quản trị Hải quan VNACCS của doanh nghiệp ➔ Nhấn <strong>“Đăng nhập”</strong>.</p>
+      <img src="assets/img/hai-quan/step02.jpg" alt="Bước 2: Nhập tên đăng nhập và mật khẩu Hải quan VNACCS" class="post-img-step">
+      <p class="img-caption">Hình 2: Đăng nhập bằng tài khoản Quản trị Hải quan VNACCS</p>
+
+      <h4>Bước 3: Vào quản lý tài khoản quản trị & Bấm Sửa thông tin</h4>
+      <p>Đăng nhập thành công, ở menu bên trái chọn mục <strong><code>CW_NKHQ_QLTKQT</code> (Quản lý tài khoản quản trị đối với người sử dụng)</strong> ➔ Nhấn nút xanh <strong>“Sửa thông tin”</strong> ở góc trên bên phải.</p>
+      <img src="assets/img/hai-quan/step03.jpg" alt="Bước 3: Chọn CW_NKHQ_QLTKQT và bấm Sửa thông tin" class="post-img-step">
+      <p class="img-caption">Hình 3: Chọn mục CW_NKHQ_QLTKQT và nhấn "Sửa thông tin"</p>
+
+      <h3>II. Làm sạch & Xác thực Tài khoản Quản trị (Bước 4 – 6)</h3>
+
+      <h4>Bước 4: Xác thực Người đại diện (CCCD) và Email</h4>
+      <ul>
+        <li>Điền chính xác <strong>Số định danh người đại diện (12 số CCCD)</strong>, Họ tên, Ngày sinh ➔ Nhấn <strong>“Xác thực thông tin”</strong>.</li>
+        <li>Nhập đúng <strong>Email</strong> ➔ Nhấn <strong>“Xác thực email”</strong> và nhập mã OTP gửi về hộp thư.</li>
+      </ul>
+      <img src="assets/img/hai-quan/step04.jpg" alt="Bước 4: Xác thực thông tin người đại diện và xác thực Email" class="post-img-step">
+      <p class="img-caption">Hình 4: Xác thực CCCD người đại diện và xác thực Email bằng mã OTP</p>
+
+      <h4>Bước 5: Xóa Chữ ký số cũ & Chọn Nhập Chữ ký số mới</h4>
+      <p>Kéo xuống mục <em>Thông tin chữ ký số</em> ➔ Xóa chứng thư số cũ (nhấn dấu ba chấm chọn <strong>Xóa → Có</strong>) ➔ Nhấn nút xanh lá <strong>“+ Nhập chữ ký số”</strong>.</p>
+      <img src="assets/img/hai-quan/step05.jpg" alt="Bước 5: Xóa chữ ký số cũ và bấm Nhập chữ ký số" class="post-img-step">
+      <p class="img-caption">Hình 5: Xóa chữ ký số cũ và bấm "+ Nhập chữ ký số"</p>
+
+      <h4>Bước 6: Tích hợp Chữ ký số từ USB Token & Lưu</h4>
+      <p>Trên bảng bên phải hiện lên, chọn <em>Loại chữ ký số</em> (USB ký số) ➔ Nhấn nút xanh <strong>“Tích hợp CKS”</strong> ➔ Chọn đúng <strong>Tên chữ ký số</strong> và <strong>Nhà cung cấp</strong> ➔ Nhấn <strong>“Lưu”</strong> (sau đó gửi cập nhật & ký xác nhận Tài khoản quản trị).</p>
+      <img src="assets/img/hai-quan/step06.jpg" alt="Bước 6: Chọn loại CKS, bấm Tích hợp CKS rồi bấm Lưu" class="post-img-step">
+      <p class="img-caption">Hình 6: Tích hợp CKS từ USB Token, chọn Tên CKS & Nhà cung cấp rồi bấm "Lưu"</p>
+
+      <h3>III. Làm sạch Tài khoản Người khai Hải quan & Ký phê duyệt (Bước 7 – 11)</h3>
+
+      <h4>Bước 7: Xác thực CCCD, Email và Chữ ký số cho Tài khoản Người khai Hải quan</h4>
+      <p>Vào mục <strong><code>CW_NKHQ_TC</code> (Tra cứu thông tin đăng ký người sử dụng)</strong> ➔ Mở chỉnh sửa tài khoản <strong>Người khai Hải quan</strong> ➔ Thực hiện <strong>Xác thực thông tin (CCCD)</strong>, <strong>Xác thực email (OTP)</strong> và tích hợp <strong>Chữ ký số</strong> tương tự như Tài khoản quản trị.</p>
+      <img src="assets/img/hai-quan/step07.jpg" alt="Bước 7: Xác thực CCCD, Email và Chữ ký số cho Người khai Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 7: Xác thực CCCD, Email và CKS cho tài khoản Người khai Hải quan</p>
+
+      <h4>Bước 8: Gửi cập nhật thông tin</h4>
+      <p>Khi thấy trạng thái xác thực CCCD và Email đều đã báo xanh <strong>“Xác thực thành công”</strong> ➔ Nhấn nút <strong>“Gửi cập nhật”</strong> ở góc trên bên phải ➔ Chọn <strong>“Có”</strong> xác nhận.</p>
+      <img src="assets/img/hai-quan/step08.jpg" alt="Bước 8: Nhấn Gửi cập nhật và chọn Có" class="post-img-step">
+      <p class="img-caption">Hình 8: Nhấn nút "Gửi cập nhật" và chọn "Có"</p>
+
+      <h4>Bước 9: Chọn Chữ ký số và ký xác nhận</h4>
+      <p>Cửa sổ ký số mở bên phải ➔ Chọn đúng <strong>Chữ ký số</strong> của doanh nghiệp ➔ Nhấn <strong>“Ký số”</strong> ➔ Chọn <strong>“Có”</strong> <em>(Bạn có chắc chắn muốn ký số xác nhận?)</em>.</p>
+      <img src="assets/img/hai-quan/step09.jpg" alt="Bước 9: Chọn Chữ ký số và ký xác nhận" class="post-img-step">
+      <p class="img-caption">Hình 9: Chọn đúng Chữ ký số, bấm "Ký số" và xác nhận "Có"</p>
+
+      <h4>Bước 10: Hệ thống báo gửi yêu cầu cập nhật thành công</h4>
+      <p>Ký số xong màn hình hiện thông báo xanh ở trên cùng: <strong>“Gửi yêu cầu cập nhật tài khoản thành công. Vui lòng chờ phê duyệt để sử dụng tài khoản”</strong>.</p>
+      <img src="assets/img/hai-quan/step10.jpg" alt="Bước 10: Thông báo gửi yêu cầu cập nhật tài khoản thành công" class="post-img-step">
+      <p class="img-caption">Hình 10: Hệ thống xác nhận gửi yêu cầu cập nhật thành công</p>
+
+      <h4>Bước 11: Kiểm tra Email thông báo phê duyệt</h4>
+      <p>Mở hộp thư <strong>Email</strong> đã đăng ký xác thực ➔ Khi thấy email với nội dung <strong>“Thông báo tài khoản người sử dụng đã được phê duyệt”</strong> <em>(Sửa &gt; Đồng ý - Tự động)</em> là đã được duyệt xong.</p>
+      <img src="assets/img/hai-quan/step11.jpg" alt="Bước 11: Email thông báo tài khoản người sử dụng đã được phê duyệt" class="post-img-step">
+      <p class="img-caption">Hình 11: Kiểm tra Email nhận thông báo phê duyệt tự động từ Hệ thống Hải quan</p>
+
+      <h3>IV. Lấy lại mật khẩu & Kiểm tra hoàn tất tài khoản Người khai HQ (Bước 12 – 15)</h3>
+
+      <h4>Bước 12: Trở lại màn hình đăng nhập & Chọn Quên mật khẩu</h4>
+      <p>Đăng xuất và quay lại màn hình đăng nhập ban đầu ➔ Nhấn vào dòng <strong>“Quên mật khẩu?”</strong> để lấy lại mật khẩu mới cho tài khoản Người khai Hải quan.</p>
+      <img src="assets/img/hai-quan/step12.jpg" alt="Bước 12: Nhấn Quên mật khẩu trên màn hình đăng nhập" class="post-img-step">
+      <p class="img-caption">Hình 12: Trở lại màn hình đăng nhập ban đầu và nhấn "Quên mật khẩu?"</p>
+
+      <h4>Bước 13: Nhập Tên đăng nhập VNACCS/VCIS & Chọn cách đặt lại mật khẩu</h4>
+      <p>Nhập <strong>Tên đăng nhập</strong> (lấy từ hệ thống đăng ký người sử dụng VNACCS/VCIS) ➔ Chọn lấy lại mật khẩu bằng <strong>Chữ ký số</strong> (bấm <em>Tiếp tục</em>) hoặc chọn <strong>Đặt lại mật khẩu bằng tài khoản định danh điện tử (VNeID)</strong>.</p>
+      <img src="assets/img/hai-quan/step13.jpg" alt="Bước 13: Nhập tên đăng nhập VNACCS/VCIS và chọn đặt lại mật khẩu bằng CKS hoặc VNeID" class="post-img-step">
+      <p class="img-caption">Hình 13: Điền Tên đăng nhập VNACCS/VCIS và chọn đặt lại mật khẩu bằng CKS hoặc VNeID</p>
+
+      <h4>Bước 14: Chọn đúng chứng thư số từ USB Token để lấy lại mật khẩu</h4>
+      <p>Cắm USB Token, chọn đúng <strong>chứng thư số</strong> tương ứng với tài khoản người sử dụng đang cần đặt lại mật khẩu và hoàn tất thiết lập mật khẩu mới.</p>
+      <img src="assets/img/hai-quan/step14.jpg" alt="Bước 14: Chọn chứng thư số từ USB Token để đặt lại mật khẩu" class="post-img-step">
+      <p class="img-caption">Hình 14: Chọn đúng chứng thư số trên USB Token để hoàn tất lấy lại mật khẩu</p>
+
+      <h4>Bước 15: Đăng nhập lại & Kiểm tra thông tin tại <code>CW_NKHQ_QL</code></h4>
+      <p>Đăng nhập lại bằng tài khoản Người khai Hải quan với mật khẩu mới ➔ Vào mục <strong><code>CW_NKHQ_QL</code> (Quản lý thông tin với người sử dụng)</strong> kiểm tra lại CCCD, Email (đã báo xanh <em>Xác thực thành công</em>), Thông tin Terminal và Chữ ký số đã chính xác là <strong>hoàn tất làm sạch dữ liệu Hải quan!</strong></p>
+      <img src="assets/img/hai-quan/step15.jpg" alt="Bước 15: Đăng nhập vào CW_NKHQ_QL kiểm tra lại thông tin đã xác thực thành công" class="post-img-step">
+      <p class="img-caption">Hình 15: Vào CW_NKHQ_QL kiểm tra lại toàn bộ thông tin đã "Xác thực thành công" là xong</p>
+
+      <blockquote>
+        <strong>💡 Lưu ý từ Vinh:</strong><br>
+        1. Nhớ cài đặt <strong>Plugin CKS</strong> ngay ở Bước 1 trước khi đăng nhập để bước tích hợp chữ ký số (Bước 6 &amp; Bước 9) không bị lỗi không đọc được USB Token.<br>
+        2. Phải làm sạch và xác thực xong <strong>Tài khoản Quản trị</strong> (Bước 3–6) rồi mới tiến hành cập nhật <strong>Tài khoản Người khai Hải quan</strong> (Bước 7–11).<br>
+        3. Cần hỗ trợ cấu hình chữ ký số Hải quan qua UltraViewer hoặc gia hạn Chữ ký số gấp trong 15 phút: Liên hệ <strong>VinhND – Hotline / Zalo: 0888 999 637</strong> | Fanpage: <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener"><strong>facebook.com/vinhndchukyso ↗</strong></a>
+      </blockquote>
+    `
+  },
   {
     id: 22,
     seriId: "dvc-tncn",
