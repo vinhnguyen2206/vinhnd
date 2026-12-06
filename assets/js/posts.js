@@ -1699,6 +1699,115 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 28,
+    tieuDe: "Hướng dẫn chi tiết cách kê khai 05-QTT-TNCN trên cổng DVCQG dichvucong.gov.vn Mới nhất 2026",
+    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    ngayDang: "06/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/05-qtt-tncn/cover.jpg",
+    tomTat: "Tóm tắt nhanh 6 nội dung trọng tâm khi kê khai quyết toán thuế TNCN mẫu 05/QTT-TNCN (Thông tư 89/2026/TT-BTC, mã thủ tục 1.008309) trên Cổng Dịch vụ công Quốc gia dichvucong.gov.vn kèm link tải trọn bộ tài liệu PDF 32 trang chi tiết để nghiên cứu và áp dụng.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(8, 127, 112, 0.14) 0%, rgba(15, 118, 110, 0.08) 100%); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 5px solid var(--brand); padding: 18px 20px; border-radius: 12px; margin-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 800; color: var(--brand); font-size: 1.02rem;">📄 TẢI TÀI LIỆU HƯỚNG DẪN CHI TIẾT ĐẦY ĐỦ (PDF - 32 TRANG)</p>
+          <p style="margin: 6px 0 0; font-size: 0.9rem; color: var(--text-muted); line-height: 1.5;">Bài viết dưới đây chỉ tóm tắt nhanh các bước cốt lõi. Anh/chị tải hoặc xem trực tiếp file PDF gốc (kèm bảng hướng dẫn từng chỉ tiêu từ <strong>[01]–[45]</strong> và phụ lục <code>05-1</code>, <code>05-2</code>, <code>05-3</code>) để tra cứu đầy đủ khi thực hiện.</p>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="assets/docs/huong-dan-ke-khai-05-qtt-tncn-dvcqg-2026.pdf" download="HD-khai-05-QTT-TNCN-tren-Cong-DVCQG-2026.pdf" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 9px; background: var(--brand); color: #ffffff; font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap;">
+            <span>⬇ Tải File PDF (~9.7 MB)</span>
+          </a>
+          <a href="assets/docs/huong-dan-ke-khai-05-qtt-tncn-dvcqg-2026.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 9px; background: #ffffff; color: var(--brand); border: 1.5px solid var(--brand); font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap;">
+            <span>👁 Xem trực tiếp PDF ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(24, 119, 242, 0.1) 0%, rgba(8, 127, 112, 0.1) 100%); border: 1px solid rgba(24, 119, 242, 0.28); border-left: 4px solid #1877f2; padding: 14px 18px; border-radius: 10px; margin-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 700; color: #1877f2; font-size: 0.95rem;">🔵 Theo dõi Fanpage VinhND để cập nhật nhanh hướng dẫn Thuế, BHXH &amp; Chữ ký số!</p>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted);">Chia sẻ thực chiến kê khai trên DVC Quốc gia, VNeID và xử lý lỗi ký số mỗi ngày.</p>
+        </div>
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #1877f2; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>Theo dõi Fanpage Facebook ↗</span>
+        </a>
+      </div>
+
+      <h3>1. Đăng nhập Cổng Dịch vụ công Quốc gia (DVCQG)</h3>
+      <ul>
+        <li>Truy cập địa chỉ: <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/ ↗</strong></a> và bấm <strong>“Đăng nhập”</strong> ở góc trên bên phải.</li>
+        <li>Đăng nhập bằng <strong>Tài khoản Định danh điện tử VNeID</strong> (dùng số định danh cá nhân &amp; mật khẩu, hoặc quét mã QR trên ứng dụng VNeID — áp dụng cho cá nhân và cá nhân khai thay cho tổ chức).</li>
+      </ul>
+
+      <h3>2. Chọn mã thủ tục hành chính nào?</h3>
+      <ul>
+        <li>Tại ô tìm kiếm trên trang chủ (hoặc mục <em>Dịch vụ công trực tuyến</em>), nhập mã thủ tục: <strong><code>1.008309</code></strong>.</li>
+        <li>Chọn thủ tục: <strong>“Khai quyết toán thuế thu nhập cá nhân đối với tổ chức, cá nhân trả thu nhập từ tiền lương, tiền công”</strong> <em>(ban hành kèm QĐ 1934/QĐ-BTC)</em> &rarr; bấm <strong>“Nộp hồ sơ” / “Nộp trực tuyến”</strong>.</li>
+      </ul>
+      <img src="assets/img/05-qtt-tncn/buoc-chon-thu-tuc-1008309.jpg" alt="Tìm kiếm mã thủ tục hành chính 1.008309 trên Cổng DVC Quốc gia dichvucong.gov.vn" class="post-img-step">
+      <p class="img-caption">Tìm kiếm mã thủ tục hành chính 1.008309 và chọn "Nộp hồ sơ"</p>
+
+      <h3>3. Tên tờ khai &amp; Các phụ lục đi kèm</h3>
+      <ul>
+        <li><strong>Tên tờ khai chính:</strong> <strong>Tờ khai quyết toán thuế thu nhập cá nhân mẫu <code>05/QTT-TNCN</code></strong> ban hành kèm theo <strong>Thông tư số <code>89/2026/TT-BTC</code></strong> ngày 30/6/2026 của Bộ trưởng Bộ Tài chính.</li>
+        <li><strong>Các phụ lục kê khai kèm theo (tùy phát sinh thực tế):</strong>
+          <ul>
+            <li><strong><code>05-1/BK-QTT-TNCN</code>:</strong> Bảng kê chi tiết cá nhân thuộc diện tính thuế theo biểu lũy tiến từng phần <em>(bắt buộc kê khai Bảng 1; Bảng 2 dành cho cá nhân điều chuyển)</em>.</li>
+            <li><strong><code>05-2/BK-QTT-TNCN</code>:</strong> Bảng kê chi tiết cá nhân thuộc diện tính thuế theo thuế suất toàn phần.</li>
+            <li><strong><code>05-3/BK-QTT-TNCN</code>:</strong> Bảng kê chi tiết người phụ thuộc giảm trừ gia cảnh.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3>4. Có những trường hợp nào xảy ra khi kê khai?</h3>
+      <ul>
+        <li><strong>2 hình thức nộp hồ sơ:</strong> Hệ thống cho phép chọn <strong>“Kê khai trực tuyến”</strong> (mặc định) hoặc <strong>“Nộp XML”</strong> (tải lên file XML đã kết xuất).</li>
+        <li><strong>5 trường hợp quyết toán (áp dụng từ kỳ tính thuế năm 2026):</strong>
+          <ol>
+            <li><strong>Quyết toán năm (01)</strong></li>
+            <li><strong>Giải thể, phá sản (05)</strong></li>
+            <li><strong>Cổ phần hóa doanh nghiệp nhà nước (03)</strong></li>
+            <li><strong>Chấm dứt hoạt động (06)</strong></li>
+            <li><strong>Chia, sáp nhập, hợp nhất (02)</strong></li>
+          </ol>
+          <em>Lưu ý: Nếu chọn kỳ tính thuế trước năm 2026, hệ thống sẽ cảnh báo chuyển về Cổng TTHC của Cục Thuế theo Thông tư 80.</em>
+        </li>
+        <li><strong>Trường hợp đánh dấu chỉ tiêu <code>[04]</code>:</strong> Dành cho tổ chức nhận ủy quyền quyết toán thuế của cá nhân được điều chuyển do sáp nhập, hợp nhất, chia, tách, chuyển đổi loại hình hoặc điều chuyển cùng hệ thống (hệ thống sẽ mở thêm Bảng 2 trên Phụ lục <code>05-1/BK-QTT-TNCN</code>).</li>
+        <li><strong>3 hình thức nhận kết quả:</strong> Trả kết quả trên môi trường mạng (kết quả có ký số); tại bộ phận tiếp nhận và trả kết quả; hoặc qua đường bưu điện.</li>
+        <li><strong>Lưu ý về ký số:</strong> <strong>Tổ chức, doanh nghiệp bắt buộc phải ký số</strong> trước khi nộp hồ sơ; <strong>cá nhân không cần ký số</strong>.</li>
+      </ul>
+      <img src="assets/img/05-qtt-tncn/buoc-chon-to-khai-05-qtt.jpg" alt="Chọn hình thức nộp XML hoặc Kê khai trực tuyến và thông tin tờ khai 05/QTT-TNCN" class="post-img-step">
+      <p class="img-caption">Lựa chọn hình thức nộp hồ sơ (Nộp XML / Kê khai trực tuyến) và các thông tin trường hợp quyết toán</p>
+
+      <h3>5. Ký và nộp thành công thì như thế nào?</h3>
+      <ul>
+        <li>Sau khi kiểm tra tờ khai điện tử và đánh dấu cam đoan, chọn <strong>“Ký số và nộp hồ sơ”</strong>, sau đó chọn phương thức ký phù hợp: <strong>Chữ ký số từ xa (Smart CA)</strong> hoặc <strong>USB Token</strong> &rarr; bấm <strong>“Xác nhận”</strong> và thực hiện ký trên màn hình.</li>
+        <li>Khi nộp hoàn tất, màn hình hiển thị thông báo tích xanh: <strong>“Gửi hồ sơ thành công”</strong>.</li>
+        <li>Nếu chưa muốn nộp ngay, có thể bấm <strong>“Lưu hồ sơ”</strong> — hồ sơ sẽ được lưu tại mục <strong>“Dịch vụ công của tôi” &rarr; “Hồ sơ chờ nộp”</strong> để sửa lại hoặc ký nộp sau.</li>
+      </ul>
+      <img src="assets/img/05-qtt-tncn/buoc-ky-nop-thanh-cong.jpg" alt="Ký số Smart CA hoặc USB Token và thông báo Gửi hồ sơ thành công" class="post-img-step">
+      <p class="img-caption">Thông báo tích xanh "Gửi hồ sơ thành công" sau khi ký số và xác nhận nộp</p>
+
+      <h3>6. Cách tra cứu hồ sơ đã nộp &amp; xử lý khi bị từ chối</h3>
+      <ul>
+        <li><strong>Cách 1 – Tra cứu bằng mã hồ sơ:</strong> Chọn menu <strong>“Tra cứu hồ sơ”</strong> trên thanh điều hướng DVCQG &rarr; nhập <strong>Mã hồ sơ</strong> và <strong>Mã bảo mật</strong> &rarr; bấm <strong>“Tra cứu”</strong> để xem trạng thái và đơn vị xử lý. <em>(Lưu ý: hồ sơ nộp trước 29/05/2026 tra cứu tại địa chỉ cũ được hiển thị trên thông báo của cổng).</em></li>
+        <li><strong>Cách 2 – Tra cứu qua mục Dịch vụ công của tôi:</strong> Vào tài khoản đã đăng nhập &rarr; chọn <strong>“Dịch vụ công của tôi”</strong> &rarr; theo dõi tại các thẻ <strong>“Hồ sơ đang xử lý”</strong>, <strong>“Hồ sơ đã hoàn thành”</strong> hoặc <strong>“Hồ sơ chờ nộp”</strong>.</li>
+        <li><strong>Xử lý khi trạng thái là “Từ chối xử lý”:</strong> Bấm nút <strong>“Xem chi tiết”</strong> tại dòng hồ sơ bị từ chối &rarr; kiểm tra mục <strong>II. THÔNG TIN XỬ LÝ HỒ SƠ</strong> để đọc lý do từ chối cụ thể và chỉnh sửa, nộp lại.</li>
+      </ul>
+      <img src="assets/img/05-qtt-tncn/buoc-tra-cuu-ho-so.jpg" alt="Hai cách tra cứu hồ sơ đã nộp trên Cổng DVC Quốc gia dichvucong.gov.vn" class="post-img-step">
+      <p class="img-caption">Tra cứu tình trạng hồ sơ qua "Dịch vụ công của tôi" hoặc chức năng "Tra cứu hồ sơ" bằng mã hồ sơ</p>
+
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 10px; margin: 22px 0;">
+        <p style="margin: 0; font-weight: 700; color: #b45309;">📥 Cần xem chi tiết từng chỉ tiêu bảng kê &amp; hình ảnh đầy đủ?</p>
+        <p style="margin: 6px 0 10px; font-size: 0.94rem;">Hãy tải trọn bộ file hướng dẫn 32 trang bản gốc để tra cứu chi tiết cách điền từng chỉ tiêu trên <code>05/QTT-TNCN</code> và các phụ lục <code>05-1</code>, <code>05-2</code>, <code>05-3</code>.</p>
+        <a href="assets/docs/huong-dan-ke-khai-05-qtt-tncn-dvcqg-2026.pdf" download="HD-khai-05-QTT-TNCN-tren-Cong-DVCQG-2026.pdf" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #d97706; color: #ffffff; font-weight: 700; font-size: 0.88rem; text-decoration: none;">
+          <span>⬇ Tải ngay PDF Hướng dẫn 05/QTT-TNCN (32 trang)</span>
+        </a>
+      </div>
+
+      <blockquote>💬 Cần hỗ trợ gia hạn Chữ ký số (USB Token / Smart CA), cài đặt kê khai thuế 05/QTT-TNCN hoặc xử lý lỗi nộp hồ sơ trên dichvucong.gov.vn? Liên hệ ngay <strong>VinhND – Hotline / Zalo: 0888 999 637</strong> để được hỗ trợ Ultraviewer nhanh chóng!</blockquote>
+    `
+  },
+  {
     id: 27,
     tieuDe: "HƯỚNG DẪN CHỦ NHÀ ĐĂNG KÝ MST CHO THUÊ BĐS TRÊN TRANG DVC QUỐC GIA dichvucong.gov.vn MỚI NHẤT",
     chuDe: "Hướng dẫn dichvucong.gov.vn",
