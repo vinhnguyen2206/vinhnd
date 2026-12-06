@@ -1699,6 +1699,164 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 27,
+    tieuDe: "HƯỚNG DẪN CHỦ NHÀ ĐĂNG KÝ MST CHO THUÊ BĐS TRÊN TRANG DVC QUỐC GIA dichvucong.gov.vn MỚI NHẤT",
+    chuDe: "Thuế & Kê khai",
+    ngayDang: "06/12/2026",
+    tacGia: "VinhND (Nguồn: Mộc Lan)",
+    anh: "assets/img/thue-bds/cover.jpg",
+    tomTat: "Hướng dẫn chi tiết 6 bước chủ nhà tự đăng ký mã số thuế (MST) cho thuê bất động sản trực tuyến theo mẫu 03-ĐKT (mã thủ tục 1.008498) trên Cổng Dịch vụ công Quốc gia dichvucong.gov.vn kèm video hướng dẫn & ảnh phóng to từng bước. Nguồn: Mộc Lan.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(24, 119, 242, 0.1) 0%, rgba(8, 127, 112, 0.1) 100%); border: 1px solid rgba(24, 119, 242, 0.28); border-left: 4px solid #1877f2; padding: 14px 18px; border-radius: 10px; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 700; color: #1877f2; font-size: 0.95rem;">🔵 Theo dõi Fanpage VinhND để cập nhật nhanh hướng dẫn Thuế, BHXH &amp; Chữ ký số!</p>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted);">Chia sẻ thực chiến kê khai thuế cho thuê tài sản, DVC Quốc gia, VNeID và xử lý lỗi ký số mỗi ngày.</p>
+        </div>
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #1877f2; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>Theo dõi Fanpage Facebook ↗</span>
+        </a>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 700; color: var(--brand);">🏠 LƯU Ý CHUYỂN ĐỔI CỔNG ĐĂNG KÝ THUẾ CHO THUÊ BẤT ĐỘNG SẢN (NGUỒN: MỘC LAN):</p>
+        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Thủ tục đăng ký cấp mã số thuế (MST) cho thuê bất động sản (Mẫu <strong><code>03-ĐKT</code></strong>, mã thủ tục <strong><code>1.008498</code></strong>) hiện đã được chuyển từ trang Dịch vụ công của Thuế (<em>dichvucong.gdt.gov.vn</em>) sang nộp trực tuyến hoàn toàn tại <strong>Cổng Dịch vụ công Quốc gia</strong> (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/ ↗</strong></a>).</p>
+      </div>
+
+      <img src="assets/img/thue-bds/step0_chuyen_cong.jpg" alt="Thông báo thủ tục hành chính mã 1.008498 đã chuyển sang Cổng Dịch vụ công Quốc gia dichvucong.gov.vn" class="post-img-step">
+      <p class="img-caption">Thông báo chuyển thủ tục mã 1.008498 (03-ĐKT) sang Cổng Dịch vụ công Quốc gia dichvucong.gov.vn</p>
+
+      <h3>🎬 Video hướng dẫn chi tiết từng thao tác (Nguồn: Mộc Lan)</h3>
+      <div style="background: #0b1a2b; border: 1px solid rgba(43, 212, 174, 0.35); border-radius: 14px; padding: 12px; margin: 12px 0 26px; box-shadow: var(--shadow-md);">
+        <video controls playsinline preload="metadata" poster="assets/img/thue-bds/cover.jpg" style="width: 100%; border-radius: 10px; display: block; background: #000;">
+          <source src="assets/video/dang-ky-mst-cho-thue-bds.mp4" type="video/mp4">
+          Trình duyệt của bạn chưa hỗ trợ phát video HTML5.
+        </video>
+        <p style="margin: 10px 4px 2px; font-size: 0.86rem; color: #cbd5e1; text-align: center;">
+          📽️ <strong>Video hướng dẫn đăng ký MST cho thuê BĐS (Mẫu 03-ĐKT)</strong> · Thời lượng: 1 phút 34 giây · <em>Nguồn: Kế toán Mộc Lan</em>
+        </p>
+      </div>
+
+      <h3>📋 Hướng dẫn chi tiết 6 bước (Ảnh phóng to từng thao tác)</h3>
+
+      <h4>Bước 1: Truy cập Cổng DVC Quốc gia &amp; Đăng nhập bằng VNeID</h4>
+      <ul>
+        <li>Truy cập địa chỉ: <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/ ↗</strong></a></li>
+        <li>Nhấn nút <strong>“Đăng nhập”</strong> ở góc trên bên phải màn hình.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step1a_dang_nhap.jpg" alt="Bước 1: Bấm nút Đăng nhập ở góc trên bên phải trang dichvucong.gov.vn" class="post-img-step">
+      <p class="img-caption">Hình 1a: Truy cập dichvucong.gov.vn và bấm nút "Đăng nhập" ở góc trên bên phải</p>
+
+      <ul>
+        <li>Chọn đăng nhập bằng <strong>Tài khoản Định danh điện tử (VNeID)</strong>: nhập Số định danh cá nhân (CCCD) &amp; mật khẩu, hoặc mở ứng dụng VNeID trên điện thoại để <strong>quét mã QR</strong> đăng nhập nhanh.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step1b_vneid.jpg" alt="Bước 1: Đăng nhập bằng tài khoản Định danh điện tử VNeID hoặc quét mã QR" class="post-img-step" style="max-width: 680px; margin: 14px auto 8px;">
+      <p class="img-caption">Hình 1b: Đăng nhập bằng tài khoản VNeID hoặc quét mã QR trên ứng dụng VNeID</p>
+
+      <h4>Bước 2: Tìm kiếm thủ tục <code>03-ĐKT</code> (Mã thủ tục <code>1.008498</code>) &amp; Bấm Nộp trực tuyến</h4>
+      <ul>
+        <li>Tại thanh tìm kiếm trên trang chủ (hoặc mục <em>Dịch vụ công trực tuyến</em>), nhập từ khóa <strong><code>03-ĐKT</code></strong> hoặc mã thủ tục <strong><code>1.008498</code></strong> rồi nhấn <strong>Tìm kiếm</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step2a_tim_03dkt.jpg" alt="Bước 2: Nhập từ khóa 03-ĐKT hoặc 1.008498 vào ô tìm kiếm" class="post-img-step">
+      <p class="img-caption">Hình 2a: Nhập từ khóa 03-ĐKT (mã thủ tục 1.008498) tại thanh tìm kiếm</p>
+
+      <ul>
+        <li>Trong danh sách kết quả hiện ra ở tab <strong>Công Dân</strong>, chọn đúng thủ tục dòng thứ 3: <strong>“03-ĐKT - Đăng ký thuế lần đầu đối với người nộp thuế là cá nhân, người phụ thuộc (Dùng cho người nộp thuế là hộ gia đình, cá nhân kinh doanh)”</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step2b_chon_thu_tuc.jpg" alt="Bước 2: Chọn thủ tục 03-ĐKT dùng cho hộ gia đình, cá nhân kinh doanh" class="post-img-step">
+      <p class="img-caption">Hình 2b: Chọn đúng thủ tục 03-ĐKT dùng cho người nộp thuế là hộ gia đình, cá nhân kinh doanh</p>
+
+      <ul>
+        <li>Nhấn nút màu cam <strong>“Nộp trực tuyến”</strong> để mở tờ khai. <em>(Nếu hiển thị bảng Chọn cơ quan thực hiện bên phải, chọn Tỉnh/Thành phố &amp; Phường/Xã nơi có BĐS cho thuê rồi bấm Đồng ý).</em></li>
+      </ul>
+      <img src="assets/img/thue-bds/step2c_nop_truc_tuyen.jpg" alt="Bước 2: Bấm nút Nộp trực tuyến" class="post-img-step">
+      <p class="img-caption">Hình 2c: Bấm "Nộp trực tuyến" để bắt đầu kê khai tờ khai 03-ĐKT</p>
+
+      <h4>Bước 3: Khai thông tin tờ khai — Chọn đối tượng &amp; Thông tin cá nhân</h4>
+      <ul>
+        <li>Tại câu hỏi <em>“Bạn Có Thuộc Một Trong Các Trường Hợp Sau? *”</em>: Tích chọn dòng thứ 2 — <strong>“Không thuộc trường hợp nêu trên và người nộp thuế tự xác định không phải đăng ký hộ kinh doanh theo quy định”</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step3a_khong_thuoc_th.jpg" alt="Bước 3: Tích chọn Không thuộc trường hợp nêu trên và tự xác định không phải đăng ký hộ kinh doanh" class="post-img-step">
+      <p class="img-caption">Hình 3a: Tích chọn "Không thuộc trường hợp nêu trên và người nộp thuế tự xác định không phải đăng ký hộ kinh doanh theo quy định"</p>
+
+      <ul>
+        <li>Tại mục <em>“Chọn Đối Tượng Cần Đăng Ký *”</em>: Tích chọn <strong>“Cá nhân kinh doanh”</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step3b_ca_nhan_kd.jpg" alt="Bước 3: Chọn đối tượng cần đăng ký là Cá nhân kinh doanh" class="post-img-step">
+      <p class="img-caption">Hình 3b: Chọn đối tượng cần đăng ký là "Cá nhân kinh doanh"</p>
+
+      <ul>
+        <li>Tại <strong>Mục I. THÔNG TIN CÁ NHÂN / ĐẠI DIỆN HỘ GIA ĐÌNH</strong>: Họ tên, ngày sinh, số định danh (CCCD), nơi thường trú đã được hệ thống <strong>tự động lấy từ VNeID</strong>. Bà con chỉ cần nhập bổ sung <strong><code>Email *</code></strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step3c_thong_tin_email.jpg" alt="Bước 3: Thông tin cá nhân tự lấy từ VNeID và nhập thêm Email" class="post-img-step">
+      <p class="img-caption">Hình 3c: Thông tin cá nhân tự động lấy từ VNeID — Chỉ cần điền bổ sung địa chỉ Email</p>
+
+      <ul>
+        <li>Ngay bên dưới tại <strong>Danh sách tài khoản ngân hàng</strong>: Nhập <strong>Số tài khoản</strong>, <strong>Tên chủ tài khoản</strong> và chọn <strong>Tên ngân hàng</strong> nhận tiền cho thuê bất động sản.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step3d_tk_ngan_hang.jpg" alt="Bước 3: Nhập tài khoản ngân hàng nhận tiền thuê bất động sản" class="post-img-step">
+      <p class="img-caption">Hình 3d: Điền thông tin tài khoản ngân hàng nhận tiền thuê nhà / thuê bất động sản</p>
+
+      <h4>Bước 4: Khai Mục III — Thông tin về hoạt động kinh doanh &amp; Ngành nghề <code>68100</code></h4>
+      <ul>
+        <li>Kéo xuống <strong>Mục III. THÔNG TIN VỀ HOẠT ĐỘNG KINH DOANH</strong>: Điền <strong>Địa chỉ bất động sản cho thuê</strong> (<em>Tỉnh/Thành phố</em>, <em>Xã/Phường</em>, <em>Địa chỉ chi tiết số nhà/tòa nhà...</em>) và <strong>Thông tin liên hệ</strong> (Số điện thoại, Email nhận thông báo).</li>
+      </ul>
+      <img src="assets/img/thue-bds/step4a_dia_chi_bds.jpg" alt="Bước 4: Điền địa chỉ bất động sản cho thuê và thông tin liên hệ tại Mục III" class="post-img-step">
+      <p class="img-caption">Hình 4a: Điền địa chỉ bất động sản cho thuê và thông tin liên hệ tại Mục III</p>
+
+      <ul>
+        <li>Chọn <strong>Ngày bắt đầu hoạt động</strong> (theo hợp đồng cho thuê bất động sản).</li>
+      </ul>
+      <img src="assets/img/thue-bds/step4b_ngay_bat_dau.jpg" alt="Bước 4: Chọn ngày bắt đầu hoạt động cho thuê bất động sản" class="post-img-step">
+      <p class="img-caption">Hình 4b: Chọn Ngày bắt đầu hoạt động kinh doanh cho thuê bất động sản</p>
+
+      <ul>
+        <li>Tại bảng <strong>Danh sách ngành nghề kinh doanh</strong>: Ở cột <strong><code>Mã ngành *</code></strong>, gõ tìm mã <strong><code>68100</code></strong> và chọn đúng ngành <strong>“Kinh doanh bất động sản, quyền sử dụng đất thuộc chủ sở hữu, chủ sử dụng hoặc đi thuê”</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step4c_ma_nganh_68100.jpg" alt="Bước 4: Gõ tìm và chọn đúng mã ngành 68100" class="post-img-step">
+      <p class="img-caption">Hình 4c: Gõ tìm và chọn đúng mã ngành 68100 (Kinh doanh bất động sản, quyền sử dụng đất...)</p>
+
+      <ul>
+        <li><strong>Quan trọng:</strong> Tích chọn ô vuông <strong>“Ngành chính”</strong> ở cột bên phải sau khi đã chọn xong mã ngành <code>68100</code>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step4d_nganh_chinh.jpg" alt="Bước 4: Tích chọn ô Ngành chính bên phải" class="post-img-step">
+      <p class="img-caption">Hình 4d: Nhớ tích chọn ô "Ngành chính" ở bên phải mã ngành 68100</p>
+
+      <h4>Bước 5: Cam đoan, chọn Thành phần hồ sơ, nhập Mã bảo mật &amp; Nộp hồ sơ</h4>
+      <ul>
+        <li>Cuối trang, tích chọn ô <strong>“Tôi cam đoan những nội dung kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về những nội dung đã khai./.”</strong></li>
+      </ul>
+      <img src="assets/img/thue-bds/step5a_cam_doan.jpg" alt="Bước 5: Tích chọn Tôi cam đoan ở cuối tờ khai" class="post-img-step">
+      <p class="img-caption">Hình 5a: Tích chọn ô "Tôi cam đoan..." ở cuối trang tờ khai</p>
+
+      <ul>
+        <li>Tại mục <strong>THÀNH PHẦN HỒ SƠ</strong>, bấm vào ô <em>Chọn trường hợp thực hiện</em> và chọn dòng: <strong>“(i) Đăng ký thuế lần đầu đối với người nộp thuế là hộ gia đình, cá nhân có hoạt động sản xuất, kinh doanh không thuộc đối tượng đăng ký kinh doanh qua cơ quan đăng ký kinh doanh - Đối với hộ gia đình, cá nhân có hoạt động kinh doanh là người Việt Nam”</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step5b_thanh_phan_hs.jpg" alt="Bước 5: Chọn trường hợp thực hiện tại mục Thành phần hồ sơ" class="post-img-step">
+      <p class="img-caption">Hình 5b: Chọn đúng trường hợp hộ gia đình, cá nhân kinh doanh tại mục Thành phần hồ sơ</p>
+
+      <ul>
+        <li>Nhập đúng <strong>Mã bảo mật</strong> (Captcha hiển thị bên cạnh) ➔ Nhấn nút <strong>“Lưu và nộp hồ sơ”</strong>.</li>
+      </ul>
+      <img src="assets/img/thue-bds/step5c_ma_bao_mat_nop.jpg" alt="Bước 5: Nhập mã bảo mật và nhấn Lưu và nộp hồ sơ" class="post-img-step">
+      <p class="img-caption">Hình 5c: Nhập mã bảo mật và nhấn "Lưu và nộp hồ sơ"</p>
+
+      <h4>Bước 6: Kiểm tra hồ sơ đã nộp thành công</h4>
+      <ul>
+        <li>Hệ thống tự động chuyển sang mục <strong>Dịch vụ công của tôi</strong>. Khi thấy hiển thị hồ sơ mã <strong><code>1.008498.16 03-ĐKT</code></strong> (trạng thái <em>Mới đăng ký</em> / <em>Hồ sơ đang xử lý</em>, Đơn vị xử lý: <em>Cục Thuế - Bộ Tài chính</em>) là đã hoàn tất nộp hồ sơ đăng ký MST cho thuê bất động sản!</li>
+      </ul>
+      <img src="assets/img/thue-bds/step6_ket_qua.jpg" alt="Bước 6: Kiểm tra hồ sơ 03-ĐKT đã nộp thành công tại Dịch vụ công của tôi" class="post-img-step">
+      <p class="img-caption">Hình 6: Kiểm tra hồ sơ 03-ĐKT hiển thị trong mục Dịch vụ công của tôi là hoàn tất</p>
+
+      <blockquote>
+        <strong>📌 Nguồn tài liệu &amp; Video:</strong> <strong>Kế toán Mộc Lan</strong>.<br><br>
+        <strong>💡 Lưu ý từ Vinh:</strong><br>
+        1. Nếu gặp bước <em>Chọn cơ quan thực hiện</em> khi bấm Nộp trực tuyến, chọn đúng <strong>Tỉnh/Thành phố</strong> và <strong>Phường/Xã</strong> nơi đặt bất động sản cho thuê.<br>
+        2. Nhớ kiểm tra kỹ đã tích ô <strong>“Ngành chính”</strong> cạnh mã ngành <code>68100</code> và ô <strong>“Tôi cam đoan”</strong> trước khi bấm <em>Lưu và nộp hồ sơ</em>.<br>
+        3. Cần hỗ trợ kê khai thuế cho thuê tài sản, đăng ký MST / hộ kinh doanh hoặc cấp mới Chữ ký số: Liên hệ <strong>VinhND – Hotline / Zalo: 0888 999 637</strong> | Fanpage: <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener"><strong>facebook.com/vinhndchukyso ↗</strong></a>
+      </blockquote>
+    `
+  },
+  {
     id: 26,
     tieuDe: "Hướng dẫn cài đặt ký số VSS & xử lý lỗi 'Không tìm thấy ứng dụng nền Vietnam Social Security Declaration' trên cổng BHXH Việt Nam",
     chuDe: "BHXH & Lao động",

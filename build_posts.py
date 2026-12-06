@@ -92,8 +92,8 @@ def load_posts_via_node():
 
 def rewrite_relative_paths(content_html: str) -> str:
     """Rewrite root-relative paths inside article HTML so they resolve cleanly from /p/<id>.html."""
-    # Rewrite img src="assets/..." -> src="../assets/..."
-    out = re.sub(r'src="assets/', 'src="../assets/', content_html)
+    # Rewrite img/video/source src="assets/..." and video poster="assets/..." -> ../assets/...
+    out = re.sub(r'(src|poster)="assets/', r'\1="../assets/', content_html)
     # Rewrite internal post links href="post.html?id=123" -> href="123.html"
     out = re.sub(r'href="post\.html\?id=(\d+)"', r'href="\1.html"', out)
     # Rewrite top-level page links
