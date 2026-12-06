@@ -366,13 +366,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Helper for category badge classes
     function getCategoryBadgeClass(category) {
-      if (category.includes("Thuế")) return "article-cat-thue";
+      if (category.includes("Thuế") || category.includes("dichvucong")) return "article-cat-thue";
       if (category.includes("BHXH")) return "article-cat-bhxh";
       if (category.includes("Hóa đơn")) return "article-cat-hddt";
       return "article-cat-cks";
     }
 
     function getCategoryIcon(category) {
+      if (category.includes("dichvucong")) return "🌐";
       if (category.includes("Thuế")) return "🏛️";
       if (category.includes("BHXH")) return "🛡️";
       if (category.includes("Hóa đơn")) return "🧾";
@@ -386,16 +387,12 @@ document.addEventListener("DOMContentLoaded", () => {
       const filtered = DANH_SACH_BAI_VIET.filter(post => {
         const matchCat = postCurrentCategory === "Tất cả" ||
           post.chuDe === postCurrentCategory ||
-          (postCurrentCategory === "Seri DVCQG & TNCN" && post.seriId === "dvc-tncn");
+          (postCurrentCategory === "Hướng dẫn dichvucong.gov.vn" && post.seriId === "dvc-tncn");
         const matchSearch = postSearchQuery === "" || 
           post.tieuDe.toLowerCase().includes(postSearchQuery.toLowerCase()) || 
           post.tomTat.toLowerCase().includes(postSearchQuery.toLowerCase());
         return matchCat && matchSearch;
       });
-
-      if (postCurrentCategory === "Seri DVCQG & TNCN") {
-        filtered.sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
-      }
 
       const totalItems = filtered.length;
       const totalPages = Math.ceil(totalItems / POST_PAGE_SIZE);
