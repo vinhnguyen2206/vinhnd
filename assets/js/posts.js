@@ -1699,6 +1699,418 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 30,
+    tieuDe: "Hướng dẫn nộp hồ sơ Đăng ký thuế theo Thông tư 90/2026/TT-BTC trên Cổng Dịch vụ công Quốc gia",
+    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    ngayDang: "07/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/tt90-dkt/cover.jpg",
+    tomTat: "Tổng hợp đầy đủ 6 mẫu tờ khai đăng ký thuế mới theo Thông tư 90/2026/TT-BTC trên dichvucong.gov.vn: 03-ĐKT, 05-ĐKT, 20-ĐKT, 05-ĐKT-TH, 20-ĐKT-TH và 08-MST. Thiết kế thu gọn từng tờ khai (bấm để mở rộng) kèm ảnh chụp sắc nét từng bước và file hướng dẫn chính thức 110 trang của Cục Thuế.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(8, 127, 112, 0.14) 0%, rgba(15, 118, 110, 0.08) 100%); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 5px solid var(--brand); padding: 18px 20px; border-radius: 12px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 800; color: var(--brand); font-size: 1.02rem;">📄 TẢI TÀI LIỆU HƯỚNG DẪN CHÍNH THỨC CỦA CỤC THUẾ (PDF - 110 TRANG)</p>
+          <p style="margin: 6px 0 0; font-size: 0.9rem; color: var(--text-muted); line-height: 1.55;">Tài liệu gốc từ Cục Thuế hướng dẫn chi tiết từng chỉ tiêu cho 6 mẫu tờ khai <code>03-ĐKT</code>, <code>05-ĐKT</code>, <code>20-ĐKT</code>, <code>05-ĐKT-TH</code>, <code>20-ĐKT-TH</code>, <code>08-MST</code> theo <strong>Thông tư 90/2026/TT-BTC</strong>.</p>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="assets/docs/huong-dan-dkt-tt90-2026-dvcqg.pdf" download="Tai-lieu-HD-Nop-Ho-So-DKT-TT90-2026-DVCQG.pdf" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 9px; background: var(--brand); color: #ffffff; font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap;">
+            <span>⬇ Tải File Chính Thức TCT (~9.9 MB)</span>
+          </a>
+          <a href="assets/docs/huong-dan-dkt-tt90-2026-dvcqg.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 9px; background: #ffffff; color: var(--brand); border: 1.5px solid var(--brand); font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap;">
+            <span>👁 Xem trực tiếp PDF ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(24, 119, 242, 0.1) 0%, rgba(8, 127, 112, 0.1) 100%); border: 1px solid rgba(24, 119, 242, 0.28); border-left: 4px solid #1877f2; padding: 14px 18px; border-radius: 10px; margin-bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 700; color: #1877f2; font-size: 0.95rem;">🔵 Theo dõi Fanpage VinhND để cập nhật nhanh hướng dẫn Thuế, DVCQG &amp; Chữ ký số!</p>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted);">Cập nhật liên tục Thông tư 89, Thông tư 90/2026/TT-BTC và xử lý vướng mắc VNeID / ký số mỗi ngày.</p>
+        </div>
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #1877f2; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>Theo dõi Fanpage Facebook ↗</span>
+        </a>
+      </div>
+
+      <h3>📌 Tổng quan 6 loại tờ khai theo Thông tư 90/2026/TT-BTC</h3>
+      <p>Theo tài liệu hướng dẫn của <strong>Cục Thuế</strong> thực hiện <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính, người nộp thuế thực hiện 2 nhóm thủ tục hành chính trên Cổng Dịch vụ công Quốc gia (<a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>dichvucong.gov.vn ↗</strong></a>):</p>
+      <ul>
+        <li><strong>Mã TTHC <code>1.008498</code>:</strong> Đăng ký thuế lần đầu đối với người nộp thuế là cá nhân, người phụ thuộc.</li>
+        <li><strong>Mã TTHC <code>1.008503</code>:</strong> Đăng ký thay đổi thông tin đăng ký thuế không làm thay đổi cơ quan thuế quản lý trực tiếp <em>(trừ trường hợp liên thông qua cơ quan đăng ký kinh doanh)</em>.</li>
+      </ul>
+
+      <div class="dkt-table-wrap">
+        <table class="dkt-table">
+          <thead>
+            <tr>
+              <th>Mẫu tờ khai</th>
+              <th>Tên tờ khai &amp; Thông tư áp dụng</th>
+              <th>Dùng để làm gì / Ai nộp?</th>
+              <th>Mã TTHC &amp; Ký số</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong><code>03-ĐKT</code></strong></td>
+              <td>Tờ khai đăng ký thuế <em>(TT 90/2026/TT-BTC)</em></td>
+              <td><strong>Hộ gia đình, cá nhân kinh doanh</strong> trực tiếp đăng ký thuế lần đầu qua CQT (3 trường hợp đặc thù).</td>
+              <td><code>1.008498</code><br>Không cần ký số</td>
+            </tr>
+            <tr>
+              <td><strong><code>05-ĐKT</code></strong></td>
+              <td>Tờ khai đăng ký thuế <em>(TT 90/2026/TT-BTC)</em></td>
+              <td><strong>Cá nhân không kinh doanh</strong> có phát sinh nghĩa vụ NSNN trực tiếp đăng ký thuế lần đầu (6 nhóm đối tượng).</td>
+              <td><code>1.008498</code><br>Không cần ký số</td>
+            </tr>
+            <tr>
+              <td><strong><code>20-ĐKT</code></strong></td>
+              <td>Tờ khai đăng ký thuế cho người phụ thuộc <em>(TT 90/2026/TT-BTC)</em></td>
+              <td><strong>Cá nhân trực tiếp</strong> đăng ký thuế lần đầu hoặc thay đổi thông tin cho <strong>người phụ thuộc (NPT)</strong>.</td>
+              <td><code>1.008498</code> &amp; <code>1.008503</code><br>Không cần ký số</td>
+            </tr>
+            <tr>
+              <td><strong><code>05-ĐKT-TH</code></strong></td>
+              <td>Tờ khai đăng ký thuế tổng hợp của cá nhân có thu nhập tiền lương, tiền công <em>(TT 90/2026/TT-BTC)</em></td>
+              <td><strong>Cơ quan chi trả thu nhập</strong> đăng ký thuế lần đầu hoặc thay đổi thông tin cho <strong>cá nhân có ủy quyền</strong>.</td>
+              <td><code>1.008498</code> &amp; <code>1.008503</code><br><strong>Bắt buộc Ký số</strong></td>
+            </tr>
+            <tr>
+              <td><strong><code>20-ĐKT-TH</code></strong></td>
+              <td>Tờ khai đăng ký thuế tổng hợp người phụ thuộc <em>(TT 90/2026/TT-BTC)</em></td>
+              <td><strong>Cơ quan chi trả thu nhập</strong> đăng ký thuế lần đầu hoặc thay đổi thông tin cho <strong>NPT của cá nhân ủy quyền</strong>.</td>
+              <td><code>1.008498</code> &amp; <code>1.008503</code><br><strong>Bắt buộc Ký số</strong></td>
+            </tr>
+            <tr>
+              <td><strong><code>08-MST</code></strong></td>
+              <td>Tờ khai điều chỉnh, bổ sung thông tin đăng ký thuế <em>(TT 90/2026/TT-BTC)</em></td>
+              <td><strong>Hộ GĐ, cá nhân KD / cá nhân không KD</strong> trực tiếp thay đổi thông tin đã đăng ký trước đó (theo <code>03-ĐKT</code> / <code>05-ĐKT</code>).</td>
+              <td><code>1.008503</code><br>Không cần ký số</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>🔐 Bước chung ban đầu: Đăng nhập DVCQG bằng VNeID</h3>
+      <ul>
+        <li>Truy cập <a href="https://dichvucong.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.gov.vn/ ↗</strong></a> &rarr; bấm <strong>“Đăng nhập”</strong> &rarr; đăng nhập bằng <strong>Tài khoản Định danh điện tử VNeID</strong> (cá nhân tự nộp hoặc cá nhân đăng nhập tài khoản doanh nghiệp/tổ chức để nộp thay).</li>
+      </ul>
+      <img src="assets/img/tt90-dkt/chung-dang-nhap-vneid.jpg" alt="Truy cập dichvucong.gov.vn và đăng nhập bằng tài khoản VNeID" class="post-img-step">
+      <p class="img-caption">Truy cập dichvucong.gov.vn và đăng nhập bằng tài khoản định danh điện tử VNeID</p>
+
+      <h3>📂 Chi tiết tạo, lập và nộp từng loại tờ khai (Click vào từng mục để xem)</h3>
+      <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 14px;"><em>💡 Để trang gọn gàng và dễ theo dõi, mỗi loại tờ khai được thu gọn bên dưới. Anh/chị chỉ cần <strong>bấm vào dòng tờ khai mình cần làm</strong> để xổ ra hướng dẫn chi tiết kèm ảnh chụp từng bước.</em></p>
+
+      <!-- 1. 03-DKT -->
+      <details class="dkt-accordion" open>
+        <summary>
+          <div class="dkt-sum-left">
+            <span class="dkt-code-badge">03-ĐKT</span>
+            <div>
+              <span class="dkt-sum-title">Tờ khai đăng ký thuế lần đầu – Hộ gia đình, cá nhân kinh doanh</span>
+              <span class="dkt-sum-sub">TTHC 1.008498 · Thông tư 90/2026/TT-BTC · NNT tự nộp (không cần ký số)</span>
+            </div>
+          </div>
+          <span class="dkt-sum-arrow">Bấm thu gọn / mở ▾</span>
+        </summary>
+        <div class="dkt-body">
+          <div class="dkt-meta-box">
+            <p><strong>• Là tờ khai gì:</strong> <strong>Tờ khai đăng ký thuế Mẫu số <code>03-ĐKT</code></strong> (Dùng cho người nộp thuế là hộ gia đình, cá nhân kinh doanh).</p>
+            <p><strong>• Theo thông tư nào:</strong> Ban hành kèm theo <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính (thực hiện TTHC mã <strong><code>1.008498</code></strong>).</p>
+            <p><strong>• Dùng để làm gì:</strong> Cấp mã số thuế / đăng ký thuế lần đầu trực tiếp với Cơ quan thuế cho hộ gia đình, cá nhân kinh doanh thuộc trường hợp không phải đăng ký hộ kinh doanh qua cơ quan ĐKKD (hoặc đã đăng ký HKD nhưng chưa được cấp MST) và cá nhân kinh doanh biên giới.</p>
+          </div>
+          <ol>
+            <li><strong>Bước 1 – Mở tờ khai:</strong> Sau khi đăng nhập VNeID, tra cứu mã <strong><code>1.008498</code></strong> (hoặc vào <em>Thông tin và dịch vụ &rarr; Dịch vụ công trực tuyến</em>) &rarr; bấm <strong>Nộp hồ sơ</strong> &rarr; chọn dòng <strong>“03-ĐKT - Đăng ký thuế lần đầu... (Dùng cho hộ gia đình, cá nhân kinh doanh)”</strong> &rarr; bấm <strong>Nộp trực tuyến</strong>.</li>
+            <img src="assets/img/tt90-dkt/03dkt-mo-to-khai.jpg" alt="Mở tờ khai 03-ĐKT theo mã thủ tục 1.008498" class="post-img-step">
+            <p class="img-caption">Tìm mã 1.008498 và chọn dịch vụ công 03-ĐKT để bấm Nộp trực tuyến</p>
+
+            <li><strong>Bước 2 – Chọn trường hợp &amp; Đối tượng đăng ký:</strong> Tại <em>Thông tin tờ khai chính</em>, chọn đúng 1 trong 3 trường hợp hợp lệ: (1) Hộ/cá nhân sản xuất nông lâm ngư muối, bán hàng rong thu nhập thấp không phải ĐKHKD; (2) Tự xác định không phải ĐKHKD theo quy định (thường dùng cho cá nhân cho thuê BĐS/tài sản); (3) Đã đăng ký HKD nhưng chưa có MST. <em>(Lưu ý: Nếu chọn (4) Không thuộc 3 trường hợp trên, hệ thống sẽ cảnh báo và yêu cầu đăng ký tại <code>hokinhdoanh.dkkd.gov.vn</code>).</em> Tiếp theo chọn đối tượng (Hộ GĐKD / Cá nhân KD / Cá nhân KD biên giới).</li>
+            <img src="assets/img/tt90-dkt/03dkt-chon-truong-hop.jpg" alt="Chọn trường hợp và đối tượng đăng ký trên tờ khai 03-ĐKT" class="post-img-step">
+            <p class="img-caption">Chọn 1 trong 3 trường hợp hợp lệ để mở mục Chọn đối tượng cần đăng ký</p>
+
+            <li><strong>Bước 3 – Kê khai Mục I, II, III &amp; Hình thức nhận kết quả:</strong>
+              <ul>
+                <li><strong>Mục I (Cá nhân/Đại diện hộ GĐ):</strong> Thông tin định danh &amp; địa chỉ tự động lấy từ VNeID; bổ sung tài khoản ngân hàng (tên chủ TK in hoa không dấu) nếu có.</li>
+                <li><strong>Mục II (Đại lý thuế nếu có):</strong> Bỏ qua nếu tự nộp.</li>
+                <li><strong>Mục III (Hoạt động kinh doanh):</strong> Nhập tên cửa hàng/thương hiệu (hoặc tên cá nhân KD), địa chỉ trụ sở (trường bắt buộc <code>*</code> — hệ thống sẽ tự xác định <em>Cơ quan thuế tiếp nhận</em> từ thông tin này), Email trụ sở, Ngành nghề kinh doanh (đánh dấu 1 ngành chính) và tài khoản ngân hàng KD.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/03dkt-thong-tin-ca-nhan.jpg" alt="Mục I thông tin cá nhân và đại diện hộ gia đình mẫu 03-ĐKT" class="post-img-step">
+            <p class="img-caption">Kiểm tra Mục I thông tin định danh từ VNeID và thêm tài khoản ngân hàng (nếu có)</p>
+            <img src="assets/img/tt90-dkt/03dkt-hoat-dong-kd-nhan-kq.jpg" alt="Mục III hoạt động kinh doanh, cam đoan và chọn hình thức nhận kết quả 03-ĐKT" class="post-img-step">
+            <p class="img-caption">Điền Mục III Hoạt động kinh doanh, chọn ngành nghề chính, tích Cam đoan và hình thức nhận kết quả</p>
+
+            <li><strong>Bước 4 – Xem tờ khai điện tử &amp; Lưu/Nộp hồ sơ:</strong> Tích cam đoan, chọn hình thức nhận kết quả (trực tuyến có ký số / trực tiếp / bưu điện), bấm <strong>“Xem tờ khai điện tử”</strong> để rà lại bản in mẫu <code>03-ĐKT</code> &rarr; bấm <strong>“Lưu và nộp hồ sơ”</strong> &rarr; màn hình hiện tích xanh <strong>“Gửi hồ sơ thành công”</strong>. (Hoặc bấm <strong>“Lưu hồ sơ”</strong> để lưu tạm tại thẻ <em>Hồ sơ chờ nộp</em>).</li>
+            <img src="assets/img/tt90-dkt/03dkt-xem-nop-thanh-cong.jpg" alt="Xem trước mẫu 03-ĐKT và thông báo Gửi hồ sơ thành công" class="post-img-step">
+            <p class="img-caption">Xem trước mẫu 03-ĐKT và thông báo tích xanh "Gửi hồ sơ thành công"</p>
+          </ol>
+        </div>
+      </details>
+
+      <!-- 2. 05-DKT -->
+      <details class="dkt-accordion">
+        <summary>
+          <div class="dkt-sum-left">
+            <span class="dkt-code-badge">05-ĐKT</span>
+            <div>
+              <span class="dkt-sum-title">Tờ khai đăng ký thuế lần đầu – Cá nhân không kinh doanh trực tiếp nộp</span>
+              <span class="dkt-sum-sub">TTHC 1.008498 · Thông tư 90/2026/TT-BTC · NNT tự nộp (không cần ký số)</span>
+            </div>
+          </div>
+          <span class="dkt-sum-arrow">Bấm để mở chi tiết ▾</span>
+        </summary>
+        <div class="dkt-body">
+          <div class="dkt-meta-box">
+            <p><strong>• Là tờ khai gì:</strong> <strong>Tờ khai đăng ký thuế Mẫu số <code>05-ĐKT</code></strong> (Dùng cho người nộp thuế là cá nhân không kinh doanh trực tiếp đăng ký thuế).</p>
+            <p><strong>• Theo thông tư nào:</strong> Ban hành kèm theo <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính (thực hiện TTHC mã <strong><code>1.008498</code></strong>).</p>
+            <p><strong>• Dùng để làm gì:</strong> Cấp mã số thuế / đăng ký thuế lần đầu trực tiếp cho cá nhân không kinh doanh có phát sinh nghĩa vụ với NSNN (không ủy quyền qua cơ quan chi trả thu nhập).</p>
+          </div>
+          <ol>
+            <li><strong>Bước 1 – Mở tờ khai:</strong> Tìm TTHC mã <strong><code>1.008498</code></strong> &rarr; chọn DVC <strong>“05-ĐKT- Đăng ký thuế lần đầu... (Dùng cho người nộp thuế là cá nhân không kinh doanh trực tiếp đăng ký thuế)”</strong> &rarr; bấm <strong>Nộp trực tuyến</strong>.</li>
+            <img src="assets/img/tt90-dkt/05dkt-mo-to-khai.jpg" alt="Chọn dịch vụ công 05-ĐKT trên dichvucong.gov.vn" class="post-img-step">
+            <p class="img-caption">Chọn DVC 05-ĐKT dành cho cá nhân không kinh doanh trực tiếp đăng ký thuế</p>
+
+            <li><strong>Bước 2 – Chọn đúng 1 trong 6 nhóm đối tượng đăng ký:</strong> Hệ thống sẽ tự động xác định <em>Cơ quan thuế tiếp nhận</em> tương ứng (Thuế tỉnh/TP theo nơi cư trú, theo đơn vị chi trả, hoặc Thuế cơ sở theo thường trú/tạm trú đối với nhóm <em>Cá nhân khác</em>):
+              <ul>
+                <li>Cá nhân nước ngoài sử dụng tiền viện trợ nhân đạo/viện trợ không hoàn lại mua hàng hóa chịu VAT tại VN.</li>
+                <li>Cá nhân cư trú có thu nhập tiền lương/tiền công do tổ chức, cá nhân ở nước ngoài chi trả.</li>
+                <li>Cá nhân cư trú làm cho tổ chức quốc tế, ĐSQ/LSQ tại VN chưa khấu trừ thuế.</li>
+                <li>Người Việt Nam làm việc cho văn phòng đại diện tổ chức thuộc hệ thống Liên Hợp Quốc tại VN (miễn thuế TNCN).</li>
+                <li>Chuyên gia nước ngoài thực hiện chương trình/dự án ODA, viện trợ phi chính phủ.</li>
+                <li>Cá nhân khác có phát sinh nghĩa vụ với NSNN.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/05dkt-doi-tuong-co-quan-thue.jpg" alt="Chọn 1 trong 6 đối tượng trên 05-ĐKT để hệ thống xác định Cơ quan thuế tiếp nhận" class="post-img-step">
+            <p class="img-caption">Chọn đối tượng đăng ký để hệ thống tự động điền Cơ quan thuế tiếp nhận</p>
+
+            <li><strong>Bước 3 – Kiểm tra thông tin cá nhân &amp; Đính kèm hồ sơ:</strong> Đối chiếu thông tin cá nhân tải từ VNeID (Họ tên, ngày sinh, số định danh, thường trú, hiện tại; nhập thêm Hộ chiếu nếu có), điền Mục II (Đại lý thuế nếu có), chọn hình thức nhận kết quả và đính kèm bản sao điện tử tại mục <em>Thành phần hồ sơ</em> (nếu có yêu cầu).</li>
+            <img src="assets/img/tt90-dkt/05dkt-thong-tin-ca-nhan.jpg" alt="Thông tin đăng ký thuế của cá nhân trên tờ khai 05-ĐKT" class="post-img-step">
+            <p class="img-caption">Mục 1: Thông tin cá nhân tự động lấy từ tài khoản định danh VNeID</p>
+            <img src="assets/img/tt90-dkt/05dkt-dinh-kem-ho-so.jpg" alt="Mục Thành phần hồ sơ đính kèm và nút Xem tờ khai điện tử mẫu 05-ĐKT" class="post-img-step">
+            <p class="img-caption">Đính kèm thành phần hồ sơ (nếu có) và chọn Xem tờ khai điện tử để đối chiếu</p>
+
+            <li><strong>Bước 4 – Xem tờ khai điện tử &amp; Nộp:</strong> Bấm <strong>Xem tờ khai điện tử</strong> để kiểm tra bản in mẫu <code>05-ĐKT</code> &rarr; bấm <strong>“Lưu và nộp hồ sơ”</strong> &rarr; nhận thông báo xanh <strong>“Gửi hồ sơ thành công”</strong>.</li>
+            <img src="assets/img/tt90-dkt/05dkt-xem-nop-thanh-cong.jpg" alt="Xem trước tờ khai 05-ĐKT và thông báo Gửi hồ sơ thành công" class="post-img-step">
+            <p class="img-caption">Kiểm tra mẫu 05-ĐKT và nộp hồ sơ thành công trên DVCQG</p>
+          </ol>
+        </div>
+      </details>
+
+      <!-- 3. 20-DKT -->
+      <details class="dkt-accordion">
+        <summary>
+          <div class="dkt-sum-left">
+            <span class="dkt-code-badge">20-ĐKT</span>
+            <div>
+              <span class="dkt-sum-title">Tờ khai đăng ký thuế / thay đổi thông tin Người phụ thuộc (Cá nhân tự nộp)</span>
+              <span class="dkt-sum-sub">TTHC 1.008498 (Lần đầu) &amp; 1.008503 (Thay đổi) · Thông tư 90/2026/TT-BTC</span>
+            </div>
+          </div>
+          <span class="dkt-sum-arrow">Bấm để mở chi tiết ▾</span>
+        </summary>
+        <div class="dkt-body">
+          <div class="dkt-meta-box">
+            <p><strong>• Là tờ khai gì:</strong> <strong>Tờ khai đăng ký thuế Mẫu số <code>20-ĐKT</code></strong> (Dùng cho cá nhân có thu nhập từ tiền lương, tiền công trực tiếp đăng ký thuế hoặc thay đổi thông tin người phụ thuộc).</p>
+            <p><strong>• Theo thông tư nào:</strong> Ban hành kèm theo <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính.</p>
+            <p><strong>• Dùng để làm gì:</strong> Dùng cho người nộp thuế là cá nhân trực tiếp tự đăng ký MST lần đầu cho người phụ thuộc (qua mã TTHC <strong><code>1.008498</code></strong>) hoặc tự thay đổi thông tin người phụ thuộc đã có MST (qua mã TTHC <strong><code>1.008503</code></strong>).</p>
+          </div>
+          <ol>
+            <li><strong>Bước 1 – Mở tờ khai (tùy mục đích lần đầu hay thay đổi):</strong>
+              <ul>
+                <li><strong>Đăng ký lần đầu NPT:</strong> Tra cứu TTHC mã <strong><code>1.008498</code></strong> &rarr; chọn <em>“20-ĐKT - Đăng ký thuế lần đầu... (Dùng cho cá nhân trực tiếp đăng ký thuế cho người phụ thuộc)”</em> &rarr; <strong>Nộp trực tuyến</strong>.</li>
+                <li><strong>Thay đổi thông tin NPT:</strong> Tra cứu TTHC mã <strong><code>1.008503</code></strong> &rarr; chọn <em>“... (Dùng cho cá nhân trực tiếp thay đổi thông tin người phụ thuộc - Mẫu 20 ĐKT)”</em> &rarr; <strong>Nộp trực tuyến</strong>.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/20dkt-mo-to-khai-lan-dau.jpg" alt="Chọn 20-ĐKT đăng ký lần đầu người phụ thuộc tại mã 1.008498" class="post-img-step">
+            <p class="img-caption">Nhánh đăng ký lần đầu (1.008498): Chọn dịch vụ công 20-ĐKT</p>
+            <img src="assets/img/tt90-dkt/20dkt-mo-to-khai-thay-doi.jpg" alt="Chọn Mẫu 20 ĐKT thay đổi thông tin người phụ thuộc tại mã 1.008503" class="post-img-step">
+            <p class="img-caption">Nhánh thay đổi thông tin NPT (1.008503): Chọn dịch vụ công Mẫu 20 ĐKT</p>
+
+            <li><strong>Bước 2 – Chọn CQT tiếp nhận &amp; Điền bảng thông tin người phụ thuộc:</strong>
+              <ul>
+                <li>Thông tin cá nhân người nộp thuế tự khóa từ VNeID; chọn <strong>CQT theo địa chỉ thường trú</strong> (mặc định) hoặc <strong>CQT theo địa chỉ tạm trú</strong>.</li>
+                <li>Nhập MST tổ chức/cá nhân trả thu nhập (10 hoặc 13 số, nếu có).</li>
+                <li>Tại bảng NPT: nhập Họ tên, Ngày sinh, Quốc tịch, Số định danh cá nhân (với công dân VN — địa chỉ thường trú/hiện tại sẽ <strong>tự động điền từ dữ liệu Bộ Công an</strong>) hoặc Số Hộ chiếu (nếu là người nước ngoài/Việt kiều không có số định danh).</li>
+                <li><strong>Lưu ý quan hệ <code>04 - Khác</code>:</strong> Nếu chọn quan hệ với NNT là <em>Khác</em>, hệ thống kiểm tra <strong>địa chỉ hiện tại của NNT và NPT phải trùng nhau</strong> và tự mở <strong>Bảng kê Mẫu <code>07/XN-NPT-TNCN</code></strong> về người phải trực tiếp nuôi dưỡng.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/20dkt-thong-tin-npt-cqt.jpg" alt="Chọn CQT tiếp nhận theo địa chỉ thường trú hoặc tạm trú trên mẫu 20-ĐKT" class="post-img-step">
+            <p class="img-caption">Kiểm tra thông tin NNT và chọn CQT theo địa chỉ thường trú hoặc tạm trú</p>
+            <img src="assets/img/tt90-dkt/20dkt-bang-ke-npt.jpg" alt="Bảng kê chi tiết thông tin người phụ thuộc mẫu 20-ĐKT" class="post-img-step">
+            <p class="img-caption">Nhập thông tin từng dòng người phụ thuộc (nếu thay đổi thông tin cần điền thêm MST của NPT)</p>
+
+            <li><strong>Bước 3 – Đính kèm giấy tờ, xem tờ khai &amp; nộp:</strong> Đính kèm bản sao giấy tờ chứng minh người phụ thuộc (nếu hệ thống yêu cầu), tích cam đoan, bấm <strong>Xem tờ khai điện tử</strong> (mẫu <code>20-ĐKT</code>) &rarr; bấm <strong>“Lưu và nộp hồ sơ”</strong>.</li>
+            <img src="assets/img/tt90-dkt/20dkt-xem-nop-thanh-cong.jpg" alt="Xem trước tờ khai 20-ĐKT và thông báo Gửi hồ sơ thành công" class="post-img-step">
+            <p class="img-caption">Xem trước mẫu 20-ĐKT và nộp hồ sơ thành công (cá nhân không cần ký số)</p>
+          </ol>
+        </div>
+      </details>
+
+      <!-- 4. 05-DKT-TH -->
+      <details class="dkt-accordion">
+        <summary>
+          <div class="dkt-sum-left">
+            <span class="dkt-code-badge is-org">05-ĐKT-TH</span>
+            <div>
+              <span class="dkt-sum-title">Tờ khai ĐKT tổng hợp cá nhân có thu nhập tiền lương, tiền công (Đơn vị chi trả nộp)</span>
+              <span class="dkt-sum-sub">TTHC 1.008498 (Lần đầu) &amp; 1.008503 (Thay đổi) · BẮT BUỘC KÝ SỐ</span>
+            </div>
+          </div>
+          <span class="dkt-sum-arrow">Bấm để mở chi tiết ▾</span>
+        </summary>
+        <div class="dkt-body">
+          <div class="dkt-meta-box">
+            <p><strong>• Là tờ khai gì:</strong> <strong>Tờ khai đăng ký thuế tổng hợp của cá nhân có thu nhập từ tiền lương, tiền công Mẫu số <code>05-ĐKT-TH</code></strong>.</p>
+            <p><strong>• Theo thông tư nào:</strong> Ban hành kèm theo <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính.</p>
+            <p><strong>• Dùng để làm gì:</strong> Dùng cho <strong>Cơ quan chi trả thu nhập</strong> (doanh nghiệp, tổ chức) lập và nộp thay để đăng ký thuế lần đầu (mã <strong><code>1.008498</code></strong>) hoặc thay đổi thông tin đăng ký thuế (mã <strong><code>1.008503</code></strong>) cho nhiều người lao động có văn bản ủy quyền. <strong>Bắt buộc ký số</strong> bằng Smart CA hoặc USB Token.</p>
+          </div>
+          <ol>
+            <li><strong>Bước 1 – Đăng nhập tài khoản tổ chức &amp; Mở tờ khai:</strong>
+              <ul>
+                <li><strong>Đăng ký mới (<code>1.008498</code>):</strong> Chọn DVC <em>“05-ĐKT-TH - Tờ khai đăng ký thuế tổng hợp... (Dùng cho cơ quan chi trả thu nhập đăng ký cho cá nhân có uỷ quyền)”</em>.</li>
+                <li><strong>Thay đổi thông tin (<code>1.008503</code>):</strong> Chọn DVC <em>“... (Dùng cho cơ quan chi trả thay đổi thông tin của cá nhân có ủy quyền - Mẫu 05_ĐKT_TH)”</em>.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/05dktth-mo-to-khai-lan-dau.jpg" alt="Chọn dịch vụ công 05-ĐKT-TH đăng ký lần đầu tại mã 1.008498" class="post-img-step">
+            <p class="img-caption">Nhánh đăng ký lần đầu (1.008498): Chọn 05-ĐKT-TH cho cơ quan chi trả thu nhập</p>
+            <img src="assets/img/tt90-dkt/05dktth-mo-to-khai-thay-doi.jpg" alt="Chọn dịch vụ công Mẫu 05_ĐKT_TH thay đổi thông tin tại mã 1.008503" class="post-img-step">
+            <p class="img-caption">Nhánh thay đổi thông tin (1.008503): Chọn Mẫu 05_ĐKT_TH</p>
+
+            <li><strong>Bước 2 – Lập bảng kê <code>05-ĐKT-TH</code> (Nhập dòng hoặc Tải file mẫu):</strong>
+              <ul>
+                <li>Chọn <strong>Cơ quan thuế tiếp nhận</strong> &amp; <strong>Cơ quan thuế quản lý</strong> trực tiếp cơ quan chi trả.</li>
+                <li>Ở Mục <em>4. THÔNG TIN ĐĂNG KÝ THUẾ</em>: Có thể bấm <strong>Thêm dòng</strong> nhập tay hoặc bấm <strong>Tải file mẫu</strong> &rarr; điền file Excel theo mẫu &rarr; <strong>Tải file</strong> lên hàng loạt.</li>
+                <li><em>Mẹo nhanh:</em> Nếu nhập đủ &amp; đúng 3 thông tin (<strong>Họ tên, Ngày sinh, Số định danh cá nhân</strong>) khớp CSDL dân cư, hệ thống sẽ <strong>tự động điền Giới tính và toàn bộ địa chỉ thường trú / hiện tại</strong>. Với nhánh thay đổi (<code>1.008503</code>), điền thêm cột <strong>Mã số thuế</strong> của cá nhân.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/05dktth-ke-khai-bang.jpg" alt="Giao diện lập tờ khai 05-ĐKT-TH lần đầu với nút Tải file mẫu và Ký số" class="post-img-step">
+            <p class="img-caption">Giao diện 05-ĐKT-TH (lần đầu): Chọn CQT quản lý, nhập dòng hoặc Tải file mẫu lên</p>
+            <img src="assets/img/tt90-dkt/05dktth-bang-thay-doi.jpg" alt="Giao diện lập tờ khai 05-ĐKT-TH thay đổi thông tin có cột Mã số thuế" class="post-img-step">
+            <p class="img-caption">Giao diện 05-ĐKT-TH (thay đổi thông tin): Bổ sung cột Mã số thuế (3)</p>
+
+            <li><strong>Bước 3 &amp; 4 – Xem trước, Ký số (Smart CA / USB Token) &amp; Nộp:</strong> Đính kèm tài liệu (nếu có), tích cam đoan &rarr; bấm <strong>Xem tờ khai điện tử</strong> &rarr; bấm <strong>“Ký số và nộp hồ sơ”</strong> &rarr; chọn <em>Chữ ký số từ xa (Smart CA)</em> hoặc <em>USB Token</em> &rarr; bấm <strong>Xác nhận</strong> &rarr; nhận thông báo xanh <strong>“Gửi hồ sơ thành công”</strong>.</li>
+            <img src="assets/img/tt90-dkt/05dktth-xem-ky-so-thanh-cong.jpg" alt="Xem trước mẫu 05-ĐKT-TH, ký số Smart CA/USB Token và Gửi hồ sơ thành công" class="post-img-step">
+            <p class="img-caption">Xem trước 05-ĐKT-TH, chọn Smart CA hoặc USB Token để ký số và nộp thành công</p>
+          </ol>
+        </div>
+      </details>
+
+      <!-- 5. 20-DKT-TH -->
+      <details class="dkt-accordion">
+        <summary>
+          <div class="dkt-sum-left">
+            <span class="dkt-code-badge is-org">20-ĐKT-TH</span>
+            <div>
+              <span class="dkt-sum-title">Tờ khai ĐKT tổng hợp Người phụ thuộc (Đơn vị chi trả nộp thay)</span>
+              <span class="dkt-sum-sub">TTHC 1.008498 (Lần đầu) &amp; 1.008503 (Thay đổi) · BẮT BUỘC KÝ SỐ</span>
+            </div>
+          </div>
+          <span class="dkt-sum-arrow">Bấm để mở chi tiết ▾</span>
+        </summary>
+        <div class="dkt-body">
+          <div class="dkt-meta-box">
+            <p><strong>• Là tờ khai gì:</strong> <strong>Tờ khai đăng ký thuế tổng hợp người phụ thuộc của cá nhân có thu nhập từ tiền lương, tiền công Mẫu số <code>20-ĐKT-TH</code></strong>.</p>
+            <p><strong>• Theo thông tư nào:</strong> Ban hành kèm theo <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính.</p>
+            <p><strong>• Dùng để làm gì:</strong> Dùng cho <strong>Cơ quan chi trả thu nhập</strong> đăng ký MST lần đầu (mã <strong><code>1.008498</code></strong>) hoặc thay đổi thông tin (mã <strong><code>1.008503</code></strong>) cho người phụ thuộc của người lao động có ủy quyền. <strong>Bắt buộc ký số</strong> trước khi nộp.</p>
+          </div>
+          <ol>
+            <li><strong>Bước 1 – Mở tờ khai:</strong>
+              <ul>
+                <li><strong>Đăng ký mới NPT (<code>1.008498</code>):</strong> Chọn DVC <em>“20-ĐKT-TH - Tờ khai đăng ký thuế tổng hợp người phụ thuộc...”</em>.</li>
+                <li><strong>Thay đổi thông tin NPT (<code>1.008503</code>):</strong> Chọn DVC <em>“... (Dùng cho cơ quan chi trả thu nhập thay đổi thông tin người phụ thuộc có ủy quyền Mẫu 20 ĐKT_TH)”</em>.</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/20dktth-mo-to-khai-lan-dau.jpg" alt="Chọn dịch vụ công 20-ĐKT-TH đăng ký lần đầu tại mã 1.008498" class="post-img-step">
+            <p class="img-caption">Nhánh đăng ký mới NPT (1.008498): Chọn DVC 20-ĐKT-TH</p>
+            <img src="assets/img/tt90-dkt/20dktth-mo-to-khai-thay-doi.jpg" alt="Chọn dịch vụ công Mẫu 20 ĐKT_TH thay đổi thông tin NPT tại mã 1.008503" class="post-img-step">
+            <p class="img-caption">Nhánh thay đổi thông tin NPT (1.008503): Chọn DVC Mẫu 20 ĐKT_TH</p>
+
+            <li><strong>Bước 2 – Lập thông tin NPT của cá nhân ủy quyền:</strong> Chọn <em>CQT tiếp nhận</em> &amp; <em>CQT quản lý</em>. Khai từng dòng người phụ thuộc (hoặc tải file lên): Họ tên, Ngày sinh, Quốc tịch, Số định danh cá nhân (hệ thống tự điền thường trú/hiện tại nếu khớp CSDL dân cư), <strong>Quan hệ với NNT</strong> (<code>01-Con</code>, <code>02-Vợ/Chồng</code>, <code>03-Cha/Mẹ</code>, <code>04-Khác</code> — nếu chọn <em>Khác</em> tự mở <em>Mẫu 07/XN-NPT-TNCN</em>), <strong>Thời điểm bắt đầu tính giảm trừ</strong> (<code>mm/yyyy</code>) và MST của NPT (nếu thay đổi thông tin).</li>
+            <img src="assets/img/tt90-dkt/20dktth-ke-khai-npt.jpg" alt="Bảng kê khai thông tin người phụ thuộc mẫu 20-ĐKT-TH" class="post-img-step">
+            <p class="img-caption">Nhập thông tin người phụ thuộc trên bảng kê 20-ĐKT-TH</p>
+
+            <li><strong>Bước 3 &amp; 4 – Xem trước, Ký số &amp; Nộp hồ sơ:</strong> Đính kèm hồ sơ (nếu có), tích cam đoan, bấm <strong>Xem tờ khai điện tử</strong> (mẫu <code>20-ĐKT-TH</code>) &rarr; bấm <strong>“Ký số và nộp hồ sơ”</strong> (Smart CA hoặc USB Token) &rarr; <strong>Xác nhận</strong> &rarr; hiện thông báo xanh <strong>“Gửi hồ sơ thành công”</strong>.</li>
+            <img src="assets/img/tt90-dkt/20dktth-xem-ky-so-thanh-cong.jpg" alt="Xem trước tờ khai 20-ĐKT-TH, ký số và gửi hồ sơ thành công" class="post-img-step">
+            <p class="img-caption">Xem trước mẫu 20-ĐKT-TH, ký số bằng Smart CA/USB Token và nộp thành công</p>
+          </ol>
+        </div>
+      </details>
+
+      <!-- 6. 08-MST -->
+      <details class="dkt-accordion">
+        <summary>
+          <div class="dkt-sum-left">
+            <span class="dkt-code-badge is-change">08-MST</span>
+            <div>
+              <span class="dkt-sum-title">Tờ khai điều chỉnh, bổ sung thông tin đăng ký thuế (Cá nhân / Hộ KD tự nộp)</span>
+              <span class="dkt-sum-sub">TTHC 1.008503 · Thông tư 90/2026/TT-BTC · NNT tự nộp (không cần ký số)</span>
+            </div>
+          </div>
+          <span class="dkt-sum-arrow">Bấm để mở chi tiết ▾</span>
+        </summary>
+        <div class="dkt-body">
+          <div class="dkt-meta-box">
+            <p><strong>• Là tờ khai gì:</strong> <strong>Tờ khai điều chỉnh, bổ sung thông tin đăng ký thuế Mẫu số <code>08-MST</code></strong>.</p>
+            <p><strong>• Theo thông tư nào:</strong> Ban hành kèm theo <strong>Thông tư số 90/2026/TT-BTC ngày 30/6/2026</strong> của Bộ trưởng Bộ Tài chính (thực hiện TTHC mã <strong><code>1.008503</code></strong>).</p>
+            <p><strong>• Dùng để làm gì:</strong> Dùng cho <strong>hộ gia đình, cá nhân kinh doanh</strong> (đã đăng ký theo <code>03-ĐKT</code>) và <strong>cá nhân không kinh doanh</strong> (đã đăng ký theo <code>05-ĐKT</code>) trực tiếp đăng ký thay đổi thông tin đăng ký thuế (cá nhân, địa chỉ, tài khoản ngân hàng, cửa hàng, ngành nghề kinh doanh) không làm thay đổi cơ quan thuế quản lý trực tiếp.</p>
+          </div>
+          <ol>
+            <li><strong>Bước 1 – Mở tờ khai:</strong> Đăng nhập với vai trò <strong>Cá nhân</strong>, tìm TTHC mã <strong><code>1.008503</code></strong> &rarr; chọn DVC <strong>“Đăng ký thay đổi thông tin đăng ký thuế... (Dùng cho cá nhân trực tiếp thay đổi thông tin đăng ký thuế - 08MST)”</strong> &rarr; bấm <strong>Nộp trực tuyến</strong>.</li>
+            <img src="assets/img/tt90-dkt/08mst-mo-to-khai.jpg" alt="Chọn dịch vụ công 08-MST trên Cổng DVC Quốc gia" class="post-img-step">
+            <p class="img-caption">Tìm mã 1.008503 và chọn dịch vụ công 08MST để Nộp trực tuyến</p>
+
+            <li><strong>Bước 2 – Chọn đúng nguyên tắc sửa thông tin trên <code>08-MST</code>:</strong>
+              <ul>
+                <li><strong>Cơ quan thuế tiếp nhận:</strong> Cá nhân không kinh doanh (theo <code>05-ĐKT</code>) nộp tại Thuế cơ sở theo địa chỉ thường trú/hiện tại; Hộ GĐ, cá nhân KD (theo <code>03-ĐKT</code>) nộp tại CQT đang quản lý MST.</li>
+                <li><strong>Tích chọn <code>Thay đổi thông tin</code>:</strong> Hệ thống hiển thị cột <em>Thông tin cũ</em> tự động từ dữ liệu đã đăng ký; chỉ khi tích vào ô <strong>“Thay đổi thông tin”</strong> bên phải trường nào thì mới mở ô nhập <em>Thông tin mới</em> tương ứng.</li>
+                <li><strong>Lưu ý Email / SĐT:</strong> Khi sửa Email hoặc SĐT ở bất kỳ nhóm địa chỉ nào, hệ thống gửi cả nhóm thông tin địa chỉ đó + Email/SĐT mới về Cục Thuế.</li>
+                <li>Đối với <strong>Hộ gia đình / Cá nhân kinh doanh</strong>, có thể tích sửa thêm: <em>Tài khoản ngân hàng</em>, <em>Hoạt động kinh doanh (Mục III)</em> và <em>Danh sách ngành nghề kinh doanh</em> (chỉ chọn 1 ngành chính, không nhập trùng).</li>
+              </ul>
+            </li>
+            <img src="assets/img/tt90-dkt/08mst-thay-doi-ca-nhan.jpg" alt="Tích ô Thay đổi thông tin ở mục Giấy tờ cá nhân trên mẫu 08-MST" class="post-img-step">
+            <p class="img-caption">Tích chọn ô "Thay đổi thông tin" ở từng chỉ tiêu cá nhân cần điều chỉnh</p>
+            <img src="assets/img/tt90-dkt/08mst-dia-chi-ngan-hang.jpg" alt="Thay đổi địa chỉ hiện tại, thường trú và tài khoản ngân hàng trên 08-MST" class="post-img-step">
+            <p class="img-caption">Thay đổi địa chỉ nơi ở/thường trú và bổ sung tài khoản ngân hàng cá nhân</p>
+            <img src="assets/img/tt90-dkt/08mst-hoat-dong-nganh-nghe.jpg" alt="Thay đổi thông tin hoạt động kinh doanh và ngành nghề kinh doanh trên 08-MST" class="post-img-step">
+            <p class="img-caption">Thay đổi Mục III Hoạt động kinh doanh và Ngành nghề kinh doanh (đối với Hộ GĐ, cá nhân KD)</p>
+
+            <li><strong>Bước 3 &amp; 4 – Đính kèm tài liệu, Xem mẫu <code>08-MST</code> &amp; Nộp:</strong> Chọn trường hợp đính kèm (nếu có), tích cam đoan &rarr; bấm <strong>Xem tờ khai điện tử</strong> để kiểm tra đối chiếu cột <em>Thông tin cũ (2)</em> và <em>Thông tin mới (3)</em> &rarr; bấm <strong>“Lưu và nộp hồ sơ”</strong> &rarr; hiện thông báo xanh <strong>“Gửi hồ sơ thành công”</strong>.</li>
+            <img src="assets/img/tt90-dkt/08mst-xem-nop-thanh-cong.jpg" alt="Xem trước tờ khai 08-MST và thông báo Gửi hồ sơ thành công" class="post-img-step">
+            <p class="img-caption">Kiểm tra trước mẫu 08-MST và hoàn tất nộp hồ sơ</p>
+          </ol>
+        </div>
+      </details>
+
+      <h3>🔎 Bước cuối (Chung): Tra cứu hồ sơ đã nộp &amp; Xử lý khi bị “Từ chối xử lý”</h3>
+      <ul>
+        <li><strong>Cách 1 – Tra cứu bằng Mã hồ sơ:</strong> Chọn menu <strong>“Tra cứu hồ sơ”</strong> &rarr; nhập <strong>Mã hồ sơ</strong> + <strong>Mã bảo mật</strong> &rarr; bấm <strong>“Tra cứu”</strong> để xem trạng thái (<em>Mới đăng ký</em>, <em>Đã xử lý xong</em>...). <em>(Hồ sơ nộp trước 29/05/2026 tra cứu theo đường link cũ hiển thị trên cổng).</em></li>
+      </ul>
+      <img src="assets/img/tt90-dkt/chung-tra-cuu-ma-ho-so.jpg" alt="Tra cứu hồ sơ đã nộp bằng Mã hồ sơ và Mã bảo mật trên DVCQG" class="post-img-step">
+      <p class="img-caption">Cách 1: Vào "Tra cứu hồ sơ" nhập Mã hồ sơ + Mã bảo mật để kiểm tra trạng thái</p>
+
+      <ul>
+        <li><strong>Cách 2 – Tra cứu trong “Dịch vụ công của tôi”:</strong> Mở tài khoản &rarr; chọn <strong>“Dịch vụ công của tôi”</strong> &rarr; kiểm tra tại các thẻ <strong>“Hồ sơ đang xử lý”</strong>, <strong>“Hồ sơ đã hoàn thành”</strong> hoặc <strong>“Hồ sơ chờ nộp”</strong> (đối với hồ sơ mới bấm Lưu chưa gửi).</li>
+      </ul>
+      <img src="assets/img/tt90-dkt/chung-dvc-cua-toi.jpg" alt="Tra cứu trạng thái hồ sơ trong mục Dịch vụ công của tôi" class="post-img-step">
+      <p class="img-caption">Cách 2: Kiểm tra trực tiếp trong mục "Dịch vụ công của tôi"</p>
+
+      <ul>
+        <li><strong>Khi trạng thái báo đỏ “Từ chối xử lý”:</strong> Bấm nút <strong>“Xem chi tiết”</strong> tại dòng hồ sơ &rarr; kéo xuống mục <strong>II. THÔNG TIN XỬ LÝ HỒ SƠ</strong> để đọc mã lỗi &amp; lý do từ chối cụ thể từ Cơ quan thuế, sau đó sửa lại và nộp lại.</li>
+      </ul>
+      <img src="assets/img/tt90-dkt/chung-xu-ly-tu-choi.jpg" alt="Xem chi tiết mục II Thông tin xử lý hồ sơ khi bị Từ chối xử lý" class="post-img-step">
+      <p class="img-caption">Bấm "Xem chi tiết" và đọc mục II. THÔNG TIN XỬ LÝ HỒ SƠ để biết chính xác lý do từ chối</p>
+
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 15px 18px; border-radius: 10px; margin: 22px 0;">
+        <p style="margin: 0; font-weight: 800; color: #b45309;">📥 Tải trọn bộ tài liệu hướng dẫn chính thức từ Cục Thuế (110 trang PDF):</p>
+        <p style="margin: 6px 0 12px; font-size: 0.93rem;">Lưu sẵn file PDF về máy để tra cứu nhanh từng bảng chỉ tiêu chi tiết cho <code>03-ĐKT</code>, <code>05-ĐKT</code>, <code>20-ĐKT</code>, <code>05-ĐKT-TH</code>, <code>20-ĐKT-TH</code> và <code>08-MST</code>.</p>
+        <a href="assets/docs/huong-dan-dkt-tt90-2026-dvcqg.pdf" download="Tai-lieu-HD-Nop-Ho-So-DKT-TT90-2026-DVCQG.pdf" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: 8px; background: #d97706; color: #ffffff; font-weight: 700; font-size: 0.9rem; text-decoration: none;">
+          <span>⬇ Tải về File PDF Chính Thức TCT (110 trang)</span>
+        </a>
+      </div>
+
+      <blockquote>💬 Cần hỗ trợ cấp mới / gia hạn Chữ ký số (Smart CA / USB Token) để ký nộp <code>05-ĐKT-TH</code>, <code>20-ĐKT-TH</code> hoặc xử lý lỗi đăng ký thuế trên <code>dichvucong.gov.vn</code>? Liên hệ ngay <strong>VinhND – Hotline / Zalo: 0888 999 637</strong> để được hỗ trợ Ultraviewer nhanh chóng!</blockquote>
+    `
+  },
+  {
     id: 29,
     tieuDe: "Hướng dẫn thủ tục giải thể Doanh Nghiệp trên cổng thông tin quốc gia về đăng ký doanh nghiệp Mới nhất 2026",
     chuDe: "Thuế & Kê khai",

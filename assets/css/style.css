@@ -2640,6 +2640,159 @@ html {
   }
 }
 
+/* Collapsible Form Accordions (TT90 / Multi-form guides) */
+.dkt-accordion {
+  background: var(--paper);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dkt-accordion:hover {
+  border-color: rgba(8, 127, 112, 0.45);
+}
+
+.dkt-accordion[open] {
+  border-color: var(--brand);
+  box-shadow: 0 8px 24px rgba(8, 127, 112, 0.1);
+}
+
+.dkt-accordion summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 15px 18px;
+  background: linear-gradient(135deg, rgba(8, 127, 112, 0.06) 0%, rgba(15, 118, 110, 0.02) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  user-select: none;
+}
+
+.dkt-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.dkt-accordion[open] summary {
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(135deg, rgba(8, 127, 112, 0.12) 0%, rgba(15, 118, 110, 0.05) 100%);
+}
+
+.dkt-sum-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.dkt-code-badge {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.dkt-code-badge.is-change {
+  background: #0f4c81;
+}
+
+.dkt-code-badge.is-org {
+  background: #b45309;
+}
+
+.dkt-sum-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.dkt-sum-sub {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.dkt-sum-arrow {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--brand);
+  white-space: nowrap;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(8, 127, 112, 0.1);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dkt-accordion[open] .dkt-sum-arrow {
+  background: var(--brand);
+  color: #ffffff;
+}
+
+.dkt-body {
+  padding: 18px 20px;
+}
+
+.dkt-meta-box {
+  background: rgba(15, 23, 42, 0.035);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.dkt-meta-box p {
+  margin: 4px 0;
+}
+
+.dkt-table-wrap {
+  overflow-x: auto;
+  margin: 14px 0 22px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.dkt-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+  font-size: 0.9rem;
+}
+
+.dkt-table th {
+  background: var(--navy);
+  color: #ffffff;
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.dkt-table td {
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.dkt-table tr:nth-child(even) td {
+  background: rgba(15, 23, 42, 0.02);
+}
+
+
 
 
 
