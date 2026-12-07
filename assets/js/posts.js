@@ -1699,6 +1699,158 @@ const DANH_SACH_BAO_GIA_CKS = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 29,
+    tieuDe: "Hướng dẫn thủ tục giải thể Doanh Nghiệp trên cổng thông tin quốc gia về đăng ký doanh nghiệp Mới nhất 2026",
+    chuDe: "Thuế & Kê khai",
+    ngayDang: "07/12/2026",
+    tacGia: "VinhND (Nguồn: Phương Vũ)",
+    anh: "assets/img/giai-the-dn/cover.jpg",
+    tomTat: "Hướng dẫn ngắn gọn, tập trung xử lý đúng từng bước nộp hồ sơ thông báo quyết định giải thể doanh nghiệp online tại dangkyquamang.dkkd.gov.vn bằng VNeID (mới nhất 2026). Kèm video đã crop sắc nét và 15 ảnh phóng to từng thao tác. Nguồn: Phương Vũ.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(24, 119, 242, 0.1) 0%, rgba(8, 127, 112, 0.1) 100%); border: 1px solid rgba(24, 119, 242, 0.28); border-left: 4px solid #1877f2; padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0; font-weight: 700; color: #1877f2; font-size: 0.95rem;">🔵 Theo dõi Fanpage VinhND để cập nhật nhanh hướng dẫn Thuế, ĐKDN &amp; Chữ ký số!</p>
+          <p style="margin: 4px 0 0; font-size: 0.88rem; color: var(--text-muted);">Chia sẻ thực chiến thủ tục giải thể, thay đổi đăng ký kinh doanh, VNeID và xử lý lỗi ký số mỗi ngày.</p>
+        </div>
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; background: #1877f2; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>Theo dõi Fanpage Facebook ↗</span>
+        </a>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); padding: 16px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
+        <p style="margin: 0; font-weight: 800; color: var(--brand);">⚠️ KIỂM TRA TRẠNG THÁI DOANH NGHIỆP TRƯỚC KHI NỘP (RẤT QUAN TRỌNG):</p>
+        <ul style="margin: 8px 0 0; padding-left: 20px; font-size: 0.94rem; line-height: 1.65;">
+          <li><strong>Doanh nghiệp đang ở trạng thái <code>03/06</code>:</strong> Làm thủ tục bên Thuế theo <strong>mẫu Thông báo 24/ĐK-TCT</strong> <em>(chấm dứt hiệu lực mã số thuế)</em>.</li>
+          <li><strong>Doanh nghiệp đang hoạt động bình thường:</strong> Nộp hồ sơ <strong>Thông báo quyết định giải thể</strong> trực tuyến tại Cổng thông tin quốc gia về đăng ký doanh nghiệp: <a href="https://dangkyquamang.dkkd.gov.vn/" target="_blank" rel="noopener"><strong>https://dangkyquamang.dkkd.gov.vn/ ↗</strong></a>.</li>
+        </ul>
+      </div>
+
+      <img src="assets/img/giai-the-dn/01_mau24_thue.jpg" alt="Phân biệt trường hợp doanh nghiệp trạng thái 03/06 làm mẫu 24/ĐK-TCT trước khi giải thể" class="post-img-step">
+      <p class="img-caption">Lưu ý phân biệt: DN trạng thái 03/06 cần xử lý mẫu Thông báo 24; DN hoạt động bình thường nộp trực tiếp trên Cổng ĐKDN</p>
+
+      <div style="background: rgba(15, 23, 42, 0.04); border: 1px solid var(--border); padding: 14px 18px; border-radius: 10px; margin-bottom: 22px;">
+        <p style="margin: 0 0 6px; font-weight: 700; color: var(--text);">📌 Cần chuẩn bị sẵn trước khi bấm nộp (để không bị kẹt giữa chừng):</p>
+        <ol style="margin: 0; padding-left: 20px; font-size: 0.93rem; line-height: 1.65;">
+          <li>Tài khoản định danh điện tử <strong>VNeID</strong> của <strong>người được ủy quyền</strong> nộp hồ sơ.</li>
+          <li><strong>2 file PDF</strong>: (1) <em>Thông báo / Nghị quyết / Quyết định giải thể</em>; (2) <em>Giấy ủy quyền</em> cho người nộp hồ sơ.</li>
+          <li><strong>Số CCCD, Số điện thoại, Email</strong> của Người đại diện pháp luật và <strong>Số quyết định, ngày quyết định, lý do giải thể</strong>.</li>
+        </ol>
+      </div>
+
+      <h3>🎬 Video hướng dẫn thực hành trực tiếp (Đã crop màn hình sắc nét · Nguồn: Phương Vũ)</h3>
+      <div style="background: #0b1a2b; border: 1px solid rgba(43, 212, 174, 0.35); border-radius: 14px; padding: 12px; margin: 12px 0 26px; box-shadow: var(--shadow-md);">
+        <video controls playsinline preload="metadata" poster="assets/img/giai-the-dn/cover.jpg" style="width: 100%; border-radius: 10px; display: block; background: #000;">
+          <source src="assets/video/thu-tuc-giai-the-dn-2026.mp4" type="video/mp4">
+          Trình duyệt của bạn chưa hỗ trợ phát video HTML5.
+        </video>
+        <p style="margin: 10px 4px 2px; font-size: 0.86rem; color: #cbd5e1; text-align: center;">
+          📽️ <strong>Video hướng dẫn thủ tục giải thể DN trên Cổng ĐKDN quốc gia</strong> · Thời lượng: 4 phút 02 giây · <em>Nguồn: Phương Vũ</em>
+        </p>
+      </div>
+
+      <h3>📋 5 Bước thực hiện nộp hồ sơ giải thể online (Ảnh phóng to từng bước)</h3>
+
+      <h4>Bước 1: Đăng nhập VNeID &amp; Tìm kiếm doanh nghiệp cần giải thể</h4>
+      <ul>
+        <li>Truy cập <a href="https://dangkyquamang.dkkd.gov.vn/" target="_blank" rel="noopener"><strong>https://dangkyquamang.dkkd.gov.vn/ ↗</strong></a> và đăng nhập bằng <strong>tài khoản VNeID</strong> của người được ủy quyền.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/02_trangchu_dkkd.jpg" alt="Bước 1a: Giao diện Cổng thông tin quốc gia về đăng ký doanh nghiệp sau khi đăng nhập VNeID" class="post-img-step">
+      <p class="img-caption">Hình 1a: Đăng nhập thành công vào Cổng thông tin quốc gia về ĐKDN bằng VNeID</p>
+
+      <ul>
+        <li>Trên thanh menu chọn <strong>ĐĂNG KÝ DOANH NGHIỆP</strong> &rarr; tích chọn <strong>“Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc”</strong> &rarr; bấm <strong>“Tiếp theo”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/03_chon_thay_doi.jpg" alt="Bước 1b: Chọn Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc" class="post-img-step">
+      <p class="img-caption">Hình 1b: Tích chọn "Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc" rồi bấm Tiếp theo</p>
+
+      <ul>
+        <li>Nhập <strong>Mã số doanh nghiệp</strong> &rarr; bấm <strong>“Tìm kiếm”</strong> &rarr; kiểm tra đúng tên công ty hiện ra &rarr; bấm <strong>“Tiếp theo”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/04_tim_ma_so_dn.jpg" alt="Bước 1c: Nhập Mã số doanh nghiệp và bấm Tìm kiếm" class="post-img-step">
+      <p class="img-caption">Hình 1c: Nhập Mã số doanh nghiệp, bấm Tìm kiếm để hệ thống tự tải thông tin công ty</p>
+
+      <h4>Bước 2: Chọn vai trò người nộp &amp; Loại đăng ký “Thông báo quyết định giải thể”</h4>
+      <ul>
+        <li>Mục <em>Vai trò người nộp hồ sơ</em>: tích <strong>“Người được ủy quyền”</strong>.</li>
+        <li>Mục <em>Thông tin về Người đại diện pháp luật</em>: điền đầy đủ <strong>Số giấy tờ pháp lý (CCCD)</strong>, <strong>Số điện thoại</strong> và <strong>Email</strong> &rarr; bấm <strong>“Tiếp theo”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/05_vai_tro_nguoi_nop.jpg" alt="Bước 2a: Tích chọn Người được ủy quyền và nhập CCCD, SĐT, Email người đại diện pháp luật" class="post-img-step">
+      <p class="img-caption">Hình 2a: Chọn "Người được ủy quyền" và nhập CCCD, SĐT, Email của Người đại diện pháp luật</p>
+
+      <ul>
+        <li>Tại màn hình <em>Chọn loại đăng ký thay đổi</em>: tích <strong>“Thông báo quyết định giải thể”</strong> &rarr; bấm <strong>“Tiếp theo”</strong> &rarr; bấm <strong>“Bắt đầu”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/06_chon_giai_the.jpg" alt="Bước 2b: Tích chọn Thông báo quyết định giải thể" class="post-img-step">
+      <p class="img-caption">Hình 2b: Tích chọn "Thông báo quyết định giải thể" rồi bấm Tiếp theo &rarr; Bắt đầu</p>
+
+      <h4>Bước 3: Hoàn thiện 3 khối dữ liệu bên trái màn hình</h4>
+      <ul>
+        <li><strong>Khối 1 – Thông tin quyết định giải thể:</strong> Điền <strong>Số quyết định</strong>, <strong>Ngày quyết định</strong>, <strong>Lý do giải thể</strong> &rarr; bấm <strong>“Lưu”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/07_thong_tin_giai_the.jpg" alt="Bước 3a: Nhập Số quyết định, Ngày quyết định, Lý do giải thể và bấm Lưu" class="post-img-step">
+      <p class="img-caption">Hình 3a: Điền Số quyết định, Ngày quyết định, Lý do giải thể và bấm Lưu</p>
+
+      <ul>
+        <li><strong>Khối 2 – Thông tin Ủy quyền:</strong> Kéo xuống phần <em>Người có thẩm quyền ký giấy đề nghị ĐKDN</em> &rarr; tích chọn <strong>“Đối chiếu với CSDL quốc gia về dân cư”</strong>. Chờ hệ thống hiện thông báo xanh <strong>“Xác minh thông tin thành công / Khớp với CSDL quốc gia về dân cư”</strong> &rarr; bấm <strong>“Lưu”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/08_doi_chieu_csdl.jpg" alt="Bước 3b: Tích Đối chiếu với CSDL quốc gia về dân cư và kiểm tra báo xanh Khớp dữ liệu" class="post-img-step">
+      <p class="img-caption">Hình 3b: Tích đối chiếu CSDL quốc gia về dân cư đến khi báo xanh "Khớp với CSDLQG về dân cư" rồi Lưu</p>
+
+      <ul>
+        <li><strong>Khối 3 – Người nộp hồ sơ:</strong> Chọn vai trò <strong>“Người được ủy quyền”</strong> &rarr; bấm <strong>“Sao chép thông tin đăng ký tài khoản”</strong> &rarr; chọn/chỉnh lại <strong>Địa chỉ liên lạc</strong> chính xác &rarr; bấm <strong>“Lưu”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/09_nguoi_nop_ho_so.jpg" alt="Bước 3c: Sao chép thông tin đăng ký tài khoản cho Người nộp hồ sơ và chọn lại Địa chỉ liên lạc" class="post-img-step">
+      <p class="img-caption">Hình 3c: Bấm "Sao chép thông tin đăng ký tài khoản", rà lại Địa chỉ liên lạc rồi Lưu</p>
+
+      <h4>Bước 4: Đính kèm 2 nhóm văn bản (Chọn đúng Loại đính kèm)</h4>
+      <ul>
+        <li>Vào mục <strong>VĂN BẢN ĐÍNH KÈM</strong> ở khối dữ liệu bên trái để tải lên lần lượt 2 bộ tài liệu:</li>
+        <li><strong>Nhóm 1 (Quyết định giải thể):</strong> Chọn mục Thông báo/Nghị quyết/Quyết định giải thể &rarr; nhập <code>Số tài liệu: 1</code> &rarr; <strong>Lưu</strong> &rarr; <strong>Đóng</strong> &rarr; bấm <strong>Chọn tệp</strong> &rarr; <strong>Tải lên</strong> &rarr; ở cột <em>Loại đính kèm</em> chọn <strong>“Thông báo, nghị quyết, quyết định...”</strong> &rarr; bấm <strong>Lưu</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/10a_dinh_kem_qd.jpg" alt="Bước 4a: Đính kèm file Quyết định giải thể và chọn loại đính kèm Thông báo" class="post-img-step">
+      <p class="img-caption">Hình 4a: Tải lên file Quyết định giải thể và chọn đúng loại đính kèm "Thông báo, nghị quyết, quyết định..."</p>
+
+      <ul>
+        <li><strong>Nhóm 2 (Giấy ủy quyền):</strong> Tiếp tục vào <strong>Văn bản đính kèm</strong> &rarr; thêm tài liệu Giấy ủy quyền &rarr; <strong>Lưu</strong> &rarr; <strong>Đóng</strong> &rarr; <strong>Chọn tệp</strong> &rarr; <strong>Tải lên</strong> &rarr; ở cột <em>Loại đính kèm</em> chọn <strong>“Khác”</strong> &rarr; bấm <strong>Lưu</strong> &rarr; bấm <strong>“Trở về”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/10b_dinh_kem_uq.jpg" alt="Bước 4b: Đính kèm Giấy ủy quyền và chọn loại đính kèm Khác" class="post-img-step">
+      <p class="img-caption">Hình 4b: Tải lên file Giấy ủy quyền, chọn loại đính kèm "Khác" rồi Lưu và Trở về</p>
+
+      <h4>Bước 5: Kiểm tra (Chuẩn bị), Nộp hồ sơ &amp; Tải Giấy biên nhận</h4>
+      <ul>
+        <li>Bấm nút <strong>“Chuẩn bị”</strong> để hệ thống kiểm tra toàn bộ hồ sơ. Khi màn hình xác nhận hiện ra, bấm <strong>“Nộp hồ sơ vào Phòng Đăng ký kinh doanh”</strong>.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/11_chuan_bi_nop.jpg" alt="Bước 5a: Kiểm tra khối dữ liệu đã tích xanh và bấm Nộp hồ sơ vào Phòng ĐKKD" class="post-img-step">
+      <p class="img-caption">Hình 5a: Sau khi tất cả mục bên trái hiện tích xanh, bấm "Nộp hồ sơ vào Phòng ĐKKD"</p>
+
+      <ul>
+        <li>Hộp thoại xác nhận hiện lên, bấm <strong>“OK”</strong> để hoàn tất gửi hồ sơ.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/12_xac_nhan_ok.jpg" alt="Bước 5b: Bấm OK để xác nhận nộp hồ sơ vào Phòng Đăng ký kinh doanh" class="post-img-step">
+      <p class="img-caption">Hình 5b: Bấm "OK" xác nhận gửi hồ sơ lên Phòng Đăng ký kinh doanh</p>
+
+      <ul>
+        <li>Để kiểm tra lại và lấy biên nhận: vào <strong>DANH SÁCH HỒ SƠ ĐĂNG KÝ</strong> &rarr; ở mục <em>Hình thức đăng ký</em> chọn <strong>“Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đvtt”</strong> &rarr; bấm <strong>“Lọc hồ sơ”</strong> &rarr; kiểm tra cột trạng thái đã chuyển sang <strong>“Đang nộp”</strong> và bấm <strong>“Giấy biên nhận”</strong> ở cột cuối để tải về gửi doanh nghiệp.</li>
+      </ul>
+      <img src="assets/img/giai-the-dn/13_loc_giay_bien_nhan.jpg" alt="Bước 5c: Lọc hồ sơ tại Danh sách hồ sơ đăng ký, kiểm tra trạng thái Đang nộp và tải Giấy biên nhận" class="post-img-step">
+      <p class="img-caption">Hình 5c: Lọc lại hồ sơ trong Danh sách hồ sơ đăng ký để tải "Giấy biên nhận"</p>
+
+      <img src="assets/img/giai-the-dn/14_giay_tiep_nhan.jpg" alt="Mẫu Giấy tiếp nhận hồ sơ và hẹn trả kết quả sau khi nộp thành công hồ sơ giải thể doanh nghiệp" class="post-img-step" style="max-width: 680px; margin: 14px auto 8px;">
+      <p class="img-caption">Hình 5d: Giấy tiếp nhận hồ sơ và hẹn trả kết quả tải về sau khi nộp thành công</p>
+
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 15px 18px; border-radius: 10px; margin: 22px 0;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: #b45309;">🛠️ XỬ LÝ NHANH 3 VƯỚNG MẮC HAY GẶP KHI NỘP HỒ SƠ GIẢI THỂ:</p>
+        <ul style="margin: 0; padding-left: 20px; font-size: 0.93rem; line-height: 1.65;">
+          <li><strong>Không khớp CSDL quốc gia về dân cư:</strong> Kiểm tra lại Họ tên (viết HOA có dấu hoặc đúng định dạng VNeID), Ngày sinh, Giới tính và Số CCCD 12 số của người ủy quyền/người ký khớp hoàn toàn với dữ liệu căn cước mới nhất.</li>
+          <li><strong>Không bấm được nút “Nộp hồ sơ vào Phòng ĐKKD”:</strong> Kiểm tra cột <em>Khối dữ liệu</em> bên trái xem đủ 4 dấu tích xanh chưa (đặc biệt là đã chọn <em>Loại đính kèm</em> cho từng file PDF và bấm <em>Chuẩn bị</em> chưa).</li>
+          <li><strong>Nhầm loại văn bản đính kèm:</strong> File Nghị quyết/Quyết định giải thể chọn loại <em>Thông báo, nghị quyết, quyết định...</em>; file Giấy ủy quyền chọn loại <em>Khác</em> rồi mới bấm <em>Lưu</em>.</li>
+        </ul>
+      </div>
+
+      <blockquote>💬 Cần hỗ trợ gia hạn Chữ ký số, xử lý vướng mắc thủ tục giải thể doanh nghiệp, khóa mã số thuế (mẫu 24/ĐK-TCT) hoặc lỗi nộp hồ sơ qua mạng? Liên hệ ngay <strong>VinhND – Hotline / Zalo: 0888 999 637</strong> để được hỗ trợ Ultraviewer nhanh chóng!</blockquote>
+    `
+  },
+  {
     id: 28,
     tieuDe: "Hướng dẫn chi tiết cách kê khai 05-QTT-TNCN trên cổng DVCQG dichvucong.gov.vn Mới nhất 2026",
     chuDe: "Hướng dẫn dichvucong.gov.vn",

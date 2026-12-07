@@ -102,13 +102,26 @@ def rewrite_relative_paths(content_html: str) -> str:
     return out
 
 
-def get_og_image_url(post: dict) -> str:
+def get_og_image_meta(post: dict) -> tuple[str, int, int]:
     anh = (post.get("anh") or "").strip()
     if anh and not anh.lower().endswith(".svg"):
         full_file = ROOT / anh
         if full_file.exists():
-            return f"{SITE_URL}/{anh.lstrip('/')}"
-    return f"{SITE_URL}/assets/img/og-default.png"
+            try:
+                with Image.open(full_file) as im:
+                    w, h = im.size
+            except Exception:
+                w, h = 1200, 630
+            return f"{SITE_URL}/{anh.lstrip('/')}", w, h
+    return f"{SITE_URL}/assets/img/og-default.png", 1200, 630
+
+
+def to_iso_date(date_str: str) -> str:
+    m = re.match(r"^(\d{2})/(\d{2})/(\d{4})$", (date_str or "").strip())
+    if m:
+        d, mo, y = m.groups()
+        return f"{y}-{mo}-{d}T09:00:00+07:00"
+    return "2026-12-07T09:00:00+07:00"
 
 
 def build_seri_nav_html(post: dict, seri_posts: list) -> str:
@@ -198,10 +211,26 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
     author = post["tacGia"]
     date = post["ngayDang"]
     canonical_url = f"{SITE_URL}/p/{post_id}.html"
-    og_image = get_og_image_url(post)
+    og_image, og_w, og_h = get_og_image_meta(post)
+    iso_date = to_iso_date(date)
     content_html = rewrite_relative_paths(post["noiDungChiTiet"])
     seri_nav_html = build_seri_nav_html(post, seri_posts)
     other_posts_html = build_other_posts_html(post, guide_posts)
+
+    schema_json = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": title,
+        "description": desc,
+        "image": [og_image],
+        "datePublished": iso_date,
+        "dateModified": iso_date,
+        "author": {"@type": "Person", "name": author},
+        "publisher": {"@type": "Organization", "name": "VinhND Tax & BHXH"},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": canonical_url},
+        "articleSection": post["chuDe"],
+        "inLanguage": "vi-VN",
+    }, ensure_ascii=False)
 
     if post.get("seriId") == "dvc-tncn":
         breadcrumb_html = (
@@ -245,12 +274,22 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
   <meta property="og:title" content="{esc_title}">
   <meta property="og:description" content="{esc_desc}">
   <meta property="og:image" content="{og_image}">
+  <meta property="og:image:secure_url" content="{og_image}">
+  <meta property="og:image:width" content="{og_w}">
+  <meta property="og:image:height" content="{og_h}">
+  <meta property="og:image:alt" content="{esc_title}">
+  <meta property="article:published_time" content="{iso_date}">
+  <meta property="article:section" content="{html.escape(post['chuDe'], quote=True)}">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc_title}">
   <meta name="twitter:description" content="{esc_desc}">
   <meta name="twitter:image" content="{og_image}">
+  <meta name="twitter:image:alt" content="{esc_title}">
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">{schema_json}</script>
 
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
   <link rel="stylesheet" href="../assets/css/style.css?v={CACHE_VER}">
