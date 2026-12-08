@@ -1696,6 +1696,649 @@ const DANH_SACH_BAO_GIA_CKS = [
   }
 ];
 
+function renderFeePricingTable(title, discountLabel, rows, includeInitNote = true) {
+  const initCol = includeInitNote ? "Phí khởi tạo (tính 1 lần)" : "Phí khởi tạo";
+  const bodyRows = rows.map((r, i) => {
+    const isHighlight = r[5];
+    const bg = isHighlight ? "rgba(43, 212, 174, 0.08)" : (i % 2 === 0 ? "#ffffff" : "var(--paper)");
+    return `
+            <tr style="background: ${bg}; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px; font-weight: ${isHighlight ? "700" : "600"}; color: ${isHighlight ? "var(--brand)" : "var(--text)"};">${r[0]}</td>
+              <td style="padding: 10px 10px; text-align: right; color: var(--text-muted);">${r[1]}</td>
+              <td style="padding: 10px 10px; text-align: right; color: var(--text-muted);">${r[2]}</td>
+              <td style="padding: 10px 10px; text-align: right; color: var(--text-muted);">${r[3]}</td>
+              <td style="padding: 10px 10px; text-align: right; color: #ef4444; font-weight: 600;">-${r[4]}</td>
+              <td style="padding: 10px 12px; text-align: right; font-weight: 700; color: var(--brand); font-size: 1rem;">${r[6]}</td>
+            </tr>`;
+  }).join("");
+
+  return `
+      <h3 style="color: var(--brand); margin: 22px 0 10px; font-size: 1.08rem;">${title} <span style="display:inline-block; background: rgba(239, 68, 68, 0.12); color: #dc2626; font-size: 0.78rem; padding: 2px 8px; border-radius: 999px; margin-left: 6px;">Giảm ${discountLabel}</span></h3>
+      <div style="overflow-x: auto; margin-bottom: 20px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 600px; font-size: 0.9rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 11px 12px; text-align: left; font-size: 0.82rem; text-transform: uppercase;">Gói cước</th>
+              <th style="padding: 11px 10px; text-align: right; font-size: 0.82rem; text-transform: uppercase;">Phí DV</th>
+              <th style="padding: 11px 10px; text-align: right; font-size: 0.82rem; text-transform: uppercase;">${initCol}</th>
+              <th style="padding: 11px 10px; text-align: right; font-size: 0.82rem; text-transform: uppercase;">Tổng phí</th>
+              <th style="padding: 11px 10px; text-align: right; font-size: 0.82rem; text-transform: uppercase;">Giảm ${discountLabel}</th>
+              <th style="padding: 11px 12px; text-align: right; font-size: 0.82rem; text-transform: uppercase; color: var(--mint);">Thanh toán</th>
+            </tr>
+          </thead>
+          <tbody>${bodyRows}
+          </tbody>
+        </table>
+      </div>`;
+}
+
+function renderSimplePricingTable(title, discountLabel, rows) {
+  const bodyRows = rows.map((r, i) => {
+    const isHighlight = r[4];
+    const bg = isHighlight ? "rgba(43, 212, 174, 0.08)" : (i % 2 === 0 ? "#ffffff" : "var(--paper)");
+    return `
+            <tr style="background: ${bg}; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 14px; font-weight: ${isHighlight ? "700" : "600"}; color: ${isHighlight ? "var(--brand)" : "var(--text)"};">${r[0]}</td>
+              <td style="padding: 10px 12px; text-align: right; color: var(--text-muted);">${r[1]}</td>
+              <td style="padding: 10px 12px; text-align: right; color: #ef4444; font-weight: 600;">-${r[2]}</td>
+              <td style="padding: 10px 14px; text-align: right; font-weight: 700; color: var(--brand); font-size: 1rem;">${r[3]}</td>
+            </tr>`;
+  }).join("");
+
+  return `
+      <h3 style="color: var(--brand); margin: 22px 0 10px; font-size: 1.08rem;">${title} <span style="display:inline-block; background: rgba(239, 68, 68, 0.12); color: #dc2626; font-size: 0.78rem; padding: 2px 8px; border-radius: 999px; margin-left: 6px;">Giảm ${discountLabel}</span></h3>
+      <div style="overflow-x: auto; margin-bottom: 20px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 480px; font-size: 0.92rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 11px 14px; text-align: left; font-size: 0.82rem; text-transform: uppercase;">Gói cước</th>
+              <th style="padding: 11px 12px; text-align: right; font-size: 0.82rem; text-transform: uppercase;">Giá niêm yết</th>
+              <th style="padding: 11px 12px; text-align: right; font-size: 0.82rem; text-transform: uppercase;">Giảm ${discountLabel}</th>
+              <th style="padding: 11px 14px; text-align: right; font-size: 0.82rem; text-transform: uppercase; color: var(--mint);">Thanh toán</th>
+            </tr>
+          </thead>
+          <tbody>${bodyRows}
+          </tbody>
+        </table>
+      </div>`;
+}
+
+function renderVendorQuoteCta(serviceName) {
+  return `
+      <div style="background: var(--navy); color: #fff; padding: 20px; border-radius: 12px; text-align: center; margin-top: 24px;">
+        <h4 style="font-size: 1.15rem; color: var(--mint); margin-bottom: 6px;">ĐĂNG KÝ CẤP MỚI &amp; GIA HẠN ${serviceName.toUpperCase()}</h4>
+        <p style="font-size: 0.92rem; color: #cbd5e1; margin-bottom: 16px;">Hỗ trợ khởi tạo mẫu, thông báo phát hành &amp; kết nối chữ ký số nhanh qua Ultraviewer 24/7</p>
+        <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding: 9px 22px; font-size: 0.92rem;">
+            <span>💬 Chat Zalo Đặt Mua: 0888 999 637</span>
+          </a>
+          <a href="tel:0888999637" class="btn btn-outline" style="padding: 9px 22px; font-size: 0.92rem;">
+            <span>📞 Hotline: 0888 999 637</span>
+          </a>
+        </div>
+      </div>`;
+}
+
+function renderSoftdreamsAnnualFeeNotice() {
+  return `
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 15px 18px; border-radius: 10px; margin: 20px 0;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: #b45309;">⚠️ CÔNG VĂN SỐ 0123112026/TB-SDS (NGÀY 23/11/2026): CHÍNH SÁCH PHÍ BẢO TRÌ, NÂNG CẤP HẰNG NĂM</p>
+        <ul style="margin: 0 0 12px; padding-left: 20px; font-size: 0.92rem; line-height: 1.6;">
+          <li><strong>Khách hàng mới (từ 01/12/2026):</strong> Gói khởi tạo đã bao gồm <strong>12 tháng sử dụng năm đầu</strong>; áp dụng phí nâng cấp, bảo trì từ <strong>năm thứ 2</strong> trở đi (tính từ ngày CQT chấp nhận Mẫu 01/ĐKTĐ-HĐĐT hoặc ngày kích hoạt gói Diamond).</li>
+          <li><strong>Khách hàng hiện hữu (trước 01/12/2026):</strong> Bắt đầu áp dụng khi gia hạn/mua thêm kể từ ngày <strong>01/01/2027</strong>.</li>
+          <li><strong>Mức phí nâng cấp, bảo trì hằng năm (từ năm thứ 2):</strong>
+            <strong>01 năm: 500.000đ</strong> (Gói Diamond: 1.100.000đ) ·
+            <strong>02 năm: 950.000đ</strong> (Gói Diamond: 1.550.000đ) ·
+            <strong>03 năm: 1.350.000đ</strong> (Gói Diamond: 1.950.000đ).</li>
+          <li><strong>Lưu ý miễn trùng:</strong> Khách hàng sử dụng nhiều phần mềm trong hệ sinh thái Softdreams chỉ thu phí bảo trì đối với <strong>01 phần mềm</strong> (không áp dụng gói Combo Hộ kinh doanh).</li>
+        </ul>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px;">
+          <a href="assets/docs/cong-van-0123112026-tb-sds-easyinvoice.pdf" download="Cong-van-0123112026-TB-SDS-Phi-Bao-Tri-EasyInvoice.pdf" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; background: #d97706; color: #ffffff; font-weight: 700; font-size: 0.86rem; text-decoration: none;">
+            <span>⬇ Tải Công Văn 0123112026/TB-SDS (PDF dấu đỏ)</span>
+          </a>
+          <a href="assets/docs/cong-van-0123112026-tb-sds-easyinvoice.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; background: #ffffff; color: #b45309; border: 1.5px solid #d97706; font-weight: 700; font-size: 0.86rem; text-decoration: none;">
+            <span>👁 Xem trực tiếp Công văn ↗</span>
+          </a>
+        </div>
+        <details class="dkt-accordion" style="margin-bottom: 0; background: #ffffff;">
+          <summary style="padding: 11px 14px;">
+            <div class="dkt-sum-left">
+              <span class="dkt-code-badge is-org">Văn bản gốc</span>
+              <span class="dkt-sum-title" style="font-size: 0.92rem;">Xem ảnh chụp 3 trang Công văn 0123112026/TB-SDS có dấu đỏ Softdreams</span>
+            </div>
+            <span class="dkt-sum-arrow">Bấm xem ▾</span>
+          </summary>
+          <div class="dkt-body" style="padding: 14px;">
+            <img src="assets/img/pricing/cv-easyinvoice-p1.jpg" alt="Công văn 0123112026/TB-SDS Softdreams trang 1" class="post-img-step">
+            <p class="img-caption">Trang 1: Đối tượng áp dụng và bảng mức chi phí bảo trì, nâng cấp</p>
+            <img src="assets/img/pricing/cv-easyinvoice-p2.jpg" alt="Công văn 0123112026/TB-SDS Softdreams trang 2" class="post-img-step">
+            <p class="img-caption">Trang 2: Thời điểm áp dụng từ 01/12/2026 (khách mới) và 01/01/2027 (khách hiện hữu)</p>
+            <img src="assets/img/pricing/cv-easyinvoice-p3.jpg" alt="Công văn 0123112026/TB-SDS Softdreams trang 3 dấu đỏ" class="post-img-step">
+            <p class="img-caption">Trang 3: Xác nhận ký đóng dấu đỏ của Giám đốc Công ty Softdreams</p>
+          </div>
+        </details>
+      </div>`;
+}
+
+// ================= BẢNG BÁO GIÁ HÓA ĐƠN ĐIỆN TỬ (5 bài viết: 31..35) =================
+const DANH_SACH_BAO_GIA_HDDT = [
+  {
+    id: 31,
+    nhaCungCap: "Tổng Hợp 4 Nhà Mạng",
+    tieuDe: "Bảng tổng hợp Báo giá Hóa đơn điện tử 4 nhà mạng uy tín (Viettel, M-Invoice, Cyberbill, EasyInvoice 2026)",
+    chuDe: "Báo giá Hóa đơn điện tử",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/cover-hddt.jpg",
+    tomTat: "So sánh nhanh giá cấp mới & gia hạn Hóa đơn điện tử Viettel S-Invoice, M-Invoice, Cyberbill và EasyInvoice (giảm 15%–25%), kèm lưu ý phí khởi tạo & bảo trì mới nhất 2026.",
+    noiDungChiTiet: `
+      <p style="font-size: 1.02rem; line-height: 1.65; margin-bottom: 16px;">Tổng hợp nhanh mức giá thanh toán thực tế sau chiết khấu <strong>15% – 25%</strong> của 4 phần mềm Hóa đơn điện tử phổ biến nhất hiện nay (chuẩn Nghị định 123 &amp; Thông tư 78).</p>
+      <div style="background: rgba(43, 212, 174, 0.1); border-left: 4px solid var(--mint); padding: 12px 16px; border-radius: 6px; margin-bottom: 20px;">
+        <strong>⭐ Hỗ trợ trọn gói từ VinhND:</strong> Tư vấn chọn gói tiết kiệm, khởi tạo tài khoản, thiết kế mẫu hóa đơn, hỗ trợ nộp tờ khai đăng ký sử dụng 01/ĐKTĐ-HĐĐT và ghép ký số Token/HSM.
+      </div>
+      <div style="overflow-x: auto; margin-bottom: 22px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 640px; font-size: 0.92rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 11px 12px; text-align: left;">Nhà cung cấp</th>
+              <th style="padding: 11px 10px; text-align: center;">Chiết khấu</th>
+              <th style="padding: 11px 10px; text-align: right;">Cấp mới 300 HĐ</th>
+              <th style="padding: 11px 10px; text-align: right;">Cấp mới 500 HĐ</th>
+              <th style="padding: 11px 10px; text-align: right;">Cấp mới 1.000 HĐ</th>
+              <th style="padding: 11px 10px; text-align: right;">Gia hạn 500 HĐ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>Viettel S-Invoice</strong><br><a href="post.html?id=32" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">15%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">782.850đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">911.200đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.186.600đ</td>
+              <td style="padding: 10px; text-align: right;">486.200đ</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>M-Invoice</strong><br><a href="post.html?id=33" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">20% – 25%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">675.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">765.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">952.500đ</td>
+              <td style="padding: 10px; text-align: right;">336.000đ</td>
+            </tr>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>Cyberbill</strong><br><a href="post.html?id=34" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">20%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">784.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.000.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.360.000đ</td>
+              <td style="padding: 10px; text-align: right;">600.000đ</td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 12px;"><strong>EasyInvoice</strong><br><a href="post.html?id=35" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">15%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">816.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">977.500đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.360.000đ</td>
+              <td style="padding: 10px; text-align: right;">552.500đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>Gói siêu tiết kiệm khởi nghiệp:</strong> M-Invoice có gói <strong>200 HĐ cấp mới chỉ 450.000đ</strong> (miễn phí DV, chỉ tính phí khởi tạo sau giảm 25%); Viettel S-Invoice có gói <strong>100 HĐ cấp mới 544.000đ</strong>.</li>
+        <li><strong>Lưu ý EasyInvoice từ 01/12/2026:</strong> Khách mới miễn phí bảo trì năm đầu; khách gia hạn áp dụng thêm phí nâng cấp, bảo trì phần mềm hằng năm (500.000đ/năm; 950.000đ/2 năm; 1.350.000đ/3 năm).</li>
+      </ul>
+      ${renderVendorQuoteCta("Hóa đơn điện tử")}
+    `
+  },
+  {
+    id: 32,
+    nhaCungCap: "Viettel S-Invoice",
+    tieuDe: "Bảng giá Hóa đơn điện tử Viettel S-Invoice (Giảm 15% - Cấp mới & Gia hạn 2026)",
+    chuDe: "Báo giá Hóa đơn điện tử",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/viettel-sinvoice.jpg",
+    tomTat: "Bảng giá chính thức Hóa đơn điện tử Viettel S-Invoice mới nhất 2026: ưu đãi giảm 15% cho cả gói cấp mới (100–10.000 HĐ) và gia hạn (từ 357.850đ).",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/viettel-sinvoice.jpg" alt="Báo giá Hóa đơn điện tử Viettel S-Invoice" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p>Hệ thống <strong>Viettel S-Invoice</strong> đáp ứng đầy đủ nghiệp vụ hóa đơn điện tử có mã/không mã, hóa đơn khởi tạo từ máy tính tiền, hỗ trợ ký bằng USB Token hoặc HSM Viettel. Chiết khấu trực tiếp <strong>15%</strong> khi đăng ký qua Đại lý VinhND.</p>
+      ${renderFeePricingTable("1. Bảng giá Viettel S-Invoice – CẤP MỚI", "15%", [
+        ["Gói 100 hóa đơn điện tử", "140.000đ", "500.000đ", "640.000đ", "96.000đ", false, "544.000đ"],
+        ["Gói 200 hóa đơn điện tử", "280.000đ", "500.000đ", "780.000đ", "117.000đ", false, "663.000đ"],
+        ["Gói 300 hóa đơn điện tử", "421.000đ", "500.000đ", "921.000đ", "138.150đ", false, "782.850đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "572.000đ", "500.000đ", "1.072.000đ", "160.800đ", true, "911.200đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "896.000đ", "500.000đ", "1.396.000đ", "209.400đ", true, "1.186.600đ"],
+        ["Gói 2.000 hóa đơn điện tử", "1.350.000đ", "500.000đ", "1.850.000đ", "277.500đ", false, "1.572.500đ"],
+        ["Gói 3.000 hóa đơn điện tử", "1.900.000đ", "500.000đ", "2.400.000đ", "360.000đ", false, "2.040.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "2.883.000đ", "500.000đ", "3.383.000đ", "507.450đ", false, "2.875.550đ"],
+        ["Gói 7.000 hóa đơn điện tử", "3.834.000đ", "500.000đ", "4.334.000đ", "650.100đ", false, "3.683.900đ"],
+        ["Gói 10.000 hóa đơn điện tử", "4.773.000đ", "500.000đ", "5.273.000đ", "790.950đ", false, "4.482.050đ"]
+      ], true)}
+      ${renderFeePricingTable("2. Bảng giá Viettel S-Invoice – GIA HẠN / MUA THÊM", "15%", [
+        ["Gói 300 hóa đơn điện tử", "421.000đ", "0đ", "421.000đ", "63.150đ", false, "357.850đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "572.000đ", "0đ", "572.000đ", "85.800đ", true, "486.200đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "896.000đ", "0đ", "896.000đ", "134.400đ", true, "761.600đ"],
+        ["Gói 2.000 hóa đơn điện tử", "1.350.000đ", "0đ", "1.350.000đ", "202.500đ", false, "1.147.500đ"],
+        ["Gói 3.000 hóa đơn điện tử", "1.900.000đ", "0đ", "1.900.000đ", "285.000đ", false, "1.615.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "2.883.000đ", "0đ", "2.883.000đ", "432.450đ", false, "2.450.550đ"],
+        ["Gói 7.000 hóa đơn điện tử", "3.834.000đ", "0đ", "3.834.000đ", "575.100đ", false, "3.258.900đ"],
+        ["Gói 10.000 hóa đơn điện tử", "4.773.000đ", "0đ", "4.773.000đ", "715.950đ", false, "4.057.050đ"]
+      ], false)}
+      ${renderVendorQuoteCta("Hóa đơn điện tử Viettel S-Invoice")}
+    `
+  },
+  {
+    id: 33,
+    nhaCungCap: "M-Invoice",
+    tieuDe: "Bảng giá Hóa đơn điện tử M-Invoice (Giảm tới 25% - Cấp mới & Gia hạn 2026)",
+    chuDe: "Báo giá Hóa đơn điện tử",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/minvoice.jpg",
+    tomTat: "Báo giá Hóa đơn điện tử M-Invoice mới nhất 2026: Cấp mới giảm 25% (gói 200 HĐ chỉ 450.000đ), Gia hạn giảm 20% (chỉ từ 240.000đ/300 HĐ).",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/minvoice.jpg" alt="Báo giá Hóa đơn điện tử M-Invoice" style="width:100%; max-height:240px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>M-Invoice</strong> nổi bật với giao diện dễ dùng, tích hợp nhanh phần mềm kế toán và mức giá cực kỳ cạnh tranh: <strong>giảm 25% cho khách hàng Cấp mới</strong> và <strong>giảm 20% khi Gia hạn / mua thêm</strong>.</p>
+      ${renderFeePricingTable("1. Bảng giá M-Invoice – CẤP MỚI", "25%", [
+        ["Gói 200 hóa đơn điện tử ⭐", "0đ", "600.000đ", "600.000đ", "150.000đ", true, "450.000đ"],
+        ["Gói 300 hóa đơn điện tử", "300.000đ", "600.000đ", "900.000đ", "225.000đ", false, "675.000đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "420.000đ", "600.000đ", "1.020.000đ", "255.000đ", true, "765.000đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "670.000đ", "600.000đ", "1.270.000đ", "317.500đ", true, "952.500đ"],
+        ["Gói 2.000 hóa đơn điện tử", "1.280.000đ", "600.000đ", "1.880.000đ", "470.000đ", false, "1.410.000đ"],
+        ["Gói 3.000 hóa đơn điện tử", "1.860.000đ", "600.000đ", "2.460.000đ", "615.000đ", false, "1.845.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "2.500.000đ", "600.000đ", "3.100.000đ", "775.000đ", false, "2.325.000đ"],
+        ["Gói 10.000 hóa đơn điện tử", "3.700.000đ", "600.000đ", "4.300.000đ", "1.075.000đ", false, "3.225.000đ"]
+      ], true)}
+      ${renderFeePricingTable("2. Bảng giá M-Invoice – GIA HẠN / MUA THÊM", "20%", [
+        ["Gói 300 hóa đơn điện tử", "300.000đ", "0đ", "300.000đ", "60.000đ", false, "240.000đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "420.000đ", "0đ", "420.000đ", "84.000đ", true, "336.000đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "670.000đ", "0đ", "670.000đ", "134.000đ", true, "536.000đ"],
+        ["Gói 2.000 hóa đơn điện tử", "1.280.000đ", "0đ", "1.280.000đ", "256.000đ", false, "1.024.000đ"],
+        ["Gói 3.000 hóa đơn điện tử", "1.860.000đ", "0đ", "1.860.000đ", "372.000đ", false, "1.488.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "2.500.000đ", "0đ", "2.500.000đ", "500.000đ", false, "2.000.000đ"],
+        ["Gói 10.000 hóa đơn điện tử", "3.700.000đ", "0đ", "3.700.000đ", "740.000đ", false, "2.960.000đ"]
+      ], false)}
+      ${renderVendorQuoteCta("Hóa đơn điện tử M-Invoice")}
+    `
+  },
+  {
+    id: 34,
+    nhaCungCap: "Cyberbill",
+    tieuDe: "Bảng giá Hóa đơn điện tử Cyberbill (Giảm 20% - Cấp mới & Gia hạn 2026)",
+    chuDe: "Báo giá Hóa đơn điện tử",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/cyberbill.jpg",
+    tomTat: "Bảng giá Hóa đơn điện tử Cyberbill cập nhật 2026: chiết khấu 20% cho toàn bộ gói Cấp mới (từ 200 HĐ) và Gia hạn (chỉ từ 304.000đ).",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/cyberbill.jpg" alt="Báo giá Hóa đơn điện tử Cyberbill" style="width:100%; max-height:240px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>Hóa đơn điện tử Cyberbill</strong> vận hành ổn định, ký số nhanh bằng USB Token hoặc HSM, áp dụng đồng nhất mức chiết khấu ưu đãi <strong>20%</strong> cho cả Cấp mới và Gia hạn tại VinhND.</p>
+      ${renderFeePricingTable("1. Bảng giá Cyberbill – CẤP MỚI", "20%", [
+        ["Gói 200 hóa đơn điện tử", "380.000đ", "500.000đ", "880.000đ", "176.000đ", false, "704.000đ"],
+        ["Gói 300 hóa đơn điện tử", "480.000đ", "500.000đ", "980.000đ", "196.000đ", false, "784.000đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "750.000đ", "500.000đ", "1.250.000đ", "250.000đ", true, "1.000.000đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "1.200.000đ", "500.000đ", "1.700.000đ", "340.000đ", true, "1.360.000đ"],
+        ["Gói 3.000 hóa đơn điện tử", "2.400.000đ", "500.000đ", "2.900.000đ", "580.000đ", false, "2.320.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "3.000.000đ", "500.000đ", "3.500.000đ", "700.000đ", false, "2.800.000đ"],
+        ["Gói 10.000 hóa đơn điện tử", "5.000.000đ", "500.000đ", "5.500.000đ", "1.100.000đ", false, "4.400.000đ"]
+      ], true)}
+      ${renderFeePricingTable("2. Bảng giá Cyberbill – GIA HẠN / MUA THÊM", "20%", [
+        ["Gói 200 hóa đơn điện tử", "380.000đ", "0đ", "380.000đ", "76.000đ", false, "304.000đ"],
+        ["Gói 300 hóa đơn điện tử", "480.000đ", "0đ", "480.000đ", "96.000đ", false, "384.000đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "750.000đ", "0đ", "750.000đ", "150.000đ", true, "600.000đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "1.200.000đ", "0đ", "1.200.000đ", "240.000đ", true, "960.000đ"],
+        ["Gói 3.000 hóa đơn điện tử", "2.400.000đ", "0đ", "2.400.000đ", "480.000đ", false, "1.920.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "3.000.000đ", "0đ", "3.000.000đ", "600.000đ", false, "2.400.000đ"],
+        ["Gói 10.000 hóa đơn điện tử", "5.000.000đ", "0đ", "5.000.000đ", "1.000.000đ", false, "4.000.000đ"]
+      ], false)}
+      ${renderVendorQuoteCta("Hóa đơn điện tử Cyberbill")}
+    `
+  },
+  {
+    id: 35,
+    nhaCungCap: "EasyInvoice",
+    tieuDe: "Bảng giá Hóa đơn điện tử EasyInvoice (Giảm 15% - Cập nhật phí bảo trì 1/12/2026)",
+    chuDe: "Báo giá Hóa đơn điện tử",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/easyinvoice.jpg",
+    tomTat: "Bảng giá Hóa đơn điện tử EasyInvoice mới nhất 2026: giảm 15% cấp mới & gia hạn (miễn phí khởi tạo từ gói 5.000 HĐ), kèm thông báo phí bảo trì áp dụng từ 1/12/2026.",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/easyinvoice.jpg" alt="Báo giá Hóa đơn điện tử EasyInvoice" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>EasyInvoice</strong> thuộc hệ sinh thái SoftDreams (tương thích mượt với phần mềm kế toán EasyBooks &amp; chữ ký số EasyCA), ưu đãi chiết khấu <strong>15%</strong> cho toàn bộ gói cước và <strong>miễn phí khởi tạo từ gói 5.000 hóa đơn trở lên</strong>.</p>
+      ${renderFeePricingTable("1. Bảng giá EasyInvoice – CẤP MỚI", "15%", [
+        ["Gói 300 hóa đơn điện tử", "460.000đ", "500.000đ", "960.000đ", "144.000đ", false, "816.000đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "650.000đ", "500.000đ", "1.150.000đ", "172.500đ", true, "977.500đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "1.100.000đ", "500.000đ", "1.600.000đ", "240.000đ", true, "1.360.000đ"],
+        ["Gói 2.000 hóa đơn điện tử", "1.800.000đ", "500.000đ", "2.300.000đ", "345.000đ", false, "1.955.000đ"],
+        ["Gói 3.000 hóa đơn điện tử", "2.300.000đ", "500.000đ", "2.800.000đ", "420.000đ", false, "2.380.000đ"],
+        ["Gói 5.000 hóa đơn điện tử ⭐", "3.200.000đ", "0đ", "3.200.000đ", "480.000đ", true, "2.720.000đ"],
+        ["Gói 10.000 hóa đơn điện tử ⭐", "5.700.000đ", "0đ", "5.700.000đ", "855.000đ", false, "4.845.000đ"]
+      ], true)}
+      ${renderFeePricingTable("2. Bảng giá EasyInvoice – GIA HẠN / MUA THÊM", "15%", [
+        ["Gói 300 hóa đơn điện tử", "460.000đ", "0đ", "460.000đ", "69.000đ", false, "391.000đ"],
+        ["Gói 500 hóa đơn điện tử 🔥", "650.000đ", "0đ", "650.000đ", "97.500đ", true, "552.500đ"],
+        ["Gói 1.000 hóa đơn điện tử 🔥", "1.100.000đ", "0đ", "1.100.000đ", "165.000đ", true, "935.000đ"],
+        ["Gói 2.000 hóa đơn điện tử", "1.800.000đ", "0đ", "1.800.000đ", "270.000đ", false, "1.530.000đ"],
+        ["Gói 3.000 hóa đơn điện tử", "2.300.000đ", "0đ", "2.300.000đ", "345.000đ", false, "1.955.000đ"],
+        ["Gói 5.000 hóa đơn điện tử", "3.200.000đ", "0đ", "3.200.000đ", "480.000đ", false, "2.720.000đ"],
+        ["Gói 10.000 hóa đơn điện tử", "5.700.000đ", "0đ", "5.700.000đ", "855.000đ", false, "4.845.000đ"]
+      ], false)}
+      ${renderSoftdreamsAnnualFeeNotice()}
+      ${renderVendorQuoteCta("Hóa đơn điện tử EasyInvoice")}
+    `
+  }
+];
+
+// ================= BẢNG BÁO GIÁ PHẦN MỀM BẢO HIỂM XÃ HỘI (4 bài viết: 36..39) =================
+const DANH_SACH_BAO_GIA_BHXH = [
+  {
+    id: 36,
+    nhaCungCap: "Tổng Hợp 3 Nhà Mạng",
+    tieuDe: "Bảng tổng hợp Báo giá Phần mềm Bảo hiểm xã hội (Viettel vBHXH, EFY, VNPT-BHXH 2026)",
+    chuDe: "Báo giá Phần mềm BHXH",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/cover-bhxh.jpg",
+    tomTat: "So sánh nhanh báo giá phần mềm kê khai BHXH điện tử Viettel, EFY và VNPT mới nhất 2026: gói 1–4 năm, ưu đãi giảm 10%–15% và tặng thêm tới 12 tháng sử dụng.",
+    noiDungChiTiet: `
+      <p style="font-size: 1.02rem; line-height: 1.65; margin-bottom: 16px;">Bảng so sánh nhanh giá thanh toán thực tế sau chiết khấu của 3 phần mềm kê khai Bảo hiểm xã hội điện tử (I-VAN) chuẩn BHXH Việt Nam dành cho doanh nghiệp, trường học và đơn vị hành chính.</p>
+      <div style="overflow-x: auto; margin-bottom: 22px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 600px; font-size: 0.92rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 11px 12px; text-align: left;">Phần mềm BHXH</th>
+              <th style="padding: 11px 10px; text-align: center;">Ưu đãi</th>
+              <th style="padding: 11px 10px; text-align: right;">Gói 1 năm</th>
+              <th style="padding: 11px 10px; text-align: right;">Gói 2 năm</th>
+              <th style="padding: 11px 10px; text-align: right;">Gói 3 năm</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>Viettel vBHXH (100 LĐ)</strong><br><a href="post.html?id=37" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem thêm gói 1.000 LĐ ↗</a></td>
+              <td style="padding: 10px; text-align: center;">Giảm 10%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">490.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">784.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">931.000đ</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>EFY-eBHXH (Hà Nội)</strong><br><a href="post.html?id=38" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">Giảm 10%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">531.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">882.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.152.000đ</td>
+            </tr>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>EFY-eBHXH (Tỉnh khác)</strong><br><a href="post.html?id=38" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">Giảm 15%</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">501.500đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">833.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.088.000đ</td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 12px;"><strong>VNPT-BHXH (Hà Nội)</strong><br><a href="post.html?id=39" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Tặng tới 12 tháng ↗</a></td>
+              <td style="padding: 10px; text-align: center;">Giảm 10% + Tặng tháng</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">490.000đ<br><span style="font-size:0.75rem; font-weight:500;">(+6 tháng)</span></td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">784.000đ<br><span style="font-size:0.75rem; font-weight:500;">(+9 tháng)</span></td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">931.000đ<br><span style="font-size:0.75rem; font-weight:500;">(+12 tháng)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      ${renderVendorQuoteCta("Phần mềm BHXH điện tử")}
+    `
+  },
+  {
+    id: 37,
+    nhaCungCap: "Viettel vBHXH",
+    tieuDe: "Bảng giá Phần mềm BHXH Viettel vBHXH (Gói 100 & 1.000 Lao động - Giảm 10%)",
+    chuDe: "Báo giá Phần mềm BHXH",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/viettel-bhxh.jpg",
+    tomTat: "Báo giá chính hãng phần mềm kê khai Bảo hiểm xã hội Viettel vBHXH mới nhất 2026: gói 100 lao động chỉ từ 490.000đ và gói 1.000 lao động ưu đãi 10%.",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/viettel-bhxh.jpg" alt="Báo giá phần mềm BHXH Viettel vBHXH" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>Viettel vBHXH</strong> hỗ trợ lập tờ khai báo tăng/giảm lao động, giải quyết chế độ ốm đau thai sản, đối chiếu C12 nhanh gọn và ký nộp trực tiếp với BHXH Việt Nam (hỗ trợ tất cả chữ ký số công cộng).</p>
+      ${renderSimplePricingTable("1. Viettel vBHXH – Gói 100 Lao động (Cấp mới & Gia hạn)", "10%", [
+        ["Cấp mới 1 năm", "540.000đ", "50.000đ", "490.000đ", false],
+        ["Cấp mới 2 năm", "864.000đ", "80.000đ", "784.000đ", false],
+        ["Cấp mới 3 năm 🔥", "1.026.000đ", "95.000đ", "931.000đ", true],
+        ["Gia hạn 1 năm", "540.000đ", "50.000đ", "490.000đ", false],
+        ["Gia hạn 2 năm", "864.000đ", "80.000đ", "784.000đ", false],
+        ["Gia hạn 3 năm 🔥", "1.026.000đ", "95.000đ", "931.000đ", true]
+      ])}
+      ${renderSimplePricingTable("2. Viettel vBHXH – Gói 1.000 Lao động (Cấp mới & Gia hạn)", "10%", [
+        ["Cấp mới 1 năm", "864.000đ", "80.000đ", "784.000đ", false],
+        ["Cấp mới 2 năm", "1.382.000đ", "127.963đ", "1.254.037đ", false],
+        ["Cấp mới 3 năm 🔥", "1.641.000đ", "151.944đ", "1.489.056đ", true],
+        ["Gia hạn 1 năm", "864.000đ", "80.000đ", "784.000đ", false],
+        ["Gia hạn 2 năm", "1.382.000đ", "127.963đ", "1.254.037đ", false],
+        ["Gia hạn 3 năm 🔥", "1.641.000đ", "151.944đ", "1.489.056đ", true]
+      ])}
+      ${renderVendorQuoteCta("Viettel vBHXH")}
+    `
+  },
+  {
+    id: 38,
+    nhaCungCap: "EFY-eBHXH",
+    tieuDe: "Bảng giá Phần mềm BHXH EFY-eBHXH (Hà Nội giảm 10% · Địa bàn khác giảm 15%)",
+    chuDe: "Báo giá Phần mềm BHXH",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/efy-bhxh.jpg",
+    tomTat: "Báo giá phần mềm Bảo hiểm xã hội EFY-eBHXH mới nhất 2026 cho khu vực Hà Nội (chiết khấu 10%) và các tỉnh thành khác (chiết khấu 15%, chỉ từ 501.500đ/năm).",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/efy-bhxh.jpg" alt="Báo giá phần mềm BHXH EFY-eBHXH" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>EFY-eBHXH</strong> có ưu điểm đồng bộ sẵn dữ liệu lao động đang tham gia BHXH, tự động đối chiếu thông báo đóng hàng tháng (Mẫu C12-TS) và kiểm soát lỗi kê khai trước khi nộp.</p>
+      ${renderSimplePricingTable("1. EFY Bảo hiểm xã hội – Địa bàn Hà Nội", "10%", [
+        ["Cấp mới 1 năm", "590.000đ", "59.000đ", "531.000đ", false],
+        ["Cấp mới 2 năm", "980.000đ", "98.000đ", "882.000đ", false],
+        ["Cấp mới 3 năm 🔥", "1.280.000đ", "128.000đ", "1.152.000đ", true],
+        ["Gia hạn 1 năm", "590.000đ", "59.000đ", "531.000đ", false],
+        ["Gia hạn 2 năm", "980.000đ", "98.000đ", "882.000đ", false],
+        ["Gia hạn 3 năm 🔥", "1.280.000đ", "128.000đ", "1.152.000đ", true]
+      ])}
+      ${renderSimplePricingTable("2. EFY Bảo hiểm xã hội – Địa bàn tỉnh thành khác", "15%", [
+        ["Cấp mới 1 năm", "590.000đ", "88.500đ", "501.500đ", false],
+        ["Cấp mới 2 năm", "980.000đ", "147.000đ", "833.000đ", false],
+        ["Cấp mới 3 năm 🔥", "1.280.000đ", "192.000đ", "1.088.000đ", true],
+        ["Gia hạn 1 năm", "590.000đ", "88.500đ", "501.500đ", false],
+        ["Gia hạn 2 năm", "980.000đ", "147.000đ", "833.000đ", false],
+        ["Gia hạn 3 năm 🔥", "1.280.000đ", "192.000đ", "1.088.000đ", true]
+      ])}
+      ${renderVendorQuoteCta("Phần mềm EFY-eBHXH")}
+    `
+  },
+  {
+    id: 39,
+    nhaCungCap: "VNPT-BHXH",
+    tieuDe: "Bảng giá Phần mềm VNPT-BHXH Hà Nội (Giảm 10% & Tặng thêm tới 12 tháng)",
+    chuDe: "Báo giá Phần mềm BHXH",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/vnpt-bhxh.jpg",
+    tomTat: "Báo giá phần mềm VNPT-BHXH phiên bản 5.0 tại Hà Nội mới nhất 2026: giảm ngay 10% và tặng thêm 6–12 tháng sử dụng (gói 3 năm tặng 12 tháng chỉ 931.000đ).",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/vnpt-bhxh.jpg" alt="Báo giá phần mềm VNPT-BHXH 5.0" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>VNPT-BHXH 5.0 (địa bàn Hà Nội)</strong> đang áp dụng chính sách cộng thêm thời gian sử dụng cực lợi cho doanh nghiệp: <strong>tặng 6 tháng</strong> cho gói 1 năm, <strong>tặng 9 tháng</strong> cho gói 2 năm và <strong>tặng 12 tháng</strong> cho gói 3–4 năm, đồng thời <strong>giảm thêm 10%</strong> qua VinhND.</p>
+      ${renderSimplePricingTable("VNPT Bảo hiểm xã hội – Địa bàn Hà Nội (Cấp mới & Gia hạn)", "10%", [
+        ["Cấp mới 1 năm tặng 6 tháng", "540.000đ", "50.000đ", "490.000đ", false],
+        ["Cấp mới 2 năm tặng 9 tháng", "864.000đ", "80.000đ", "784.000đ", false],
+        ["Cấp mới 3 năm tặng 12 tháng 🔥", "1.026.000đ", "95.000đ", "931.000đ", true],
+        ["Cấp mới 4 năm tặng 12 tháng", "1.296.000đ", "120.000đ", "1.176.000đ", false],
+        ["Gia hạn 1 năm tặng 6 tháng", "540.000đ", "50.000đ", "490.000đ", false],
+        ["Gia hạn 2 năm tặng 9 tháng", "864.000đ", "80.000đ", "784.000đ", false],
+        ["Gia hạn 3 năm tặng 12 tháng 🔥", "1.026.000đ", "95.000đ", "931.000đ", true],
+        ["Gia hạn 4 năm tặng 12 tháng", "1.296.000đ", "120.000đ", "1.176.000đ", false]
+      ])}
+      ${renderVendorQuoteCta("VNPT-BHXH")}
+    `
+  }
+];
+
+// ================= BẢNG BÁO GIÁ CHỨNG TỪ KHẤU TRỪ THUẾ TNCN (4 bài viết: 40..43) =================
+const DANH_SACH_BAO_GIA_CTKT = [
+  {
+    id: 40,
+    nhaCungCap: "Tổng Hợp 3 Nhà Mạng",
+    tieuDe: "Bảng tổng hợp Báo giá Chứng từ khấu trừ thuế TNCN điện tử (Viettel, EasyPIT, Cyberbill 2026)",
+    chuDe: "Báo giá Chứng từ khấu trừ thuế TNCN",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/cover-ctkt.jpg",
+    tomTat: "So sánh nhanh báo giá Chứng từ khấu trừ thuế TNCN điện tử Viettel, EasyPIT (EasyInvoice) và Cyberbill 2026: ưu đãi 15%–20%, gói khởi điểm từ 50 chứng từ.",
+    noiDungChiTiet: `
+      <p style="font-size: 1.02rem; line-height: 1.65; margin-bottom: 16px;">Theo Nghị định 123/2020/NĐ-CP và Thông tư 78/2021/TT-BTC, tổ chức chi trả thu nhập cấp <strong>Chứng từ khấu trừ thuế TNCN điện tử</strong> thay thế chứng từ giấy. Dưới đây là bảng so sánh 3 nhà cung cấp tiết kiệm và ổn định nhất 2026:</p>
+      <div style="overflow-x: auto; margin-bottom: 22px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.92rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 11px 12px; text-align: left;">Nhà cung cấp</th>
+              <th style="padding: 11px 10px; text-align: center;">Chiết khấu</th>
+              <th style="padding: 11px 10px; text-align: right;">Gói nhỏ nhất</th>
+              <th style="padding: 11px 10px; text-align: right;">Cấp mới 300 số</th>
+              <th style="padding: 11px 10px; text-align: right;">Cấp mới 500 số</th>
+              <th style="padding: 11px 10px; text-align: right;">Gia hạn 300 số</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>Viettel Chứng từ TNCN</strong><br><a href="post.html?id=41" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">15%</td>
+              <td style="padding: 10px; text-align: right;">100 số: <strong>544.000đ</strong></td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">782.850đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">911.200đ</td>
+              <td style="padding: 10px; text-align: right;">357.850đ</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>EasyPIT (EasyInvoice)</strong><br><a href="post.html?id=42" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">15%</td>
+              <td style="padding: 10px; text-align: right;">50 số: <strong>680.000đ</strong></td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.445.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.700.000đ</td>
+              <td style="padding: 10px; text-align: right;">1.020.000đ</td>
+            </tr>
+            <tr style="background: #fff;">
+              <td style="padding: 10px 12px;"><strong>Cyberbill Chứng từ TNCN</strong><br><a href="post.html?id=43" style="font-size:0.78rem; color:var(--brand); font-weight:600;">Xem chi tiết ↗</a></td>
+              <td style="padding: 10px; text-align: center;">20%</td>
+              <td style="padding: 10px; text-align: right;">200 số: <strong>704.000đ</strong></td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">784.000đ</td>
+              <td style="padding: 10px; text-align: right; font-weight:700; color:var(--brand);">1.000.000đ</td>
+              <td style="padding: 10px; text-align: right;">384.000đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      ${renderVendorQuoteCta("Chứng từ khấu trừ thuế TNCN")}
+    `
+  },
+  {
+    id: 41,
+    nhaCungCap: "Viettel",
+    tieuDe: "Bảng giá Chứng từ khấu trừ thuế TNCN Viettel (Giảm 15% - Cấp mới & Gia hạn 2026)",
+    chuDe: "Báo giá Chứng từ khấu trừ thuế TNCN",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/viettel-sinvoice.jpg",
+    tomTat: "Báo giá Chứng từ khấu trừ thuế TNCN điện tử Viettel mới nhất 2026: chiết khấu 15%, cấp mới gói 100 số chỉ 544.000đ và gia hạn từ 357.850đ.",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/viettel-sinvoice.jpg" alt="Báo giá Chứng từ khấu trừ thuế TNCN Viettel" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p>Hệ thống <strong>Chứng từ khấu trừ thuế TNCN Viettel</strong> quản lý trên nền tảng S-Invoice đồng bộ, hỗ trợ xuất hàng loạt từ Excel và tự động truyền dữ liệu lên cơ quan thuế. Chiết khấu trực tiếp <strong>15%</strong> khi đăng ký qua VinhND.</p>
+      ${renderFeePricingTable("1. Chứng từ khấu trừ thuế TNCN Viettel – CẤP MỚI", "15%", [
+        ["Gói 100 chứng từ", "140.000đ", "500.000đ", "640.000đ", "96.000đ", false, "544.000đ"],
+        ["Gói 200 chứng từ", "280.000đ", "500.000đ", "780.000đ", "117.000đ", false, "663.000đ"],
+        ["Gói 300 chứng từ 🔥", "421.000đ", "500.000đ", "921.000đ", "138.150đ", true, "782.850đ"],
+        ["Gói 500 chứng từ 🔥", "572.000đ", "500.000đ", "1.072.000đ", "160.800đ", true, "911.200đ"],
+        ["Gói 1.000 chứng từ", "896.000đ", "500.000đ", "1.396.000đ", "209.400đ", false, "1.186.600đ"],
+        ["Gói 2.000 chứng từ", "1.350.000đ", "500.000đ", "1.850.000đ", "277.500đ", false, "1.572.500đ"],
+        ["Gói 3.000 chứng từ", "1.900.000đ", "500.000đ", "2.400.000đ", "360.000đ", false, "2.040.000đ"],
+        ["Gói 5.000 chứng từ", "2.883.000đ", "500.000đ", "3.383.000đ", "507.450đ", false, "2.875.550đ"],
+        ["Gói 7.000 chứng từ", "3.834.000đ", "500.000đ", "4.334.000đ", "650.100đ", false, "3.683.900đ"],
+        ["Gói 10.000 chứng từ", "4.773.000đ", "500.000đ", "5.273.000đ", "790.950đ", false, "4.482.050đ"]
+      ], true)}
+      ${renderFeePricingTable("2. Chứng từ khấu trừ thuế TNCN Viettel – GIA HẠN", "15%", [
+        ["Gói 300 chứng từ 🔥", "421.000đ", "0đ", "421.000đ", "63.150đ", true, "357.850đ"],
+        ["Gói 500 chứng từ 🔥", "572.000đ", "0đ", "572.000đ", "85.800đ", true, "486.200đ"],
+        ["Gói 1.000 chứng từ", "896.000đ", "0đ", "896.000đ", "134.400đ", false, "761.600đ"],
+        ["Gói 2.000 chứng từ", "1.350.000đ", "0đ", "1.350.000đ", "202.500đ", false, "1.147.500đ"],
+        ["Gói 3.000 chứng từ", "1.900.000đ", "0đ", "1.900.000đ", "285.000đ", false, "1.615.000đ"],
+        ["Gói 5.000 chứng từ", "2.883.000đ", "0đ", "2.883.000đ", "432.450đ", false, "2.450.550đ"],
+        ["Gói 7.000 chứng từ", "3.834.000đ", "0đ", "3.834.000đ", "575.100đ", false, "3.258.900đ"],
+        ["Gói 10.000 chứng từ", "4.773.000đ", "0đ", "4.773.000đ", "715.950đ", false, "4.057.050đ"]
+      ], false)}
+      ${renderVendorQuoteCta("Chứng từ TNCN Viettel")}
+    `
+  },
+  {
+    id: 42,
+    nhaCungCap: "EasyPIT",
+    tieuDe: "Bảng giá Chứng từ khấu trừ thuế TNCN EasyPIT – EasyInvoice (Giảm 15% - Từ 50 số)",
+    chuDe: "Báo giá Chứng từ khấu trừ thuế TNCN",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/easyinvoice.jpg",
+    tomTat: "Báo giá phần mềm Chứng từ khấu trừ thuế TNCN EasyPIT (EasyInvoice) 2026: ưu đãi giảm 15%, đa dạng gói nhỏ từ 50–1.000 chứng từ cho cả cấp mới và gia hạn.",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/easyinvoice.jpg" alt="Báo giá Chứng từ khấu trừ TNCN EasyPIT EasyInvoice" style="width:100%; max-height:300px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>EasyPIT (EasyInvoice)</strong> đặc biệt phù hợp với doanh nghiệp ít phát sinh chứng từ TNCN nhờ có gói khởi điểm nhỏ <strong>50 chứng từ</strong>, giao diện trực quan và giảm trực tiếp <strong>15%</strong>.</p>
+      ${renderFeePricingTable("1. EasyPIT – Chứng từ khấu trừ TNCN CẤP MỚI", "15%", [
+        ["Gói Cấp mới 50 Chứng từ ⭐", "300.000đ", "500.000đ", "800.000đ", "120.000đ", true, "680.000đ"],
+        ["Gói Cấp mới 100 Chứng từ 🔥", "500.000đ", "500.000đ", "1.000.000đ", "150.000đ", true, "850.000đ"],
+        ["Gói Cấp mới 200 Chứng từ", "800.000đ", "500.000đ", "1.300.000đ", "195.000đ", false, "1.105.000đ"],
+        ["Gói Cấp mới 300 Chứng từ", "1.200.000đ", "500.000đ", "1.700.000đ", "255.000đ", false, "1.445.000đ"],
+        ["Gói Cấp mới 500 Chứng từ", "1.500.000đ", "500.000đ", "2.000.000đ", "300.000đ", false, "1.700.000đ"],
+        ["Gói Cấp mới 1.000 Chứng từ", "1.800.000đ", "500.000đ", "2.300.000đ", "345.000đ", false, "1.955.000đ"]
+      ], true)}
+      ${renderFeePricingTable("2. EasyPIT – Chứng từ khấu trừ TNCN GIA HẠN", "15%", [
+        ["Gói Gia hạn 50 Chứng từ ⭐", "300.000đ", "0đ", "300.000đ", "45.000đ", true, "255.000đ"],
+        ["Gói Gia hạn 100 Chứng từ 🔥", "500.000đ", "0đ", "500.000đ", "75.000đ", true, "425.000đ"],
+        ["Gói Gia hạn 200 Chứng từ", "800.000đ", "0đ", "800.000đ", "120.000đ", false, "680.000đ"],
+        ["Gói Gia hạn 300 Chứng từ", "1.200.000đ", "0đ", "1.200.000đ", "180.000đ", false, "1.020.000đ"],
+        ["Gói Gia hạn 500 Chứng từ", "1.500.000đ", "0đ", "1.500.000đ", "225.000đ", false, "1.275.000đ"],
+        ["Gói Gia hạn 1.000 Chứng từ", "1.800.000đ", "0đ", "1.800.000đ", "270.000đ", false, "1.530.000đ"]
+      ], false)}
+      ${renderSoftdreamsAnnualFeeNotice()}
+      ${renderVendorQuoteCta("Chứng từ TNCN EasyPIT")}
+    `
+  },
+  {
+    id: 43,
+    nhaCungCap: "Cyberbill",
+    tieuDe: "Bảng giá Chứng từ khấu trừ thuế TNCN Cyberbill (Giảm 20% - Cấp mới & Gia hạn 2026)",
+    chuDe: "Báo giá Chứng từ khấu trừ thuế TNCN",
+    ngayDang: "08/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/cyberbill.jpg",
+    tomTat: "Báo giá Chứng từ khấu trừ thuế TNCN Cyberbill 2026: giảm trực tiếp 20% cho cả Cấp mới (từ 200 số) và Gia hạn (chỉ từ 304.000đ).",
+    noiDungChiTiet: `
+      <img src="assets/img/pricing/cyberbill.jpg" alt="Báo giá Chứng từ khấu trừ thuế TNCN Cyberbill" style="width:100%; max-height:240px; object-fit:contain; background:#fff; border:1px solid var(--border); border-radius:10px; margin-bottom:16px;">
+      <p><strong>Chứng từ khấu trừ thuế TNCN Cyberbill</strong> giúp lập, ký số và gửi chứng từ điện tử qua email cho người lao động tự động. Áp dụng chiết khấu ưu đãi <strong>20%</strong> cho toàn bộ gói Cấp mới và Gia hạn.</p>
+      ${renderFeePricingTable("1. Chứng từ khấu trừ thuế TNCN Cyberbill – CẤP MỚI", "20%", [
+        ["Gói 200 chứng từ", "380.000đ", "500.000đ", "880.000đ", "176.000đ", false, "704.000đ"],
+        ["Gói 300 chứng từ 🔥", "480.000đ", "500.000đ", "980.000đ", "196.000đ", true, "784.000đ"],
+        ["Gói 500 chứng từ 🔥", "750.000đ", "500.000đ", "1.250.000đ", "250.000đ", true, "1.000.000đ"],
+        ["Gói 1.000 chứng từ", "1.200.000đ", "500.000đ", "1.700.000đ", "340.000đ", false, "1.360.000đ"],
+        ["Gói 3.000 chứng từ", "2.400.000đ", "500.000đ", "2.900.000đ", "580.000đ", false, "2.320.000đ"],
+        ["Gói 5.000 chứng từ", "3.000.000đ", "500.000đ", "3.500.000đ", "700.000đ", false, "2.800.000đ"],
+        ["Gói 10.000 chứng từ", "5.000.000đ", "500.000đ", "5.500.000đ", "1.100.000đ", false, "4.400.000đ"]
+      ], true)}
+      ${renderFeePricingTable("2. Chứng từ khấu trừ thuế TNCN Cyberbill – GIA HẠN", "20%", [
+        ["Gói 200 chứng từ", "380.000đ", "0đ", "380.000đ", "76.000đ", false, "304.000đ"],
+        ["Gói 300 chứng từ 🔥", "480.000đ", "0đ", "480.000đ", "96.000đ", true, "384.000đ"],
+        ["Gói 500 chứng từ 🔥", "750.000đ", "0đ", "750.000đ", "150.000đ", true, "600.000đ"],
+        ["Gói 1.000 chứng từ", "1.200.000đ", "0đ", "1.200.000đ", "240.000đ", false, "960.000đ"],
+        ["Gói 3.000 chứng từ", "2.400.000đ", "0đ", "2.400.000đ", "480.000đ", false, "1.920.000đ"],
+        ["Gói 5.000 chứng từ", "3.000.000đ", "0đ", "3.000.000đ", "600.000đ", false, "2.400.000đ"],
+        ["Gói 10.000 chứng từ", "5.000.000đ", "0đ", "5.000.000đ", "1.000.000đ", false, "4.000.000đ"]
+      ], false)}
+      ${renderVendorQuoteCta("Chứng từ TNCN Cyberbill")}
+    `
+  }
+];
+
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
@@ -3412,7 +4055,13 @@ const DANH_SACH_BAI_VIET = [
 ];
 
 // Tổng hợp tất cả bài viết dùng chung cho modal & trang post.html
-const DANH_SACH_TAT_CA_BAI_VIET = [...DANH_SACH_BAI_VIET, ...DANH_SACH_BAO_GIA_CKS];
+const DANH_SACH_TAT_CA_BAI_VIET = [
+  ...DANH_SACH_BAI_VIET,
+  ...DANH_SACH_BAO_GIA_CKS,
+  ...DANH_SACH_BAO_GIA_HDDT,
+  ...DANH_SACH_BAO_GIA_BHXH,
+  ...DANH_SACH_BAO_GIA_CTKT
+];
 
 function getPostById(id) {
   const numId = parseInt(id, 10);

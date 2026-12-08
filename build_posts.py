@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261207b"
+CACHE_VER = "20261208a"
 OUT_DIR = ROOT / "p"
 
 
@@ -475,9 +475,35 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
         <a href="../index.html" class="btn btn-outline">
           <span>← Về trang chủ</span>
         </a>
-        <a href="../index.html#bao-gia-cks" class="btn btn-outline" style="border-color: var(--mint); color: var(--mint);">
-          <span>🏷️ Báo Giá CKS</span>
-        </a>
+        <div class="hdr-dropdown" id="quotes-dropdown">
+          <a href="../index.html#bao-gia-cks" class="btn btn-outline hdr-dropdown-btn" style="border-color: var(--mint); color: var(--mint);">
+            <span>🏷️ Báo Giá ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" style="width: 320px;">
+            <div class="hdr-dropdown-header">
+              <span>Bảng Giá Dịch Vụ 2026</span>
+              <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="hdr-dropdown-link-all">Chat Zalo ↗</a>
+            </div>
+            <div class="hdr-dropdown-list" style="max-height: none;">
+              <a href="../index.html#bao-gia-cks" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🏷️ Báo Giá Chữ Ký Số (11 Nhà Mạng)</span></div>
+                <span class="hdr-dropdown-item-dl">→</span>
+              </a>
+              <a href="../index.html#bao-gia-hddt" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🧾 Báo Giá Hóa Đơn Điện Tử (4 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">→</span>
+              </a>
+              <a href="../index.html#bao-gia-bhxh" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🛡️ Báo Giá Phần Mềm BHXH (3 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">→</span>
+              </a>
+              <a href="../index.html#bao-gia-ctkt" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span></div>
+                <span class="hdr-dropdown-item-dl">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
         <a href="../bai-viet.html" class="btn btn-outline" style="border-color: #a78bfa; color: #a78bfa;">
           <span>📚 Bài Viết</span>
         </a>
@@ -509,6 +535,9 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
       <li><a href="../index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
       <li><a href="../seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG &amp; Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
       <li><a href="../index.html#bao-gia-cks" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>→</span></a></li>
+      <li><a href="../index.html#bao-gia-hddt" class="drawer-link" style="color: #2dd4bf; font-weight: 700;"><span>🧾 Báo Giá Hóa Đơn Điện Tử</span> <span>→</span></a></li>
+      <li><a href="../index.html#bao-gia-bhxh" class="drawer-link" style="color: #34d399; font-weight: 700;"><span>🛡️ Báo Giá Phần Mềm BHXH</span> <span>→</span></a></li>
+      <li><a href="../index.html#bao-gia-ctkt" class="drawer-link" style="color: #60a5fa; font-weight: 700;"><span>📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span> <span>→</span></a></li>
       <li><a href="../bai-viet.html" class="drawer-link" style="color: #a78bfa; font-weight: 700;"><span>📚 Thư Viện Bài Viết Hướng Dẫn</span> <span>→</span></a></li>
       <li><a href="../phan-mem.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>💾 Phần Mềm &amp; Driver (48 File)</span> <span>→</span></a></li>
       <li><a href="../index.html#dich-vu" class="drawer-link"><span>💼 Lĩnh vực chuyên môn</span> <span>→</span></a></li>
@@ -622,6 +651,20 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
       btnMenuClose?.addEventListener("click", closeDrawer);
       drawerBackdrop?.addEventListener("click", closeDrawer);
       drawerLinks.forEach(link => link.addEventListener("click", closeDrawer));
+
+      document.querySelectorAll(".hdr-dropdown").forEach(dd => {{
+        const btn = dd.querySelector(".hdr-dropdown-btn");
+        btn?.addEventListener("click", (e) => {{
+          e.preventDefault();
+          e.stopPropagation();
+          dd.classList.toggle("open");
+        }});
+      }});
+      document.addEventListener("click", (e) => {{
+        document.querySelectorAll(".hdr-dropdown").forEach(dd => {{
+          if (!dd.contains(e.target)) dd.classList.remove("open");
+        }});
+      }});
 
       const pbar = document.getElementById("pbar");
       window.addEventListener("scroll", () => {{

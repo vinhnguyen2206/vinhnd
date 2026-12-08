@@ -168,12 +168,15 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Helper to get any post (Articles or CKS Quotations)
+  // Helper to get any post (Articles or Pricing Quotations)
   function findAnyPost(id) {
     if (typeof getPostById === "function") return getPostById(id);
     const all = [
       ...(typeof DANH_SACH_BAI_VIET !== "undefined" ? DANH_SACH_BAI_VIET : []),
-      ...(typeof DANH_SACH_BAO_GIA_CKS !== "undefined" ? DANH_SACH_BAO_GIA_CKS : [])
+      ...(typeof DANH_SACH_BAO_GIA_CKS !== "undefined" ? DANH_SACH_BAO_GIA_CKS : []),
+      ...(typeof DANH_SACH_BAO_GIA_HDDT !== "undefined" ? DANH_SACH_BAO_GIA_HDDT : []),
+      ...(typeof DANH_SACH_BAO_GIA_BHXH !== "undefined" ? DANH_SACH_BAO_GIA_BHXH : []),
+      ...(typeof DANH_SACH_BAO_GIA_CTKT !== "undefined" ? DANH_SACH_BAO_GIA_CTKT : [])
     ];
     return all.find(p => p.id === parseInt(id, 10));
   }
@@ -236,62 +239,62 @@ document.addEventListener("DOMContentLoaded", () => {
     setTimeout(() => window.openPostModal(initialId), 150);
   }
 
-  // ================= 5.1. BẢNG BÁO GIÁ CHỮ KÝ SỐ (Riêng Biệt, Compact List) =================
-  if (typeof DANH_SACH_BAO_GIA_CKS !== "undefined") {
-    let cksSearchQuery = "";
-    let cksCurrentPage = 1;
-    const CKS_PAGE_SIZE = 5;
+  // ================= 5.1. CÁC BẢNG BÁO GIÁ DỊCH VỤ (CKS, HĐĐT, BHXH, Chứng từ TNCN) =================
+  function initPricingSection(cfg) {
+    const items = cfg.data;
+    const container = document.getElementById(cfg.containerId);
+    if (!Array.isArray(items) || !container) return;
 
-    const cksContainer = document.getElementById("cks-container");
-    const cksSearchInput = document.getElementById("cks-search-input");
-    const cksCountIndicator = document.getElementById("cks-count-indicator");
-    const cksPagination = document.getElementById("cks-pagination");
+    let searchQuery = "";
+    let currentPage = 1;
+    const pageSize = cfg.pageSize || 5;
+    const searchInput = document.getElementById(cfg.searchInputId);
+    const countIndicator = document.getElementById(cfg.countId);
+    const pagination = document.getElementById(cfg.paginationId);
 
-    function renderCksList() {
-      if (!cksContainer) return;
-
-      const filtered = DANH_SACH_BAO_GIA_CKS.filter(item => {
-        if (!cksSearchQuery) return true;
-        const q = cksSearchQuery.toLowerCase();
+    function renderList() {
+      const filtered = items.filter(item => {
+        if (!searchQuery) return true;
+        const q = searchQuery.toLowerCase();
         return item.tieuDe.toLowerCase().includes(q) ||
                (item.nhaCungCap && item.nhaCungCap.toLowerCase().includes(q)) ||
                item.tomTat.toLowerCase().includes(q);
       });
 
       const totalItems = filtered.length;
-      const totalPages = Math.ceil(totalItems / CKS_PAGE_SIZE);
-
-      if (cksCurrentPage > totalPages) {
-        cksCurrentPage = Math.max(1, totalPages);
+      const totalPages = Math.ceil(totalItems / pageSize);
+      if (currentPage > totalPages) {
+        currentPage = Math.max(1, totalPages);
       }
 
-      const startIndex = (cksCurrentPage - 1) * CKS_PAGE_SIZE;
-      const pagedItems = filtered.slice(startIndex, startIndex + CKS_PAGE_SIZE);
+      const startIndex = (currentPage - 1) * pageSize;
+      const pagedItems = filtered.slice(startIndex, startIndex + pageSize);
 
-      if (cksCountIndicator) {
+      if (countIndicator) {
         const start = totalItems > 0 ? startIndex + 1 : 0;
-        const end = Math.min(startIndex + CKS_PAGE_SIZE, totalItems);
-        cksCountIndicator.textContent = `Hiển thị ${start}-${end} trong ${totalItems} báo giá (Trang ${cksCurrentPage}/${totalPages || 1})`;
+        const end = Math.min(startIndex + pageSize, totalItems);
+        countIndicator.textContent = `Hiển thị ${start}-${end} trong ${totalItems} báo giá (Trang ${currentPage}/${totalPages || 1})`;
       }
 
       if (totalItems === 0) {
-        cksContainer.innerHTML = `
+        container.innerHTML = `
           <div style="text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
-            <p style="font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy báo giá phù hợp với "${cksSearchQuery}".</p>
-            <p style="font-size: 0.88rem; margin-bottom: 12px;">Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, FPT, VNPT, Fast-CA, CA2, VinCA)...</p>
+            <p style="font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy báo giá phù hợp với "${searchQuery}".</p>
+            <p style="font-size: 0.88rem; margin-bottom: 12px;">${cfg.emptyHint}</p>
             <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="display: inline-flex; font-size: 0.85rem;">Liên hệ Zalo tư vấn báo giá ngay ↗</a>
           </div>
         `;
-        if (cksPagination) {
-          cksPagination.innerHTML = "";
-          cksPagination.style.display = "none";
+        if (pagination) {
+          pagination.innerHTML = "";
+          pagination.style.display = "none";
         }
         return;
       }
 
-      cksContainer.innerHTML = pagedItems.map(item => {
-        const logoImg = item.anh ? `<img src="${item.anh}" alt="${item.nhaCungCap || 'Chữ ký số'}" class="cks-list-logo">` : '';
-        const vendorName = item.nhaCungCap || "Chữ ký số";
+      container.innerHTML = pagedItems.map(item => {
+        const logoImg = item.anh ? `<img src="${item.anh}" alt="${item.nhaCungCap || cfg.defaultAlt}" class="cks-list-logo">` : '';
+        const vendorName = item.nhaCungCap || cfg.defaultAlt;
+        const badgeTags = cfg.badges.map(b => `<span class="software-filename-tag">${b}</span>`).join("");
         return `
           <article class="cks-list-item">
             <div style="display: flex; align-items: center; gap: 10px;">
@@ -301,8 +304,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <h3 class="cks-list-title" onclick="openPostModal(${item.id})">${item.tieuDe}</h3>
               <div class="cks-list-meta">
                 <span class="software-cat-tag">${vendorName}</span>
-                <span class="software-filename-tag">Đã có 10% VAT & Token</span>
-                <span class="software-filename-tag">Cấp mới & Gia hạn 1-3 năm</span>
+                ${badgeTags}
               </div>
             </div>
             <div class="cks-list-actions">
@@ -317,19 +319,71 @@ document.addEventListener("DOMContentLoaded", () => {
         `;
       }).join("");
 
-      renderPagination(cksPagination, cksCurrentPage, totalPages, (newPage) => {
-        cksCurrentPage = newPage;
-        renderCksList();
-      }, "cks-container");
+      renderPagination(pagination, currentPage, totalPages, (newPage) => {
+        currentPage = newPage;
+        renderList();
+      }, cfg.containerId);
     }
 
-    cksSearchInput?.addEventListener("input", (e) => {
-      cksSearchQuery = e.target.value.trim();
-      cksCurrentPage = 1;
-      renderCksList();
+    searchInput?.addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim();
+      currentPage = 1;
+      renderList();
     });
 
-    renderCksList();
+    renderList();
+  }
+
+  if (typeof DANH_SACH_BAO_GIA_CKS !== "undefined") {
+    initPricingSection({
+      data: DANH_SACH_BAO_GIA_CKS,
+      containerId: "cks-container",
+      searchInputId: "cks-search-input",
+      countId: "cks-count-indicator",
+      paginationId: "cks-pagination",
+      defaultAlt: "Chữ ký số",
+      badges: ["Đã có 10% VAT & Token", "Cấp mới & Gia hạn 1-3 năm"],
+      emptyHint: "Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, FPT, VNPT, Fast-CA, CA2, VinCA)..."
+    });
+  }
+
+  if (typeof DANH_SACH_BAO_GIA_HDDT !== "undefined") {
+    initPricingSection({
+      data: DANH_SACH_BAO_GIA_HDDT,
+      containerId: "hddt-container",
+      searchInputId: "hddt-search-input",
+      countId: "hddt-count-indicator",
+      paginationId: "hddt-pagination",
+      defaultAlt: "Hóa đơn điện tử",
+      badges: ["Chiết khấu 15% - 25%", "Cấp mới & Gia hạn"],
+      emptyHint: "Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, M-Invoice, Cyberbill, EasyInvoice)..."
+    });
+  }
+
+  if (typeof DANH_SACH_BAO_GIA_BHXH !== "undefined") {
+    initPricingSection({
+      data: DANH_SACH_BAO_GIA_BHXH,
+      containerId: "bhxh-container",
+      searchInputId: "bhxh-search-input",
+      countId: "bhxh-count-indicator",
+      paginationId: "bhxh-pagination",
+      defaultAlt: "Phần mềm BHXH",
+      badges: ["Chiết khấu 10% - 15%", "Gói 1 - 4 năm"],
+      emptyHint: "Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, EFY, VNPT)..."
+    });
+  }
+
+  if (typeof DANH_SACH_BAO_GIA_CTKT !== "undefined") {
+    initPricingSection({
+      data: DANH_SACH_BAO_GIA_CTKT,
+      containerId: "ctkt-container",
+      searchInputId: "ctkt-search-input",
+      countId: "ctkt-count-indicator",
+      paginationId: "ctkt-pagination",
+      defaultAlt: "Chứng từ TNCN",
+      badges: ["Chiết khấu 15% - 20%", "Cấp mới & Gia hạn"],
+      emptyHint: "Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, EasyPIT, Cyberbill)..."
+    });
   }
 
   // ================= 5.2. THƯ VIỆN BÀI VIẾT HƯỚNG DẪN (Compact List View & Pagination) =================
@@ -710,20 +764,30 @@ document.addEventListener("DOMContentLoaded", () => {
       hdrSoftwareSearch?.addEventListener("input", (e) => {
         renderHdrDropdown(e.target.value.trim());
       });
-
-      // Toggle dropdown on button click (mobile/touch friendly)
-      hdrDropdownBtn?.addEventListener("click", (e) => {
-        e.stopPropagation();
-        hdrDropdown?.classList.toggle("open");
-      });
-
-      document.addEventListener("click", (e) => {
-        if (!hdrDropdown?.contains(e.target)) {
-          hdrDropdown?.classList.remove("open");
-        }
-      });
     }
   }
+
+  // Toggle any header dropdown (.hdr-dropdown) smoothly on click/touch
+  const allHdrDropdowns = document.querySelectorAll(".hdr-dropdown");
+  allHdrDropdowns.forEach(dd => {
+    const btn = dd.querySelector(".hdr-dropdown-btn");
+    btn?.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const willOpen = !dd.classList.contains("open");
+      allHdrDropdowns.forEach(other => other.classList.remove("open"));
+      if (willOpen) dd.classList.add("open");
+    });
+    dd.querySelectorAll(".hdr-dropdown-menu a").forEach(link => {
+      link.addEventListener("click", () => dd.classList.remove("open"));
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    allHdrDropdowns.forEach(dd => {
+      if (!dd.contains(e.target)) dd.classList.remove("open");
+    });
+  });
 
   // 7. Floating Right-Side Quick Navigation Bar (#quick-nav) with Scroll-Spy
   const quickNav = document.getElementById("quick-nav");
