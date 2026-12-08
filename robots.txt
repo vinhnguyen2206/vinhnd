@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vinhnguyen2206.github.io/vinhnd/sitemap.xml

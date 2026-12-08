@@ -7,11 +7,13 @@ article's exact title, description, and thumbnail image without executing JS.
 Usage:
     python build_posts.py
 """
+from datetime import datetime
 import html
 import json
 import os
 import re
 import subprocess
+import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -700,6 +702,79 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
 """
 
 
+def generate_sitemap_and_robots(all_posts: list):
+    """Generate sitemap.xml and robots.txt in ROOT for Google Search Console."""
+    today = datetime.now().strftime("%Y-%m-%d")
+    core_pages = [
+        ("", today, "daily", "1.0"),
+        ("bai-viet.html", today, "weekly", "0.9"),
+        ("phan-mem.html", today, "weekly", "0.9"),
+        ("seri-dvc-tncn.html", today, "monthly", "0.85"),
+    ]
+
+    url_blocks = []
+    for rel, lastmod, freq, prio in core_pages:
+        loc = f"{SITE_URL}/{rel}" if rel else f"{SITE_URL}/"
+        url_blocks.append(
+            f"  <url>\n"
+            f"    <loc>{html.escape(loc)}</loc>\n"
+            f"    <lastmod>{lastmod}</lastmod>\n"
+            f"    <changefreq>{freq}</changefreq>\n"
+            f"    <priority>{prio}</priority>\n"
+            f"  </url>"
+        )
+
+    for post in sorted(all_posts, key=lambda p: p["id"], reverse=True):
+        loc = f'{SITE_URL}/p/{post["id"]}.html'
+        lastmod = to_iso_date(post.get("ngayDang", ""))[:10]
+        prio = "0.7" if "Báo giá" in (post.get("chuDe") or "") and "Tổng hợp" not in (post.get("tieuDe") or "") else "0.8"
+        url_blocks.append(
+            f"  <url>\n"
+            f"    <loc>{html.escape(loc)}</loc>\n"
+            f"    <lastmod>{lastmod}</lastmod>\n"
+            f"    <changefreq>monthly</changefreq>\n"
+            f"    <priority>{prio}</priority>\n"
+            f"  </url>"
+        )
+
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(url_blocks)
+        + "\n</urlset>\n"
+    )
+    (ROOT / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+
+    robots_txt = (
+        "User-agent: *\n"
+        "Allow: /\n\n"
+        f"Sitemap: {SITE_URL}/sitemap.xml\n"
+    )
+    (ROOT / "robots.txt").write_text(robots_txt, encoding="utf-8")
+    print(f"Generated sitemap.xml ({len(url_blocks)} URLs) and robots.txt in {ROOT}")
+
+
+def verify_generated_pages(all_posts: list):
+    """Verify every generated static post HTML resolves all local assets cleanly."""
+    missing = []
+    for post in all_posts:
+        page_file = OUT_DIR / f'{post["id"]}.html'
+        if not page_file.exists():
+            missing.append(f"Missing page: {page_file}")
+            continue
+        content = page_file.read_text(encoding="utf-8")
+        for ref in re.findall(r'(?:src|poster|href)="(\.\./assets/[^"?]+)', content):
+            resolved = (OUT_DIR / ref).resolve()
+            if not resolved.exists():
+                missing.append(f'p/{post["id"]}.html -> missing {ref}')
+        if 'href="assets/' in content or 'src="assets/' in content:
+            missing.append(f'p/{post["id"]}.html -> unrewritten assets/ reference')
+
+    if missing:
+        raise RuntimeError("Asset verification failed:\n" + "\n".join(missing))
+    print(f"Verified all {len(all_posts)} static pages: 0 missing assets!")
+
+
 def main():
     ensure_default_og_image()
     data = load_posts_via_node()
@@ -713,6 +788,9 @@ def main():
         out_file.write_text(render_post_page(post, guide_posts, seri_posts), encoding="utf-8")
 
     print(f"Generated {len(all_posts)} static SEO pages in {OUT_DIR}")
+    generate_sitemap_and_robots(all_posts)
+    if "--verify" in sys.argv:
+        verify_generated_pages(all_posts)
 
 
 if __name__ == "__main__":
