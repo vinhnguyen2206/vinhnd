@@ -138,6 +138,19 @@ html {
   white-space: nowrap;
 }
 
+@media (max-width: 1320px) {
+  .brand-badge {
+    display: none;
+  }
+  .hdr-actions {
+    gap: 6px;
+  }
+  .hdr-actions .btn {
+    padding: 0.46rem 0.82rem;
+    font-size: 0.84rem;
+  }
+}
+
 @media (max-width: 1024px) {
   .hdr-actions {
     gap: 7px;

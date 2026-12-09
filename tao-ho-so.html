@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Tạo Hồ Sơ CKS &amp; BHXH · Tra Cứu MST Xinvoice &amp; Xuất Word | VinhND</title>
+  <meta name="description" content="Tra cứu MST chuẩn Xinvoice, ghép link Masothue tự động, copy nhanh 7 trường thông tin, chọn 2 danh sách xổ xuống Nhà cung cấp &amp; Gói cước, xem trước &amp; chỉnh sửa file Word trên trình duyệt.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261209a">
+  <style>
+    .ah-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3.5rem;
+    }
+
+    .hdr-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+    }
+    .hdr-nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .hdr-nav a:hover {
+      color: var(--mint);
+    }
+    @media (max-width: 768px) {
+      .hdr-nav { display: none; }
+    }
+
+    .ah-page-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+    .ah-page-title h1 {
+      font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+      color: var(--text);
+      margin: 0;
+    }
+    .ah-manifest-pill {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--brand);
+      background: rgba(8, 127, 112, 0.1);
+      border: 1px solid rgba(8, 127, 112, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Unified Single-Flow Sheet */
+    .ah-sheet {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    /* Part 1: Search Bar */
+    .ah-search-zone {
+      padding: 1.15rem 1.25rem 0.95rem;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .ah-search-row {
+      display: flex;
+      gap: 0.55rem;
+      align-items: stretch;
+    }
+    .ah-input, .ah-select {
+      width: 100%;
+      padding: 0.55rem 0.8rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--paper);
+      color: var(--text);
+      font-size: 0.94rem;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+    .ah-input:focus, .ah-select:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+    .ah-mst-input {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .ah-btn-app {
+      border: none;
+      border-radius: 6px;
+      padding: 0.56rem 1.1rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      color: #fff;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+    .ah-btn-app:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+    .ah-btn-mst {
+      background: #1d4ed8;
+    }
+    .ah-btn-mst:hover:not(:disabled) {
+      background: #1e40af;
+    }
+    .ah-btn-xinvoice {
+      background: #7c3aed;
+    }
+    .ah-btn-xinvoice:hover:not(:disabled) {
+      background: #6d28d9;
+    }
+    .ah-btn-copyall {
+      background: #475569;
+    }
+    .ah-btn-copyall:hover {
+      background: #334155;
+    }
+    .ah-btn-preview {
+      background: var(--brand);
+    }
+    .ah-btn-preview:hover {
+      background: var(--brand-dark);
+    }
+    .ah-btn-word {
+      background: #1d4ed8;
+    }
+    .ah-btn-word:hover {
+      background: #1e40af;
+    }
+    .ah-btn-pdf {
+      background: #dc2626;
+    }
+    .ah-btn-pdf:hover {
+      background: #b91c1c;
+    }
+
+    .ah-subsearch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.6rem;
+    }
+    .ah-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .ah-chip-btn {
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .ah-chip-btn:hover, .ah-chip-btn.saved {
+      border-color: #7c3aed;
+      color: #7c3aed;
+    }
+    .ah-mst-direct-link {
+      display: none;
+      font-size: 0.78rem;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .ah-mst-direct-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Part 2: Status + Copy All Bar */
+    .ah-status-bar {
+      padding: 0.7rem 1.25rem;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: var(--paper);
+    }
+    .ah-status {
+      font-size: 0.88rem;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+    .ah-status.ok {
+      color: #15803d;
+      font-weight: 600;
+    }
+    .ah-status.warn {
+      color: #b45309;
+      font-weight: 600;
+    }
+    .ah-status.error {
+      color: #dc2626;
+      font-weight: 600;
+    }
+    @media (prefers-color-scheme: dark) {
+      .ah-status.ok { color: #4ade80; }
+      .ah-status.warn { color: #fbbf24; }
+      .ah-status.error { color: #f87171; }
+    }
+
+    /* Part 3: Ordered 7-Field Info List */
+    .ah-info-table {
+      padding: 0.5rem 1.25rem 0.9rem;
+    }
+    .ah-info-row {
+      display: grid;
+      grid-template-columns: 160px 1fr 36px;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.36rem 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .ah-info-row:last-of-type {
+      border-bottom: none;
+    }
+    .ah-info-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .ah-info-val {
+      width: 100%;
+      border: 1px solid transparent;
+      border-radius: 5px;
+      padding: 0.38rem 0.55rem;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.94rem;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+    .ah-info-val:hover, .ah-info-val:focus {
+      background: var(--bg);
+      border-color: var(--border);
+      outline: none;
+    }
+    .ah-info-val.is-company {
+      color: #1d4ed8;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .ah-info-val.status-active {
+      color: #15803d;
+      font-weight: 600;
+    }
+    .ah-info-val.status-warn {
+      color: #dc2626;
+      font-weight: 600;
+    }
+    @media (prefers-color-scheme: dark) {
+      .ah-info-val.is-company { color: #60a5fa; }
+      .ah-info-val.status-active { color: #4ade80; }
+      .ah-info-val.status-warn { color: #f87171; }
+    }
+    .ah-copy-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+    .ah-copy-icon:hover {
+      background: var(--bg);
+      border-color: var(--border);
+      color: var(--brand);
+    }
+
+    /* Compact Quick Paste Helper from Masothue */
+    .ah-paste-helper {
+      margin-top: 0.5rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .ah-paste-helper summary {
+      cursor: pointer;
+      color: #1d4ed8;
+      font-weight: 600;
+      user-select: none;
+    }
+    .ah-paste-box {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.45rem;
+    }
+    .ah-paste-box textarea {
+      flex: 1;
+      min-height: 46px;
+      padding: 0.45rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      background: var(--bg);
+      color: var(--text);
+      resize: vertical;
+    }
+
+    /* Part 4: Seamless Bottom Template & Export Bar */
+    .ah-template-zone {
+      padding: 1rem 1.25rem 1.2rem;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .ah-tpl-line {
+      display: grid;
+      grid-template-columns: 92px 210px 1fr auto;
+      gap: 0.55rem;
+      align-items: center;
+    }
+    .ah-tpl-lbl {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .ah-btn-refresh {
+      padding: 0.52rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: var(--transition);
+    }
+    .ah-btn-refresh:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    .ah-tpl-meta-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-left: 98px;
+      margin-top: -0.45rem;
+    }
+
+    .ah-sign-action-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-top: 0.35rem;
+    }
+    .ah-sign-inputs {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+    .ah-inline-field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ah-inline-field label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .ah-inline-field .ah-input {
+      width: auto;
+      padding: 0.42rem 0.6rem;
+      font-size: 0.88rem;
+    }
+    .ah-action-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .ah-city-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      background: rgba(43, 212, 174, 0.08);
+      border: 1px dashed rgba(8, 127, 112, 0.35);
+      border-radius: 8px;
+      font-size: 0.82rem;
+    }
+    .ah-city-strip code {
+      background: var(--paper);
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      color: var(--brand);
+      font-family: inherit;
+      font-weight: 700;
+    }
+
+    /* Fullscreen Preview + Edit Modal */
+    .ah-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(11, 26, 43, 0.82);
+      backdrop-filter: blur(4px);
+      display: none;
+      flex-direction: column;
+    }
+    .ah-modal.open { display: flex; }
+    .ah-modal-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .ah-modal-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      min-width: 0;
+    }
+    .ah-btn-return {
+      background: #ffffff;
+      color: var(--navy);
+      border: none;
+      padding: 0.52rem 1rem;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ah-btn-return:hover { background: var(--mint); }
+    .ah-modal-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 420px;
+    }
+    .ah-modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+    .ah-btn-edit-direct {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 0.5rem 0.85rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .ah-btn-edit-direct.active {
+      background: #f59e0b;
+      color: #111827;
+      border-color: #f59e0b;
+    }
+    .ah-modal-body {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 470px 1fr;
+      overflow: hidden;
+      background: #e2e8f0;
+    }
+    .ah-quick-edit {
+      background: var(--paper);
+      border-right: 1px solid var(--border);
+      padding: 1rem 1.1rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .ah-textarea {
+      width: 100%;
+      padding: 0.5rem 0.72rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--paper);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-family: inherit;
+      line-height: 1.4;
+      resize: vertical;
+      transition: var(--transition);
+    }
+    .ah-textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+    .ah-qe-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.55rem;
+      align-items: start;
+    }
+    .ah-qe-grid-rep {
+      display: grid;
+      grid-template-columns: 0.85fr 1.4fr;
+      gap: 0.55rem;
+      align-items: start;
+    }
+    .ah-quick-edit h3 {
+      font-size: 0.96rem;
+      color: var(--text);
+      margin-bottom: 0.1rem;
+    }
+    .ah-qe-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+    .ah-preview-notice {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto 0.85rem;
+      background: #fffbeb;
+      color: #92400e;
+      border: 1px solid #f59e0b;
+      border-left: 4px solid #d97706;
+      padding: 0.6rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .ah-preview-pane {
+      overflow: auto;
+      padding: 1.25rem;
+      display: block;
+      text-align: center;
+      background: #cbd5e1;
+    }
+    #previewCanvas {
+      display: inline-block;
+      width: fit-content;
+      min-width: 320px;
+      min-height: 500px;
+      background: transparent;
+      border-radius: 6px;
+      text-align: left;
+    }
+    #previewCanvas .docx-wrapper {
+      background: transparent !important;
+      padding: 8px 14px !important;
+      display: flex !important;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    #previewCanvas .docx-wrapper > section.docx {
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.2) !important;
+      margin: 0 !important;
+      background: #ffffff !important;
+      color: #000000;
+      line-height: normal;
+      overflow-x: hidden;
+    }
+    #previewCanvas .docx-wrapper table {
+      border-collapse: collapse;
+    }
+    .ah-zoom-select {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 6px;
+      padding: 0.44rem 0.65rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .ah-zoom-select option {
+      color: #0f172a;
+      background: #fff;
+    }
+
+    .ah-preview-loading, .ah-empty {
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+      color: #475569;
+      font-weight: 600;
+    }
+    .ah-spinner {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border: 2px solid currentColor;
+      border-right-color: transparent;
+      border-radius: 50%;
+      animation: ahSpin 0.65s linear infinite;
+      vertical-align: -2px;
+      margin-right: 4px;
+    }
+    @keyframes ahSpin { to { transform: rotate(360deg); } }
+
+    .ah-toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 10050;
+      background: var(--navy);
+      color: #fff;
+      padding: 0.75rem 1.1rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+    .ah-toast.show { opacity: 1; transform: translateY(0); }
+    .ah-toast.error { background: #b91c1c; }
+
+    @media (max-width: 900px) {
+      .ah-tpl-line {
+        grid-template-columns: 1fr;
+      }
+      .ah-tpl-meta-hint {
+        margin-left: 0;
+        margin-top: -0.25rem;
+      }
+      .ah-modal-body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr;
+        overflow-y: auto;
+      }
+      .ah-quick-edit {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        max-height: 44vh;
+      }
+      .ah-preview-pane {
+        overflow-y: visible;
+        padding: 0.75rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .ah-wrap { padding: 1rem 0.65rem 3rem; }
+      .ah-search-row { flex-wrap: wrap; }
+      .ah-search-row .ah-mst-input { flex: 1 1 100%; }
+      .ah-search-row .ah-btn-app { flex: 1 1 calc(50% - 0.3rem); }
+      .ah-info-row {
+        grid-template-columns: 1fr 32px;
+        gap: 0.2rem 0.4rem;
+      }
+      .ah-info-label {
+        grid-column: 1 / -1;
+        font-size: 0.8rem;
+        color: var(--text-muted);
+      }
+      .ah-action-btns { width: 100%; }
+      .ah-action-btns .ah-btn-app { flex: 1; }
+      .ah-modal-title { max-width: 185px; }
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+    @media print {
+      body > *:not(#previewModal) { display: none !important; }
+      #previewModal {
+        position: static !important;
+        display: block !important;
+        height: auto !important;
+        background: #fff !important;
+      }
+      .ah-modal-header, .ah-quick-edit, .ah-preview-notice { display: none !important; }
+      .ah-modal-body, .ah-preview-pane {
+        display: block !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #fff !important;
+        overflow: visible !important;
+      }
+      #previewCanvas {
+        zoom: 1 !important;
+        box-shadow: none !important;
+        max-width: none !important;
+        min-height: 0 !important;
+        display: block !important;
+      }
+      #previewCanvas .docx-wrapper {
+        padding: 0 !important;
+        gap: 0 !important;
+      }
+      #previewCanvas .docx-wrapper > section.docx {
+        box-shadow: none !important;
+        min-height: 0 !important;
+        height: auto !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      #previewCanvas .docx-wrapper > section.docx:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a href="index.html" class="brand" aria-label="VinhND Tax &amp; BHXH">
+        <span>VinhND <em>Tax &amp; BHXH</em></span>
+        <span class="brand-badge">Auto Hồ Sơ</span>
+      </a>
+
+      <nav class="hdr-nav" aria-label="Điều hướng chính">
+        <a href="index.html">← Trang chủ</a>
+        <a href="index.html#bao-gia-cks">Bảng giá dịch vụ</a>
+        <a href="phan-mem.html">Kho phần mềm</a>
+        <a href="bai-viet.html">Bài viết</a>
+      </nav>
+
+      <div class="hdr-actions">
+        <a href="index.html" class="btn btn-outline" style="border-color: rgba(255,255,255,0.3); color: #fff;">
+          <span>← Trang chủ</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="font-weight: 700;">
+          <span>Zalo: 0888 999 637</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ah-wrap">
+    <div class="ah-page-title">
+      <h1>Tra Cứu MST &amp; Auto Tạo Hồ Sơ</h1>
+      <span id="manifestStats" class="ah-manifest-pill">Đang tải kho mẫu...</span>
+    </div>
+
+    <section class="ah-sheet" aria-label="Tra cứu MST và tạo hồ sơ liền mạch">
+      <!-- 1. THANH TRA CỨU -->
+      <div class="ah-search-zone">
+        <div class="ah-search-row">
+          <input type="text" id="mstInput" class="ah-input ah-mst-input" placeholder="Nhập Mã số thuế (VD: 5701753628)" inputmode="numeric">
+          <button type="button" id="btnMasothue" class="ah-btn-app ah-btn-mst" title="Mở thẳng trang chi tiết doanh nghiệp trên masothue.com">
+            MASOTHUE
+          </button>
+          <button type="button" id="btnXinvoice" class="ah-btn-app ah-btn-xinvoice" title="Tra cứu trực tiếp qua API mới của Xinvoice">
+            XINVOICE
+          </button>
+        </div>
+        <div class="ah-subsearch-row">
+          <div id="recentMstChips" class="ah-chips"></div>
+          <a id="masothueGeneratedLink" href="https://masothue.com/" target="_blank" rel="noopener" class="ah-mst-direct-link"></a>
+        </div>
+      </div>
+
+      <!-- 2. TRẠNG THÁI & SAO CHÉP TẤT CẢ -->
+      <div class="ah-status-bar">
+        <div id="lookupStatus" class="ah-status">
+          Nhập MST rồi bấm <strong>XINVOICE</strong> để lấy dữ liệu tự động hoặc <strong>MASOTHUE</strong> để mở thẳng trang chi tiết.
+        </div>
+        <button type="button" id="btnCopyAll" class="ah-btn-app ah-btn-copyall">
+          SAO CHÉP TẤT CẢ
+        </button>
+      </div>
+
+      <!-- 3. BẢNG 7 TRƯỜNG THÔNG TIN ĐÚNG THỨ TỰ YÊU CẦU -->
+      <div class="ah-info-table">
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valMst">Mã số thuế</label>
+          <input type="text" id="valMst" class="ah-info-val" placeholder="5701753628">
+          <button type="button" class="ah-copy-icon" data-copy-target="valMst" data-copy-label="Mã số thuế" title="Copy Mã số thuế">©</button>
+        </div>
+
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valName">Tên công ty</label>
+          <input type="text" id="valName" class="ah-info-val is-company" placeholder="CÔNG TY ...">
+          <button type="button" class="ah-copy-icon" data-copy-target="valName" data-copy-label="Tên công ty" title="Copy Tên công ty">©</button>
+        </div>
+
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valAddress">Địa chỉ</label>
+          <input type="text" id="valAddress" class="ah-info-val" placeholder="Số nhà, đường, phường/xã, tỉnh/TP">
+          <button type="button" class="ah-copy-icon" data-copy-target="valAddress" data-copy-label="Địa chỉ" title="Copy Địa chỉ">©</button>
+        </div>
+
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valRep">Người đại diện</label>
+          <input type="text" id="valRep" class="ah-info-val" autocomplete="off" placeholder="Nhập hoặc dán tên Người đại diện (bấm MASOTHUE để xem)">
+          <button type="button" class="ah-copy-icon" data-copy-target="valRep" data-copy-label="Người đại diện" title="Copy Người đại diện">©</button>
+        </div>
+
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valManaged">Quản lý bởi</label>
+          <input type="text" id="valManaged" class="ah-info-val" placeholder="Chi cục Thuế / Thuế cơ sở...">
+          <button type="button" class="ah-copy-icon" data-copy-target="valManaged" data-copy-label="Quản lý bởi" title="Copy Quản lý bởi">©</button>
+        </div>
+
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valStatus">Tình trạng</label>
+          <input type="text" id="valStatus" class="ah-info-val" placeholder="NNT đang hoạt động">
+          <button type="button" class="ah-copy-icon" data-copy-target="valStatus" data-copy-label="Tình trạng" title="Copy Tình trạng">©</button>
+        </div>
+
+        <div class="ah-info-row">
+          <label class="ah-info-label" for="valUpdatedAt">Ngày cập nhật</label>
+          <input type="text" id="valUpdatedAt" class="ah-info-val" placeholder="dd/MM/yyyy">
+          <button type="button" class="ah-copy-icon" data-copy-target="valUpdatedAt" data-copy-label="Ngày cập nhật" title="Copy Ngày cập nhật">©</button>
+        </div>
+
+        <details id="masothuePasteArea" class="ah-paste-helper">
+          <summary>📋 Dán nhanh văn bản copy từ Masothue để điền tự động Người đại diện</summary>
+          <div class="ah-paste-box">
+            <textarea id="masothuePasteInput" placeholder="Dán cả đoạn bảng từ trang masothue.com (hoặc gõ mỗi tên Người đại diện) vào đây rồi bấm Bóc tách..."></textarea>
+            <button type="button" id="btnParseMasothuePaste" class="ah-btn-refresh">Bóc tách &amp; Điền</button>
+          </div>
+        </details>
+      </div>
+
+      <!-- 4. CHỌN NHÀ CUNG CẤP (2 DROPDOWN) & XUẤT FILE LIỀN MẠCH -->
+      <div class="ah-template-zone">
+        <div class="ah-tpl-line">
+          <label class="ah-tpl-lbl" for="providerSelect">Template:</label>
+          <select id="providerSelect" class="ah-select" aria-label="Chọn nhà cung cấp"></select>
+          <select id="fileSelect" class="ah-select" aria-label="Chọn gói cước hoặc biểu mẫu"></select>
+          <button type="button" id="btnRefreshTemplates" class="ah-btn-refresh">Làm mới</button>
+        </div>
+        <div id="selectedFileMetaHint" class="ah-tpl-meta-hint"></div>
+
+        <div class="ah-city-strip">
+          <label style="display:flex; align-items:center; gap:6px; font-weight:600; cursor:pointer;">
+            <input type="checkbox" id="chkAutoCity" checked style="accent-color:var(--brand); width:15px; height:15px;">
+            <span>Tự điền Tỉnh/TP ký tên:</span>
+          </label>
+          <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+            <input type="text" id="valCity" class="ah-input" list="provinceList" placeholder="Tỉnh / TP" style="width: 155px; padding: 0.3rem 0.55rem; font-size:0.84rem;">
+            <datalist id="provinceList">
+              <option value="Hà Nội"></option>
+              <option value="TP. Hồ Chí Minh"></option>
+              <option value="Đà Nẵng"></option>
+              <option value="Hải Phòng"></option>
+              <option value="Cần Thơ"></option>
+              <option value="Quảng Ninh"></option>
+              <option value="Bình Dương"></option>
+              <option value="Đồng Nai"></option>
+              <option value="Bắc Ninh"></option>
+            </datalist>
+            <button type="button" id="btnExtractCity" class="ah-btn-refresh" style="padding: 0.28rem 0.6rem; font-size:0.78rem;">Tách lại</button>
+            <code id="city-date-preview">...</code>
+          </div>
+        </div>
+
+        <div class="ah-sign-action-line">
+          <div class="ah-sign-inputs">
+            <div class="ah-inline-field">
+              <label for="valSignDatePicker">Ngày hồ sơ:</label>
+              <input type="date" id="valSignDatePicker" class="ah-input">
+            </div>
+            <div class="ah-inline-field">
+              <label for="valRoleSelect">Chức vụ:</label>
+              <select id="valRoleSelect" class="ah-select" style="width: auto; min-width: 245px; padding: 0.42rem 0.65rem; font-size: 0.88rem;">
+                <option value="Giám Đốc">Giám Đốc</option>
+                <option value="Tổng Giám Đốc">Tổng Giám Đốc</option>
+                <option value="Chủ tịch hội đồng quản trị">Chủ tịch hội đồng quản trị</option>
+                <option value="Chủ tịch công ty kiêm Giám Đốc">Chủ tịch công ty kiêm Giám Đốc</option>
+                <option value="Người đứng đầu chi nhánh">Người đứng đầu chi nhánh</option>
+                <option value="Chủ hộ">Chủ hộ</option>
+                <option value="__CUSTOM__">Tự nhập...</option>
+              </select>
+              <span id="valRoleCustomWrap" style="display:none;">
+                <input type="text" id="valRoleCustom" class="ah-input" placeholder="Nhập chức vụ khác..." style="width: 175px;">
+              </span>
+            </div>
+          </div>
+
+          <div class="ah-action-btns">
+            <button type="button" id="btnOpenPreview" class="ah-btn-app ah-btn-preview">
+              👁️ XEM TRƯỚC
+            </button>
+            <button type="button" id="btnExportWord" class="ah-btn-app ah-btn-word">
+              XUẤT WORD
+            </button>
+            <button type="button" id="btnExportPdf" class="ah-btn-app ah-btn-pdf">
+              XUẤT PDF
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL XEM TRƯỚC FILE & CHỈNH SỬA + TRẢ VỀ -->
+  <div id="previewModal" class="ah-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="previewDocTitle">
+    <div class="ah-modal-header">
+      <div class="ah-modal-left">
+        <button type="button" id="btnModalReturnTop" class="ah-btn-return">
+          <span>← Trả về</span>
+        </button>
+        <div id="previewDocTitle" class="ah-modal-title">Xem trước hồ sơ</div>
+      </div>
+
+      <div class="ah-modal-actions">
+        <select id="previewZoomSelect" class="ah-zoom-select" aria-label="Thu phóng trang xem trước">
+          <option value="fit" selected>🔍 Vừa màn hình</option>
+          <option value="100">100% (Chuẩn A4)</option>
+          <option value="85">85%</option>
+          <option value="75">75%</option>
+        </select>
+        <button type="button" id="btnPreviewDownloadDocx" class="btn btn-mint" style="padding:8px 14px; font-size:0.86rem; font-weight:700;">
+          <span>⬇️ Tải Word (.docx)</span>
+        </button>
+        <button type="button" id="btnPreviewPrintPdf" class="btn btn-outline" style="padding:8px 14px; font-size:0.86rem; border-color:#fff; color:#fff;">
+          <span>🖨️ In / Lưu PDF</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="ah-modal-body">
+      <aside class="ah-quick-edit">
+        <h3>Chỉnh sửa thông tin trong file</h3>
+        <p style="font-size:0.79rem; color:var(--text-muted); margin-bottom:2px;">
+          Sửa nhanh ở đây rồi nhấn <strong>Cập nhật xem trước</strong> để đồng bộ vào cả file Word tải về và bản in.
+        </p>
+
+        <div>
+          <label class="ah-qe-label" for="qeMst">Mã số thuế</label>
+          <input type="text" id="qeMst" class="ah-input">
+        </div>
+        <div>
+          <label class="ah-qe-label" for="qeName">Tên công ty</label>
+          <textarea id="qeName" class="ah-textarea" rows="2"></textarea>
+        </div>
+        <div>
+          <label class="ah-qe-label" for="qeAddress">Địa chỉ</label>
+          <textarea id="qeAddress" class="ah-textarea" rows="2"></textarea>
+        </div>
+
+        <div class="ah-qe-grid-rep">
+          <div>
+            <label class="ah-qe-label" for="qeRep">Người đại diện</label>
+            <input type="text" id="qeRep" class="ah-input" autocomplete="off" data-lpignore="true">
+          </div>
+          <div>
+            <label class="ah-qe-label" for="qeRoleSelect">Chức vụ Người đại diện</label>
+            <select id="qeRoleSelect" class="ah-select" style="font-size: 0.84rem; padding: 0.55rem 0.5rem;">
+              <option value="Giám Đốc">Giám Đốc</option>
+              <option value="Tổng Giám Đốc">Tổng Giám Đốc</option>
+              <option value="Chủ tịch hội đồng quản trị">Chủ tịch hội đồng quản trị</option>
+              <option value="Chủ tịch công ty kiêm Giám Đốc">Chủ tịch công ty kiêm Giám Đốc</option>
+              <option value="Người đứng đầu chi nhánh">Người đứng đầu chi nhánh</option>
+              <option value="Chủ hộ">Chủ hộ</option>
+              <option value="__CUSTOM__">Tự nhập...</option>
+            </select>
+            <div id="qeRoleCustomWrap" style="display:none; margin-top:5px;">
+              <input type="text" id="qeRoleCustom" class="ah-input" placeholder="Nhập chức vụ khác...">
+            </div>
+          </div>
+        </div>
+
+        <div class="ah-qe-grid-2">
+          <div>
+            <label class="ah-qe-label" for="qeCity">Tỉnh / TP (ký tên)</label>
+            <input type="text" id="qeCity" class="ah-input" list="provinceList">
+          </div>
+          <div>
+            <label class="ah-qe-label" for="qeDatePicker">Ngày hồ sơ</label>
+            <input type="date" id="qeDatePicker" class="ah-input">
+          </div>
+        </div>
+
+        <hr style="border:none; border-top:1px dashed var(--border); margin:2px 0;">
+        <div style="font-size:0.76rem; font-weight:700; color:var(--brand); text-transform:uppercase; letter-spacing:0.03em;">
+          Thông tin bổ sung (Mục I - Đại diện PL)
+        </div>
+
+        <div class="ah-qe-grid-2">
+          <div>
+            <label class="ah-qe-label" for="qeCccd">Số CCCD/Hộ chiếu</label>
+            <input type="text" id="qeCccd" class="ah-input" autocomplete="off" placeholder="VD: 001089012345">
+          </div>
+          <div>
+            <label class="ah-qe-label" for="qeCccdDate">Ngày cấp</label>
+            <input type="date" id="qeCccdDate" class="ah-input">
+          </div>
+        </div>
+
+        <div class="ah-qe-grid-2">
+          <div>
+            <label class="ah-qe-label" for="qeCccdPlaceSelect">Nơi cấp</label>
+            <select id="qeCccdPlaceSelect" class="ah-select" style="font-size:0.84rem; padding: 0.55rem 0.5rem;">
+              <option value="">-- Để trống --</option>
+              <option value="Cục CS QLHC về TTXH">Cục CS QLHC về TTXH</option>
+              <option value="Bộ Công An">Bộ Công An</option>
+              <option value="Cục CS ĐKQL cư trú và DLQG về dân cư">Cục CS ĐKQL cư trú và DLQG về dân cư</option>
+              <option value="__CUSTOM__">Tự nhập...</option>
+            </select>
+            <div id="qeCccdPlaceCustomWrap" style="display:none; margin-top:5px;">
+              <input type="text" id="qeCccdPlaceCustom" class="ah-input" placeholder="Nhập nơi cấp khác...">
+            </div>
+          </div>
+          <div>
+            <label class="ah-qe-label" for="qeSerial">Số Serial chứng thư</label>
+            <input type="text" id="qeSerial" class="ah-input" autocomplete="off" placeholder="Nhập Serial CTS">
+          </div>
+        </div>
+
+        <button type="button" id="btnPreviewApply" class="btn btn-brand" style="width:100%; margin-top:4px;">
+          <span>↻ Cập nhật xem trước</span>
+        </button>
+
+        <button type="button" id="btnModalReturnBottom" class="btn btn-outline" style="width:100%; border-color:var(--border); color:var(--text);">
+          <span>← Lưu chỉnh sửa &amp; Trả về</span>
+        </button>
+      </aside>
+
+      <div class="ah-preview-pane">
+        <div class="ah-preview-notice" role="note">
+          <strong>⚠️ Lưu ý xem trước:</strong> Khung xem trước trên trình duyệt có thể hiển thị lệch nhẹ bố cục/logo ở một số biểu mẫu. Bạn chỉ cần kiểm tra đúng <strong>nội dung thông tin đã điền</strong> — khi bấm <strong>Tải Word (.docx)</strong>, file tải về luôn giữ <strong>chuẩn 100% định dạng gốc</strong>.
+        </div>
+        <div id="previewCanvas"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="ah-toast" class="ah-toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docx-preview@0.3.3/dist/docx-preview.min.js"></script>
+  <script src="assets/js/auto-hoso.js?v=20261209f"></script>
+</body>
+</html>

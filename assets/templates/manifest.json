@@ -1,0 +1,1375 @@
+{
+  "version": "1.0",
+  "totalVendors": 13,
+  "totalFiles": 76,
+  "totalMb": 11.67,
+  "skippedLegacyDoc": [],
+  "vendors": [
+    {
+      "folder": "EFY-BHXH",
+      "label": "EFY-BHXH (Phần mềm BHXH)",
+      "group": "BHXH",
+      "count": 3,
+      "files": [
+        {
+          "file": "EFY-BHXH-GiaHan1Y.dotx",
+          "title": "EFY-BHXH-GiaHan1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 74.3,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "EFY-BHXH-GiaHan2Y.dotx",
+          "title": "EFY-BHXH-GiaHan2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 74.3,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "EFY-BHXH-GiaHan3Y.dotx",
+          "title": "EFY-BHXH-GiaHan3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 74.3,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "EFY-CA",
+      "label": "EFY-CA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 3,
+      "files": [
+        {
+          "file": "EFYCA_GH1Y.dotx",
+          "title": "EFYCA GH1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 48.3,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "EFYCA_GH2Y.dotx",
+          "title": "EFYCA GH2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 48.2,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "EFYCA_GH3Y.dotx",
+          "title": "EFYCA GH3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 48.1,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "FASTCA",
+      "label": "FastCA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 11,
+      "files": [
+        {
+          "file": "FastCA-CD1Y.dotx",
+          "title": "FastCA-CD1Y",
+          "badge": "Chuyển đổi 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 30.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-CD2Y.dotx",
+          "title": "FastCA-CD2Y",
+          "badge": "Chuyển đổi 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 30.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-CD3Y.dotx",
+          "title": "FastCA-CD3Y",
+          "badge": "Chuyển đổi 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 30.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-CM1Y.dotx",
+          "title": "FastCA-CM1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 29.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-CM2Y.dotx",
+          "title": "FastCA-CM2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 29.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-CM3Y.dotx",
+          "title": "FastCA-CM3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 30.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-GH1Y.dotx",
+          "title": "FastCA-GH1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 29.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-GH2Y.dotx",
+          "title": "FastCA-GH2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 30.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-GH3Y.dotx",
+          "title": "FastCA-GH3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 30.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-MuaToken.dotx",
+          "title": "FastCA-MuaToken",
+          "badge": "Mua USB Token",
+          "ext": ".dotx",
+          "sizeKb": 29.6,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FastCA-TDTT.dotx",
+          "title": "FastCA-TDTT",
+          "badge": "Thay đổi thông tin",
+          "ext": ".dotx",
+          "sizeKb": 28.5,
+          "tokens": [
+            "«MM»",
+            "«Masothue»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "FPT-CA",
+      "label": "FPT-CA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 3,
+      "files": [
+        {
+          "file": "FPT-1Y.dotx",
+          "title": "FPT-1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 1852.7,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FPT-2Y.dotx",
+          "title": "FPT-2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 1852.6,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "FPT-3Y.dotx",
+          "title": "FPT-3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 1853.1,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "ICA",
+      "label": "I-CA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 8,
+      "files": [
+        {
+          "file": "ICA_Cap-Lai.dotx",
+          "title": "ICA Cap-Lai",
+          "badge": "Cấp lại",
+          "ext": ".dotx",
+          "sizeKb": 51.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_DKM1Y.dotx",
+          "title": "ICA DKM1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 50.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_DKM2Y.dotx",
+          "title": "ICA DKM2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 50.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_DKM3Y.dotx",
+          "title": "ICA DKM3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 50.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_GH1Y.dotx",
+          "title": "ICA GH1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 50.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_GH2Y.dotx",
+          "title": "ICA GH2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 50.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_GH3Y.dotx",
+          "title": "ICA GH3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 50.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "ICA_Thu-Hoi.dotx",
+          "title": "ICA Thu-Hoi",
+          "badge": "Thu hồi",
+          "ext": ".dotx",
+          "sizeKb": 51.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "Nacencomm",
+      "label": "Nacencomm / CA2 (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 4,
+      "files": [
+        {
+          "file": "CA2-HopDong-1Y.dotx",
+          "title": "CA2-HopDong-1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 77.7,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "CA2-HopDong-2Y.dotx",
+          "title": "CA2-HopDong-2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 77.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "CA2-HopDong-3Y.dotx",
+          "title": "CA2-HopDong-3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 77.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "Nacencomm - Thu hồi - cấp lại - thay đổi thông tin.docx",
+          "title": "Nacencomm - Thu hồi - cấp lại - thay đổi thông tin",
+          "badge": "Thay đổi thông tin",
+          "ext": ".docx",
+          "sizeKb": 59.2,
+          "tokens": []
+        }
+      ]
+    },
+    {
+      "folder": "NCCA",
+      "label": "NC-CA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 5,
+      "files": [
+        {
+          "file": "NCCA-CM1Y.dotx",
+          "title": "NCCA-CM1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 48.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NCCA-CM2Y.dotx",
+          "title": "NCCA-CM2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 48.3,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NCCA-CM3Y.dotx",
+          "title": "NCCA-CM3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 48.3,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NCCA-TDTT.dotx",
+          "title": "NCCA-TDTT",
+          "badge": "Thay đổi thông tin",
+          "ext": ".dotx",
+          "sizeKb": 37.6,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NCCA-XNTT.dotx",
+          "title": "NCCA-XNTT",
+          "badge": "Xác nhận thông tin",
+          "ext": ".dotx",
+          "sizeKb": 42.6,
+          "tokens": [
+            "«Chucvu»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "Newtel-CA",
+      "label": "Newtel-CA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 11,
+      "files": [
+        {
+          "file": "NewtelCA-TDTT.dotx",
+          "title": "NewtelCA-TDTT",
+          "badge": "Thay đổi thông tin",
+          "ext": ".dotx",
+          "sizeKb": 102.7,
+          "tokens": [
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CapLai.dotx",
+          "title": "NewtelCA-Ver2.2 CapLai",
+          "badge": "Cấp lại",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM1Y.dotx",
+          "title": "NewtelCA-Ver2.2 CM1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM2Y.dotx",
+          "title": "NewtelCA-Ver2.2 CM2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM3Y.dotx",
+          "title": "NewtelCA-Ver2.2 CM3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM6M.dotx",
+          "title": "NewtelCA-Ver2.2 CM6M",
+          "badge": "Cấp mới 6 tháng",
+          "ext": ".dotx",
+          "sizeKb": 112.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH1Y.dotx",
+          "title": "NewtelCA-Ver2.2 GH1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH2Y.dotx",
+          "title": "NewtelCA-Ver2.2 GH2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH3Y.dotx",
+          "title": "NewtelCA-Ver2.2 GH3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH6m.dotx",
+          "title": "NewtelCA-Ver2.2 GH6m",
+          "badge": "Gia hạn 6 tháng",
+          "ext": ".dotx",
+          "sizeKb": 112.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_ThuHoi.dotx",
+          "title": "NewtelCA-Ver2.2 ThuHoi",
+          "badge": "Thu hồi",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "ONECA",
+      "label": "ONE-CA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 3,
+      "files": [
+        {
+          "file": "ONECA_GH1Y.dotx",
+          "title": "ONECA GH1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 432.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»"
+          ]
+        },
+        {
+          "file": "ONECA_GH2Y.dotx",
+          "title": "ONECA GH2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 433.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»"
+          ]
+        },
+        {
+          "file": "ONECA_GH3Y.dotx",
+          "title": "ONECA GH3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 433.0,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "Vin-ICA",
+      "label": "Vin-ICA / KVINA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 3,
+      "files": [
+        {
+          "file": "VIN-ICA-CM1Y.dotx",
+          "title": "VIN-ICA-CM1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 58.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "VIN-ICA-CM2Y.dotx",
+          "title": "VIN-ICA-CM2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 58.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "VIN-ICA-CM3Y.dotx",
+          "title": "VIN-ICA-CM3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 58.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "VIN-NewtelCA",
+      "label": "VIN-NewtelCA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 10,
+      "files": [
+        {
+          "file": "NewtelCA-Ver2.2_CapLai.dotx",
+          "title": "NewtelCA-Ver2.2 CapLai",
+          "badge": "Cấp lại",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM1Y.dotx",
+          "title": "NewtelCA-Ver2.2 CM1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM2Y.dotx",
+          "title": "NewtelCA-Ver2.2 CM2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM3Y.dotx",
+          "title": "NewtelCA-Ver2.2 CM3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_CM6M.dotx",
+          "title": "NewtelCA-Ver2.2 CM6M",
+          "badge": "Cấp mới 6 tháng",
+          "ext": ".dotx",
+          "sizeKb": 112.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH1Y.dotx",
+          "title": "NewtelCA-Ver2.2 GH1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH2Y.dotx",
+          "title": "NewtelCA-Ver2.2 GH2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH3Y.dotx",
+          "title": "NewtelCA-Ver2.2 GH3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_GH6m.dotx",
+          "title": "NewtelCA-Ver2.2 GH6m",
+          "badge": "Gia hạn 6 tháng",
+          "ext": ".dotx",
+          "sizeKb": 112.8,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "NewtelCA-Ver2.2_ThuHoi.dotx",
+          "title": "NewtelCA-Ver2.2 ThuHoi",
+          "badge": "Thu hồi",
+          "ext": ".dotx",
+          "sizeKb": 112.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "Vina-CA_01-10-2026",
+      "label": "Vina-CA / SmartSign",
+      "group": "Chữ ký số",
+      "count": 4,
+      "files": [
+        {
+          "file": "VinaCA_Latech_1Y_DK026.dotx",
+          "title": "VinaCA Latech 1Y DK026",
+          "badge": "Biểu mẫu",
+          "ext": ".dotx",
+          "sizeKb": 60.2,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "VinaCA_Latech_2Y_DK026.dotx",
+          "title": "VinaCA Latech 2Y DK026",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 60.2,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "VinaCA_Latech_3Y_DK026.dotx",
+          "title": "VinaCA Latech 3Y DK026",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 60.2,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "VinaCA_Latech_BBBG_BG026.dotx",
+          "title": "VinaCA Latech BBBG BG026",
+          "badge": "Biên bản bàn giao",
+          "ext": ".dotx",
+          "sizeKb": 48.6,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "WinCA",
+      "label": "WinCA (Chữ ký số)",
+      "group": "Chữ ký số",
+      "count": 8,
+      "files": [
+        {
+          "file": "WINCA-DKM-1Y.dotx",
+          "title": "WINCA-DKM-1Y",
+          "badge": "Cấp mới 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.4,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WINCA-DKM-2Y.dotx",
+          "title": "WINCA-DKM-2Y",
+          "badge": "Cấp mới 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WINCA-DKM-3Y.dotx",
+          "title": "WINCA-DKM-3Y",
+          "badge": "Cấp mới 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WINCA-DKM-4Y.dotx",
+          "title": "WINCA-DKM-4Y",
+          "badge": "Cấp mới 4 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.2,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WINCA-GH-1Y.dotx",
+          "title": "WINCA-GH-1Y",
+          "badge": "Gia hạn 1 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WINCA-GH-2Y.dotx",
+          "title": "WINCA-GH-2Y",
+          "badge": "Gia hạn 2 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WINCA-GH-3Y.dotx",
+          "title": "WINCA-GH-3Y",
+          "badge": "Gia hạn 3 năm",
+          "ext": ".dotx",
+          "sizeKb": 90.9,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        },
+        {
+          "file": "WinCADoithongtin.dotx",
+          "title": "WinCADoithongtin",
+          "badge": "Thay đổi thông tin",
+          "ext": ".dotx",
+          "sizeKb": 68.6,
+          "tokens": [
+            "«Chucvu»",
+            "«Diachi»",
+            "«MM»",
+            "«Masothue»",
+            "«Nguoidaidien»",
+            "«Tencongty»",
+            "«dd»",
+            "«yyyy»"
+          ]
+        }
+      ]
+    }
+  ]
+}
