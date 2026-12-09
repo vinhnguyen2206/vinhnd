@@ -37,6 +37,13 @@ jobs:
       - name: Build static SEO pages, sitemap.xml & verify assets
         run: python build_posts.py --verify
 
+      - name: Sync posts catalog to Google Sheet
+        continue-on-error: true
+        env:
+          GSHEET_WEBHOOK_URL: ${{ secrets.GSHEET_WEBHOOK_URL }}
+          GSHEET_SECRET: ${{ secrets.GSHEET_SECRET }}
+        run: python scripts/sync_gsheet.py
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
