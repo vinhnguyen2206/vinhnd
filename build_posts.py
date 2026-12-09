@@ -217,6 +217,16 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
     iso_date = to_iso_date(date)
     content_html = rewrite_relative_paths(post["noiDungChiTiet"])
     seri_nav_html = build_seri_nav_html(post, seri_posts)
+    is_quote = "Báo giá" in (post.get("chuDe") or "")
+    donate_post_html = "" if is_quote else """
+      <div style="margin: 1.5rem 0 1.25rem; padding: 16px 18px; border-radius: 12px; background: rgba(8, 127, 112, 0.05); border: 1px dashed rgba(8, 127, 112, 0.3); display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+        <img src="../assets/img/donate-vinhnd.jpg" alt="QR Donate VinhND Techcombank 5324 6789 10" title="Bấm vào để phóng to mã QR" class="qr-donate-thumb" style="width: 156px; height: auto; border-radius: 10px; border: 1px solid #e2e8f0; background: #fff; flex-shrink: 0;">
+        <div style="flex: 1; min-width: 220px;">
+          <p style="margin: 0 0 5px; font-weight: 700; font-size: 0.96rem; color: var(--brand);">☕ Một ly cà phê nhỏ khích lệ VinhND</p>
+          <p style="margin: 0; font-size: 0.89rem; color: var(--text-muted); line-height: 1.55;">Nếu bài hướng dẫn này hữu ích, mang lại giá trị cho công việc của bạn, bạn có thể gửi chút <em>donate</em> nhẹ nhàng để Vinh có thêm động lực tìm tòi và chia sẻ nhiều tài liệu miễn phí nữa nhé. Cảm ơn bạn rất nhiều! 🙏</p>
+          <p style="margin: 6px 0 0; font-size: 0.83rem; color: var(--text);">Techcombank · <strong>5324 6789 10</strong> · NGUYEN DINH VINH · <span style="color:var(--brand); font-weight:600;">🔍 Chạm QR để phóng to</span></p>
+        </div>
+      </div>"""
     other_posts_html = build_other_posts_html(post, guide_posts)
 
     schema_json = json.dumps({
@@ -591,6 +601,7 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
 
       <div class="single-content">{content_html}</div>
       {seri_nav_html}
+      {donate_post_html}
 
       <div class="single-author-card">
         <div class="single-author-info">
@@ -631,6 +642,14 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
       <p style="font-size:0.8rem; margin-top:1.25rem; opacity:0.75;">
         © 2026 VinhND. Xuất bản và phân phối trực tiếp qua GitHub Pages.
       </p>
+      <div style="margin: 20px auto 6px; max-width: 620px; padding: 14px 18px; border-radius: 12px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; text-align: left;">
+        <img src="../assets/img/donate-vinhnd.jpg" alt="QR Donate VinhND Techcombank" title="Bấm vào để phóng to mã QR" class="qr-donate-thumb" style="width: 136px; height: auto; border-radius: 10px; background: #fff; padding: 4px; flex-shrink: 0;">
+        <div style="flex: 1; min-width: 210px;">
+          <p style="margin: 0 0 5px; font-weight: 700; color: var(--mint); font-size: 0.94rem;">☕ Ủng hộ tinh thần tác giả (Donate)</p>
+          <p style="margin: 0; font-size: 0.85rem; color: #cbd5e1; line-height: 1.55;">Bạn đọc nào thấy bài viết hữu ích, có giá trị có thể donate nhẹ nhàng ủng hộ Vinh để có thêm động lực tìm tòi và chia sẻ nhiều hướng dẫn miễn phí hơn ạ. Trân trọng cảm ơn! 💙</p>
+          <p style="margin: 6px 0 0; font-size: 0.8rem; color: #94a3b8;">Techcombank: <strong style="color:#fff;">5324 6789 10</strong> · NGUYEN DINH VINH · <span style="color:var(--mint);">🔍 Chạm QR phóng to</span></p>
+        </div>
+      </div>
     </div>
   </footer>
 
@@ -692,6 +711,21 @@ def render_post_page(post: dict, guide_posts: list, seri_posts: list) -> str:
       }});
 
       document.addEventListener("click", (e) => {{
+        const thumb = e.target.closest(".qr-donate-thumb");
+        if (thumb) {{
+          let dlg = document.getElementById("qr-zoom-dialog");
+          if (!dlg) {{
+            dlg = document.createElement("dialog");
+            dlg.id = "qr-zoom-dialog";
+            dlg.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;"><strong style="font-size:0.95rem;color:#087f70;">☕ Quét mã QR ủng hộ VinhND</strong><button type="button" id="qr-zoom-close" style="border:none;background:#f1f5f9;color:#334155;width:30px;height:30px;border-radius:50%;font-weight:700;cursor:pointer;">✕</button></div><img id="qr-zoom-img" src="" alt="QR Donate phóng to" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;"><p style="margin:10px 0 2px;font-size:0.86rem;font-weight:700;color:#0f172a;">Techcombank · 5324 6789 10</p><p style="margin:0;font-size:0.82rem;color:#475569;">NGUYEN DINH VINH · Cảm ơn bạn rất nhiều! 🙏</p>';
+            document.body.appendChild(dlg);
+            dlg.querySelector("#qr-zoom-close").addEventListener("click", () => dlg.close());
+            dlg.addEventListener("click", (ev) => {{ if (ev.target === dlg) dlg.close(); }});
+          }}
+          dlg.querySelector("#qr-zoom-img").src = thumb.src;
+          if (typeof dlg.showModal === "function") dlg.showModal();
+          return;
+        }}
         const link = e.target.closest("a[href]");
         if (!link || typeof gtag !== "function") return;
         const href = link.getAttribute("href") || "";

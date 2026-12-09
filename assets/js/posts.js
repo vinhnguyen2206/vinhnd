@@ -2342,6 +2342,128 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 45,
+    tieuDe: "Hướng dẫn Reset tài khoản Quản trị Hải quan (customs.gov.vn) — Miễn Phí & Dịch Vụ Nhanh",
+    chuDe: "Hải Quan",
+    ngayDang: "09/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/cong-van-reset-tkqt.png",
+    tomTat: "Hướng dẫn chi tiết 2 phương án xử lý khi Chữ ký số đăng nhập tài khoản Quản trị Hải quan (customs.gov.vn / VNACCS) bị hết hạn: Phương án 1 tự gửi Công văn + ĐKKD + CCCD miễn phí về Tổng cục Hải quan (4–7 ngày làm việc), hoặc Phương án 2 dịch vụ Reset nhanh qua 12h đêm có hiệu lực luôn.",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c;">❗ Tại sao phải Reset tài khoản Quản trị Hải quan?</p>
+        <p style="margin: 0; font-size: 0.96rem; line-height: 1.6;">
+          Doanh nghiệp đã từng đăng ký và sử dụng tài khoản Hải quan, nhưng khi gia hạn hoặc đổi Chữ ký số mới lại <strong>quên không cập nhật Chữ ký số mới lên hệ thống trước khi Token cũ hết hạn</strong>.<br>
+          ➔ Hậu quả: <strong>Chữ ký số đăng nhập tài khoản Quản trị bị hết hạn</strong>, không thể đăng nhập vào <code>customs.gov.vn</code> để tự cập nhật lại.
+        </p>
+      </div>
+
+      <h3>⚖️ 2 Phương Án Xử Lý Cho Quý Doanh Nghiệp</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 1.6rem;">
+        <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 16px;">
+          <span style="display:inline-block; background: var(--brand); color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:8px;">PHƯƠNG ÁN 1 · MIỄN PHÍ</span>
+          <h4 style="margin:0 0 8px; color: var(--brand); font-size:1.02rem;">Tự gửi Email lên Tổng cục Hải quan</h4>
+          <ul style="margin:0; padding-left:1.2rem; font-size:0.92rem; line-height:1.6;">
+            <li>Phù hợp khi doanh nghiệp <strong>không cần gấp</strong>.</li>
+            <li>Thời gian TCHQ phản hồi reset: <strong>3–5 ngày làm việc</strong>.</li>
+            <li>Sau khi reset xong cần tự cập nhật lại CKS mới → <strong>Qua 12h đêm mới có hiệu lực</strong>.</li>
+            <li><strong>Tổng thời gian chờ: khoảng 4–7 ngày làm việc.</strong></li>
+          </ul>
+        </div>
+        <div style="background: rgba(245, 158, 11, 0.1); border: 1.5px solid rgba(245, 158, 11, 0.45); border-radius: 12px; padding: 16px;">
+          <span style="display:inline-block; background: #d97706; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:8px;">PHƯƠNG ÁN 2 · XỬ LÝ GẤP</span>
+          <h4 style="margin:0 0 8px; color: #b45309; font-size:1.02rem;">Dịch vụ Reset nhanh qua VinhND</h4>
+          <ul style="margin:0; padding-left:1.2rem; font-size:0.92rem; line-height:1.6;">
+            <li>Phù hợp khi doanh nghiệp đang <strong>cần thông quan/khai báo gấp</strong>.</li>
+            <li>Hỗ trợ xử lý trong các <strong>ngày làm việc trong tuần</strong>.</li>
+            <li><strong>Qua 12h đêm là tài khoản có hiệu lực</strong>, sử dụng được luôn!</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>📄 Chi Tiết Phương Án 1: Gửi Công Văn Hỗ Trợ Tới Tổng Cục Hải Quan (Miễn Phí)</h3>
+
+      <h4>1. Hồ sơ cần chuẩn bị</h4>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1rem;">
+        <li><strong>Công văn xin cập nhật lại Chữ ký số &amp; Reset lại mật khẩu tài khoản quản trị</strong> <em>(do CKS cũ đã hết hạn và thường quên mật khẩu — nên xin luôn cả 2 cho chắc chắn)</em>.</li>
+        <li><strong>Giấy Đăng ký kinh doanh (ĐKKD)</strong> + <strong>CCCD của Người đại diện pháp luật</strong>.</li>
+      </ol>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border-left: 4px solid var(--brand); padding: 12px 16px; border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;"><strong>📝 Cần file mẫu Công văn chuẩn để sửa điền?</strong> Nhắn trực tiếp Zalo <strong>0888 999 637 (VinhND)</strong> để lấy file Word mẫu miễn phí nhé!</span>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; padding:7px 14px; border-radius:8px; background:var(--brand); color:#fff; font-weight:700; font-size:0.86rem; text-decoration:none; white-space:nowrap;">Lấy mẫu công văn qua Zalo ↗</a>
+      </div>
+
+      <img src="assets/img/hai-quan/cong-van-reset-tkqt.png" alt="Mẫu Công văn xin cập nhật lại thông tin và mật khẩu chữ ký số quản trị Tổng cục Hải quan" class="post-img-step">
+      <p class="img-caption">Ảnh minh họa: Mẫu Công văn gửi Tổng cục Hải quan (V/v: Xin cập nhật lại thông tin và mật khẩu chữ ký số quản trị).</p>
+
+      <h4>2. Quy trình gộp file, ký số &amp; gửi Email</h4>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.25rem;">
+        <li><strong>Bước 1:</strong> Gộp <strong>Công văn + ĐKKD + CCCD</strong> thành <strong>1 file PDF duy nhất</strong>.</li>
+        <li><strong>Bước 2:</strong> Thực hiện <strong>ký số điện tử</strong> (bằng USB Token mới) lên file PDF vừa gộp.</li>
+        <li><strong>Bước 3:</strong> Gửi Email đính kèm file PDF đã ký số về địa chỉ hỗ trợ của Tổng cục Hải quan:</li>
+      </ul>
+
+      <div style="background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 16px 18px; margin-bottom: 1.5rem;">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; padding-bottom:10px; border-bottom:1px solid var(--border); margin-bottom:10px;">
+          <div>
+            <span style="font-size:0.82rem; font-weight:700; color:var(--text-muted); display:block;">Gửi đến Email:</span>
+            <strong style="font-size:1.05rem; color:#0284c7;">bophanhotro@customs.gov.vn</strong>
+          </div>
+          <button type="button" onclick="(function(b){var t='bophanhotro@customs.gov.vn';function o(){var s=b.innerText;b.innerText='✅ Đã copy Email';setTimeout(function(){b.innerText=s;},2000);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o);}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();o();}})(this)" style="padding:6px 12px; border-radius:7px; border:1px solid #0284c7; background:#fff; color:#0284c7; font-weight:700; font-size:0.82rem; cursor:pointer;">📋 Copy Email</button>
+        </div>
+
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; padding-bottom:10px; border-bottom:1px solid var(--border); margin-bottom:12px;">
+          <div style="flex:1; min-width:220px;">
+            <span style="font-size:0.82rem; font-weight:700; color:var(--text-muted); display:block;">Tiêu đề Email:</span>
+            <strong style="font-size:0.95rem;">Vv nhờ TCHQ hỗ trợ Reset mật khẩu tài khoản quản trị và Cập nhật lại Chữ ký số mới</strong>
+          </div>
+          <button type="button" onclick="(function(b){var t='Vv nhờ TCHQ hỗ trợ Reset mật khẩu tài khoản quản trị và Cập nhật lại Chữ ký số mới';function o(){var s=b.innerText;b.innerText='✅ Đã copy Tiêu đề';setTimeout(function(){b.innerText=s;},2000);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o);}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();o();}})(this)" style="padding:6px 12px; border-radius:7px; border:1px solid var(--brand); background:#fff; color:var(--brand); font-weight:700; font-size:0.82rem; cursor:pointer;">📋 Copy Tiêu đề</button>
+        </div>
+
+        <div>
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
+            <span style="font-size:0.82rem; font-weight:700; color:var(--text-muted);">Mẫu nội dung Email (bấm Copy rồi điền MST, Tên, Địa chỉ):</span>
+            <button type="button" onclick="(function(b){var t='Kính gửi: Tổng cục Hải quan - Trung tâm quản lý vận hành hệ thống CNTT Hải quan\n\nMã số thuế: \nTên Công ty: \nĐịa chỉ: \n\nĐề nghị được: Cập nhật lại chữ ký số và mật khẩu quản trị trên hệ thống VNACCS\nLý do: Tài khoản đã hết hiệu lực do chữ ký số quản trị hết hạn\n\nKính nhờ TCHQ hỗ trợ cập nhật ạ\n\nTrân trọng cảm ơn TCHQ';function o(){var s=b.innerText;b.innerText='✅ Đã copy Nội dung';setTimeout(function(){b.innerText=s;},2000);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o);}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();o();}})(this)" style="padding:6px 12px; border-radius:7px; border:none; background:var(--brand); color:#fff; font-weight:700; font-size:0.82rem; cursor:pointer;">📋 Copy Nội dung Email</button>
+          </div>
+          <pre style="margin:0; padding:12px 14px; background:var(--paper); border:1px solid var(--border); border-radius:8px; font-family:inherit; font-size:0.9rem; line-height:1.6; white-space:pre-wrap;">Kính gửi: Tổng cục Hải quan - Trung tâm quản lý vận hành hệ thống CNTT Hải quan
+
+Mã số thuế:
+Tên Công ty:
+Địa chỉ:
+
+Đề nghị được: Cập nhật lại chữ ký số và mật khẩu quản trị trên hệ thống VNACCS
+Lý do: Tài khoản đã hết hiệu lực do chữ ký số quản trị hết hạn
+
+Kính nhờ TCHQ hỗ trợ cập nhật ạ
+
+Trân trọng cảm ơn TCHQ</pre>
+          <p style="margin:8px 0 0; font-size:0.88rem; color:var(--text-muted);">
+            📎 <strong>Đính kèm:</strong> File PDF duy nhất đã gộp <em>Công văn + ĐKKD + CCCD</em> và đã ký số điện tử.
+          </p>
+        </div>
+      </div>
+
+      <h3>🚀 Chi Tiết Phương Án 2: Dịch Vụ Reset Nhanh (Qua 12h Đêm Dùng Luôn)</h3>
+      <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-left: 4px solid #d97706; border-radius: 10px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 8px; font-size: 0.96rem; line-height: 1.6;">
+          Nếu doanh nghiệp cần xử lý gấp không thể đợi 4–7 ngày, vui lòng liên hệ trực tiếp <strong>Zalo VinhND: 0888 999 637</strong>:
+        </p>
+        <ul style="margin: 0 0 12px; padding-left: 1.25rem; font-size: 0.93rem; line-height: 1.6;">
+          <li><strong>Hỗ trợ các ngày làm việc trong tuần (Thứ 2 – Thứ 6):</strong> Qua 12h đêm tài khoản có hiệu lực và sử dụng được ngay.</li>
+          <li><strong>Lưu ý cuối tuần (Thứ 7 / Chủ nhật):</strong> Do ngày nghỉ chưa chắc có nhân sự trực nên có thể có độ trễ.</li>
+        </ul>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; padding:9px 18px; border-radius:8px; background:#d97706; color:#fff; font-weight:700; font-size:0.9rem; text-decoration:none;">
+          <span>💬 Nhắn Zalo 0888 999 637 hỗ trợ gấp / lấy mẫu công văn ↗</span>
+        </a>
+      </div>
+
+      <p style="font-size:0.9rem; color:var(--text-muted);">
+        👉 Xem thêm: <a href="post.html?id=44"><strong>Tra cứu tình trạng làm sạch dữ liệu Hải quan qua Zalo OA ↗</strong></a> · <a href="post.html?id=25"><strong>Hướng dẫn làm sạch dữ liệu Hải quan (15 bước) ↗</strong></a>
+      </p>
+    `
+  },
+  {
     id: 44,
     tieuDe: "Hướng dẫn tra cứu tình trạng làm sạch dữ liệu Hải quan thành công hay chưa qua Zalo OA",
     chuDe: "Hải Quan",

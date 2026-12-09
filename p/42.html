@@ -524,6 +524,7 @@
       </div>
     </div>
       
+      
 
       <div class="single-author-card">
         <div class="single-author-info">
@@ -549,6 +550,18 @@
               <span class="post-badge">Hải Quan</span>
               <span class="post-date">09/12/2026</span>
             </div>
+            <h3 class="post-title"><a href="45.html" style="color:inherit; text-decoration:none;">Hướng dẫn Reset tài khoản Quản trị Hải quan (customs.gov.vn) — Miễn Phí &amp; Dịch Vụ Nhanh</a></h3>
+            <p class="post-summary">Hướng dẫn chi tiết 2 phương án xử lý khi Chữ ký số đăng nhập tài khoản Quản trị Hải quan (customs.gov.vn / VNACCS) bị hết hạn: Phương án 1 tự gửi Công văn + ĐKKD + CCCD miễn phí về Tổng cục Hải quan (4–7 ngày làm việc), hoặc Phương án 2 dịch vụ Reset nhanh qua 12h đêm có hiệu lực luôn.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="45.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Hải Quan</span>
+              <span class="post-date">09/12/2026</span>
+            </div>
             <h3 class="post-title"><a href="44.html" style="color:inherit; text-decoration:none;">Hướng dẫn tra cứu tình trạng làm sạch dữ liệu Hải quan thành công hay chưa qua Zalo OA</a></h3>
             <p class="post-summary">Cách kiểm tra nhanh tình trạng rà soát, làm sạch dữ liệu Hải quan doanh nghiệp qua Zalo OA chính thức &#x27;Bộ phận HelpDesk Ban CNTT TKHQ&#x27; chỉ trong 3 bước: Tìm kiếm &amp; copy tên OA → Nhấn Quan tâm → Chat Mã số thuế để nhận phản hồi tức thì.</p>
             <div class="post-footer">
@@ -566,18 +579,6 @@
             <div class="post-footer">
               <span class="post-author">✍️ VinhND</span>
               <a href="30.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
-            </div>
-          </article>
-          <article class="post-card">
-            <div class="post-header-meta">
-              <span class="post-badge">Thuế &amp; Kê khai</span>
-              <span class="post-date">07/12/2026</span>
-            </div>
-            <h3 class="post-title"><a href="29.html" style="color:inherit; text-decoration:none;">Hướng dẫn thủ tục giải thể Doanh Nghiệp trên cổng thông tin quốc gia về đăng ký doanh nghiệp Mới nhất 2026</a></h3>
-            <p class="post-summary">Hướng dẫn ngắn gọn, tập trung xử lý đúng từng bước nộp hồ sơ thông báo quyết định giải thể doanh nghiệp online tại dangkyquamang.dkkd.gov.vn bằng VNeID (mới nhất 2026). Kèm video đã crop sắc nét và 15 ảnh phóng to từng thao tác. Nguồn: Phương Vũ.</p>
-            <div class="post-footer">
-              <span class="post-author">✍️ VinhND (Nguồn: Phương Vũ)</span>
-              <a href="29.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
             </div>
           </article></div>
     </section>
@@ -600,6 +601,14 @@
       <p style="font-size:0.8rem; margin-top:1.25rem; opacity:0.75;">
         © 2026 VinhND. Xuất bản và phân phối trực tiếp qua GitHub Pages.
       </p>
+      <div style="margin: 20px auto 6px; max-width: 620px; padding: 14px 18px; border-radius: 12px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; text-align: left;">
+        <img src="../assets/img/donate-vinhnd.jpg" alt="QR Donate VinhND Techcombank" title="Bấm vào để phóng to mã QR" class="qr-donate-thumb" style="width: 136px; height: auto; border-radius: 10px; background: #fff; padding: 4px; flex-shrink: 0;">
+        <div style="flex: 1; min-width: 210px;">
+          <p style="margin: 0 0 5px; font-weight: 700; color: var(--mint); font-size: 0.94rem;">☕ Ủng hộ tinh thần tác giả (Donate)</p>
+          <p style="margin: 0; font-size: 0.85rem; color: #cbd5e1; line-height: 1.55;">Bạn đọc nào thấy bài viết hữu ích, có giá trị có thể donate nhẹ nhàng ủng hộ Vinh để có thêm động lực tìm tòi và chia sẻ nhiều hướng dẫn miễn phí hơn ạ. Trân trọng cảm ơn! 💙</p>
+          <p style="margin: 6px 0 0; font-size: 0.8rem; color: #94a3b8;">Techcombank: <strong style="color:#fff;">5324 6789 10</strong> · NGUYEN DINH VINH · <span style="color:var(--mint);">🔍 Chạm QR phóng to</span></p>
+        </div>
+      </div>
     </div>
   </footer>
 
@@ -661,6 +670,21 @@
       });
 
       document.addEventListener("click", (e) => {
+        const thumb = e.target.closest(".qr-donate-thumb");
+        if (thumb) {
+          let dlg = document.getElementById("qr-zoom-dialog");
+          if (!dlg) {
+            dlg = document.createElement("dialog");
+            dlg.id = "qr-zoom-dialog";
+            dlg.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;"><strong style="font-size:0.95rem;color:#087f70;">☕ Quét mã QR ủng hộ VinhND</strong><button type="button" id="qr-zoom-close" style="border:none;background:#f1f5f9;color:#334155;width:30px;height:30px;border-radius:50%;font-weight:700;cursor:pointer;">✕</button></div><img id="qr-zoom-img" src="" alt="QR Donate phóng to" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;"><p style="margin:10px 0 2px;font-size:0.86rem;font-weight:700;color:#0f172a;">Techcombank · 5324 6789 10</p><p style="margin:0;font-size:0.82rem;color:#475569;">NGUYEN DINH VINH · Cảm ơn bạn rất nhiều! 🙏</p>';
+            document.body.appendChild(dlg);
+            dlg.querySelector("#qr-zoom-close").addEventListener("click", () => dlg.close());
+            dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+          }
+          dlg.querySelector("#qr-zoom-img").src = thumb.src;
+          if (typeof dlg.showModal === "function") dlg.showModal();
+          return;
+        }
         const link = e.target.closest("a[href]");
         if (!link || typeof gtag !== "function") return;
         const href = link.getAttribute("href") || "";

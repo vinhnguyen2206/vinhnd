@@ -194,7 +194,18 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("modal-post-date").textContent = post.ngayDang;
     document.getElementById("modal-post-title").textContent = post.tieuDe;
     document.getElementById("modal-post-author").textContent = post.tacGia;
-    document.getElementById("modal-post-text").innerHTML = post.noiDungChiTiet;
+    const isGuidePost = !(post.chuDe || "").includes("Báo giá");
+    const donateHtml = isGuidePost
+      ? `<div style="margin: 1.5rem 0 0.5rem; padding: 16px 18px; border-radius: 12px; background: rgba(8, 127, 112, 0.05); border: 1px dashed rgba(8, 127, 112, 0.3); display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+           <img src="assets/img/donate-vinhnd.jpg" alt="QR Donate VinhND Techcombank 5324 6789 10" title="Bấm vào để phóng to mã QR" class="qr-donate-thumb" style="width: 156px; height: auto; border-radius: 10px; border: 1px solid #e2e8f0; background: #fff; flex-shrink: 0;">
+           <div style="flex: 1; min-width: 210px;">
+             <p style="margin: 0 0 5px; font-weight: 700; font-size: 0.96rem; color: var(--brand);">☕ Một ly cà phê nhỏ khích lệ VinhND</p>
+             <p style="margin: 0; font-size: 0.88rem; color: var(--text-muted); line-height: 1.55;">Nếu bài hướng dẫn này hữu ích, mang lại giá trị cho công việc của bạn, bạn có thể gửi chút <em>donate</em> nhẹ nhàng để Vinh có thêm động lực tìm tòi và chia sẻ nhiều tài liệu miễn phí nữa nhé. Cảm ơn bạn rất nhiều! 🙏</p>
+             <p style="margin: 6px 0 0; font-size: 0.82rem; color: var(--text);">Techcombank · <strong>5324 6789 10</strong> · NGUYEN DINH VINH · <span style="color:var(--brand); font-weight:600;">🔍 Chạm QR để phóng to</span></p>
+           </div>
+         </div>`
+      : "";
+    document.getElementById("modal-post-text").innerHTML = post.noiDungChiTiet + donateHtml;
 
     const openStandaloneBtn = document.getElementById("modal-open-standalone");
     if (openStandaloneBtn) {
@@ -230,6 +241,31 @@ document.addEventListener("DOMContentLoaded", () => {
   modalCloseBtn?.addEventListener("click", () => postModal?.close());
   postModal?.addEventListener("click", (e) => {
     if (e.target === postModal) postModal.close();
+  });
+
+  // Global QR Donate Click-to-Zoom Dialog
+  document.addEventListener("click", (e) => {
+    const thumb = e.target.closest(".qr-donate-thumb");
+    if (!thumb) return;
+    let dlg = document.getElementById("qr-zoom-dialog");
+    if (!dlg) {
+      dlg = document.createElement("dialog");
+      dlg.id = "qr-zoom-dialog";
+      dlg.innerHTML = `
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+          <strong style="font-size:0.95rem; color:#087f70;">☕ Quét mã QR ủng hộ VinhND</strong>
+          <button type="button" id="qr-zoom-close" style="border:none; background:#f1f5f9; color:#334155; width:30px; height:30px; border-radius:50%; font-weight:700; cursor:pointer;">✕</button>
+        </div>
+        <img id="qr-zoom-img" src="" alt="QR Donate phóng to" style="width:100%; height:auto; border-radius:12px; border:1px solid #e2e8f0;">
+        <p style="margin:10px 0 2px; font-size:0.86rem; font-weight:700; color:#0f172a;">Techcombank · 5324 6789 10</p>
+        <p style="margin:0; font-size:0.82rem; color:#475569;">NGUYEN DINH VINH · Cảm ơn bạn rất nhiều! 🙏</p>
+      `;
+      document.body.appendChild(dlg);
+      dlg.querySelector("#qr-zoom-close").addEventListener("click", () => dlg.close());
+      dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+    }
+    dlg.querySelector("#qr-zoom-img").src = thumb.src;
+    if (typeof dlg.showModal === "function") dlg.showModal();
   });
 
   // Auto-open modal if URL parameter ?id=... is present on homepage
