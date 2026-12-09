@@ -2342,6 +2342,69 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 44,
+    tieuDe: "Hướng dẫn tra cứu tình trạng làm sạch dữ liệu Hải quan thành công hay chưa qua Zalo OA",
+    chuDe: "Hải Quan",
+    ngayDang: "09/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/tra-cuu-zalo-oa.jpg",
+    tomTat: "Cách kiểm tra nhanh tình trạng rà soát, làm sạch dữ liệu Hải quan doanh nghiệp qua Zalo OA chính thức 'Bộ phận HelpDesk Ban CNTT TKHQ' chỉ trong 3 bước: Tìm kiếm & copy tên OA → Nhấn Quan tâm → Chat Mã số thuế để nhận phản hồi tức thì.",
+    noiDungChiTiet: `
+      <p style="font-size: 1.04rem; line-height: 1.68; margin-bottom: 1.15rem;">
+        Sau khi thực hiện khai báo và cập nhật thông tin trên hệ thống Hải quan (<a href="post.html?id=25" target="_blank" rel="noopener"><strong>dksd.customs.gov.vn</strong></a>), doanh nghiệp có thể tự kiểm tra ngay xem <strong>đã hoàn thành rà soát, làm sạch dữ liệu người sử dụng hay chưa</strong> thông qua kênh Zalo OA chính thức của Tổng cục Hải quan.
+      </p>
+
+      <div style="background: linear-gradient(135deg, rgba(14, 165, 233, 0.12) 0%, rgba(8, 127, 112, 0.1) 100%); border: 2px solid #0284c7; border-radius: 14px; padding: 18px 20px; margin-bottom: 22px; text-align: center;">
+        <div style="font-size: 0.82rem; font-weight: 800; color: #0369a1; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px;">
+          🔍 TÊN KÊNH ZALO OA CHÍNH THỨC CẦN TÌM KIẾM
+        </div>
+        <div id="zalo-oa-name-box" style="display: inline-block; background: #ffffff; border: 1.5px dashed #0284c7; color: #0f172a; font-size: 1.18rem; font-weight: 800; padding: 10px 18px; border-radius: 10px; margin: 6px 0 12px; letter-spacing: 0.01em; user-select: all; word-break: break-word;">
+          Bộ phận HelpDesk Ban CNTT TKHQ
+        </div>
+        <div>
+          <button type="button" id="btn-copy-zalo-oa" onclick="(function(btn){var txt='Bộ phận HelpDesk Ban CNTT TKHQ';function ok(){var old=btn.innerHTML;btn.innerHTML='✅ Đã copy! Mở Zalo dán để tìm';btn.style.background='#087f70';setTimeout(function(){btn.innerHTML=old;btn.style.background='#0284c7';},2500);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok).catch(function(){var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();ok();});}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();ok();}})(this)" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #0284c7; color: #ffffff; border: none; border-radius: 10px; padding: 11px 22px; font-size: 0.95rem; font-weight: 700; cursor: pointer; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28); transition: all 0.2s ease;">
+            <span>📋 Chạm để Copy tên Zalo OA</span>
+          </button>
+        </div>
+        <p style="margin: 10px 0 0; font-size: 0.84rem; color: var(--text-muted);">
+          <em>Ghi chú:</em> Trên Zalo có thể tìm <strong><code>Bộ phận HelpDesk Ban CNTT TKHQ</code></strong> hoặc <strong><code>Bộ phận Help Desk Ban CNTT TKHQ</code></strong> (chọn tài khoản có dấu tích vàng OA).
+        </p>
+      </div>
+
+      <h3>⚡ 3 Bước Tra Cứu Nhanh Trong 10 Giây</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.5rem;">
+        <li><strong>Bước 1 — Tìm kiếm trên Zalo:</strong> Bấm nút <strong>Copy</strong> ở trên, mở ứng dụng <strong>Zalo</strong> và dán vào thanh tìm kiếm để chọn trang <strong>Bộ phận HelpDesk Ban CNTT TKHQ</strong>.</li>
+        <li><strong>Bước 2 — Nhấn Quan tâm:</strong> Bấm nút <strong>Quan tâm</strong> trang Zalo OA để kích hoạt khung nhắn tin tra cứu tự động.</li>
+        <li><strong>Bước 3 — Chat Mã số thuế:</strong> Nhắn trực tiếp <strong>dãy Mã số thuế doanh nghiệp</strong> (chỉ cần gõ MST, không cần thêm chữ) rồi gửi đi. Hệ thống sẽ phản hồi kết quả ngay lập tức.</li>
+      </ol>
+
+      <h3>📋 Cách Đọc Kết Quả Hệ Thống Phản Hồi</h3>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 1.5rem;">
+        <div style="background: rgba(16, 185, 129, 0.09); border: 1px solid rgba(16, 185, 129, 0.35); border-left: 4px solid #10b981; border-radius: 10px; padding: 14px 16px;">
+          <p style="margin: 0 0 6px; font-weight: 800; color: #047857;">✅ Đã làm sạch thành công</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.55;">Hệ thống trả về: <em>“Đã rà soát, làm sạch dữ liệu người sử dụng”</em> kèm ngày cập nhật dữ liệu mới nhất hằng ngày.</p>
+        </div>
+        <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-left: 4px solid #d97706; border-radius: 10px; padding: 14px 16px;">
+          <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">⚠️ Chưa có thông tin / Chưa hoàn tất</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.55;">Hệ thống báo: <em>“Chưa có thông tin DN trong danh sách rà soát, làm sạch dữ liệu”</em>. Hãy kiểm tra lại MST hoặc làm sạch ngay theo <a href="post.html?id=25"><strong>hướng dẫn 15 bước tại đây ↗</strong></a>.</p>
+        </div>
+      </div>
+
+      <img src="assets/img/hai-quan/tra-cuu-zalo-oa.jpg" alt="Hình minh họa phản hồi tra cứu làm sạch dữ liệu Hải quan trên Zalo OA Bộ phận HelpDesk Ban CNTT TKHQ" class="post-img-step">
+      <p class="img-caption">Hình minh họa: Chat trực tiếp Mã số thuế với Zalo OA "Bộ phận HelpDesk Ban CNTT TKHQ" để nhận kết quả rà soát ngay lập tức (dữ liệu cập nhật hằng ngày).</p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-left: 4px solid var(--brand); border-radius: 10px; padding: 14px 18px; margin-top: 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="flex: 1; min-width: 220px;">
+          <p style="margin: 0; font-weight: 700; color: var(--brand);">🛠️ Cần hỗ trợ làm sạch dữ liệu Hải quan hoặc cập nhật Chữ ký số?</p>
+          <p style="margin: 4px 0 0; font-size: 0.9rem; color: var(--text-muted);">Liên hệ VinhND hỗ trợ xử lý trực tiếp từ xa qua UltraViewer trong 5–10 phút.</p>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; background: var(--brand); color: #ffffff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;">
+          <span>Nhắn Zalo: 0888 999 637 ↗</span>
+        </a>
+      </div>
+    `
+  },
+  {
     id: 30,
     tieuDe: "Hướng dẫn nộp hồ sơ Đăng ký thuế theo Thông tư 90/2026/TT-BTC trên Cổng Dịch vụ công Quốc gia",
     chuDe: "Hướng dẫn dichvucong.gov.vn",
