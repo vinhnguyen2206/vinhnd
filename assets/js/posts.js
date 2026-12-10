@@ -2342,6 +2342,210 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 48,
+    tieuDe: "Tổng hợp Chính sách thu phí duy trì, nâng cấp dịch vụ Hóa đơn điện tử hàng năm của tất cả các nhà cung cấp - Áp dụng từ 1-1-2027",
+    chuDe: "Hóa đơn điện tử",
+    ngayDang: "10/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/pricing/cover-hddt.jpg",
+    tomTat: "Tổng hợp đầy đủ chính sách thu phí duy trì, nâng cấp dịch vụ Hóa đơn điện tử hàng năm áp dụng từ 12/2026 – 01/01/2027 của 8 nhà cung cấp: MISA meInvoice, Viettel S-Invoice, VNPT Invoice, EasyInvoice, BKAV eHoadon, M-Invoice, VIN-HOADON và E-Invoice Thái Sơn. Kèm bảng so sánh mức phí, hướng dẫn xử lý cho khách hàng cũ, các mốc thời gian quan trọng và link tải công văn PDF gốc.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">📌 TÓM TẮT NHANH CHÍNH SÁCH PHÍ DUY TRÌ HÓA ĐƠN ĐIỆN TỬ 2027</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Cuối năm 2026, đồng loạt các nhà cung cấp Hóa đơn điện tử lớn (<strong>MISA meInvoice, Viettel S-Invoice, VNPT Invoice, EasyInvoice, BKAV eHoadon, M-Invoice, VIN-HOADON</strong> cùng <strong>E-Invoice Thái Sơn</strong>) công bố chính sách <strong>thu phí duy trì, nâng cấp dịch vụ hằng năm</strong> (phổ biến từ <strong>450.000đ – 500.000đ/năm</strong>). Mốc <strong>01/01/2027</strong> đặc biệt quan trọng vì bắt đầu áp dụng với <strong>khách hàng cũ</strong> khi phát sinh gia hạn hoặc mua thêm gói hóa đơn.
+        </p>
+      </div>
+
+      <h3>1. Lý do các nhà cung cấp thu phí duy trì dịch vụ Hóa đơn điện tử hằng năm</h3>
+      <p style="line-height: 1.65;">Trước đây, nhiều phần mềm hóa đơn điện tử áp dụng cơ chế thu phí khởi tạo 1 lần và bán gói số lượng hóa đơn không giới hạn thời gian sử dụng. Tuy nhiên, để vận hành ổn định và đáp ứng chuẩn pháp lý mới, các nhà cung cấp buộc phải đầu tư định kỳ cho 4 nhóm hạng mục cốt lõi:</p>
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1.25rem;">
+        <li><strong>Duy trì hạ tầng máy chủ, truyền nhận T-VAN &amp; lưu trữ 10 năm:</strong> Đảm bảo dữ liệu hóa đơn điện tử được bảo mật, sao lưu an toàn tối thiểu 10 năm theo Luật Kế toán và đường truyền gửi/nhận mã Cơ quan Thuế thông suốt.</li>
+        <li><strong>Cập nhật liên tục quy định Thuế mới:</strong> Chủ động nâng cấp tính năng, mẫu biểu và chuẩn định dạng dữ liệu theo các văn bản pháp luật mới (như lộ trình Thông tư 32/2025/TT-BTC, Thông tư 91/2026/TT-BTC, hóa đơn khởi tạo từ máy tính tiền...).</li>
+        <li><strong>Ứng dụng công nghệ AI &amp; tự động hóa nghiệp vụ:</strong> Tích hợp trí tuệ nhân tạo hỗ trợ kiểm tra sai sót, đối soát hóa đơn đầu vào – đầu ra và tối ưu thao tác cho kế toán.</li>
+        <li><strong>Mở rộng nguồn lực hỗ trợ kỹ thuật (CSKH):</strong> Duy trì tổng đài trực hỗ trợ xử lý sự cố phát hành, ký số, điều chỉnh/thay thế hóa đơn kịp thời.</li>
+      </ul>
+
+      <h3>2. Bảng tổng hợp chính sách phí duy trì của 8 nhà cung cấp Hóa đơn điện tử</h3>
+      <p style="line-height: 1.65;">Dưới đây là bảng so sánh chi tiết chính sách thu phí duy trì, bảo trì phần mềm của <strong>8 nhà cung cấp phổ biến nhất</strong> dựa trên thông báo chính thức và công văn đính kèm từ các hãng:</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); -webkit-overflow-scrolling: touch;">
+        <table style="width: 100%; border-collapse: collapse; min-width: 780px; font-size: 0.91rem; line-height: 1.5;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff; text-align: left;">
+              <th style="padding: 11px 12px; width: 17%;">Nhà cung cấp</th>
+              <th style="padding: 11px 12px; width: 25%;">Mức phí duy trì / năm</th>
+              <th style="padding: 11px 12px; width: 18%;">Áp dụng KH mới</th>
+              <th style="padding: 11px 12px; width: 22%;">Áp dụng KH cũ (hiện hữu)</th>
+              <th style="padding: 11px 12px; width: 18%;">Lưu ý nổi bật</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">MISA meInvoice</td>
+              <td style="padding: 10px 12px;"><strong>500.000đ</strong> / đơn vị / năm</td>
+              <td style="padding: 10px 12px;">Từ <strong>01/12/2026</strong></td>
+              <td style="padding: 10px 12px;">Dự kiến từ <strong>01/01/2027</strong> khi mua thêm hóa đơn</td>
+              <td style="padding: 10px 12px;">Áp dụng DN, HCSN; không thu hồi tố</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #f8fafc;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">Viettel S-Invoice</td>
+              <td style="padding: 10px 12px;"><strong>500.000đ</strong> / đơn vị / năm</td>
+              <td style="padding: 10px 12px;">Từ <strong>tháng 12/2026</strong></td>
+              <td style="padding: 10px 12px;">Dự kiến từ <strong>tháng 01/2027</strong> khi gia hạn mua thêm hóa đơn</td>
+              <td style="padding: 10px 12px;">Hết hạn vẫn tra cứu được HĐ cũ</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">VNPT Invoice</td>
+              <td style="padding: 10px 12px;">
+                Khởi tạo (12T): <strong>450.000đ</strong><br>
+                1Y: <strong>450.000đ</strong> | 2Y: <strong>860.000đ</strong><br>
+                3Y: <strong>1.225.000đ</strong> <em>(chưa VAT)</em>
+              </td>
+              <td style="padding: 10px 12px;">Từ <strong>15/12/2026</strong></td>
+              <td style="padding: 10px 12px;">Thông báo mới nêu đối tượng DN/tổ chức lần đầu ĐK từ 15/12/2026</td>
+              <td style="padding: 10px 12px;">Không gồm HKD; mua thêm HĐ khi còn hạn không cần mua kèm duy trì</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #f8fafc;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">EasyInvoice</td>
+              <td style="padding: 10px 12px;">
+                <strong>Miễn phí năm đầu</strong><br>
+                1Y: <strong>500.000đ</strong> | 2Y: <strong>950.000đ</strong><br>
+                3Y: <strong>1.350.000đ</strong>
+              </td>
+              <td style="padding: 10px 12px;">Từ <strong>01/12/2026</strong> (tính phí từ năm thứ 2)</td>
+              <td style="padding: 10px 12px;">Từ <strong>01/01/2027</strong> khi gia hạn / mua thêm gói phần mềm</td>
+              <td style="padding: 10px 12px;">Không áp dụng Combo HKD; dùng nhiều PM chỉ thu 1 phí</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">BKAV eHoadon</td>
+              <td style="padding: 10px 12px;">
+                1Y: <strong>500.000đ</strong> | 2Y: <strong>950.000đ</strong><br>
+                3Y: <strong>1.350.000đ</strong> <em>(đã gồm VAT)</em>
+              </td>
+              <td style="padding: 10px 12px;">Từ <strong>15/12/2026</strong></td>
+              <td style="padding: 10px 12px;">Áp dụng cho DN, tổ chức đăng ký mới &amp; gia hạn từ <strong>15/12/2026</strong></td>
+              <td style="padding: 10px 12px;">Không áp dụng hộ/cá nhân kinh doanh</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #f8fafc;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">M-Invoice</td>
+              <td style="padding: 10px 12px;">
+                1Y: <strong>500.000đ</strong> | 2Y: <strong>950.000đ</strong><br>
+                3Y: <strong>1.250.000đ</strong> <em>(KCT GTGT)</em>
+              </td>
+              <td style="padding: 10px 12px;">Từ <strong>01/01/2027</strong></td>
+              <td style="padding: 10px 12px;">Khi gia hạn gói hóa đơn tiếp theo (báo trước 30 ngày)</td>
+              <td style="padding: 10px 12px;">Thay phí bản quyền 600k cũ; không gồm HKD; mỗi MST chỉ thu 1 phí</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">VIN-HOADON (Visnam)</td>
+              <td style="padding: 10px 12px;">
+                Năm 1 (khởi tạo): <strong>500.000đ</strong><br>
+                1Y: <strong>500.000đ</strong> | 2Y: <strong>900.000đ</strong><br>
+                3Y: <strong>1.350.000đ</strong>
+              </td>
+              <td style="padding: 10px 12px;">Từ <strong>01/12/2026</strong> (tính phí bảo trì từ năm 2)</td>
+              <td style="padding: 10px 12px;">Từ <strong>01/01/2027</strong> khi gia hạn hoặc mua bổ sung hóa đơn</td>
+              <td style="padding: 10px 12px;">Không thu tách riêng nếu chưa mua thêm</td>
+            </tr>
+            <tr style="background: #f8fafc;">
+              <td style="padding: 10px 12px; font-weight: 700; color: var(--brand);">E-Invoice (Thái Sơn)</td>
+              <td style="padding: 10px 12px;">
+                Khởi tạo: <strong>500.000đ</strong> (1 lần)<br>
+                Phí eTVAN 1Y: <strong>500.000đ</strong><br>
+                2Y: <strong>900.000đ</strong> | 3Y: <strong>1.300.000đ</strong>
+              </td>
+              <td style="padding: 10px 12px;">Đang áp dụng hiện hành</td>
+              <td style="padding: 10px 12px;">Gia hạn phí truyền nhận dữ liệu eTVAN theo chu kỳ 1–3 năm</td>
+              <td style="padding: 10px 12px;">Số lượng hóa đơn đã mua không giới hạn thời gian</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. Chi tiết chính sách duy trì theo từng nhà cung cấp</h3>
+      <ul style="line-height: 1.75; padding-left: 20px; margin-bottom: 1.25rem;">
+        <li><strong>MISA meInvoice &amp; Viettel S-Invoice:</strong> Có cấu trúc chính sách tương đồng ở mức <strong>500.000đ/đơn vị/năm</strong>. Khách hàng mới chịu phí từ <strong>01/12/2026</strong> (Viettel từ tháng 12/2026). Khách hàng cũ vẫn dùng bình thường và chỉ bắt đầu đóng phí từ <strong>01/01/2027</strong> khi mua thêm tài nguyên hóa đơn. Nếu hết hạn không gia hạn, hệ thống vẫn cho đăng nhập tra cứu hóa đơn cũ nhưng khóa chức năng lập mới, thay thế, điều chỉnh.</li>
+        <li><strong>VNPT Invoice:</strong> Từ <strong>15/12/2026</strong>, khách hàng Doanh nghiệp/Tổ chức đăng ký mới bắt buộc chọn <strong>Gói khởi tạo 450.000đ</strong> (hiệu lực 12 tháng từ ngày kích hoạt) cùng gói số lượng hóa đơn. Khi hết chu kỳ 12 tháng, chọn gia hạn gói duy trì 1 năm (<strong>450.000đ</strong>), 2 năm (<strong>860.000đ</strong>) hoặc 3 năm (<strong>1.225.000đ</strong>, chưa VAT). Mua thêm số hóa đơn khi còn hạn duy trì sẽ không phải mua kèm gói duy trì; hệ thống gửi nhắc trước 30, 15 và 10 ngày.</li>
+        <li><strong>EasyInvoice (Softdreams):</strong> Theo Công văn <code>28112026/TB-SDS</code>, khách hàng được <strong>miễn phí bảo trì năm đầu tiên</strong> và đóng từ năm thứ 2 theo 3 gói: 1 năm (<strong>500.000đ</strong>), 2 năm (<strong>950.000đ</strong>), 3 năm (<strong>1.350.000đ</strong>). Nếu dùng đồng thời nhiều sản phẩm (HĐĐT, EasyIn, Phiếu xuất kho, Vé điện tử) chỉ tính phí bảo trì cho <strong>01 phần mềm</strong>; không áp dụng cho Combo Hộ kinh doanh.</li>
+        <li><strong>BKAV eHoadon:</strong> Theo Công văn <code>02-0112/CV-BKAV26</code>, từ <strong>15/12/2026</strong> bổ sung biểu giá gói duy trì hằng năm (đã gồm VAT) là <strong>500.000đ</strong> (1 năm), <strong>950.000đ</strong> (2 năm – giảm 5%) và <strong>1.350.000đ</strong> (3 năm – giảm 10%) cho DN, tổ chức đăng ký mới hoặc gia hạn; miễn trừ với hộ và cá nhân kinh doanh.</li>
+        <li><strong>M-Invoice:</strong> Theo Thông báo <code>0112/2026/TB-MINV</code>, từ <strong>01/01/2027</strong> thay thế phí bản quyền 600.000đ trước đây bằng "Phí dịch vụ phần mềm": 1 năm (<strong>500.000đ</strong>), 2 năm (<strong>950.000đ</strong>), 3 năm (<strong>1.250.000đ</strong>, không chịu thuế GTGT). Mỗi mã số thuế chỉ thu 01 khoản phí kể cả dùng nhiều phân hệ (HĐĐT, MTT, PXK, Tem-vé-thẻ...); không áp dụng hộ/cá nhân kinh doanh.</li>
+        <li><strong>VIN-HOADON (Visnam):</strong> Từ <strong>01/12/2026</strong>, khách hàng mới thanh toán phí khởi tạo năm đầu <strong>500.000đ/thuê bao</strong> (trọn vẹn 12 tháng, chưa phải đóng thêm phí bảo trì), từ năm thứ 2 chọn gói bảo trì 1 năm (<strong>500.000đ</strong>), 2 năm (<strong>900.000đ</strong>) hoặc 3 năm (<strong>1.350.000đ</strong>).</li>
+        <li><strong>E-Invoice (Thái Sơn):</strong> Thu phí khởi tạo <strong>500.000đ</strong> (1 lần đầu) và phí truyền nhận dữ liệu eTVAN duy trì hằng năm ở mức <strong>500.000đ/1 năm</strong>, <strong>900.000đ/2 năm</strong> hoặc <strong>1.300.000đ/3 năm</strong>.</li>
+      </ul>
+
+      <h3>4. Khách hàng cũ (đang sử dụng) xử lý ra sao &amp; đóng phí thế nào?</h3>
+      <div style="background: rgba(245, 158, 11, 0.08); border: 1.5px solid rgba(245, 158, 11, 0.35); border-left: 4px solid #d97706; border-radius: 10px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: #b45309;">⚠️ QUY TẮC CHUNG ĐỐI VỚI KHÁCH HÀNG CŨ:</p>
+        <ul style="margin: 0; padding-left: 18px; line-height: 1.7; font-size: 0.94rem;">
+          <li><strong>Không bị thu hồi tố &amp; không thu ngay nếu chưa mua thêm:</strong> Các hãng (MISA, Viettel, EasyInvoice, VIN-HOADON, M-Invoice) đều khẳng định khách hàng đang sử dụng trước mốc hiệu lực sẽ <strong>vẫn dùng bình thường số hóa đơn còn lại</strong>, không tự động thu ngay đầu năm 2027 nếu chưa phát sinh mua thêm/gia hạn.</li>
+          <li><strong>Thời điểm đóng phí thực tế:</strong> Khoản phí duy trì 1–3 năm chỉ phát sinh và được gộp chung vào đơn hàng khi doanh nghiệp thực hiện <strong>gia hạn hoặc mua bổ sung gói hóa đơn từ 01/01/2027 trở đi</strong> (riêng BKAV áp dụng khi gia hạn từ 15/12/2026; M-Invoice thông báo trước tối thiểu 30 ngày cho kỳ gia hạn tiếp theo).</li>
+          <li><strong>Điều gì xảy ra nếu hết hạn duy trì mà chưa gia hạn?</strong> Số lượng hóa đơn bạn đã mua vẫn được <strong>bảo lưu</strong> và dữ liệu hóa đơn cũ vẫn đăng nhập tra cứu được. Tuy nhiên, phần mềm sẽ <strong>tạm khóa chức năng phát hành mới, thay thế, điều chỉnh</strong> (riêng EasyInvoice chặn thêm đồng bộ đầu vào EasyIn) cho tới khi hoàn tất đóng phí duy trì.</li>
+          <li><strong>Miễn trừ Hộ kinh doanh / Cá nhân kinh doanh:</strong> Các thông báo chính thức của VNPT, BKAV, M-Invoice và gói Combo HKD của EasyInvoice đều nêu rõ <strong>không áp dụng khoản phí duy trì này cho Hộ kinh doanh, cá nhân kinh doanh</strong>.</li>
+        </ul>
+      </div>
+
+      <h3>5. Các mốc thời gian quan trọng nhất khách hàng cần chú ý</h3>
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); -webkit-overflow-scrolling: touch;">
+        <table style="width: 100%; border-collapse: collapse; min-width: 600px; font-size: 0.92rem; line-height: 1.55;">
+          <thead>
+            <tr style="background: var(--brand); color: #fff; text-align: left;">
+              <th style="padding: 10px 14px; width: 22%;">Mốc thời gian</th>
+              <th style="padding: 10px 14px; width: 32%;">Nhà cung cấp áp dụng</th>
+              <th style="padding: 10px 14px; width: 46%;">Nội dung khách hàng cần lưu ý</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 14px; font-weight: 700;">Từ 01/12/2026</td>
+              <td style="padding: 10px 14px;">MISA, VIN-HOADON, EasyInvoice, Viettel (T12/2026)</td>
+              <td style="padding: 10px 14px;">Hiệu lực với <strong>khách hàng đăng ký mới</strong> (EasyInvoice &amp; VIN-HOADON miễn duy trì năm đầu, tính từ năm 2).</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #f8fafc;">
+              <td style="padding: 10px 14px; font-weight: 700;">Từ 15/12/2026</td>
+              <td style="padding: 10px 14px;">VNPT Invoice, BKAV eHoadon</td>
+              <td style="padding: 10px 14px;">Hiệu lực gói khởi tạo/duy trì với DN/Tổ chức ĐK mới (BKAV áp dụng cả gia hạn).</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 14px; font-weight: 700; color: #dc2626;">Trước 31/12/2026</td>
+              <td style="padding: 10px 14px;">Tất cả khách hàng đang dùng</td>
+              <td style="padding: 10px 14px;"><strong>Thời điểm vàng kiểm tra số hóa đơn tồn:</strong> Nếu doanh nghiệp sắp hết hóa đơn, nên chủ động mua bổ sung ngay trong tháng 12/2026 trước ngày 01/01/2027 để tối ưu chi phí theo chính sách cũ.</td>
+            </tr>
+            <tr style="background: #f8fafc;">
+              <td style="padding: 10px 14px; font-weight: 700; color: var(--brand);">Từ 01/01/2027</td>
+              <td style="padding: 10px 14px;">MISA, Viettel, EasyInvoice, VIN-HOADON, M-Invoice</td>
+              <td style="padding: 10px 14px;">Bắt đầu áp dụng phí duy trì cho <strong>khách hàng cũ</strong> khi mua thêm/gia hạn gói hóa đơn; riêng M-Invoice bắt đầu áp dụng chính sách mới cho khách hàng đăng ký mới.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="line-height: 1.65; margin-bottom: 1.25rem;">
+        👉 Tham khảo thêm bảng giá chiết khấu đại lý mới nhất tại website: <a href="post.html?id=31" target="_blank" rel="noopener" style="color: var(--brand); font-weight: 700;">Bảng tổng hợp Báo giá Hóa đơn điện tử 4 hãng</a> | <a href="post.html?id=32" target="_blank" rel="noopener" style="color: var(--brand); font-weight: 700;">Viettel S-Invoice</a> | <a href="post.html?id=33" target="_blank" rel="noopener" style="color: var(--brand); font-weight: 700;">M-Invoice</a> | <a href="post.html?id=35" target="_blank" rel="noopener" style="color: var(--brand); font-weight: 700;">EasyInvoice</a>.
+      </p>
+
+      <h3>6. Liên kết thông báo gốc &amp; Tài liệu Công văn PDF đính kèm</h3>
+      <div style="background: rgba(2, 132, 199, 0.06); border: 1px solid rgba(2, 132, 199, 0.25); border-radius: 12px; padding: 16px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 10px; font-weight: 700; color: var(--navy);">🔗 Thông báo chính thức trên website các nhà cung cấp:</p>
+        <ul style="margin: 0 0 16px; padding-left: 20px; line-height: 1.8; font-size: 0.94rem;">
+          <li><strong>MISA meInvoice:</strong> <a href="https://www.meinvoice.vn/tin-tuc/53997/" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">Thông báo điều chỉnh chính sách thu phí phần mềm MISA meInvoice</a></li>
+          <li><strong>VIN-HOADON (Visnam):</strong> <a href="https://visnam.com/ho-tro/hdsd/thong-bao-chinh-sach-thu-phi-duy-tri-phan-mem-hoa-don-dien-tu-vin-hoadon?domain=visnam.com" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">Thông báo chính sách thu phí duy trì phần mềm VIN-HOADON</a></li>
+          <li><strong>VNPT Invoice:</strong> <a href="https://vnpt.vn/doanh-nghiep/tin-tuc/thong-bao-ap-dung-goi-khoi-tao-duy-tri-dich-vu-hoa-don-dien-tu-vnpt-invoice-tu-15-12-2026.html" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">Thông báo áp dụng gói khởi tạo, duy trì VNPT Invoice từ 15/12/2026</a></li>
+          <li><strong>Viettel S-Invoice:</strong> <a href="https://sme.viettel.vn/news/detail/c2978644-47bd-469c-981a-19250621a13b" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">Thông báo điều chỉnh chính sách thu phí phần mềm S-Invoice</a></li>
+          <li><strong>EasyInvoice (Softdreams):</strong> <a href="https://easyinvoice.vn/bang-gia-doanh-nghiep/" target="_blank" rel="noopener noreferrer" style="color: var(--brand); font-weight: 600;">Bảng giá Doanh nghiệp &amp; chi phí bảo trì nâng cấp EasyInvoice</a></li>
+        </ul>
+
+        <p style="margin: 0 0 10px; font-weight: 700; color: var(--navy);">📄 Tải xuống trọn bộ Công văn / Thông báo PDF chính thức:</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="assets/docs/cong-van-02-0112-bkav-ehoadon-15-12-2026.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 8px; background: #fff; border: 1.5px solid var(--brand); color: var(--brand); font-weight: 700; font-size: 0.9rem; text-decoration: none;">📥 Công văn BKAV eHoadon (15/12/2026)</a>
+          <a href="assets/docs/cong-van-28112026-easyinvoice-phi-duy-tri.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 8px; background: #fff; border: 1.5px solid var(--brand); color: var(--brand); font-weight: 700; font-size: 0.9rem; text-decoration: none;">📥 Công văn EasyInvoice (28/11/2026)</a>
+          <a href="assets/docs/thong-bao-0112-minvoice-phi-duy-tri-2027.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 8px; background: #fff; border: 1.5px solid var(--brand); color: var(--brand); font-weight: 700; font-size: 0.9rem; text-decoration: none;">📥 Thông báo M-Invoice (01/01/2027)</a>
+          <a href="assets/docs/bao-gia-e-invoice-thai-son-etvan.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 8px; background: #fff; border: 1.5px solid var(--brand); color: var(--brand); font-weight: 700; font-size: 0.9rem; text-decoration: none;">📥 Báo giá E-Invoice Thái Sơn (eTVAN)</a>
+        </div>
+      </div>
+    `
+  },
+  {
     id: 47,
     seriId: "hai-quan",
     seriOrder: 1,
