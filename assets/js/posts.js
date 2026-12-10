@@ -2347,7 +2347,7 @@ const DANH_SACH_BAI_VIET = [
     chuDe: "Hóa đơn điện tử",
     ngayDang: "10/12/2026",
     tacGia: "VinhND",
-    anh: "assets/img/pricing/cover-hddt.jpg",
+    anh: "assets/img/pricing/cover-phi-duy-tri-hddt-2027.jpg",
     tomTat: "Tổng hợp đầy đủ chính sách thu phí duy trì, nâng cấp dịch vụ Hóa đơn điện tử hàng năm áp dụng từ 12/2026 – 01/01/2027 của 8 nhà cung cấp: MISA meInvoice, Viettel S-Invoice, VNPT Invoice, EasyInvoice, BKAV eHoadon, M-Invoice, VIN-HOADON và E-Invoice Thái Sơn. Kèm bảng so sánh mức phí, hướng dẫn xử lý cho khách hàng cũ, các mốc thời gian quan trọng và link tải công văn PDF gốc.",
     noiDungChiTiet: `
       <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
@@ -4616,7 +4616,7 @@ Trân trọng cảm ơn TCHQ</pre>
     chuDe: "Chữ ký số & Kỹ thuật",
     ngayDang: "29/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/logo.svg",
+    anh: "assets/img/covers/post-6-chon-nha-mang-cks.jpg",
     tomTat: "So sánh các thương hiệu Chữ ký số Viettel, VNPT, FPT, BKAV, EasyCA, FastCA, NewCA... và giải pháp chữ ký số HSM/Cloud CA cho doanh nghiệp và kế toán.",
     noiDungChiTiet: `
       <p>Hiện nay trên thị trường Việt Nam có nhiều đơn vị cung cấp dịch vụ chứng thực chữ ký số công cộng (CA). Mỗi nhà mạng đều có thế mạnh riêng về độ ổn định, hạ tầng máy chủ và chính sách hỗ trợ kỹ thuật.</p>
@@ -4645,7 +4645,7 @@ Trân trọng cảm ơn TCHQ</pre>
     chuDe: "Thuế & Kê khai",
     ngayDang: "28/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/logo.svg",
+    anh: "assets/img/covers/post-1-loi-java-etax.jpg",
     tomTat: "Tổng hợp các lỗi Java không nhận chứng thư số, không hiện nút 'Ký điện tử' hoặc đứng màn hình khi nộp tờ khai qua eTax và cách cấu hình chuẩn xác.",
     noiDungChiTiet: `
       <p>Trong các kỳ nộp tờ khai thuế môn bài, thuế GTGT hay quyết toán thuế, lỗi Java và chữ ký số là trở ngại lớn nhất khiến kế toán không nộp được tờ khai đúng hạn.</p>
@@ -4678,7 +4678,7 @@ Trân trọng cảm ơn TCHQ</pre>
     chuDe: "Hóa đơn điện tử",
     ngayDang: "25/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/logo.svg",
+    anh: "assets/img/covers/post-2-kiem-soat-rui-ro-hddt.jpg",
     tomTat: "Phương pháp kiểm tra doanh nghiệp bỏ trốn, ngừng hoạt động, kiểm tra tính hợp lệ của tệp XML hóa đơn gốc và cách lưu trữ hóa đơn điện tử chuẩn quy định.",
     noiDungChiTiet: `
       <p>Việc doanh nghiệp nhận phải hóa đơn của các nhà cung cấp thuộc diện ngừng hoạt động, bỏ trốn hoặc có dấu hiệu mua bán hóa đơn bất hợp pháp có thể dẫn đến việc bị truy thu thuế GTGT và chi phí được trừ khi tính thuế TNDN.</p>
@@ -4706,7 +4706,7 @@ Trân trọng cảm ơn TCHQ</pre>
     chuDe: "BHXH & Lao động",
     ngayDang: "20/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/logo.svg",
+    anh: "assets/img/covers/post-3-ho-so-tang-giam-bhxh.jpg",
     tomTat: "Chi tiết các bước lập hồ sơ điện tử theo mẫu D02-LT, thời hạn nộp hồ sơ báo giảm để không bị phát sinh BHYT tháng sau và lưu ý khi điều chỉnh lương đóng BHXH.",
     noiDungChiTiet: `
       <p>Quản lý hồ sơ BHXH đúng quy định giúp doanh nghiệp tránh bị phạt hành chính và đảm bảo đầy đủ quyền lợi thai sản, ốm đau, thất nghiệp cho người lao động.</p>
@@ -4735,7 +4735,7 @@ Trân trọng cảm ơn TCHQ</pre>
     chuDe: "Hóa đơn điện tử",
     ngayDang: "12/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/logo.svg",
+    anh: "assets/img/covers/post-4-doi-soat-hddt-ngan-hang.jpg",
     tomTat: "Hướng dẫn kỹ năng khớp lệnh chuyển khoản trên 20 triệu với hóa đơn tương ứng để đảm bảo điều kiện khấu trừ thuế GTGT đầu vào hợp lệ.",
     noiDungChiTiet: `
       <p>Theo quy định của Luật Thuế GTGT, các hóa đơn mua vào từng lần có giá trị từ 20 triệu đồng trở lên (đã bao gồm thuế) bắt buộc phải có chứng từ thanh toán không dùng tiền mặt (chuyển khoản từ tài khoản công ty mua sang tài khoản công ty bán đăng ký với cơ quan thuế).</p>
@@ -4757,7 +4757,7 @@ Trân trọng cảm ơn TCHQ</pre>
     chuDe: "Thuế & Kê khai",
     ngayDang: "05/11/2026",
     tacGia: "VinhND",
-    anh: "assets/img/logo.svg",
+    anh: "assets/img/covers/post-5-han-nop-to-khai-thue-2026.jpg",
     tomTat: "Lịch nộp tờ khai thuế GTGT, TNCN, TNDN tạm tính theo tháng/quý và thời hạn nộp Báo cáo tài chính, quyết toán năm để không bị xử phạt chậm nộp.",
     noiDungChiTiet: `
       <p>Nắm vững lịch nộp tờ khai giúp kế toán chủ động sắp xếp chứng từ và nhắc nhở ban giám đốc nộp tiền thuế đúng hạn, tránh tiền phạt chậm nộp 0.03%/ngày.</p>
