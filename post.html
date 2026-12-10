@@ -276,6 +276,7 @@
 
     <ul class="drawer-links">
       <li><a href="index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
+      <li><a href="seri-hai-quan.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>🚢 Seri Hải Quan (5 Bài)</span> <span>→</span></a></li>
       <li><a href="seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG & Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
       <li><a href="index.html#bao-gia-cks" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>→</span></a></li>
       <li><a href="index.html#bao-gia-hddt" class="drawer-link" style="color: #2dd4bf; font-weight: 700;"><span>🧾 Báo Giá Hóa Đơn Điện Tử</span> <span>→</span></a></li>
@@ -481,9 +482,27 @@
           });
         }
 
+        const SERI_CONFIGS = {
+          "dvc-tncn": {
+            page: "seri-dvc-tncn.html",
+            shortName: "Seri DVCQG & TNCN (5 Bài)",
+            badgePrefix: "📂 Seri DVCQG & TNCN",
+            heading: "📂 Mục lục Seri: Doanh nghiệp nộp tờ khai TNCN qua DVC Quốc Gia",
+            completeTitle: "Quay lại trang tổng hợp Seri DVCQG & TNCN"
+          },
+          "hai-quan": {
+            page: "seri-hai-quan.html",
+            shortName: "Seri Hải Quan (5 Bài)",
+            badgePrefix: "🚢 Seri Hải Quan",
+            heading: "🚢 Mục lục Seri: Hải Quan Điện Tử VNACCS — customs.gov.vn",
+            completeTitle: "Quay lại trang tổng hợp Seri Hải Quan (5 Bài)"
+          }
+        };
+        const seriCfg = currentPost.seriId ? SERI_CONFIGS[currentPost.seriId] : null;
+
         document.getElementById("breadcrumb-category").textContent = currentPost.chuDe;
-        document.getElementById("post-badge").textContent = currentPost.seriOrder
-          ? `📂 Seri DVCQG & TNCN · Bài ${currentPost.seriOrder}/5`
+        document.getElementById("post-badge").textContent = (seriCfg && currentPost.seriOrder)
+          ? `${seriCfg.badgePrefix} · Bài ${currentPost.seriOrder}/5`
           : currentPost.chuDe;
         document.getElementById("post-title").textContent = currentPost.tieuDe;
         document.getElementById("post-author").textContent = currentPost.tacGia;
@@ -503,10 +522,11 @@
             </div>`;
         }
 
-        // Render Series Roadmap & Prev/Next if this post belongs to Seri DVCQG & TNCN
+        // Render Series Roadmap & Prev/Next if this post belongs to a defined Series
         const seriNavContainer = document.getElementById("seri-nav-container");
-        if (seriNavContainer && currentPost.seriId === "dvc-tncn" && typeof getSeriDvcTncnPosts === "function") {
-          const seriPosts = getSeriDvcTncnPosts();
+        if (seriNavContainer && seriCfg && typeof getSeriPosts === "function") {
+          const seriPosts = getSeriPosts(currentPost.seriId);
+          const totalSeri = seriPosts.length || 5;
           const currentIdx = seriPosts.findIndex(p => p.id === currentPost.id);
           const prevPost = currentIdx > 0 ? seriPosts[currentIdx - 1] : null;
           const nextPost = currentIdx >= 0 && currentIdx < seriPosts.length - 1 ? seriPosts[currentIdx + 1] : null;
@@ -517,9 +537,9 @@
             breadcrumbNav.innerHTML = `
               <a href="index.html">Trang chủ</a>
               <span>/</span>
-              <a href="seri-dvc-tncn.html">Seri DVCQG & TNCN (5 Bài)</a>
+              <a href="${seriCfg.page}">${seriCfg.shortName}</a>
               <span>/</span>
-              <span>Bài ${currentPost.seriOrder}/5</span>
+              <span>Bài ${currentPost.seriOrder}/${totalSeri}</span>
             `;
           }
 
@@ -537,29 +557,29 @@
 
           const prevHtml = prevPost
             ? `<a href="post.html?id=${prevPost.id}" class="seri-pn-link prev">
-                 <span class="seri-pn-dir">← Bài trước (Bài ${prevPost.seriOrder}/5)</span>
+                 <span class="seri-pn-dir">← Bài trước (Bài ${prevPost.seriOrder}/${totalSeri})</span>
                  <span class="seri-pn-title">${prevPost.tieuDe}</span>
                </a>`
-            : `<a href="seri-dvc-tncn.html" class="seri-pn-link prev">
+            : `<a href="${seriCfg.page}" class="seri-pn-link prev">
                  <span class="seri-pn-dir">📂 Danh sách Seri</span>
-                 <span class="seri-pn-title">Xem tổng quan trọn bộ 5 bài hướng dẫn</span>
+                 <span class="seri-pn-title">Xem tổng quan trọn bộ ${totalSeri} bài hướng dẫn</span>
                </a>`;
 
           const nextHtml = nextPost
             ? `<a href="post.html?id=${nextPost.id}" class="seri-pn-link next">
-                 <span class="seri-pn-dir">Bài tiếp theo (Bài ${nextPost.seriOrder}/5) →</span>
+                 <span class="seri-pn-dir">Bài tiếp theo (Bài ${nextPost.seriOrder}/${totalSeri}) →</span>
                  <span class="seri-pn-title">${nextPost.tieuDe}</span>
                </a>`
-            : `<a href="seri-dvc-tncn.html" class="seri-pn-link next">
-                 <span class="seri-pn-dir">✅ Hoàn thành Seri (5/5)</span>
-                 <span class="seri-pn-title">Quay lại trang tổng hợp Seri DVCQG & TNCN</span>
+            : `<a href="${seriCfg.page}" class="seri-pn-link next">
+                 <span class="seri-pn-dir">✅ Hoàn thành Seri (${totalSeri}/${totalSeri})</span>
+                 <span class="seri-pn-title">${seriCfg.completeTitle}</span>
                </a>`;
 
           seriNavContainer.innerHTML = `
             <div class="seri-nav-box">
               <div class="seri-nav-header">
-                <h4>📂 Mục lục Seri: Doanh nghiệp nộp tờ khai TNCN qua DVC Quốc Gia (Bài ${currentPost.seriOrder}/5)</h4>
-                <a href="seri-dvc-tncn.html" class="btn-action-small">Xem toàn bộ Seri ↗</a>
+                <h4>${seriCfg.heading} (Bài ${currentPost.seriOrder}/${totalSeri})</h4>
+                <a href="${seriCfg.page}" class="btn-action-small">Xem toàn bộ Seri ↗</a>
               </div>
               <ul class="seri-nav-list">${listHtml}</ul>
               <div class="seri-prev-next">

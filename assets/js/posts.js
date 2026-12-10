@@ -2342,7 +2342,190 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 47,
+    seriId: "hai-quan",
+    seriOrder: 1,
+    seriRole: "Đăng ký mới & 4 thông số",
+    tieuDe: "Hướng dẫn Doanh nghiệp đăng ký mới & lấy 4 thông số kê khai Hải quan (customs.gov.vn)",
+    chuDe: "Hải Quan",
+    ngayDang: "10/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/dang-ky-moi/p5-lay-terminal.jpg",
+    tomTat: "Quy trình đăng ký mới tài khoản Hải quan VNACCS tại customs.gov.vn từ A–Z: cài Java & Edge IE Mode, xử lý lỗi 'Mã số thuế không tồn tại' qua tổng đài 19009299 nhánh 2, thêm User ID, ký gửi tờ khai và lấy đủ 4 thông số VNACCS (User ID, Mật khẩu User ID, Terminal ID, Terminal Access Key).",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🚢 TỔNG QUAN 4 THÔNG SỐ VNACCS KÊ KHAI HẢI QUAN</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.6;">
+          <strong>VNACCS</strong> (viết tắt của <em>Vietnam Automated Cargo and Port Consolidated System</em>) là <strong>Hệ thống thông quan hàng hóa tự động của Hải quan Việt Nam</strong>. Doanh nghiệp xuất nhập khẩu lần đầu cần đăng ký mới tài khoản tại <code>customs.gov.vn</code> để lấy đủ <strong>4 thông số</strong> nạp vào phần mềm khai báo (ECUS/VNACCS): <strong>User ID</strong>, <strong>Mật khẩu User ID</strong>, <strong>Terminal ID</strong> và <strong>Terminal Access Key</strong>.
+        </p>
+      </div>
+
+      <h3>1. Cài Java 7u3, Bật Edge IE Mode &amp; Đăng Ký Trang Doanh Nghiệp Sử Dụng Chữ Ký Số</h3>
+      <p style="line-height: 1.65;">Trước khi đăng ký tài khoản mới trên cổng <code>https://dknsd.customs.gov.vn/Pages/dn.aspx</code>, máy tính bắt buộc phải gỡ sạch Java cũ, cài đúng <strong>Java 7u3</strong>, thêm 2 trang Hải quan vào chế độ <strong>Edge IE Mode</strong> và thực hiện bước <strong>Đăng ký Doanh nghiệp sử dụng Chữ ký số</strong> ở Trang 1.</p>
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 10px; padding: 13px 16px; margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;">👉 <strong>Xem hướng dẫn chi tiết Bước 1–3</strong> (tải Java 7u3 + bật IE Mode + đăng ký Trang 1) tại:</span>
+        <a href="post.html?id=46" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 15px; border-radius: 8px; background: #0284c7; color: #fff; font-weight: 700; font-size: 0.86rem; text-decoration: none; max-width: 100%; text-align: center;">Hướng dẫn Java, Edge IE Mode &amp; Trang 1 ↗</a>
+      </div>
+
+      <h3>2. Đăng Ký Tài Khoản Quản Trị &amp; Cách Xử Lý Lỗi “Mã Số Thuế Không Tồn Tại”</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Mở cổng VNACCS: <a href="https://dknsd.customs.gov.vn/Pages/dn.aspx" target="_blank" rel="noopener"><strong>https://dknsd.customs.gov.vn/Pages/dn.aspx ↗</strong></a> (bằng Edge IE Mode) ➔ Bấm mục <strong>Đăng ký/cập nhật tài khoản quản trị</strong> ở góc trên bên phải.</li>
+        <li>Chọn <strong>Lựa chọn chữ ký số</strong> (góc dưới phải) ➔ Nhập <strong>Mã số thuế</strong>, <strong>Email</strong>, <strong>Mật khẩu</strong>, <strong>Xác nhận lại mật khẩu</strong> ➔ Bấm <strong>Đăng ký mới</strong> và nhập mã PIN Token.</li>
+      </ol>
+      <img src="assets/img/hai-quan/dang-ky-moi/p1-mo-dang-ky-tkqt.jpg" alt="Bấm Đăng ký/cập nhật tài khoản quản trị ở góc trên phải màn hình VNACCS" class="post-img-step">
+      <p class="img-caption">Hình 1: Mở mục "Đăng ký/cập nhật tài khoản quản trị" tại dknsd.customs.gov.vn.</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p2-nhap-tkqt-va-dang-ky-moi.jpg" alt="Chọn chữ ký số, điền thông tin tài khoản và bấm Đăng ký mới" class="post-img-step">
+      <p class="img-caption">Hình 2: Chọn CKS ➔ điền MST, Email, Mật khẩu ➔ bấm "Đăng ký mới" và nhập mã PIN.</p>
+
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1.5px solid rgba(239, 68, 68, 0.35); border-left: 4px solid #dc2626; border-radius: 12px; padding: 15px 18px; margin: 1.1rem 0;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: #b91c1c; font-size: 1rem;">❗ Gặp Lỗi “Mã số thuế [...] không tồn tại.” — Cách Xử Lý Ngay</p>
+        <p style="margin: 0 0 8px; font-size: 0.94rem; line-height: 1.6;">
+          <strong>Nguyên nhân:</strong> Do doanh nghiệp <strong>chưa từng giao dịch hải quan</strong> hoặc <strong>mã số thuế mới thành lập</strong> nên hệ thống Hải quan chưa cập nhật thông tin MST đầy đủ.
+        </p>
+        <ol style="margin: 0 0 12px; padding-left: 1.3rem; font-size: 0.94rem; line-height: 1.75;">
+          <li>Gọi Tổng đài Tổng cục Hải quan: <strong style="color:#b91c1c; font-size:1.02rem;">1900 9299</strong> ➔ <strong>Bấm nhánh số 2</strong>.</li>
+          <li>Khi gặp cán bộ Hải quan, đọc chính xác câu thông báo lỗi sau:
+            <div style="background: #fff; border: 1px solid rgba(239,68,68,0.3); border-radius: 8px; padding: 10px 12px; margin: 6px 0; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+              <em style="font-style: normal; font-weight: 700; color: #1f2937; flex:1; min-width:220px;">“DN đang đăng ký tài khoản quản trị tại customs.gov.vn gặp lỗi Mã số thuế không tồn tại, nhờ cán bộ kiểm tra cập nhật dùm.”</em>
+              <button type="button" onclick="(function(b){var t='DN đang đăng ký tài khoản quản trị tại customs.gov.vn gặp lỗi Mã số thuế không tồn tại, nhờ cán bộ kiểm tra cập nhật dùm';function o(){var s=b.innerText;b.innerText='✅ Đã copy';setTimeout(function(){b.innerText=s;},2000);}function fb(){var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy');}catch(e){}x.remove();o();}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o).catch(fb);}else{fb();}})(this)" style="padding:5px 11px; border-radius:6px; border:1px solid #dc2626; background:#fff; color:#dc2626; font-weight:700; font-size:0.8rem; cursor:pointer; white-space:nowrap;">📋 Copy câu nói</button>
+            </div>
+          </li>
+          <li>Cán bộ hỏi mã số thuế ➔ Doanh nghiệp đọc đúng <strong>Mã số thuế</strong> đang gặp lỗi để cán bộ kích hoạt đồng bộ.</li>
+          <li><strong>Chờ 2 tiếng sau</strong> thực hiện đăng ký lại ở Bước 3.</li>
+        </ol>
+      </div>
+      <img src="assets/img/hai-quan/dang-ky-moi/p2-loi-mst-khong-ton-tai.jpg" alt="Thông báo lỗi Mã số thuế không tồn tại khi đăng ký tài khoản quản trị Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 3: Lỗi "Mã số thuế [...] không tồn tại." — gọi tổng đài 1900 9299 nhánh 2 để nhờ kích hoạt MST.</p>
+
+      <h3>3. Tiếp Tục Đăng Ký Lại &amp; Đặt Mật Khẩu Tài Khoản Quản Trị</h3>
+      <p style="line-height: 1.65;">Sau 2 tiếng chờ kích hoạt, quay lại mục <strong>Đăng ký/cập nhật tài khoản quản trị</strong>, chọn CKS và nhập lại thông tin:</p>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Quy tắc Mật khẩu quản trị:</strong> Bắt buộc gồm <strong>chữ viết hoa + chữ thường + số + ký tự đặc biệt</strong> (ví dụ: <code>Abcd@12345</code>).</li>
+        <li>Bấm <strong>Đăng ký mới</strong> và nhập mã PIN USB Token ➔ Màn hình hiện dòng xanh <strong>“Đăng ký thành công tài khoản [MST].”</strong> là hoàn tất tạo tài khoản quản trị.</li>
+      </ul>
+      <img src="assets/img/hai-quan/dang-ky-moi/p3-dang-ky-thanh-cong.jpg" alt="Hệ thống báo Đăng ký thành công tài khoản Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 4: Thông báo xanh "Đăng ký thành công tài khoản [MST]." sau khi kích hoạt MST xong.</p>
+
+      <h3>4. Đăng Nhập, Thêm Mới User ID &amp; Ký Gửi Tờ Khai Cho Hải Quan</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Trở lại màn hình chính <code>dknsd.customs.gov.vn/Pages/dn.aspx</code> ➔ Bấm <strong>Đăng nhập</strong> ➔ Tại <strong>Lựa chọn chữ ký số</strong> chọn CKS, nhập <strong>Mã số thuế</strong> &amp; <strong>Mật khẩu quản trị</strong> vừa tạo ➔ Bấm <strong>Đăng nhập</strong>.</li>
+        <li>Vào menu <strong>I. Đăng ký → 1. OE1001 Đăng ký mới người sử dụng</strong>.</li>
+        <li>Ở tab <strong>Thông tin chung</strong>: kiểm tra Tên người đại diện, Địa chỉ, tích <strong>Lĩnh vực hoạt động</strong> (Xuất nhập khẩu...), điền <strong>Số lượng user code</strong> (nhập <code>1</code> nếu tạo 1 tài khoản khai báo) ➔ Bấm nút <strong>Ghi</strong> (hệ thống báo xanh <em>Thêm mới thành công</em>).</li>
+        <li>Chuyển sang tab <strong>Thông tin người khai Hải quan</strong>: điền <strong>Họ tên</strong>, <strong>Số CMND/Hộ chiếu</strong>, <strong>Email</strong>, tích <strong>Lĩnh vực hoạt động</strong>, chọn CKS ở <strong>Lựa chọn chữ ký số</strong> ➔ Bấm nút <strong>Thêm</strong>.</li>
+        <li>Vào menu <strong>IV. Tra cứu → 1. OE4001 Tra cứu thông tin đăng ký</strong> ➔ Bấm <strong>Tìm kiếm</strong> ➔ Tại dòng <code>OE1001</code> đang có trạng thái <em>Đang nhập liệu</em> bấm chữ <strong>Gửi</strong>.</li>
+        <li>Ở cửa sổ ký nộp: chọn <strong>Lựa chọn chữ ký số</strong>, điền <strong>Người gửi</strong>, <strong>Email</strong>, chọn cơ quan Hải quan nơi đăng ký ➔ Bấm <strong>Ký chữ ký số</strong> (nhập PIN) ➔ Bấm <strong>Gửi</strong> (báo <em>Đã gửi bản khai cho Hải quan</em>).</li>
+      </ol>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-dang-nhap-trang2.jpg" alt="Chọn CKS, nhập MST và mật khẩu quản trị bấm Đăng nhập" class="post-img-step">
+      <p class="img-caption">Hình 5a: Đăng nhập bằng Tài khoản Quản trị vừa đăng ký thành công.</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-menu-them-user.jpg" alt="Vào menu I. Đăng ký chọn 1. OE1001 Đăng ký mới người sử dụng" class="post-img-step">
+      <p class="img-caption">Hình 5b: Chọn menu "I. Đăng ký" ➔ "1. OE1001 Đăng ký mới người sử dụng".</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-thong-tin-chung.jpg" alt="Điền Số lượng user code và bấm Ghi ở tab Thông tin chung" class="post-img-step">
+      <p class="img-caption">Hình 5c: Tab "Thông tin chung" ➔ nhập Số lượng user code ➔ bấm "Ghi".</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-thong-tin-nguoi-khai.jpg" alt="Điền thông tin người khai, chọn CKS và bấm Thêm" class="post-img-step">
+      <p class="img-caption">Hình 5d: Tab "Thông tin người khai Hải quan" ➔ điền Họ tên, CCCD, Email, chọn CKS ➔ bấm "Thêm".</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-tra-cuu-gui-oe1001.jpg" alt="Vào OE4001 bấm Tìm kiếm rồi bấm chữ Gửi tại dòng OE1001" class="post-img-step">
+      <p class="img-caption">Hình 5e: Vào "IV. Tra cứu → 1. OE4001" ➔ bấm "Tìm kiếm" ➔ bấm chữ "Gửi" tại dòng OE1001.</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-ky-gui-oe1001.jpg" alt="Chọn CKS, bấm Ký chữ ký số và bấm Gửi bản khai OE1001" class="post-img-step">
+      <p class="img-caption">Hình 5f: Chọn CKS ➔ bấm "Ký chữ ký số" (nhập PIN) ➔ bấm "Gửi" nộp tờ khai cho Hải quan.</p>
+
+      <h3>5. Kiểm Tra Kết Quả Đăng Ký &amp; Lấy 4 Thông Số Hải Quan</h3>
+      <p style="line-height: 1.65;">Sau khi gửi tờ khai khoảng 1–2 phút (hệ thống Hải quan duyệt tự động), bạn vào lấy các thông số VNACCS:</p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>IV. Tra cứu → 2. OE4002 Tra cứu kết quả đăng ký khi được Hải quan phê duyệt</strong>.</li>
+        <li>Mở tab <strong>Thông tin người khai Hải quan</strong> ➔ Xem ở cột <strong>User ID</strong> tại bảng dưới cùng (ví dụ: <code>CL965001</code>) để lấy <strong>User ID</strong>.</li>
+        <li>Chuyển sang tab <strong>Máy tính</strong> ➔ Lấy chính xác 2 thông số: <strong>Terminal ID</strong> (ví dụ: <code>BN606C</code>) và <strong>Terminal Access key</strong> (ví dụ: <code>6UTXH1WUGUZE3GH1</code>).</li>
+      </ol>
+      <img src="assets/img/hai-quan/dang-ky-moi/p5-menu-ket-qua-oe4002.jpg" alt="Vào IV. Tra cứu chọn 2. OE4002 Tra cứu kết quả đăng ký khi được Hải quan phê duyệt" class="post-img-step">
+      <p class="img-caption">Hình 6a: Vào "IV. Tra cứu" ➔ "2. OE4002 Tra cứu kết quả đăng ký khi được Hải quan phê duyệt".</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p5-lay-user-id.jpg" alt="Lấy User ID tại bảng dưới trong tab Thông tin người khai Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 6b: Lấy mã "User ID" ở bảng dưới cùng trong tab Thông tin người khai Hải quan.</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p5-lay-terminal.jpg" alt="Chuyển sang tab Máy tính để lấy Terminal ID và Terminal Access Key" class="post-img-step">
+      <p class="img-caption">Hình 6c: Chuyển sang tab "Máy tính" để lấy "Terminal ID" và "Terminal Access key".</p>
+
+      <h3>6. Tiến Hành Thay Đổi Mật Khẩu Cho User ID (Bắt Buộc)</h3>
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #d97706; padding: 11px 15px; border-radius: 8px; margin-bottom: 12px; font-size: 0.93rem;">
+        ⚠️ <strong>Lưu ý quan trọng:</strong> Mật khẩu mặc định của User ID <strong>không sử dụng được</strong> để truyền tờ khai — bắt buộc phải cấp đổi mật khẩu mới theo đúng bước dưới đây!
+      </div>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>I. Đăng ký → 3. OE1006 Cấp mới password cho người sử dụng (User ID)</strong>.</li>
+        <li>Nhập đúng <strong>User ID</strong> vừa lấy ở Bước 5, điền <strong>Mật khẩu mới</strong> và <strong>Xác nhận lại mật khẩu</strong> <em>(lưu ý quy định phía Nhật: mật khẩu User ID chỉ dùng chữ cái <code>A–Z</code> / <code>a–z</code> và số <code>0–9</code>, không dùng ký tự đặc biệt)</em>.</li>
+        <li>Bấm <strong>Cấp password mới</strong> ➔ Hiện chữ xanh <strong>“Cập nhật mật khẩu thành công.”</strong> là hoàn tất!</li>
+      </ol>
+      <img src="assets/img/hai-quan/dang-ky-moi/p6-menu-doi-mat-khau-userid.jpg" alt="Vào I. Đăng ký chọn 3. OE1006 Cấp mới password cho người sử dụng User ID" class="post-img-step">
+      <p class="img-caption">Hình 7a: Vào "I. Đăng ký" ➔ "3. OE1006 Cấp mới password cho người sử dụng (User ID)".</p>
+      <img src="assets/img/hai-quan/dang-ky-moi/p6-cap-password-userid.jpg" alt="Nhập User ID, Mật khẩu mới và bấm Cấp password mới đến khi cập nhật thành công" class="post-img-step">
+      <p class="img-caption">Hình 7b: Điền User ID + Mật khẩu mới (chữ &amp; số) ➔ bấm "Cấp password mới" ➔ "Cập nhật mật khẩu thành công."</p>
+
+      <h3>7. Bảng Bàn Giao Đầy Đủ 4 Thông Số VNACCS Cho Khách Hàng</h3>
+      <p style="line-height: 1.65;">Sau khi hoàn tất cả 6 bước trên, kỹ thuật viên/đại lý tổng hợp và bàn giao cho doanh nghiệp đầy đủ <strong>4 thông số VNACCS</strong> (hệ thống thông quan hàng hóa tự động của Hải quan Việt Nam) để nhập vào phần mềm ECUS/VNACCS:</p>
+
+      <div style="overflow-x: auto; margin-bottom: 1.15rem; border-radius: 10px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 520px; font-size: 0.93rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 11px 14px; text-align: left;">STT</th>
+              <th style="padding: 11px 14px; text-align: left;">Thông số VNACCS</th>
+              <th style="padding: 11px 14px; text-align: left;">Nơi lấy / Cách tạo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 14px; font-weight: 700;">1</td>
+              <td style="padding: 10px 14px; font-weight: 700; color: var(--brand);">User ID</td>
+              <td style="padding: 10px 14px;">Lấy tại <code>IV.2 (OE4002) → Tab Thông tin người khai Hải quan → Cột User ID</code></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: var(--paper);">
+              <td style="padding: 10px 14px; font-weight: 700;">2</td>
+              <td style="padding: 10px 14px; font-weight: 700; color: var(--brand);">Mật khẩu User ID</td>
+              <td style="padding: 10px 14px;">Mật khẩu vừa tự đặt ở <code>I.3 (OE1006)</code> <em>(chỉ gồm chữ cái &amp; số, không dùng mật khẩu mặc định)</em></td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--border); background: #fff;">
+              <td style="padding: 10px 14px; font-weight: 700;">3</td>
+              <td style="padding: 10px 14px; font-weight: 700; color: var(--brand);">Terminal ID</td>
+              <td style="padding: 10px 14px;">Lấy tại <code>IV.2 (OE4002) → Tab Máy tính → Cột Terminal ID</code> <em>(không nhập phần ngoặc (*))</em></td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 10px 14px; font-weight: 700;">4</td>
+              <td style="padding: 10px 14px; font-weight: 700; color: var(--brand);">Terminal Access Key</td>
+              <td style="padding: 10px 14px;">Lấy tại <code>IV.2 (OE4002) → Tab Máy tính → Cột Terminal Access key</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 1.3rem;">
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+          <strong style="font-size:0.9rem; color:var(--navy);">📋 Mẫu tin nhắn bàn giao 4 thông số VNACCS cho khách hàng:</strong>
+          <button type="button" onclick="(function(b){var pre=b.parentElement.nextElementSibling;var t=pre?pre.innerText:'';function o(){var s=b.innerText;b.innerText='✅ Đã copy mẫu';setTimeout(function(){b.innerText=s;},2000);}function fb(){var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy');}catch(e){}x.remove();o();}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o).catch(fb);}else{fb();}})(this)" style="padding:6px 12px; border-radius:7px; border:none; background:var(--brand); color:#fff; font-weight:700; font-size:0.82rem; cursor:pointer;">📋 Copy mẫu bàn giao</button>
+        </div>
+        <pre style="margin:0; padding:12px 14px; background:var(--paper); border:1px solid var(--border); border-radius:8px; font-family:inherit; font-size:0.88rem; line-height:1.55; white-space:pre-wrap;">BÀN GIAO THÔNG TIN ĐĂNG KÝ HẢI QUAN (VNACCS)
+-----------------------------------
+1. Tài khoản Quản trị (customs.gov.vn):
+   - MST: 
+   - Mật khẩu quản trị: 
+
+2. Bộ 4 thông số VNACCS khai báo (ECUS):
+   - User ID: 
+   - Mật khẩu User ID: 
+   - Terminal ID: 
+   - Terminal Access Key: </pre>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border-left: 4px solid var(--brand); padding: 13px 16px; border-radius: 8px; margin-bottom: 1.15rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;"><strong>Cần hỗ trợ đăng ký mới Hải quan, lấy 4 thông số VNACCS hoặc cấp chữ ký số giá tốt?</strong> Nhắn Zalo <strong>0888 999 637 (VinhND)</strong> hỗ trợ nhanh trong 15 phút!</span>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; padding:8px 15px; border-radius:8px; background:var(--brand); color:#fff; font-weight:700; font-size:0.86rem; text-decoration:none; white-space:nowrap;">💬 Nhắn Zalo 0888 999 637 ↗</a>
+      </div>
+
+      <p style="font-size:0.9rem; color:var(--text-muted);">
+        👉 Xem thêm: <a href="post.html?id=46"><strong>Cập nhật Chữ ký số tài khoản Hải quan (Java, IE Mode &amp; Trang 1) ↗</strong></a> · <a href="post.html?id=45"><strong>Reset tài khoản Quản trị Hải quan ↗</strong></a> · <a href="post.html?id=25"><strong>Làm sạch dữ liệu Hải quan 15 bước ↗</strong></a>
+      </p>
+    `
+  },
+  {
     id: 46,
+    seriId: "hai-quan",
+    seriOrder: 2,
+    seriRole: "Cập nhật Chữ ký số",
     tieuDe: "Hướng dẫn cập nhật Chữ ký số tài khoản Hải quan tại customs.gov.vn (A–Z)",
     chuDe: "Hải Quan",
     ngayDang: "09/12/2026",
@@ -2478,6 +2661,9 @@ const DANH_SACH_BAI_VIET = [
   },
   {
     id: 45,
+    seriId: "hai-quan",
+    seriOrder: 3,
+    seriRole: "Reset Tài khoản QT",
     tieuDe: "Hướng dẫn Reset tài khoản Quản trị Hải quan (customs.gov.vn) — Miễn Phí & Dịch Vụ Nhanh",
     chuDe: "Hải Quan",
     ngayDang: "09/12/2026",
@@ -2600,6 +2786,9 @@ Trân trọng cảm ơn TCHQ</pre>
   },
   {
     id: 44,
+    seriId: "hai-quan",
+    seriOrder: 5,
+    seriRole: "Tra cứu Zalo OA",
     tieuDe: "Hướng dẫn tra cứu tình trạng làm sạch dữ liệu Hải quan thành công hay chưa qua Zalo OA",
     chuDe: "Hải Quan",
     ngayDang: "09/12/2026",
@@ -3580,6 +3769,9 @@ Trân trọng cảm ơn TCHQ</pre>
   },
   {
     id: 25,
+    seriId: "hai-quan",
+    seriOrder: 4,
+    seriRole: "Làm sạch dữ liệu",
     tieuDe: "Hướng dẫn làm sạch dữ liệu Hải quan (15 bước chi tiết tại dksd.customs.gov.vn)",
     chuDe: "Hải Quan",
     ngayDang: "03/12/2026",
@@ -4398,9 +4590,19 @@ function getPostById(id) {
   return DANH_SACH_TAT_CA_BAI_VIET.find(p => p.id === numId);
 }
 
+// Helper lấy trọn bộ bài viết theo seriId đúng thứ tự Bài 1 -> Bài N
+function getSeriPosts(seriId) {
+  return DANH_SACH_BAI_VIET
+    .filter(p => p.seriId === seriId)
+    .sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
+}
+
 // Helper lấy trọn bộ 5 bài trong Seri DVCQG & Thuế TNCN đúng thứ tự Bài 1 -> Bài 5
 function getSeriDvcTncnPosts() {
-  return DANH_SACH_BAI_VIET
-    .filter(p => p.seriId === "dvc-tncn")
-    .sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
+  return getSeriPosts("dvc-tncn");
+}
+
+// Helper lấy trọn bộ 5 bài trong Seri Hải Quan đúng thứ tự Bài 1 -> Bài 5
+function getSeriHaiQuanPosts() {
+  return getSeriPosts("hai-quan");
 }
