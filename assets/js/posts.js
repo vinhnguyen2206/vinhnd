@@ -2342,6 +2342,141 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 46,
+    tieuDe: "Hướng dẫn cập nhật Chữ ký số tài khoản Hải quan tại customs.gov.vn (A–Z)",
+    chuDe: "Hải Quan",
+    ngayDang: "09/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/capnhat-tk/b3-trang1-xem-thong-tin.jpg",
+    tomTat: "Hướng dẫn ngắn gọn, đi thẳng vào từng nút thao tác để cập nhật Chữ ký số mới lên hệ thống Hải quan (customs.gov.vn): gỡ Java cũ, tải cài Java 7u3, bật IE Mode trên Edge, đăng ký DN sử dụng CKS, cập nhật Tài khoản quản trị & User ID, ký gửi tờ khai và kiểm tra chứng thư mới thành công.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.4rem;">
+        <p style="margin: 0 0 10px; font-weight: 800; color: var(--brand); font-size: 1rem;">🔗 2 Cổng Hải Quan Cần Mở (Chạy Bằng Edge IE Mode + Java 7u3)</p>
+        <div style="display: grid; gap: 10px;">
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px;">
+            <div style="min-width: 220px; flex: 1;">
+              <strong style="display: block; font-size: 0.88rem; color: var(--navy);">Trang 1: Đăng ký Doanh nghiệp sử dụng Chữ ký số</strong>
+              <a href="http://customs.gov.vn:8228/index.jsp?pageId=181&cid=1194" target="_blank" rel="noopener" style="font-size: 0.84rem; color: #0284c7; word-break: break-all;">http://customs.gov.vn:8228/index.jsp?pageId=181&amp;cid=1194 ↗</a>
+            </div>
+            <button type="button" onclick="(function(b){var t='http://customs.gov.vn:8228/index.jsp?pageId=181&cid=1194';function o(){var s=b.innerText;b.innerText='✅ Đã copy';setTimeout(function(){b.innerText=s;},2000);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o);}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();o();}})(this)" style="padding: 6px 12px; border-radius: 7px; border: 1px solid var(--brand); background: #fff; color: var(--brand); font-weight: 700; font-size: 0.82rem; cursor: pointer; white-space: nowrap;">📋 Copy Trang 1</button>
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px;">
+            <div style="min-width: 220px; flex: 1;">
+              <strong style="display: block; font-size: 0.88rem; color: var(--navy);">Trang 2: Đăng ký sử dụng hệ thống VNACCS</strong>
+              <a href="https://dknsd.customs.gov.vn/Pages/dn.aspx" target="_blank" rel="noopener" style="font-size: 0.84rem; color: #0284c7; word-break: break-all;">https://dknsd.customs.gov.vn/Pages/dn.aspx ↗</a>
+            </div>
+            <button type="button" onclick="(function(b){var t='https://dknsd.customs.gov.vn/Pages/dn.aspx';function o(){var s=b.innerText;b.innerText='✅ Đã copy';setTimeout(function(){b.innerText=s;},2000);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(o);}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();o();}})(this)" style="padding: 6px 12px; border-radius: 7px; border: 1px solid var(--brand); background: #fff; color: var(--brand); font-weight: 700; font-size: 0.82rem; cursor: pointer; white-space: nowrap;">📋 Copy Trang 2</button>
+          </div>
+        </div>
+      </div>
+
+      <h3>Bước 1: Gỡ Bỏ Hết Java Cũ &amp; Cài Đúng Java 7u3 (Bắt Buộc)</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Gỡ hết Java đang có trên máy:</strong> Mở <code>Control Panel → Programs and Features</code> (hoặc <code>Settings → Apps → Installed apps</code>) ➔ Gõ tìm <code>Java</code> ➔ Chuột phải / bấm dấu <code>...</code> chọn <strong>Uninstall</strong> sạch tất cả phiên bản Java khác (Java 8, Java mới hơn...).</li>
+        <li><strong>Tải đúng bộ cài Java 7u3 (<code>jre-7u3-windows-i586.exe</code>):</strong> Bấm nút tải trực tiếp từ máy chủ Cục Hải quan bên dưới (hoặc bấm chữ <strong>Download</strong> ở cuối Trang 1), mở file cài đặt bấm <strong>Yes → Install → Close</strong> để hoàn tất.</li>
+      </ol>
+
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 10px; padding: 14px 16px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <div style="flex: 1; min-width: 220px;">
+          <strong style="display: block; color: #0369a1; font-size: 0.95rem;">☕ Bộ cài chuẩn Java 7 Update 3 (Cục Hải quan)</strong>
+          <span style="font-size: 0.85rem; color: var(--text-muted);">File chuẩn: <code>jre-7u3-windows-i586.exe</code> (~19.4 MB) · Sau khi cài, vào <em>Control Panel → Java → Update</em> bỏ tích tự động cập nhật.</span>
+        </div>
+        <a href="https://files.customs.gov.vn/TONG_CUC/Files/jre-7u3-windows-i586.exe" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; background: #0284c7; color: #fff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;">⬇️ Tải Java 7u3 về máy ↗</a>
+      </div>
+      <img src="assets/img/hai-quan/capnhat-tk/b1-tai-java-7u3.jpg" alt="Bấm Download tải bộ cài Java 7u3 jre-7u3-windows-i586.exe trên Trang 1 Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 1: Nút Download bộ cài chuẩn Java 7u3 (jre-7u3-windows-i586.exe) ngay tại Trang 1.</p>
+
+      <h3>Bước 2: Cấu Hình Microsoft Edge Chạy 2 Trang Dưới Dạng IE Mode</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Mở trình duyệt <strong>Microsoft Edge</strong> ➔ Bấm nút <strong><code>...</code></strong> (góc trên bên phải) ➔ Chọn <strong>Settings</strong>.</li>
+        <li>Ở cột trái chọn <strong>Default browser</strong> ➔ Tại dòng <em>Allow sites to be reloaded in Internet Explorer mode (IE mode)</em> chọn <strong>Allow</strong> (nếu Edge hiện nút <em>Restart</em> thì bấm khởi động lại).</li>
+        <li>Tại mục <strong>Internet Explorer mode pages</strong>, bấm nút <strong>Add a page</strong> và thêm lần lượt <strong>Trang 1</strong> và <strong>Trang 2</strong> (2 link đã để nút Copy ở đầu bài).</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b2-edge-menu-settings.jpg" alt="Mở dấu 3 chấm và chọn Settings trong trình duyệt Microsoft Edge" class="post-img-step">
+      <p class="img-caption">Hình 2a: Bấm dấu 3 chấm (...) góc trên bên phải Edge ➔ chọn Settings.</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b2-edge-ie-mode.jpg" alt="Vào Default browser chọn Allow IE Mode và bấm Add a page thêm đủ 2 đường dẫn Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 2b: Vào Default browser ➔ chọn Allow IE mode ➔ bấm Add a page thêm đủ 2 link Trang 1 &amp; Trang 2.</p>
+
+      <h3>Bước 3: Đăng Ký Doanh Nghiệp Sử Dụng Chữ Ký Số (Trang 1)</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Mở lại <strong>Trang 1</strong> (thấy thanh <em>"You're in Internet Explorer mode"</em> ở trên cùng) ➔ Khi hộp thoại Java <em>Warning - Security</em> hiện lên, tích <strong>Always trust content from this publisher</strong> rồi bấm <strong>Run</strong>.</li>
+        <li>Nhập <strong>Mã doanh nghiệp (MST)</strong>, <strong>Số chứng minh thư (CCCD người đại diện)</strong>, mã <strong>Captcha</strong> ➔ Bấm nút xanh <strong>Xem thông tin</strong>.</li>
+        <li>Ở dòng <strong>Chọn chữ ký số</strong>, chọn đúng tên Chữ ký số mới đang cắm trên máy ➔ Kiểm tra ngày hiệu lực ➔ Bấm nút <strong>Đăng ký</strong>.</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b3-java-run.jpg" alt="Tích chọn Always trust content from this publisher và bấm Run để chạy Java Applet" class="post-img-step">
+      <p class="img-caption">Hình 3a: Tích Always trust content from this publisher ➔ bấm Run để cho phép Java đọc USB Token.</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b3-trang1-xem-thong-tin.jpg" alt="Nhập Mã doanh nghiệp, Số chứng minh thư, Captcha và bấm Xem thông tin" class="post-img-step">
+      <p class="img-caption">Hình 3b: Điền MST, CCCD, Captcha ➔ bấm "Xem thông tin".</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b3-trang1-dang-ky-cks.jpg" alt="Chọn chữ ký số mới và bấm nút Đăng ký tại Trang 1" class="post-img-step">
+      <p class="img-caption">Hình 3c: Tại "Chọn chữ ký số" chọn chứng thư mới ➔ bấm "Đăng ký".</p>
+
+      <h3>Bước 4: Đăng Nhập Trang 2 &amp; Cập Nhật Tài Khoản Quản Trị</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Mở <strong>Trang 2</strong> (<code>https://dknsd.customs.gov.vn/Pages/dn.aspx</code>) ➔ Bấm chữ <strong>Đăng nhập</strong> ở góc trên bên phải.</li>
+        <li>Tại mục <strong>Lựa chọn chữ ký số</strong>, chọn chữ ký số của tài khoản quản trị ➔ Nhập <strong>Mã số thuế</strong> và <strong>Mật khẩu quản trị</strong> ➔ Bấm <strong>Đăng nhập</strong>.<br>
+        <em>(Nếu Chữ ký số cũ đã hết hạn không đăng nhập được hoặc quên mật khẩu quản trị, xem ngay: <a href="post.html?id=45"><strong>Hướng dẫn Reset tài khoản Quản trị Hải quan ↗</strong></a>).</em></li>
+        <li>Đăng nhập xong, vào menu <strong>I. Đăng ký → 5. Đăng ký thay đổi thông tin tài khoản quản trị</strong>.</li>
+        <li>Tại mục <strong>Lựa chọn chữ ký số</strong> (góc dưới phải), chọn chứng thư số mới ➔ Bấm <strong>Cập nhật</strong> ➔ Nhập mã <strong>PIN</strong> USB Token để lưu.</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b4-trang2-dang-nhap.jpg" alt="Chọn chữ ký số, nhập MST và Mật khẩu rồi bấm Đăng nhập trên Trang 2 VNACCS" class="post-img-step">
+      <p class="img-caption">Hình 4a: Chọn CKS ➔ nhập Mã số thuế &amp; Mật khẩu tài khoản quản trị ➔ bấm "Đăng nhập".</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b4-menu-cap-nhat-tkqt.jpg" alt="Vào menu I. Đăng ký chọn 5. Đăng ký thay đổi thông tin tài khoản quản trị" class="post-img-step">
+      <p class="img-caption">Hình 4b: Chọn menu "I. Đăng ký" ➔ "5. Đăng ký thay đổi thông tin tài khoản quản trị".</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b4-cap-nhat-tkqt.jpg" alt="Chọn Lựa chọn chữ ký số mới rồi bấm Cập nhật tài khoản quản trị" class="post-img-step">
+      <p class="img-caption">Hình 4c: Chọn CKS mới ở ô "Lựa chọn chữ ký số" ➔ bấm "Cập nhật" và nhập mã PIN.</p>
+
+      <h3>Bước 5: Cập Nhật Chữ Ký Số Cho User ID (Người Khai Hải Quan)</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Trên thanh menu, vào <strong>II. Sửa thông tin đăng ký → 1. OE2102 Sửa thông tin chung và người sử dụng</strong>.</li>
+        <li>Nhấn chuyển sang tab <strong>Thông tin người khai Hải quan</strong> (chọn đúng dòng <code>User code</code> ở bảng dưới nếu doanh nghiệp có nhiều User).</li>
+        <li>Kéo xuống ô <strong>Lựa chọn chữ ký số</strong> chọn CKS mới (kiểm tra đúng Số xê ri &amp; ngày hiệu lực mới; nếu cần gia hạn ngày dùng tài khoản thì sửa ở ô <em>Ngày hết hiệu lực</em>) ➔ Bấm nút <strong>Ghi</strong> đến khi hiện dòng xanh <strong>“Cập nhật thành công.”</strong>.</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b5-menu-sua-user.jpg" alt="Vào menu II. Sửa thông tin đăng ký chọn 1. OE2102 Sửa thông tin chung và người sử dụng" class="post-img-step">
+      <p class="img-caption">Hình 5a: Chọn "II. Sửa thông tin đăng ký" ➔ "1. OE2102 Sửa thông tin chung và người sử dụng".</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b5-cap-nhat-user-id.jpg" alt="Mở tab Thông tin người khai Hải quan, chọn CKS mới và nhấn nút Ghi" class="post-img-step">
+      <p class="img-caption">Hình 5b: Chuyển sang tab "Thông tin người khai Hải quan" ➔ chọn CKS mới ➔ bấm "Ghi".</p>
+
+      <h3>Bước 6: Gửi Tờ Khai Đăng Ký (OE2102) Cho Hải Quan Phê Duyệt</h3>
+      <div style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #d97706; padding: 11px 15px; border-radius: 8px; margin-bottom: 12px; font-size: 0.93rem;">
+        ⚠️ <strong>Rất hay quên:</strong> Bấm <em>Ghi</em> ở Bước 5 mới chỉ là lưu nháp! Bắt buộc phải thực hiện thêm <strong>Bước 6 (Ký &amp; Gửi)</strong> dưới đây thì Hải quan mới ghi nhận chữ ký số mới cho User ID.
+      </div>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>IV. Tra cứu → 1. OE4001 Tra cứu thông tin đăng ký</strong>.</li>
+        <li>Bấm nút <strong>Tìm kiếm</strong> ➔ Tại dòng <code>OE2102</code> đang có trạng thái <strong>Đang nhập liệu</strong>, bấm vào chữ <strong>Gửi</strong> ở cột bên trái.</li>
+        <li>Trong cửa sổ ký nộp hiện ra: chọn CKS mới tại <strong>Lựa chọn chữ ký số</strong> ➔ Bấm <strong>Ký chữ ký số</strong> (nhập mã PIN Token) ➔ Bấm nút <strong>Gửi</strong>.</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b6-menu-tra-cuu.jpg" alt="Vào menu IV. Tra cứu chọn 1. OE4001 Tra cứu thông tin đăng ký" class="post-img-step">
+      <p class="img-caption">Hình 6a: Chọn menu "IV. Tra cứu" ➔ "1. OE4001 Tra cứu thông tin đăng ký".</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b6-tra-cuu-gui.jpg" alt="Bấm Tìm kiếm và bấm chữ Gửi trên dòng OE2102 đang nhập liệu" class="post-img-step">
+      <p class="img-caption">Hình 6b: Bấm "Tìm kiếm" ➔ bấm chữ "Gửi" tại dòng OE2102 đang có trạng thái Đang nhập liệu.</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b6-ky-va-gui.jpg" alt="Chọn chữ ký số mới, bấm Ký chữ ký số rồi bấm Gửi bản khai cho Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 6c: Chọn CKS mới ➔ bấm "Ký chữ ký số" (nhập PIN) ➔ bấm "Gửi".</p>
+
+      <h3>Bước 7: Cách Kiểm Tra Xem Chứng Thư Mới Đã Đăng Ký Thành Công Chưa</h3>
+      <p>Sau khi gửi xong, bạn đối chiếu nhanh tại <strong>3 điểm</strong> sau để chắc chắn 100%:</p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Trạng thái tờ khai trên Trang 2 (<code>IV. Tra cứu → 1. OE4001</code>):</strong> Màn hình báo xanh <em>“Đã gửi bản khai cho Hải quan [00P001]”</em>; bấm <strong>Tìm kiếm</strong> lại sau 15–30 giây thấy cột <strong>Trạng thái</strong> chuyển sang <strong>HQ chấp nhận</strong> và cột <strong>Ghi nhận HQ</strong> là <strong>Phe duyet tu dong</strong>.</li>
+        <li><strong>Kiểm tra trực tiếp chứng thư mới bên trong tài khoản Hải quan:</strong> Vào lại <em>I. Đăng ký → 5. Đăng ký thay đổi thông tin tài khoản quản trị</em> (hoặc <em>II.1 → Thông tin người khai Hải quan</em>), mục <strong>Thông tin chữ ký số</strong> đã hiển thị đúng <strong>Số xê ri</strong> và <strong>Ngày hiệu lực / Ngày hết hiệu lực</strong> của chứng thư số mới.</li>
+        <li><strong>Kiểm tra bảng Serial trên Trang 1 (<code>customs.gov.vn:8228</code>):</strong> Bấm <em>Xem thông tin</em> thấy bảng <strong>Serial Number</strong> phía dưới đã xuất hiện thêm dòng <strong>Số Serial chứng thư mới</strong> kèm thời hạn mới nhất.</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b7-kiem-tra-trang2.jpg" alt="Kiểm tra trạng thái Đã gửi / HQ chấp nhận và Phê duyệt tự động tại OE4001" class="post-img-step">
+      <p class="img-caption">Hình 7a: Trạng thái gửi bản khai thành công &amp; kết quả "HQ chấp nhận" (Phe duyet tu dong).</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b7-kiem-tra-chung-thu-tk.jpg" alt="Ảnh chụp kiểm tra Số xê ri và Ngày hiệu lực chứng thư mới ngay trong tài khoản Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 7b: Chứng thư số mới hiển thị đúng Số xê ri &amp; Ngày hiệu lực/hết hiệu lực trên tài khoản Hải quan.</p>
+      <img src="assets/img/hai-quan/capnhat-tk/b7-kiem-tra-trang1.jpg" alt="Bảng Serial Number trên Trang 1 hiển thị số Serial mới và thời hạn đăng ký mới với Hải quan" class="post-img-step">
+      <p class="img-caption">Hình 7c: Trên Trang 1 đã ghi nhận đầy đủ Số Serial mới và thời hạn "Đăng ký với Hải quan".</p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border-left: 4px solid var(--brand); padding: 13px 16px; border-radius: 8px; margin-bottom: 1.15rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;"><strong>Cần hỗ trợ xử lý lỗi Java, quên mật khẩu quản trị hoặc cập nhật gấp cho ECUS/VNACCS?</strong> Nhắn Zalo <strong>0888 999 637 (VinhND)</strong> hỗ trợ trực tiếp qua UltraViewer!</span>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; padding:8px 15px; border-radius:8px; background:var(--brand); color:#fff; font-weight:700; font-size:0.86rem; text-decoration:none; white-space:nowrap;">💬 Nhắn Zalo 0888 999 637 ↗</a>
+      </div>
+
+      <p style="font-size:0.9rem; color:var(--text-muted);">
+        👉 Xem thêm: <a href="post.html?id=45"><strong>Reset tài khoản Quản trị Hải quan ↗</strong></a> · <a href="post.html?id=44"><strong>Tra cứu làm sạch dữ liệu qua Zalo OA ↗</strong></a> · <a href="post.html?id=25"><strong>Làm sạch dữ liệu Hải quan (15 bước) ↗</strong></a>
+      </p>
+    `
+  },
+  {
     id: 45,
     tieuDe: "Hướng dẫn Reset tài khoản Quản trị Hải quan (customs.gov.vn) — Miễn Phí & Dịch Vụ Nhanh",
     chuDe: "Hải Quan",
