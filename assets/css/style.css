@@ -3078,6 +3078,13 @@ details.hq-faq-item[open] .hq-faq-chevron {
 }
 
 @media (max-width: 640px) {
+  .btn-download-direct,
+  .btn-drive-view {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+    line-height: 1.35;
+  }
   .hq-faq-toolbar {
     padding: 12px;
   }

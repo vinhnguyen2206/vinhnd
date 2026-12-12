@@ -2342,6 +2342,126 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 51,
+    tieuDe: "Hướng dẫn Thay đổi Chữ ký số trên Cổng Thanh toán điện tử và thông quan 24/7 (epayment.customs.gov.vn)",
+    chuDe: "Hải Quan",
+    ngayDang: "12/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/epayment/cover-epayment-cap-nhat-cks.jpg",
+    tomTat: "Quy trình chuẩn thay đổi chữ ký số trên Cổng thanh toán điện tử Hải quan 24/7 (epayment.customs.gov.vn): hướng dẫn cài đặt Chrome 80 / Cốc Cốc 80 và Plugin ký số 1.5.0.4 thành công trước khi vào mục Quản lý thông tin người ủy quyền trích nợ để cập nhật chữ ký số mới.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🚢 NGUYÊN TẮC BẮT BUỘC TRƯỚC KHI CẬP NHẬT CHỮ KÝ SỐ EPAYMENT</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Trang Cổng thanh toán điện tử &amp; thông quan 24/7 (<code>epayment.customs.gov.vn</code>) chỉ nhận chữ ký số khi máy tính chạy đúng <strong>Chrome 80 / Cốc Cốc 80</strong> kèm <strong>Plugin ký số Hải quan bản 1.5.0.4 (1504)</strong>. Anh/chị thực hiện <strong>Phần 1 (Cài Chrome &amp; Tool ký)</strong> cho tới khi kiểm tra báo xanh thành công, sau đó mới chuyển sang <strong>Phần 2 (Thay đổi chữ ký số)</strong>.
+        </p>
+      </div>
+
+      <h3>Phần 1: Cài đặt Chrome 80 / Cốc Cốc 80 &amp; Tool Plugin ký số (Bắt buộc)</h3>
+      <p style="line-height: 1.65;"><strong>Bước 1:</strong> Truy cập địa chỉ <code>https://epayment.customs.gov.vn/epaymentportal/login</code> và nhấn <strong>Kiểm tra Plugin</strong> ở góc dưới khung đăng nhập:</p>
+      <img src="assets/img/hai-quan/epayment/epay-plugin-chua-chay.jpg" alt="Kiểm tra Plugin trên epayment.customs.gov.vn báo Plugin chưa được chạy" class="post-img-step">
+
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 15px 18px; margin: 1rem 0 1.25rem;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: #b45309;">⚠️ Nếu báo "Plugin chưa được chạy!" hoặc "Plugin chưa đúng phiên bản":</p>
+        <ol style="margin: 0 0 12px; padding-left: 20px; line-height: 1.7; font-size: 0.94rem;">
+          <li><strong>Tải bộ cài chuẩn từ Google Drive VinhND:</strong> Gồm <code>Digital Signature Plugin Setup 1.5.0.4.exe</code>, <code>GoogleChrome_8.0.rar</code> (bản 80) và <code>Cốc Cốc_80.exe</code>.</li>
+          <li><strong>Gỡ trình duyệt mới &amp; cài bản 80 + Plugin 1.5.0.4:</strong> Gỡ Chrome/Cốc Cốc bản hiện tại trên máy, giải nén cài Chrome 80 (hoặc Cốc Cốc 80) và cài Plugin ký số <code>1.5.0.4</code>.</li>
+          <li><strong>Tắt tự động cập nhật trình duyệt:</strong> Bỏ tích <em>Google Update Service / gupdate / gupdatem</em> trong <code>msconfig</code> và xóa lệnh Update trong <code>Task Scheduler</code> để trình duyệt không tự nâng cấp mất Plugin.</li>
+        </ol>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://drive.google.com/drive/folders/1ZXBZiWMA3R__UTvU4a_D9BIOZp9Rulz1" target="_blank" rel="noopener noreferrer" class="btn-download-direct" style="text-decoration: none;">⬇️ Tải Tool &amp; Chrome 80 (Google Drive) ↗</a>
+          <a href="post.html?id=50" target="_blank" rel="noopener" class="btn-drive-view" style="text-decoration: none;">📖 Xem hướng dẫn chi tiết từng bước (có ảnh) →</a>
+        </div>
+      </div>
+
+      <p style="line-height: 1.65;"><strong>Bước 2 (Xác nhận cài thành công):</strong> Mở lại trình duyệt vừa cài, truy cập lại <code>epayment.customs.gov.vn</code> và nhấn <strong>Kiểm tra Plugin</strong>. Khi góc dưới bên phải hiển thị thông báo xanh <strong>"Plugin đã được chạy, phiên bản 1504!"</strong> như hình dưới thì mới bắt đầu sang Phần 2:</p>
+      <img src="assets/img/hai-quan/epayment/epay-plugin-1504-ok.png" alt="Thông báo Plugin đã được chạy phiên bản 1504 trên ePayment Hải quan" class="post-img-step">
+
+      <h3>Phần 2: Các bước Thay đổi Chữ ký số trên epayment.customs.gov.vn</h3>
+      <p style="line-height: 1.65;"><strong>Bước 1 — Đăng nhập:</strong> Sau khi Plugin báo chạy <code>1504!</code>, nhập thông tin <strong>Tài khoản duyệt lệnh</strong>, mật khẩu và mã bảo mật để đăng nhập vào hệ thống <code>epayment.customs.gov.vn</code>.</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 2 — Mở chức năng Thay đổi chữ ký số:</strong> Trên thanh menu chọn <strong>Quản lý thông tin người ủy quyền trích nợ</strong> → chọn <strong>Thay đổi chữ ký số</strong>:</p>
+      <img src="assets/img/hai-quan/epayment/epay-menu-thay-doi-cks.jpg" alt="Chọn Quản lý thông tin người ủy quyền trích nợ rồi chọn Thay đổi chữ ký số" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 3 — Nạp chữ ký số mới:</strong> Cắm USB Token chữ ký số mới vào máy tính → bấm nút <strong>Cập nhật chữ ký mới</strong>:</p>
+      <img src="assets/img/hai-quan/epayment/epay-nut-cap-nhat-cks.jpg" alt="Bấm nút Cập nhật chữ ký mới trên trang Thay đổi chữ ký số ePayment" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 4 — Chọn đúng chứng thư số mới (nếu máy có từ 2 chữ ký số trở lên):</strong> Trường hợp trên máy chỉ có 1 chữ ký số, hệ thống sẽ tự động lấy thông tin mới. Nếu có nhiều chứng thư số, hộp thoại <em>Windows Security (Certificates List)</em> sẽ hiện ra → chọn đúng chứng thư số mới (bấm <em>More choices</em> nếu chưa thấy) và nhấn <strong>OK</strong>:</p>
+      <img src="assets/img/hai-quan/epayment/epay-chon-chung-thu.jpg" alt="Chọn chứng thư số mới trong danh sách Windows Security Certificates List rồi bấm OK" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 5 — Lưu thay đổi:</strong> Kiểm tra lại mục <em>Thông tin chữ ký số mới</em> (Số serial, Ngày hiệu lực, Ngày hết hiệu lực) đã hiển thị đúng thông tin chữ ký số mới → bấm nút <strong>Ghi lại</strong>. Hệ thống lưu thành công và từ thời điểm này doanh nghiệp sẽ ký nộp thuế điện tử 24/7 bằng chữ ký số mới.</p>
+    `
+  },
+  {
+    id: 50,
+    tieuDe: "Sửa lỗi 'Plugin chưa được chạy hoặc chưa đúng phiên bản' trên Hải quan ePayment (epayment.customs.gov.vn)",
+    chuDe: "Hải Quan",
+    ngayDang: "12/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/epayment/cover-epayment-plugin.jpg",
+    tomTat: "Hướng dẫn khắc phục triệt để lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên Cổng thanh toán điện tử Hải quan (epayment.customs.gov.vn): tải Plugin 1.5.0.4, Chrome 80 / Cốc Cốc 80 từ Google Drive và tắt tự động cập nhật trình duyệt qua msconfig & Task Scheduler.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🚢 BIỂU HIỆN LỖI KHI KÝ TRÊN EPAYMENT.CUSTOMS.GOV.VN</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Khi thực hiện ký nộp tiền thuế hoặc cập nhật chữ ký số trên trang Cổng thanh toán điện tử Hải quan 24/7 (<code>epayment.customs.gov.vn</code>), màn hình bật popup cảnh báo <strong>"Plugin chưa được chạy hoặc chưa đúng phiên bản!"</strong> như hình dưới.
+        </p>
+      </div>
+      <img src="assets/img/hai-quan/epayment/epay-loi-plugin.png" alt="Thông báo lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên epayment.customs.gov.vn" class="post-img-step">
+
+      <div style="background: rgba(2, 132, 199, 0.07); border: 1.5px solid rgba(2, 132, 199, 0.3); border-radius: 12px; padding: 15px 18px; margin: 1.25rem 0;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: var(--navy); font-size: 0.98rem;">📦 TẢI TRỌN BỘ CÀI ĐẶT CHUẨN TỪ GOOGLE DRIVE VINHND</p>
+        <p style="margin: 0 0 10px; font-size: 0.92rem; line-height: 1.6;">
+          VinhND đã tổng hợp đầy đủ 3 tệp cài đặt chuẩn tương thích 100% với trang ePayment Hải quan trong 1 thư mục Google Drive:
+        </p>
+        <ul style="margin: 0 0 12px; padding-left: 20px; font-size: 0.92rem; line-height: 1.65;">
+          <li><code>Digital Signature Plugin Setup 1.5.0.4.exe</code> (Tool Plugin ký số Hải quan bản 1504)</li>
+          <li><code>GoogleChrome_8.0.rar</code> (Trình duyệt Google Chrome bản 80 — giải nén trước khi cài)</li>
+          <li><code>Cốc Cốc_80.exe</code> (Trình duyệt Cốc Cốc bản 80 — dùng thay Chrome nếu muốn)</li>
+        </ul>
+        <a href="https://drive.google.com/drive/folders/1ZXBZiWMA3R__UTvU4a_D9BIOZp9Rulz1" target="_blank" rel="noopener noreferrer" class="btn-download-direct" style="text-decoration: none;">⬇️ Mở Google Drive tải trọn bộ Chrome 80 &amp; Plugin 1.5.0.4 ↗</a>
+      </div>
+
+      <h3>Trường hợp 1: Máy chưa cài đặt Plugin ký số Hải quan</h3>
+      <p style="line-height: 1.65;"><strong>Nguyên nhân:</strong> Máy tính chưa cài phần mềm Plugin ký số <code>1.5.0.4</code> của Tổng cục Hải quan.</p>
+      <p style="line-height: 1.65;"><strong>Cách xử lý:</strong> Tải trực tiếp file <code>Digital Signature Plugin Setup 1.5.0.4.exe</code> từ link Google Drive ở trên (hoặc bấm nút <strong>Tải plugin</strong> ngay dưới khung đăng nhập tại <code>https://epayment.customs.gov.vn/epaymentportal/login</code>) và chạy file vừa tải để cài đặt.</p>
+      <img src="assets/img/hai-quan/epayment/epay-tai-plugin-login.png" alt="Bấm nút Tải plugin tại trang đăng nhập epayment.customs.gov.vn" class="post-img-step">
+
+      <h3>Trường hợp 2: Trình duyệt tự động Update bản mới nên không nhận Plugin</h3>
+      <p style="line-height: 1.65;"><strong>Nguyên nhân:</strong> Google Chrome hoặc Cốc Cốc tự động cập nhật lên phiên bản mới nên không còn tương thích với Plugin ký số cũ của Hải quan (<code>1504</code>). Khắc phục dứt điểm theo 4 bước sau:</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 1 — Gỡ trình duyệt hiện tại:</strong> Vào <em>Control Panel → Programs and Features</em> (hoặc <em>Apps &amp; features</em>) để gỡ hoàn toàn Google Chrome hoặc Cốc Cốc phiên bản mới đang cài trên máy.</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 2 — Cài đặt lại trình duyệt bản 80:</strong> Tải <code>GoogleChrome_8.0.rar</code> (giải nén rồi cài) hoặc <code>Cốc Cốc_80.exe</code> từ thư mục Google Drive ở trên và tiến hành cài đặt.</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 3 — Tắt vĩnh viễn tính năng tự động Update của trình duyệt:</strong></p>
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Nhấn tổ hợp phím <code>Windows + R</code> (hoặc <em>Start → Run</em>) → gõ <code>msconfig</code> → bấm <strong>OK</strong>:</li>
+      </ul>
+      <img src="assets/img/hai-quan/epayment/epay-run-msconfig.png" alt="Mở hộp thoại Run và gõ msconfig" class="post-img-step">
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Tại cửa sổ <em>System Configuration</em> → mở tab <strong>Services</strong> → tích chọn ô <strong>Hide all Microsoft services</strong> ở góc dưới → <strong>bỏ tích 3 dịch vụ update trình duyệt</strong> (<em>Google Chrome Elevation Service</em>, <em>Google Update Service (gupdate)</em>, <em>Google Update Service (gupdatem)</em> hoặc Cốc Cốc Update tương ứng) → bấm <strong>Apply → OK</strong>:</li>
+      </ul>
+      <img src="assets/img/hai-quan/epayment/epay-msconfig-services.png" alt="Tích Hide all Microsoft services và bỏ tích 3 ô Google Update trong msconfig" class="post-img-step">
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Tiếp tục mở <code>Windows + R</code> → gõ <code>Task Scheduler</code> → bấm <strong>OK</strong>:</li>
+      </ul>
+      <img src="assets/img/hai-quan/epayment/epay-run-task-scheduler.png" alt="Mở Run và gõ Task Scheduler" class="post-img-step">
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Trong mục <strong>Task Scheduler Library</strong> → bấm chuột phải chọn <strong>Delete</strong> toàn bộ các dòng lệnh update của trình duyệt (<em>CocCocUpdateTaskMachineCore</em>, <em>CocCocUpdateTaskMachineUA</em>, <em>GoogleUpdateTaskMachineCore</em>, <em>GoogleUpdateTaskMachineUA</em>):</li>
+      </ul>
+      <img src="assets/img/hai-quan/epayment/epay-task-scheduler-delete.png" alt="Xóa các lệnh tự động update Chrome và Cốc Cốc trong Task Scheduler Library" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 4 — Kiểm tra Plugin thành công:</strong> Mở lại trình duyệt Chrome 80 / Cốc Cốc 80 vừa cài, truy cập <code>https://epayment.customs.gov.vn/epaymentportal/login</code> rồi bấm <strong>Kiểm tra Plugin</strong>. Nếu góc dưới bên phải hiện thông báo màu xanh <strong>"Plugin đã được chạy, phiên bản 1504!"</strong> là hoàn tất, anh/chị có thể đăng nhập để ký hoặc thay đổi chữ ký số ngay.</p>
+      <img src="assets/img/hai-quan/epayment/epay-plugin-1504-ok.png" alt="Kiểm tra Plugin hiện thông báo xanh Plugin đã được chạy phiên bản 1504" class="post-img-step">
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 14px 18px; margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-weight: 700; color: var(--text);">👉 Đã cài Plugin 1504 thành công? Xem ngay bước tiếp theo:</span>
+        <a href="post.html?id=51" target="_blank" rel="noopener" style="padding: 8px 16px; border-radius: 8px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none;">Thay đổi Chữ ký số ePayment 24/7 →</a>
+      </div>
+    `
+  },
+  {
     id: 49,
     seriId: "hai-quan",
     seriOrder: 6,

@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261212a"
+CACHE_VER = "20261212c"
 OUT_DIR = ROOT / "p"
 
 
@@ -371,6 +371,8 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
       color: var(--text);
       margin-bottom: 1.25rem;
       letter-spacing: -0.02em;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }}
     .single-meta-bar {{
       display: flex;
@@ -418,6 +420,12 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
       font-size: 1.08rem;
       line-height: 1.85;
       color: var(--text);
+      overflow-wrap: anywhere;
+    }}
+    .single-content code,
+    .single-content a {{
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }}
     .single-content h3 {{
       font-size: 1.35rem;

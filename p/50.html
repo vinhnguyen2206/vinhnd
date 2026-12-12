@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-770ED9XBN8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-770ED9XBN8');
+  </script>
+  <title>Sửa lỗi &#x27;Plugin chưa được chạy hoặc chưa đúng phiên bản&#x27; trên Hải quan ePayment (epayment.customs.gov.vn) · VinhND</title>
+  <meta name="description" content="Hướng dẫn khắc phục triệt để lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên Cổng thanh toán điện tử Hải quan (epayment.customs.gov.vn): tải Plugin 1.5.0.4, Chrome 80 / Cốc Cốc 80 từ Google Drive và tắt tự động cập nhật trình duyệt qua msconfig &amp; Task Scheduler.">
+  <link rel="canonical" href="https://vinhnguyen2206.github.io/vinhnd/p/50.html">
+
+  <!-- Open Graph / Facebook / Zalo Preview Meta Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="VinhND Tax &amp; BHXH">
+  <meta property="og:url" content="https://vinhnguyen2206.github.io/vinhnd/p/50.html">
+  <meta property="og:title" content="Sửa lỗi &#x27;Plugin chưa được chạy hoặc chưa đúng phiên bản&#x27; trên Hải quan ePayment (epayment.customs.gov.vn)">
+  <meta property="og:description" content="Hướng dẫn khắc phục triệt để lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên Cổng thanh toán điện tử Hải quan (epayment.customs.gov.vn): tải Plugin 1.5.0.4, Chrome 80 / Cốc Cốc 80 từ Google Drive và tắt tự động cập nhật trình duyệt qua msconfig &amp; Task Scheduler.">
+  <meta property="og:image" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/epayment/cover-epayment-plugin.jpg">
+  <meta property="og:image:secure_url" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/epayment/cover-epayment-plugin.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sửa lỗi &#x27;Plugin chưa được chạy hoặc chưa đúng phiên bản&#x27; trên Hải quan ePayment (epayment.customs.gov.vn)">
+  <meta property="article:published_time" content="2026-12-12T09:00:00+07:00">
+  <meta property="article:section" content="Hải Quan">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sửa lỗi &#x27;Plugin chưa được chạy hoặc chưa đúng phiên bản&#x27; trên Hải quan ePayment (epayment.customs.gov.vn)">
+  <meta name="twitter:description" content="Hướng dẫn khắc phục triệt để lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên Cổng thanh toán điện tử Hải quan (epayment.customs.gov.vn): tải Plugin 1.5.0.4, Chrome 80 / Cốc Cốc 80 từ Google Drive và tắt tự động cập nhật trình duyệt qua msconfig &amp; Task Scheduler.">
+  <meta name="twitter:image" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/epayment/cover-epayment-plugin.jpg">
+  <meta name="twitter:image:alt" content="Sửa lỗi &#x27;Plugin chưa được chạy hoặc chưa đúng phiên bản&#x27; trên Hải quan ePayment (epayment.customs.gov.vn)">
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Sửa lỗi 'Plugin chưa được chạy hoặc chưa đúng phiên bản' trên Hải quan ePayment (epayment.customs.gov.vn)", "description": "Hướng dẫn khắc phục triệt để lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên Cổng thanh toán điện tử Hải quan (epayment.customs.gov.vn): tải Plugin 1.5.0.4, Chrome 80 / Cốc Cốc 80 từ Google Drive và tắt tự động cập nhật trình duyệt qua msconfig & Task Scheduler.", "image": ["https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/epayment/cover-epayment-plugin.jpg"], "datePublished": "2026-12-12T09:00:00+07:00", "dateModified": "2026-12-12T09:00:00+07:00", "author": {"@type": "Person", "name": "VinhND"}, "publisher": {"@type": "Organization", "name": "VinhND Tax & BHXH"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinhnguyen2206.github.io/vinhnd/p/50.html"}, "articleSection": "Hải Quan", "inLanguage": "vi-VN"}</script>
+
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261212c">
+  <style>
+    .single-post-wrapper {
+      max-width: 860px;
+      margin: 2.5rem auto 5rem;
+      padding: 0 1.25rem;
+    }
+    .single-post-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem 2.5rem;
+      box-shadow: var(--shadow-md);
+    }
+    @media (max-width: 768px) {
+      .single-post-card {
+        padding: 1.5rem 1.25rem;
+      }
+    }
+    .single-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .single-breadcrumb a {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .single-breadcrumb a:hover {
+      text-decoration: underline;
+    }
+    .single-title {
+      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--text);
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .single-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .single-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .single-share-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-action-small {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .btn-action-small:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    .single-content {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+    .single-content code,
+    .single-content a {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .single-content h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2rem 0 0.85rem;
+      color: var(--brand);
+    }
+    .single-content h4 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 1.5rem 0 0.65rem;
+      color: var(--text);
+    }
+    .single-content p {
+      margin-bottom: 1.15rem;
+    }
+    .single-content ul, .single-content ol {
+      margin: 0.85rem 0 1.5rem 1.5rem;
+    }
+    .single-content li {
+      margin-bottom: 0.5rem;
+    }
+    .single-author-card {
+      margin-top: 3rem;
+      background: linear-gradient(135deg, rgba(8, 127, 112, 0.08) 0%, rgba(43, 212, 174, 0.06) 100%);
+      border: 1px solid rgba(8, 127, 112, 0.2);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+    .single-author-info h4 {
+      font-size: 1.1rem;
+      color: var(--brand);
+      margin-bottom: 4px;
+    }
+    .single-author-info p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+    .other-posts-sec {
+      margin-top: 3.5rem;
+    }
+    .other-posts-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+    }
+    #toast-msg {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--navy);
+      color: var(--mint);
+      border: 1px solid var(--mint);
+      padding: 10px 20px;
+      border-radius: var(--radius-full);
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(100px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 10000;
+    }
+    #toast-msg.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="pbar"></div>
+
+  <!-- Sticky Header -->
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/img/logo.svg" alt="VinhND Tax Logo" class="brand-logo">
+        <span>VinhND Tax &amp; BHXH</span>
+      </a>
+
+      <div class="hdr-actions">
+        <a href="../index.html" class="btn btn-outline">
+          <span>← Về trang chủ</span>
+        </a>
+        <div class="hdr-dropdown" id="quotes-dropdown">
+          <a href="../index.html#bao-gia-cks" class="btn btn-outline hdr-dropdown-btn" style="border-color: var(--mint); color: var(--mint);">
+            <span>🏷️ Báo Giá ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" style="width: 320px;">
+            <div class="hdr-dropdown-header">
+              <span>Bảng Giá Dịch Vụ 2026</span>
+              <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="hdr-dropdown-link-all">Chat Zalo ↗</a>
+            </div>
+            <div class="hdr-dropdown-list" style="max-height: none;">
+              <a href="19.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🏷️ Báo Giá Chữ Ký Số (11 Nhà Mạng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="31.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🧾 Báo Giá Hóa Đơn Điện Tử (4 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="36.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🛡️ Báo Giá Phần Mềm BHXH (3 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="40.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="../bai-viet.html" class="btn btn-outline" style="border-color: #a78bfa; color: #a78bfa;">
+          <span>📚 Bài Viết</span>
+        </a>
+        <a href="../phan-mem.html" class="btn btn-outline" style="border-color: #38bdf8; color: #38bdf8;">
+          <span>💾 Phần Mềm</span>
+        </a>
+        <a href="../tao-ho-so.html" target="_blank" rel="noopener" class="btn btn-outline" style="border-color: #fbbf24; color: #fbbf24;">
+          <span>📝 Tạo Hồ Sơ</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand">
+          <span>Nhắn Zalo ↗</span>
+        </a>
+        <button id="btn-menu-open" class="btn btn-menu" aria-label="Mở Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-over Drawer Navigation -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="drawer" class="drawer">
+    <div class="drawer-header">
+      <div class="brand">
+        <img src="../assets/img/logo.svg" alt="Logo" class="brand-logo">
+        <span>VinhND Tax &amp; BHXH</span>
+      </div>
+      <button id="btn-menu-close" class="drawer-close" aria-label="Đóng Menu">✕</button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="../index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
+      <li><a href="../seri-hai-quan.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>🚢 Seri Hải Quan (6 Bài)</span> <span>→</span></a></li>
+      <li><a href="../seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG &amp; Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
+      <li><a href="19.html" target="_blank" rel="noopener" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>↗</span></a></li>
+      <li><a href="31.html" target="_blank" rel="noopener" class="drawer-link" style="color: #2dd4bf; font-weight: 700;"><span>🧾 Báo Giá Hóa Đơn Điện Tử</span> <span>↗</span></a></li>
+      <li><a href="36.html" target="_blank" rel="noopener" class="drawer-link" style="color: #34d399; font-weight: 700;"><span>🛡️ Báo Giá Phần Mềm BHXH</span> <span>↗</span></a></li>
+      <li><a href="40.html" target="_blank" rel="noopener" class="drawer-link" style="color: #60a5fa; font-weight: 700;"><span>📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span> <span>↗</span></a></li>
+      <li><a href="../bai-viet.html" class="drawer-link" style="color: #a78bfa; font-weight: 700;"><span>📚 Thư Viện Bài Viết Hướng Dẫn</span> <span>→</span></a></li>
+      <li><a href="../phan-mem.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>💾 Phần Mềm &amp; Driver (48 File)</span> <span>→</span></a></li>
+      <li><a href="../tao-ho-so.html" target="_blank" rel="noopener" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📝 Auto Tạo Hồ Sơ CKS &amp; BHXH</span> <span>↗</span></a></li>
+      <li><a href="../index.html#dich-vu" class="drawer-link"><span>💼 Lĩnh vực chuyên môn</span> <span>→</span></a></li>
+      <li><a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="drawer-link"><span>🔵 Facebook: vinhndchukyso</span> <span>↗</span></a></li>
+    </ul>
+
+    <div class="drawer-card">
+      <p style="font-size:0.9rem; font-weight:700; color:#fff; margin-bottom:4px;">Đồng hành: VinhND</p>
+      <p style="font-size:0.85rem; color:#94a3b8; margin-bottom:12px;">Tư vấn Thuế • Kế toán • BHXH</p>
+      <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="width:100%; margin-bottom:8px;">
+        Chat Zalo: 0888 999 637 ↗
+      </a>
+      <a href="tel:0888999637" class="btn btn-outline" style="width:100%;">
+        Gọi điện trực tiếp
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Single Post Content -->
+  <main class="single-post-wrapper">
+    <nav class="single-breadcrumb"><a href="../index.html">Trang chủ</a><span>/</span><a href="../bai-viet.html">Thư viện bài viết</a><span>/</span><span>Hải Quan</span></nav>
+
+    <article class="single-post-card">
+      <span class="post-badge" style="display:inline-block; margin-bottom:12px;">Hải Quan</span>
+      <h1 class="single-title">Sửa lỗi &#x27;Plugin chưa được chạy hoặc chưa đúng phiên bản&#x27; trên Hải quan ePayment (epayment.customs.gov.vn)</h1>
+
+      <div class="single-meta-bar">
+        <div class="single-meta-left">
+          <span>✍️ Tác giả: <strong style="color:var(--text);">VinhND</strong></span>
+          <span>•</span>
+          <span>📅 Ngày đăng: <span>12/12/2026</span></span>
+        </div>
+
+        <div class="single-share-actions">
+          <button id="btn-copy-url" class="btn-action-small" title="Sao chép đường dẫn bài viết">
+            <span>📋 Copy link</span>
+          </button>
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-action-small">
+            <span>💬 Tư vấn Zalo</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="single-content">
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🚢 BIỂU HIỆN LỖI KHI KÝ TRÊN EPAYMENT.CUSTOMS.GOV.VN</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Khi thực hiện ký nộp tiền thuế hoặc cập nhật chữ ký số trên trang Cổng thanh toán điện tử Hải quan 24/7 (<code>epayment.customs.gov.vn</code>), màn hình bật popup cảnh báo <strong>"Plugin chưa được chạy hoặc chưa đúng phiên bản!"</strong> như hình dưới.
+        </p>
+      </div>
+      <img src="../assets/img/hai-quan/epayment/epay-loi-plugin.png" alt="Thông báo lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên epayment.customs.gov.vn" class="post-img-step">
+
+      <div style="background: rgba(2, 132, 199, 0.07); border: 1.5px solid rgba(2, 132, 199, 0.3); border-radius: 12px; padding: 15px 18px; margin: 1.25rem 0;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: var(--navy); font-size: 0.98rem;">📦 TẢI TRỌN BỘ CÀI ĐẶT CHUẨN TỪ GOOGLE DRIVE VINHND</p>
+        <p style="margin: 0 0 10px; font-size: 0.92rem; line-height: 1.6;">
+          VinhND đã tổng hợp đầy đủ 3 tệp cài đặt chuẩn tương thích 100% với trang ePayment Hải quan trong 1 thư mục Google Drive:
+        </p>
+        <ul style="margin: 0 0 12px; padding-left: 20px; font-size: 0.92rem; line-height: 1.65;">
+          <li><code>Digital Signature Plugin Setup 1.5.0.4.exe</code> (Tool Plugin ký số Hải quan bản 1504)</li>
+          <li><code>GoogleChrome_8.0.rar</code> (Trình duyệt Google Chrome bản 80 — giải nén trước khi cài)</li>
+          <li><code>Cốc Cốc_80.exe</code> (Trình duyệt Cốc Cốc bản 80 — dùng thay Chrome nếu muốn)</li>
+        </ul>
+        <a href="https://drive.google.com/drive/folders/1ZXBZiWMA3R__UTvU4a_D9BIOZp9Rulz1" target="_blank" rel="noopener noreferrer" class="btn-download-direct" style="text-decoration: none;">⬇️ Mở Google Drive tải trọn bộ Chrome 80 &amp; Plugin 1.5.0.4 ↗</a>
+      </div>
+
+      <h3>Trường hợp 1: Máy chưa cài đặt Plugin ký số Hải quan</h3>
+      <p style="line-height: 1.65;"><strong>Nguyên nhân:</strong> Máy tính chưa cài phần mềm Plugin ký số <code>1.5.0.4</code> của Tổng cục Hải quan.</p>
+      <p style="line-height: 1.65;"><strong>Cách xử lý:</strong> Tải trực tiếp file <code>Digital Signature Plugin Setup 1.5.0.4.exe</code> từ link Google Drive ở trên (hoặc bấm nút <strong>Tải plugin</strong> ngay dưới khung đăng nhập tại <code>https://epayment.customs.gov.vn/epaymentportal/login</code>) và chạy file vừa tải để cài đặt.</p>
+      <img src="../assets/img/hai-quan/epayment/epay-tai-plugin-login.png" alt="Bấm nút Tải plugin tại trang đăng nhập epayment.customs.gov.vn" class="post-img-step">
+
+      <h3>Trường hợp 2: Trình duyệt tự động Update bản mới nên không nhận Plugin</h3>
+      <p style="line-height: 1.65;"><strong>Nguyên nhân:</strong> Google Chrome hoặc Cốc Cốc tự động cập nhật lên phiên bản mới nên không còn tương thích với Plugin ký số cũ của Hải quan (<code>1504</code>). Khắc phục dứt điểm theo 4 bước sau:</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 1 — Gỡ trình duyệt hiện tại:</strong> Vào <em>Control Panel → Programs and Features</em> (hoặc <em>Apps &amp; features</em>) để gỡ hoàn toàn Google Chrome hoặc Cốc Cốc phiên bản mới đang cài trên máy.</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 2 — Cài đặt lại trình duyệt bản 80:</strong> Tải <code>GoogleChrome_8.0.rar</code> (giải nén rồi cài) hoặc <code>Cốc Cốc_80.exe</code> từ thư mục Google Drive ở trên và tiến hành cài đặt.</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 3 — Tắt vĩnh viễn tính năng tự động Update của trình duyệt:</strong></p>
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Nhấn tổ hợp phím <code>Windows + R</code> (hoặc <em>Start → Run</em>) → gõ <code>msconfig</code> → bấm <strong>OK</strong>:</li>
+      </ul>
+      <img src="../assets/img/hai-quan/epayment/epay-run-msconfig.png" alt="Mở hộp thoại Run và gõ msconfig" class="post-img-step">
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Tại cửa sổ <em>System Configuration</em> → mở tab <strong>Services</strong> → tích chọn ô <strong>Hide all Microsoft services</strong> ở góc dưới → <strong>bỏ tích 3 dịch vụ update trình duyệt</strong> (<em>Google Chrome Elevation Service</em>, <em>Google Update Service (gupdate)</em>, <em>Google Update Service (gupdatem)</em> hoặc Cốc Cốc Update tương ứng) → bấm <strong>Apply → OK</strong>:</li>
+      </ul>
+      <img src="../assets/img/hai-quan/epayment/epay-msconfig-services.png" alt="Tích Hide all Microsoft services và bỏ tích 3 ô Google Update trong msconfig" class="post-img-step">
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Tiếp tục mở <code>Windows + R</code> → gõ <code>Task Scheduler</code> → bấm <strong>OK</strong>:</li>
+      </ul>
+      <img src="../assets/img/hai-quan/epayment/epay-run-task-scheduler.png" alt="Mở Run và gõ Task Scheduler" class="post-img-step">
+      <ul style="line-height: 1.7; padding-left: 20px; margin-bottom: 1rem;">
+        <li>Trong mục <strong>Task Scheduler Library</strong> → bấm chuột phải chọn <strong>Delete</strong> toàn bộ các dòng lệnh update của trình duyệt (<em>CocCocUpdateTaskMachineCore</em>, <em>CocCocUpdateTaskMachineUA</em>, <em>GoogleUpdateTaskMachineCore</em>, <em>GoogleUpdateTaskMachineUA</em>):</li>
+      </ul>
+      <img src="../assets/img/hai-quan/epayment/epay-task-scheduler-delete.png" alt="Xóa các lệnh tự động update Chrome và Cốc Cốc trong Task Scheduler Library" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 4 — Kiểm tra Plugin thành công:</strong> Mở lại trình duyệt Chrome 80 / Cốc Cốc 80 vừa cài, truy cập <code>https://epayment.customs.gov.vn/epaymentportal/login</code> rồi bấm <strong>Kiểm tra Plugin</strong>. Nếu góc dưới bên phải hiện thông báo màu xanh <strong>"Plugin đã được chạy, phiên bản 1504!"</strong> là hoàn tất, anh/chị có thể đăng nhập để ký hoặc thay đổi chữ ký số ngay.</p>
+      <img src="../assets/img/hai-quan/epayment/epay-plugin-1504-ok.png" alt="Kiểm tra Plugin hiện thông báo xanh Plugin đã được chạy phiên bản 1504" class="post-img-step">
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 14px 18px; margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-weight: 700; color: var(--text);">👉 Đã cài Plugin 1504 thành công? Xem ngay bước tiếp theo:</span>
+        <a href="51.html" target="_blank" rel="noopener" style="padding: 8px 16px; border-radius: 8px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none;">Thay đổi Chữ ký số ePayment 24/7 →</a>
+      </div>
+    </div>
+      
+      
+      <div style="margin: 1.5rem 0 1.25rem; padding: 16px 18px; border-radius: 12px; background: rgba(8, 127, 112, 0.05); border: 1px dashed rgba(8, 127, 112, 0.3); display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+        <img src="../assets/img/donate-vinhnd.jpg" alt="QR Donate VinhND Techcombank 5324 6789 10" title="Bấm vào để phóng to mã QR" class="qr-donate-thumb" style="width: 156px; height: auto; border-radius: 10px; border: 1px solid #e2e8f0; background: #fff; flex-shrink: 0;">
+        <div style="flex: 1; min-width: 220px;">
+          <p style="margin: 0 0 5px; font-weight: 700; font-size: 0.96rem; color: var(--brand);">☕ Một ly cà phê nhỏ khích lệ VinhND</p>
+          <p style="margin: 0; font-size: 0.89rem; color: var(--text-muted); line-height: 1.55;">Nếu bài hướng dẫn này hữu ích, mang lại giá trị cho công việc của bạn, bạn có thể gửi chút <em>donate</em> nhẹ nhàng để Vinh có thêm động lực tìm tòi và chia sẻ nhiều tài liệu miễn phí nữa nhé. Cảm ơn bạn rất nhiều! 🙏</p>
+          <p style="margin: 6px 0 0; font-size: 0.83rem; color: var(--text);">Techcombank · <strong>5324 6789 10</strong> · NGUYEN DINH VINH · <span style="color:var(--brand); font-weight:600;">🔍 Chạm QR để phóng to</span></p>
+        </div>
+      </div>
+
+      <div class="single-author-card">
+        <div class="single-author-info">
+          <h4>Cần hỗ trợ nghiệp vụ hoặc cài đặt Chữ ký số / BHXH?</h4>
+          <p>Liên hệ trực tiếp: <strong>VinhND</strong> để được hỗ trợ từ xa nhanh chóng 24/7.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint">
+            <span>Chat Zalo: 0888 999 637</span>
+          </a>
+          <a href="tel:0888999637" class="btn btn-outline" style="color:var(--navy); border-color:var(--brand);">
+            <span>Gọi điện</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <section class="other-posts-sec">
+      <h3 class="other-posts-title">Các bài viết hướng dẫn khác</h3>
+      <div class="posts-grid">
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Hải Quan</span>
+              <span class="post-date">12/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="51.html" style="color:inherit; text-decoration:none;">Hướng dẫn Thay đổi Chữ ký số trên Cổng Thanh toán điện tử và thông quan 24/7 (epayment.customs.gov.vn)</a></h3>
+            <p class="post-summary">Quy trình chuẩn thay đổi chữ ký số trên Cổng thanh toán điện tử Hải quan 24/7 (epayment.customs.gov.vn): hướng dẫn cài đặt Chrome 80 / Cốc Cốc 80 và Plugin ký số 1.5.0.4 thành công trước khi vào mục Quản lý thông tin người ủy quyền trích nợ để cập nhật chữ ký số mới.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="51.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Hải Quan</span>
+              <span class="post-date">12/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="49.html" style="color:inherit; text-decoration:none;">Tổng hợp 34 Lỗi thường gặp khi Làm sạch dữ liệu Hải quan (dksd.customs.gov.vn) &amp; Cách xử lý nhanh</a></h3>
+            <p class="post-summary">Tra cứu nhanh 34 lỗi &amp; vướng mắc thực tế khi làm sạch dữ liệu Hải quan tại dksd.customs.gov.vn: khóa tài khoản từ 01/01/2027, lỗi đăng nhập VNACCS, 404 no valid cert, trùng serial chữ ký số, mất chức năng CW_NKHQ_QL, lỗi Đại lý HQ và hồ sơ gửi bophanhotro@customs.gov.vn.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="49.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Hóa đơn điện tử</span>
+              <span class="post-date">10/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="48.html" style="color:inherit; text-decoration:none;">Tổng hợp Chính sách thu phí duy trì, nâng cấp dịch vụ Hóa đơn điện tử hàng năm của tất cả các nhà cung cấp - Áp dụng từ 1-1-2027</a></h3>
+            <p class="post-summary">Tổng hợp đầy đủ chính sách thu phí duy trì, nâng cấp dịch vụ Hóa đơn điện tử hàng năm áp dụng từ 12/2026 – 01/01/2027 của 8 nhà cung cấp: MISA meInvoice, Viettel S-Invoice, VNPT Invoice, EasyInvoice, BKAV eHoadon, M-Invoice, VIN-HOADON và E-Invoice Thái Sơn. Kèm bảng so sánh mức phí, hướng dẫn xử lý cho khách hàng cũ, các mốc thời gian quan trọng và link tải công văn PDF gốc.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="48.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article></div>
+    </section>
+  </main>
+
+  <div id="toast-msg">✓ Đã sao chép liên kết bài viết!</div>
+
+  <footer class="ftr">
+    <div class="ftr-inner">
+      <p style="font-weight:700; color:#fff; font-size:1.15rem; margin-bottom: 6px;">VinhND · Chuyên Cung Cấp &amp; Hỗ Trợ Chữ Ký Số, BHXH, Hóa Đơn Điện Tử</p>
+      <p style="margin: 6px 0; color: #cbd5e1;">Phụ trách chuyên môn: <strong>VinhND</strong> · Hotline / Zalo: <strong>0888 999 637</strong></p>
+      <div style="margin: 14px 0; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 7px 18px; font-size: 0.9rem; border-color: rgba(255,255,255,0.25);">
+          <span>Facebook: vinhndchukyso ↗</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand" style="padding: 7px 18px; font-size: 0.9rem;">
+          <span>Zalo: 0888 999 637 ↗</span>
+        </a>
+      </div>
+      <p style="font-size:0.8rem; margin-top:1.25rem; opacity:0.75;">
+        © 2026 VinhND. Xuất bản và phân phối trực tiếp qua GitHub Pages.
+      </p>
+      <div style="margin: 20px auto 6px; max-width: 620px; padding: 14px 18px; border-radius: 12px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; text-align: left;">
+        <img src="../assets/img/donate-vinhnd.jpg" alt="QR Donate VinhND Techcombank" title="Bấm vào để phóng to mã QR" class="qr-donate-thumb" style="width: 136px; height: auto; border-radius: 10px; background: #fff; padding: 4px; flex-shrink: 0;">
+        <div style="flex: 1; min-width: 210px;">
+          <p style="margin: 0 0 5px; font-weight: 700; color: var(--mint); font-size: 0.94rem;">☕ Ủng hộ tinh thần tác giả (Donate)</p>
+          <p style="margin: 0; font-size: 0.85rem; color: #cbd5e1; line-height: 1.55;">Bạn đọc nào thấy bài viết hữu ích, có giá trị có thể donate nhẹ nhàng ủng hộ Vinh để có thêm động lực tìm tòi và chia sẻ nhiều hướng dẫn miễn phí hơn ạ. Trân trọng cảm ơn! 💙</p>
+          <p style="margin: 6px 0 0; font-size: 0.8rem; color: #94a3b8;">Techcombank: <strong style="color:#fff;">5324 6789 10</strong> · NGUYEN DINH VINH · <span style="color:var(--mint);">🔍 Chạm QR phóng to</span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const btnMenuOpen = document.getElementById("btn-menu-open");
+      const btnMenuClose = document.getElementById("btn-menu-close");
+      const drawer = document.getElementById("drawer");
+      const drawerBackdrop = document.getElementById("drawer-backdrop");
+      const drawerLinks = document.querySelectorAll(".drawer-link");
+
+      function openDrawer() {
+        drawer?.classList.add("active");
+        drawerBackdrop?.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+      function closeDrawer() {
+        drawer?.classList.remove("active");
+        drawerBackdrop?.classList.remove("active");
+        document.body.style.overflow = "";
+      }
+
+      btnMenuOpen?.addEventListener("click", openDrawer);
+      btnMenuClose?.addEventListener("click", closeDrawer);
+      drawerBackdrop?.addEventListener("click", closeDrawer);
+      drawerLinks.forEach(link => link.addEventListener("click", closeDrawer));
+
+      document.querySelectorAll(".hdr-dropdown").forEach(dd => {
+        const btn = dd.querySelector(".hdr-dropdown-btn");
+        btn?.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          dd.classList.toggle("open");
+        });
+      });
+      document.addEventListener("click", (e) => {
+        document.querySelectorAll(".hdr-dropdown").forEach(dd => {
+          if (!dd.contains(e.target)) dd.classList.remove("open");
+        });
+      });
+
+      const pbar = document.getElementById("pbar");
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        if (pbar) pbar.style.width = `${scrollPercent}%`;
+      });
+
+      const copyBtn = document.getElementById("btn-copy-url");
+      const toast = document.getElementById("toast-msg");
+      copyBtn?.addEventListener("click", () => {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          if (toast) {
+            toast.classList.add("show");
+            setTimeout(() => toast.classList.remove("show"), 2500);
+          }
+        });
+      });
+
+      (function initHqFaqFilter() {
+        const toolbar = document.querySelector(".hq-faq-toolbar");
+        if (!toolbar) return;
+        const input = document.getElementById("hq-error-search-input");
+        const countEl = document.getElementById("hq-faq-count");
+        const emptyEl = document.getElementById("hq-faq-empty");
+        const items = Array.from(document.querySelectorAll("details.hq-faq-item"));
+        const groups = Array.from(document.querySelectorAll(".hq-faq-group"));
+        const filterBtns = Array.from(document.querySelectorAll(".hq-filter-btn"));
+        let activeCat = "all";
+        const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+
+        function applyFilter() {
+          const q = norm(input ? input.value.trim() : "");
+          let shown = 0;
+          items.forEach(item => {
+            const catOk = activeCat === "all" || item.dataset.cat === activeCat;
+            const textOk = !q || norm(item.textContent).includes(q);
+            const match = catOk && textOk;
+            item.style.display = match ? "" : "none";
+            if (match) shown++;
+          });
+          groups.forEach(g => {
+            const vis = Array.from(g.querySelectorAll("details.hq-faq-item")).filter(el => el.style.display !== "none").length;
+            g.style.display = vis > 0 ? "" : "none";
+          });
+          if (q && shown > 0 && shown <= 5) {
+            items.forEach(item => { if (item.style.display !== "none") item.open = true; });
+          }
+          if (countEl) countEl.textContent = `Đang hiển thị ${shown} / ${items.length} lỗi & thắc mắc`;
+          if (emptyEl) emptyEl.style.display = shown === 0 ? "block" : "none";
+        }
+
+        input?.addEventListener("input", applyFilter);
+        filterBtns.forEach(btn => {
+          btn.addEventListener("click", () => {
+            filterBtns.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            activeCat = btn.dataset.filter || "all";
+            applyFilter();
+          });
+        });
+        document.getElementById("hq-expand-all")?.addEventListener("click", () => {
+          items.forEach(i => { if (i.style.display !== "none") i.open = true; });
+        });
+        document.getElementById("hq-collapse-all")?.addEventListener("click", () => {
+          items.forEach(i => { i.open = false; });
+        });
+        document.getElementById("hq-reset-filter")?.addEventListener("click", () => {
+          if (input) input.value = "";
+          activeCat = "all";
+          filterBtns.forEach(b => b.classList.toggle("active", b.dataset.filter === "all"));
+          applyFilter();
+        });
+      })();
+
+      document.addEventListener("click", (e) => {
+        const thumb = e.target.closest(".qr-donate-thumb");
+        if (thumb) {
+          let dlg = document.getElementById("qr-zoom-dialog");
+          if (!dlg) {
+            dlg = document.createElement("dialog");
+            dlg.id = "qr-zoom-dialog";
+            dlg.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;"><strong style="font-size:0.95rem;color:#087f70;">☕ Quét mã QR ủng hộ VinhND</strong><button type="button" id="qr-zoom-close" style="border:none;background:#f1f5f9;color:#334155;width:30px;height:30px;border-radius:50%;font-weight:700;cursor:pointer;">✕</button></div><img id="qr-zoom-img" src="" alt="QR Donate phóng to" style="width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;"><p style="margin:10px 0 2px;font-size:0.86rem;font-weight:700;color:#0f172a;">Techcombank · 5324 6789 10</p><p style="margin:0;font-size:0.82rem;color:#475569;">NGUYEN DINH VINH · Cảm ơn bạn rất nhiều! 🙏</p>';
+            document.body.appendChild(dlg);
+            dlg.querySelector("#qr-zoom-close").addEventListener("click", () => dlg.close());
+            dlg.addEventListener("click", (ev) => { if (ev.target === dlg) dlg.close(); });
+          }
+          dlg.querySelector("#qr-zoom-img").src = thumb.src;
+          if (typeof dlg.showModal === "function") dlg.showModal();
+          return;
+        }
+        const link = e.target.closest("a[href]");
+        if (!link || typeof gtag !== "function") return;
+        const href = link.getAttribute("href") || "";
+        if (href.includes("zalo.me/")) {
+          gtag("event", "click_zalo", { link_url: href, page_path: window.location.pathname });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
