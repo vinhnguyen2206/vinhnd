@@ -2343,6 +2343,9 @@ const DANH_SACH_BAO_GIA_CTKT = [
 const DANH_SACH_BAI_VIET = [
   {
     id: 49,
+    seriId: "hai-quan",
+    seriOrder: 6,
+    seriRole: "Xử lý 34 lỗi làm sạch",
     tieuDe: "Tổng hợp 34 Lỗi thường gặp khi Làm sạch dữ liệu Hải quan (dksd.customs.gov.vn) & Cách xử lý nhanh",
     chuDe: "Hải Quan",
     ngayDang: "12/12/2026",
@@ -5277,7 +5280,7 @@ function getSeriDvcTncnPosts() {
   return getSeriPosts("dvc-tncn");
 }
 
-// Helper lấy trọn bộ 5 bài trong Seri Hải Quan đúng thứ tự Bài 1 -> Bài 5
+// Helper lấy trọn bộ 6 bài trong Seri Hải Quan đúng thứ tự Bài 1 -> Bài 6
 function getSeriHaiQuanPosts() {
   return getSeriPosts("hai-quan");
 }

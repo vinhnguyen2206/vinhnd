@@ -520,8 +520,9 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       postsContainer.innerHTML = pagedItems.map(post => {
+        const seriTotal = (post.seriId && typeof getSeriPosts === "function") ? getSeriPosts(post.seriId).length : 5;
         const seriBadgeHtml = post.seriOrder
-          ? `<span class="software-filename-tag" style="color:var(--brand); font-weight:700;">${post.seriId === "hai-quan" ? "🚢" : "📂"} Bài ${post.seriOrder}/5</span>`
+          ? `<span class="software-filename-tag" style="color:var(--brand); font-weight:700;">${post.seriId === "hai-quan" ? "🚢" : "📂"} Bài ${post.seriOrder}/${seriTotal}</span>`
           : "";
         return `
           <article class="article-list-item">

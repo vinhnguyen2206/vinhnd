@@ -136,10 +136,10 @@ SERI_CONFIGS = {
     },
     "hai-quan": {
         "page": "seri-hai-quan.html",
-        "short_name": "Seri Hải Quan (5 Bài)",
+        "short_name": "Seri Hải Quan (6 Bài)",
         "badge_prefix": "🚢 Seri Hải Quan",
         "heading": "🚢 Mục lục Seri: Hải Quan Điện Tử VNACCS — customs.gov.vn",
-        "complete_title": "Quay lại trang tổng hợp Seri Hải Quan (5 Bài)",
+        "complete_title": "Quay lại trang tổng hợp Seri Hải Quan (6 Bài)",
     },
 }
 
@@ -572,7 +572,7 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
 
     <ul class="drawer-links">
       <li><a href="../index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
-      <li><a href="../seri-hai-quan.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>🚢 Seri Hải Quan (5 Bài)</span> <span>→</span></a></li>
+      <li><a href="../seri-hai-quan.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>🚢 Seri Hải Quan (6 Bài)</span> <span>→</span></a></li>
       <li><a href="../seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG &amp; Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
       <li><a href="19.html" target="_blank" rel="noopener" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>↗</span></a></li>
       <li><a href="31.html" target="_blank" rel="noopener" class="drawer-link" style="color: #2dd4bf; font-weight: 700;"><span>🧾 Báo Giá Hóa Đơn Điện Tử</span> <span>↗</span></a></li>
