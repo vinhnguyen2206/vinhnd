@@ -41,7 +41,7 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Báo giá Chữ ký số CA2 chính hãng chiết khấu tốt nhất 2026", "description": "Bảng giá Chữ ký số CA2 chính hãng 2026. Cấp mới và gia hạn nhanh chóng, hỗ trợ cập nhật chứng thư số lên Thuế eTax, Dịch vụ công, BHXH toàn diện.", "image": ["https://vinhnguyen2206.github.io/vinhnd/assets/img/cks/image24.png"], "datePublished": "2026-11-29T09:00:00+07:00", "dateModified": "2026-11-29T09:00:00+07:00", "author": {"@type": "Person", "name": "VinhND"}, "publisher": {"@type": "Organization", "name": "VinhND Tax & BHXH"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinhnguyen2206.github.io/vinhnd/p/17.html"}, "articleSection": "Báo giá Chữ ký số", "inLanguage": "vi-VN"}</script>
 
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261208a">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261212a">
   <style>
     .single-post-wrapper {
       max-width: 860px;
@@ -463,6 +463,18 @@
       <div class="posts-grid">
           <article class="post-card">
             <div class="post-header-meta">
+              <span class="post-badge">Hải Quan</span>
+              <span class="post-date">12/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="49.html" style="color:inherit; text-decoration:none;">Tổng hợp 34 Lỗi thường gặp khi Làm sạch dữ liệu Hải quan (dksd.customs.gov.vn) &amp; Cách xử lý nhanh</a></h3>
+            <p class="post-summary">Tra cứu nhanh 34 lỗi &amp; vướng mắc thực tế khi làm sạch dữ liệu Hải quan tại dksd.customs.gov.vn: khóa tài khoản từ 01/01/2027, lỗi đăng nhập VNACCS, 404 no valid cert, trùng serial chữ ký số, mất chức năng CW_NKHQ_QL, lỗi Đại lý HQ và hồ sơ gửi bophanhotro@customs.gov.vn.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="49.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="post-header-meta">
               <span class="post-badge">Hóa đơn điện tử</span>
               <span class="post-date">10/12/2026</span>
             </div>
@@ -483,18 +495,6 @@
             <div class="post-footer">
               <span class="post-author">✍️ VinhND</span>
               <a href="47.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
-            </div>
-          </article>
-          <article class="post-card">
-            <div class="post-header-meta">
-              <span class="post-badge">Hải Quan</span>
-              <span class="post-date">09/12/2026</span>
-            </div>
-            <h3 class="post-title"><a href="46.html" style="color:inherit; text-decoration:none;">Hướng dẫn cập nhật Chữ ký số tài khoản Hải quan tại customs.gov.vn (A–Z)</a></h3>
-            <p class="post-summary">Hướng dẫn ngắn gọn, đi thẳng vào từng nút thao tác để cập nhật Chữ ký số mới lên hệ thống Hải quan (customs.gov.vn): gỡ Java cũ, tải cài Java 7u3, bật IE Mode trên Edge, đăng ký DN sử dụng CKS, cập nhật Tài khoản quản trị &amp; User ID, ký gửi tờ khai và kiểm tra chứng thư mới thành công.</p>
-            <div class="post-footer">
-              <span class="post-author">✍️ VinhND</span>
-              <a href="46.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
             </div>
           </article></div>
     </section>
@@ -584,6 +584,62 @@
           }
         });
       });
+
+      (function initHqFaqFilter() {
+        const toolbar = document.querySelector(".hq-faq-toolbar");
+        if (!toolbar) return;
+        const input = document.getElementById("hq-error-search-input");
+        const countEl = document.getElementById("hq-faq-count");
+        const emptyEl = document.getElementById("hq-faq-empty");
+        const items = Array.from(document.querySelectorAll("details.hq-faq-item"));
+        const groups = Array.from(document.querySelectorAll(".hq-faq-group"));
+        const filterBtns = Array.from(document.querySelectorAll(".hq-filter-btn"));
+        let activeCat = "all";
+        const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+
+        function applyFilter() {
+          const q = norm(input ? input.value.trim() : "");
+          let shown = 0;
+          items.forEach(item => {
+            const catOk = activeCat === "all" || item.dataset.cat === activeCat;
+            const textOk = !q || norm(item.textContent).includes(q);
+            const match = catOk && textOk;
+            item.style.display = match ? "" : "none";
+            if (match) shown++;
+          });
+          groups.forEach(g => {
+            const vis = Array.from(g.querySelectorAll("details.hq-faq-item")).filter(el => el.style.display !== "none").length;
+            g.style.display = vis > 0 ? "" : "none";
+          });
+          if (q && shown > 0 && shown <= 5) {
+            items.forEach(item => { if (item.style.display !== "none") item.open = true; });
+          }
+          if (countEl) countEl.textContent = `Đang hiển thị ${shown} / ${items.length} lỗi & thắc mắc`;
+          if (emptyEl) emptyEl.style.display = shown === 0 ? "block" : "none";
+        }
+
+        input?.addEventListener("input", applyFilter);
+        filterBtns.forEach(btn => {
+          btn.addEventListener("click", () => {
+            filterBtns.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            activeCat = btn.dataset.filter || "all";
+            applyFilter();
+          });
+        });
+        document.getElementById("hq-expand-all")?.addEventListener("click", () => {
+          items.forEach(i => { if (i.style.display !== "none") i.open = true; });
+        });
+        document.getElementById("hq-collapse-all")?.addEventListener("click", () => {
+          items.forEach(i => { i.open = false; });
+        });
+        document.getElementById("hq-reset-filter")?.addEventListener("click", () => {
+          if (input) input.value = "";
+          activeCat = "all";
+          filterBtns.forEach(b => b.classList.toggle("active", b.dataset.filter === "all"));
+          applyFilter();
+        });
+      })();
 
       document.addEventListener("click", (e) => {
         const thumb = e.target.closest(".qr-donate-thumb");

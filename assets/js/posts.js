@@ -2342,6 +2342,477 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 49,
+    tieuDe: "Tổng hợp 34 Lỗi thường gặp khi Làm sạch dữ liệu Hải quan (dksd.customs.gov.vn) & Cách xử lý nhanh",
+    chuDe: "Hải Quan",
+    ngayDang: "12/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/cover-tong-hop-loi-lam-sach-hq.jpg",
+    tomTat: "Tra cứu nhanh 34 lỗi & vướng mắc thực tế khi làm sạch dữ liệu Hải quan tại dksd.customs.gov.vn: khóa tài khoản từ 01/01/2027, lỗi đăng nhập VNACCS, 404 no valid cert, trùng serial chữ ký số, mất chức năng CW_NKHQ_QL, lỗi Đại lý HQ và hồ sơ gửi bophanhotro@customs.gov.vn.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🔎 CÁCH TRA CỨU LỖI NHANH NHẤT TRÊN TRANG NÀY</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Bài viết gom gọn <strong>34 lỗi &amp; câu hỏi thực tế nhất</strong> từ Bộ phận hỗ trợ Hải quan theo dạng <strong>Thu gọn – Xổ ra</strong>. Anh/chị chỉ cần gõ 1 từ khóa lỗi vào ô tìm kiếm (ví dụ: <code>404</code>, <code>CW_NKHQ</code>, <code>serial</code>, <code>đại lý</code>, <code>01/01/2027</code>) hoặc bấm chọn đúng nhóm bước đang làm để xem hướng dẫn xử lý ngay.
+        </p>
+      </div>
+
+      <div class="hq-faq-toolbar">
+        <div class="hq-faq-search-row">
+          <input type="search" id="hq-error-search-input" class="hq-faq-search-input" placeholder="🔍 Gõ tên lỗi hoặc từ khóa (vd: 404, CW_NKHQ_QL, quên mật khẩu, plugin, đại lý...)" aria-label="Tìm kiếm lỗi làm sạch dữ liệu Hải quan">
+          <div class="hq-faq-actions">
+            <button type="button" id="hq-expand-all" class="hq-faq-ctrl-btn">Mở tất cả</button>
+            <button type="button" id="hq-collapse-all" class="hq-faq-ctrl-btn">Thu gọn hết</button>
+          </div>
+        </div>
+        <div class="hq-filter-pills">
+          <button type="button" class="hq-filter-btn active" data-filter="all">Tất cả (34)</button>
+          <button type="button" class="hq-filter-btn" data-filter="tai-khoan">Khóa TK &amp; Tra cứu (3)</button>
+          <button type="button" class="hq-filter-btn" data-filter="dang-nhap">Đăng nhập &amp; Mật khẩu (7)</button>
+          <button type="button" class="hq-filter-btn" data-filter="cks">Chữ ký số &amp; Plugin (7)</button>
+          <button type="button" class="hq-filter-btn" data-filter="tk-qt">TK Quản trị (6)</button>
+          <button type="button" class="hq-filter-btn" data-filter="tk-nk">TK Người khai (11)</button>
+        </div>
+        <p id="hq-faq-count" class="hq-faq-status">Đang hiển thị 34 / 34 lỗi &amp; thắc mắc — Bấm vào từng dòng để xổ hướng dẫn chi tiết</p>
+      </div>
+
+      <div id="hq-faq-empty" style="display:none; padding: 20px; border-radius: 12px; border: 1px dashed #cbd5e1; text-align: center; margin-bottom: 1.5rem; background: #f8fafc;">
+        <p style="margin: 0 0 10px; font-weight: 700; color: var(--text);">Không tìm thấy lỗi khớp với từ khóa vừa nhập.</p>
+        <button type="button" id="hq-reset-filter" class="hq-faq-ctrl-btn">↺ Hiện lại toàn bộ 34 lỗi</button>
+      </div>
+
+      <section class="hq-faq-group">
+        <h3 class="hq-faq-group-title">
+          <span>1. Tài khoản bị khóa &amp; Kiểm tra kết quả làm sạch</span>
+          <span class="hq-faq-group-count">3 mục</span>
+        </h3>
+
+        <details class="hq-faq-item" data-cat="tai-khoan">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">01</span><span>Từ ngày 01/01/2027, tài khoản khai báo hải quan bị khóa do doanh nghiệp chưa hoàn thành làm sạch dữ liệu</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Doanh nghiệp lập <strong>Hồ sơ điện tử ký số</strong> theo <a href="#ho-so-reset-hq" style="color:var(--brand); font-weight:700;">Mẫu hồ sơ chuẩn gửi bophanhotro@customs.gov.vn bên dưới</a> (Công văn đề nghị kích hoạt lại tài khoản để đăng nhập hệ thống Đăng ký và quản lý người sử dụng + ĐKKD + ĐKT nếu có + CCCD đại diện PL) để được cấp lại mật khẩu quản trị và xóa chữ ký số quản trị cũ hết hạn.</p>
+            <div class="hq-faq-note">⚠️ Lưu ý quan trọng: Sau khi đăng nhập và cập nhật chữ ký số quản trị thành công trên hệ thống Đăng ký người sử dụng VNACCS, phải chờ <strong>ngày hôm sau</strong> mới dùng tài khoản và mật khẩu đăng nhập hệ thống Đăng ký và quản lý người sử dụng (<code>dksd.customs.gov.vn</code>).</div>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tai-khoan">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">02</span><span>Kiểm tra xem doanh nghiệp đã làm sạch dữ liệu Hải quan thành công hay chưa?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ul>
+              <li><strong>Tra cứu nhanh qua Zalo:</strong> Vào Zalo OA <em>"Trợ lý ảo Hải quan"</em> (nhấn nút <strong>"Tra cứu làm sạch dữ liệu"</strong>) hoặc Zalo Bot <em>"Bộ phận hỗ trợ Cục Hải quan"</em> nhắn cú pháp <code>/dn-lam-sach &lt;mã số thuế&gt;</code>. Xem hướng dẫn có ảnh minh họa tại <a href="post.html?id=44" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 5 Seri Hải quan</a>.</li>
+              <li><strong>Tự kiểm tra trên hệ thống:</strong>
+                <ul>
+                  <li><em>Tài khoản quản trị:</em> Đăng nhập kiểm tra thông tin DN, người đại diện, email xác thực và chữ ký số đã cập nhật.</li>
+                  <li><em>Tài khoản người khai:</em> Đăng nhập kiểm tra thông tin người khai, email xác thực và chữ ký số đã cập nhật (lưu ý TK người khai mặc định chưa có mật khẩu, cần lấy lại mật khẩu trước).</li>
+                </ul>
+              </li>
+            </ul>
+            <div class="hq-faq-note">ℹ️ Dữ liệu tra cứu trên Zalo được hệ thống cập nhật hằng ngày.</div>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tai-khoan">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">03</span><span>Không nhận được email xác thực</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ul>
+              <li>Kiểm tra kỹ thư mục <strong>Spam / Thư rác / Quảng cáo</strong> trong hộp thư.</li>
+              <li>Kiểm tra lại địa chỉ email đã nhập xem có gõ sai ký tự không; nếu sai thì sửa lại cho đúng rồi bấm gửi xác thực lại.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <section class="hq-faq-group">
+        <h3 class="hq-faq-group-title">
+          <span>2. Lỗi Đăng nhập, Tên đăng nhập &amp; Quên mật khẩu</span>
+          <span class="hq-faq-group-count">7 mục</span>
+        </h3>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">04</span><span>Đăng nhập lần đầu bằng tài khoản VNACCS báo "Tên đăng nhập hoặc mật khẩu không đúng"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ul>
+              <li>Sử dụng đúng <strong>tên đăng nhập và mật khẩu đang dùng trên Hệ thống đăng ký người sử dụng VNACCS</strong> để đăng nhập lần đầu (tắt bộ gõ tiếng Việt, kiểm tra kỹ chữ hoa/thường). Sau khi vào được, thực hiện đổi mật khẩu mới theo yêu cầu.</li>
+              <li>Nếu vẫn không đăng nhập được: gửi email đến <code>bophanhotro@customs.gov.vn</code>, cung cấp <strong>Mã số thuế, Tên đăng nhập, ảnh thông báo lỗi</strong> kèm <strong>ảnh chụp chứng minh tài khoản vẫn đăng nhập bình thường trên hệ thống VNACCS</strong>.</li>
+            </ul>
+            <div class="hq-faq-note">🔒 Tuyệt đối KHÔNG gửi mật khẩu qua email.</div>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">05</span><span>Bấm "Quên mật khẩu" khi tài khoản chưa làm sạch nên không thực hiện cập nhật được</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Do doanh nghiệp chưa làm sạch dữ liệu tài khoản quản trị nên chức năng Quên mật khẩu chưa cho phép ký số xác nhận.</p>
+            <p><strong>Cách xử lý:</strong> Thực hiện quy trình xin cấp lại mật khẩu trên hệ thống VNACCS/VCIS hoặc gửi email tới <code>bophanhotro@customs.gov.vn</code> kèm thông tin xác minh và yêu cầu cấp lại mật khẩu mới để được hỗ trợ.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">06</span><span>Doanh nghiệp đã đổi mật khẩu trên dksd.customs.gov.vn nhưng lại quên mật khẩu mới</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Chuẩn bị bộ <a href="#ho-so-reset-hq" style="color:var(--brand); font-weight:700;">Hồ sơ điện tử ký số chuẩn</a> (Công văn đề nghị cấp lại mật khẩu hệ thống Đăng ký và quản lý người sử dụng tại <code>https://dksd.customs.gov.vn/client/external/login</code> + ĐKKD + ĐKT nếu có + CCCD đại diện PL) gửi về <code>bophanhotro@customs.gov.vn</code>. Thời gian xử lý trong <strong>03 ngày làm việc</strong>; vướng mắc gọi Tổng đài <strong>1900 9299 (nhánh 2)</strong>.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">07</span><span>Không biết đâu là Tài khoản Quản trị và đâu là Tài khoản Người khai Hải quan</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ul>
+              <li><strong>Tài khoản Quản trị:</strong> Tên đăng nhập là <strong>Mã số thuế (MST)</strong> dùng trên hệ thống Đăng ký người sử dụng VNACCS cũ và mật khẩu tương ứng.</li>
+              <li><strong>Tài khoản Người khai Hải quan:</strong> Là tài khoản <strong>User ID</strong> tương ứng mà doanh nghiệp đang dùng để khai báo trên phần mềm ECUS.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">08</span><span>Mất thông tin Tài khoản Quản trị / Người khai (giao đại lý, dịch vụ hoặc nhân viên cũ nghỉ việc)</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ul>
+              <li>Liên hệ lại đại lý, đơn vị dịch vụ hoặc nhân viên cũ đang giữ tài khoản để nhận lại thông tin.</li>
+              <li><strong>Nếu không lấy lại được:</strong> Gửi bộ <a href="#ho-so-reset-hq" style="color:var(--brand); font-weight:700;">Hồ sơ điện tử ký số</a> (Công văn đề nghị cấp lại mật khẩu + ĐKKD + ĐKT nếu có + CCCD đại diện PL) về <code>bophanhotro@customs.gov.vn</code> hoặc gọi Tổng đài <strong>1900 9299 (nhánh 2)</strong>.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">09</span><span>Không truy cập được trang Hệ thống đăng ký và quản lý người sử dụng</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ul>
+              <li>Kiểm tra gõ đúng đường dẫn chính thức: <code>https://dksd.customs.gov.vn/client/external</code></li>
+              <li>Thử trình duyệt khác (Chrome hoặc Microsoft Edge bản mới), xóa bộ nhớ đệm (Cache), hoặc đổi sang kết nối mạng khác.</li>
+              <li>Nếu vẫn lỗi: gửi email đến <code>bophanhotro@customs.gov.vn</code> đính kèm ảnh chụp màn hình lỗi và thời điểm truy cập.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="dang-nhap">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">10</span><span>Tài khoản bị khóa do hết hạn chữ ký số từ VNACCS/VCIS (không phải khóa do nhập sai mật khẩu)</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Doanh nghiệp gửi <a href="#ho-so-reset-hq" style="color:var(--brand); font-weight:700;">Hồ sơ điện tử ký số</a> (Công văn đề nghị cấp lại mật khẩu / xóa CKS cũ hết hạn để cập nhật CKS mới + ĐKKD + ĐKT nếu có + CCCD đại diện PL) về <code>bophanhotro@customs.gov.vn</code> (hoặc tham khảo dịch vụ xử lý nhanh qua 12h đêm tại <a href="post.html?id=45" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 3 Seri Hải quan</a>).</p>
+            <div class="hq-faq-note">⚠️ Lưu ý: Sau khi cập nhật CKS quản trị thành công trên VNACCS, phải chờ <strong>ngày hôm sau</strong> mới đăng nhập được vào <code>dksd.customs.gov.vn</code>.</div>
+          </div>
+        </details>
+      </section>
+
+      <section class="hq-faq-group">
+        <h3 class="hq-faq-group-title">
+          <span>3. Lỗi Chữ ký số, USB Token &amp; Plugin ký số</span>
+          <span class="hq-faq-group-count">7 mục</span>
+        </h3>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">11</span><span>Gửi cập nhật báo lỗi "Số serial của CKS gửi lên bị trùng lặp"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Kiểm tra lại danh sách các chữ ký số đã được thêm trên hệ thống xem có dòng nào bị trùng số Serial không; nếu có hãy <strong>xóa chữ ký số bị trùng/thừa</strong> rồi lưu lại.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">12</span><span>Không tích hợp được CKS, báo lỗi "Không lấy được danh sách chữ ký số từ USB Token"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <ol>
+              <li>Tại trang chủ <code>https://dksd.customs.gov.vn/client/external</code> (trước khi đăng nhập), tải <strong>phần mềm hỗ trợ ký số (Plugin)</strong> về máy và cài đặt.</li>
+              <li>Mở phần mềm plugin ký số lên chạy nền và cắm USB Token chữ ký số vào máy tính.</li>
+              <li>Đăng nhập lại và thực hiện tích hợp chữ ký số.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">13</span><span>Có nhiều chữ ký số ngang nhau cho nhiều đại lý: có phải cập nhật hết và chọn CKS nào làm CKS quản trị?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Doanh nghiệp cập nhật thông tin chữ ký số <strong>theo đúng nhu cầu sử dụng thực tế và phân công quản lý nội bộ</strong> của công ty để thuận tiện thực hiện các giao dịch trên hệ thống.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">14</span><span>Báo lỗi "Dữ liệu cũ không đủ những thông tin bắt buộc yêu cầu phải xóa thông tin CKS cũ [...] và thêm lại CKS mới"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Áp dụng cho cả Tài khoản Quản trị và Tài khoản Người khai: nhấn <strong>xóa chữ ký số cũ</strong> đang hiển thị trên danh sách, sau đó bấm <strong>tích hợp lại chữ ký số</strong> mới từ USB Token.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">15</span><span>Chữ ký số đã tích hợp bị hết hạn hoặc doanh nghiệp vừa đổi sang chữ ký số mới</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Đăng nhập vào hệ thống <code>dksd.customs.gov.vn</code>, xóa chữ ký số cũ đã hết hạn và tích hợp chữ ký số mới (nhớ bật Plugin ký số đã cài đặt như mục 12).</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">16</span><span>Lỗi ký số "Yêu cầu ký số hết hạn thời gian chờ"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Kiểm tra và chỉnh lại <strong>ngày giờ đồng hồ trên máy tính</strong> về đúng thời gian thực tế hiện tại (đúng múi giờ GMT+7), sau đó thực hiện ký số lại.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="cks">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">17</span><span>Lỗi "Có lỗi sảy ra trong quá trình ký số. 404 no valid cert war not found"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Lỗi này do cắm nhầm hoặc chưa cắm đúng chữ ký số. Doanh nghiệp cần cắm <strong>đúng USB Token chữ ký số quản trị</strong> đã khai báo để tiến hành ký số.</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="hq-faq-group">
+        <h3 class="hq-faq-group-title">
+          <span>4. Cập nhật Tài khoản Quản trị (TK QT)</span>
+          <span class="hq-faq-group-count">6 mục</span>
+        </h3>
+
+        <details class="hq-faq-item" data-cat="tk-qt">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">18</span><span>Doanh nghiệp là Đại lý Hải quan nhưng nhập thông tin bị báo không thuộc Danh mục Đại lý HQ</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Nếu doanh nghiệp đúng là Đại lý Hải quan, gửi email tới <code>bophanhotro@customs.gov.vn</code> đính kèm: <strong>Quyết định công nhận Đại lý HQ</strong> (và QĐ gia hạn nếu có), <strong>Danh sách nhân viên đại lý</strong> cùng <strong>QĐ công nhận nhân viên đại lý</strong> để Hải quan kiểm tra cập nhật.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-qt">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">19</span><span>Mục "Thông tin xác thực" hiển thị trạng thái "Chưa xác thực"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Nhấn nút <strong>"Xác thực thông tin"</strong> để hệ thống trả kết quả xác thực thành công / chờ phê duyệt, sau đó tiếp tục gửi cập nhật. Nếu Người đại diện là <strong>người nước ngoài</strong>, cần tích chọn đúng đối tượng người đại diện nước ngoài và nhập chính xác thông tin.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-qt">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">20</span><span>Không chỉnh sửa được thông tin của doanh nghiệp</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Nguyên nhân do anh/chị đang đăng nhập bằng tài khoản Người khai Hải quan (<code>User ID</code>). Thông tin doanh nghiệp chỉ sửa được khi đăng nhập bằng <strong>Tài khoản Quản trị (tên đăng nhập là Mã số thuế)</strong>.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-qt">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">21</span><span>Người đại diện là người nước ngoài thì điền thông tin xác thực TK Quản trị như thế nào?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Ở phần giấy tờ xác thực, chọn loại giấy tờ là <strong>"Số hộ chiếu (dành cho người nước ngoài)"</strong> và nhập đúng thông tin hộ chiếu.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-qt">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">22</span><span>Thông tin "Mã chương" lấy từ đâu?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Liên hệ bộ phận <strong>Tài chính - Kế toán</strong> của doanh nghiệp để kiểm tra và xác định đúng Mã chương nộp ngân sách của đơn vị.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-qt">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">23</span><span>Email ở Tài khoản Quản trị là email nào? Có cần giống email trên Đăng ký kinh doanh không?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p><strong>Không nhất thiết phải trùng</strong> email trên Giấy ĐKKD. Doanh nghiệp dùng bất kỳ địa chỉ email nào đang hoạt động ổn định và thuận tiện tiếp nhận thông báo (email chung của công ty hoặc email cá nhân được phân công phụ trách).</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="hq-faq-group">
+        <h3 class="hq-faq-group-title">
+          <span>5. Cập nhật Tài khoản Người khai Hải quan (TK NK)</span>
+          <span class="hq-faq-group-count">11 mục</span>
+        </h3>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">24</span><span>Không tra cứu được tài khoản tại chức năng CW_NKHQ_TC</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Kiểm tra lại các điều kiện lọc đang nhập trên màn hình tra cứu. Lưu ý với các tài khoản được chuyển đổi chưa cập nhật, hãy chọn điều kiện <strong>Trạng thái = Kích hoạt</strong> rồi bấm tìm kiếm.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">25</span><span>Báo lỗi "Mã số thuế không tồn tại trong danh mục Đại lý HQ" khi cập nhật tài khoản người khai</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Do doanh nghiệp không phải Đại lý Hải quan nhưng trên màn hình lại có dữ liệu tại ô <strong>"Số chứng chỉ nhân viên đại lý HQ"</strong> khiến hệ thống kiểm tra nhầm. Chỉ cần <strong>xóa trắng nội dung ô "Số chứng chỉ nhân viên đại lý HQ"</strong> rồi gửi cập nhật lại là xong.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">26</span><span>Có nhiều User khai báo không còn dùng đến: có cần vô hiệu hóa không &amp; cách xóa/hủy?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Doanh nghiệp <strong>nên thực hiện vô hiệu hóa</strong> các User không còn nhu cầu sử dụng bằng 1 trong 2 cách:</p>
+            <ul>
+              <li><strong>Cách 1 (bằng Tài khoản Quản trị):</strong> Đăng nhập TK Quản trị → vào chức năng <code>CW_NKHQ_TC</code> → chọn <strong>Trạng thái = Kích hoạt</strong> → <strong>Tìm kiếm</strong> → tại cột <em>Thao tác</em> chọn <strong>Vô hiệu hóa tài khoản</strong>.</li>
+              <li><strong>Cách 2 (bằng chính TK Người khai):</strong> Đăng nhập vào từng tài khoản NKHQ đó và thực hiện vô hiệu hóa.</li>
+            </ul>
+            <div class="hq-faq-note">⚠️ Lưu ý: Sau khi vô hiệu hóa, doanh nghiệp <strong>không thể tự kích hoạt lại</strong> tài khoản đó.</div>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">27</span><span>Tài khoản Quản trị (QT) và Tài khoản Người khai (NK) có dùng chung 1 Email được không?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p><strong>Có</strong>, hệ thống cho phép Tài khoản Quản trị và Tài khoản Người khai dùng chung địa chỉ email.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">28</span><span>Không tìm thấy chức năng "CW_NKHQ_QL – Quản lý thông tin người sử dụng"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Chức năng <code>CW_NKHQ_QL</code> chỉ hiển thị khi đăng nhập bằng <strong>Tài khoản Người khai Hải quan</strong> (User ID), không hiển thị ở Tài khoản Quản trị. Hãy đăng nhập đúng Tài khoản Người khai để cập nhật.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">29</span><span>Không sửa được các trường thông tin của Tài khoản Người khai Hải quan</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Để sửa thông tin tài khoản khai báo, doanh nghiệp đăng nhập bằng <strong>Tài khoản Quản trị</strong> → chọn chức năng <code>CW_NKHQ_TC</code> → chọn trạng thái <strong>Kích hoạt</strong> → <strong>Tìm kiếm</strong> → tại cột <em>Thao tác</em> bấm <strong>Sửa</strong> để cập nhật.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">30</span><span>Gặp lỗi "Lỗi thông tin xác thực chưa thành công" khi cập nhật TK Người khai</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Trước khi lưu, cần bấm nút <strong>"Xác thực thông tin"</strong> trước, đợi báo hợp lệ rồi mới nhấn <strong>"Gửi cập nhật"</strong>.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">31</span><span>Người đại diện là người nước ngoài thì điền thông tin xác thực TK Người khai HQ thế nào?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Nhập đúng thông tin của người khai hải quan thực tế. Trường hợp người trực tiếp khai chính là người đại diện pháp luật nước ngoài thì cần có <strong>xác thực định danh mức 2</strong>.</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">32</span><span>Báo lỗi "Số định danh cá nhân [...] đã tồn tại đơn vị [...]"</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Trong cùng một doanh nghiệp chỉ được phép tồn tại <strong>một số Căn cước công dân gắn với một tài khoản đang được kích hoạt</strong> (không gán trùng 1 CCCD cho 2 tài khoản người khai đang hoạt động trong cùng MST).</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">33</span><span>Chức năng CW_NKHQ_TC hiện nhiều dòng đăng ký cũ: duyệt dòng đầu rồi thì các dòng khác có phải hủy không?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Đó là các tài khoản khai báo (User) đã tồn tại từ trước trên hệ thống VNACCS/VCIS. Doanh nghiệp rà soát khai báo theo đúng thực tế đang sử dụng (User nào còn dùng thì cập nhật/giữ nguyên, User nào không dùng nữa nên vô hiệu hóa).</p>
+          </div>
+        </details>
+
+        <details class="hq-faq-item" data-cat="tk-nk">
+          <summary>
+            <span class="hq-faq-q-wrap"><span class="hq-faq-num">34</span><span>Thông tin cá nhân trên TK Người khai (CCCD, họ tên, ngày sinh, email) khai theo Giám đốc, nhân viên DN hay Đại lý?</span></span>
+            <span class="hq-faq-chevron">▾</span>
+          </summary>
+          <div class="hq-faq-body">
+            <p>Đối với Tài khoản Người khai Hải quan, toàn bộ thông tin cá nhân được kê khai theo thông tin của <strong>người trực tiếp sử dụng tài khoản</strong> đó.</p>
+          </div>
+        </details>
+      </section>
+
+      <div id="ho-so-reset-hq" style="background: rgba(245, 158, 11, 0.08); border: 1.5px solid rgba(245, 158, 11, 0.35); border-left: 4px solid #d97706; border-radius: 12px; padding: 16px 18px; margin: 1.5rem 0;">
+        <h3 style="margin: 0 0 10px; color: #b45309; font-size: 1.1rem;">📦 MẪU HỒ SƠ ĐIỆN TỬ CHUẨN GỬI BỘ PHẬN HỖ TRỢ HẢI QUAN (CÁC MỤC 01, 06, 08, 10)</h3>
+        <p style="margin: 0 0 8px; font-size: 0.93rem; line-height: 1.65;"><strong>1. Thành phần hồ sơ bản scan:</strong></p>
+        <ul style="margin: 0 0 10px; padding-left: 20px; line-height: 1.7; font-size: 0.93rem;">
+          <li>Công văn đề nghị kích hoạt lại tài khoản / cấp lại mật khẩu / cập nhật lại thông tin chữ ký số (ghi rõ: <strong>Mã số thuế, Địa chỉ doanh nghiệp, Số điện thoại liên hệ</strong>; có <strong>chữ ký &amp; đóng dấu</strong> của doanh nghiệp);</li>
+          <li>Giấy chứng nhận đăng ký kinh doanh;</li>
+          <li>Giấy chứng nhận đăng ký thuế (nếu ĐKKD chưa thể hiện MST);</li>
+          <li>CMND / CCCD / Hộ chiếu của người đại diện theo pháp luật (trùng khớp với ĐKKD).</li>
+        </ul>
+        <p style="margin: 0 0 8px; font-size: 0.93rem; line-height: 1.65;"><strong>2. Cách nộp &amp; kiểm tra chữ ký hợp lệ:</strong> Scan gộp toàn bộ thành <strong>01 tệp PDF duy nhất</strong> → thực hiện <strong>ký số lên file PDF</strong> bằng chữ ký số còn hiệu lực → kiểm tra tính hợp lệ của file đã ký tại <code>https://neac.gov.vn/vi</code> (mục <em>"Kiểm tra văn bản ký số"</em> → <em>"Tệp tải lên"</em> → <em>"Kiểm tra văn bản"</em>) → gửi email về <strong><code>bophanhotro@customs.gov.vn</code></strong>.</p>
+        <p style="margin: 0; font-size: 0.93rem; line-height: 1.65;"><strong>3. Thời hạn xử lý &amp; Hotline:</strong> Phản hồi qua email trong vòng <strong>03 ngày làm việc</strong> (không tính Thứ 7, Chủ nhật, Lễ, Tết). Hỗ trợ trực tiếp qua Tổng đài Hải quan: <strong>1900 9299 (nhánh 2)</strong>.</p>
+      </div>
+
+      <p style="font-size: 0.94rem; line-height: 1.7; margin-bottom: 1.25rem;">
+        👉 Xem trọn bộ hướng dẫn từng bước bằng hình ảnh trong Seri Hải quan: <a href="post.html?id=47" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 1: Đăng ký mới &amp; lấy 4 thông số</a> | <a href="post.html?id=46" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 2: Cập nhật CKS</a> | <a href="post.html?id=45" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 3: Reset TK Quản trị</a> | <a href="post.html?id=25" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 4: Làm sạch dữ liệu 15 bước</a> | <a href="post.html?id=44" target="_blank" rel="noopener" style="color:var(--brand); font-weight:700;">Bài 5: Tra cứu Zalo OA</a>.
+      </p>
+    `
+  },
+  {
     id: 48,
     tieuDe: "Tổng hợp Chính sách thu phí duy trì, nâng cấp dịch vụ Hóa đơn điện tử hàng năm của tất cả các nhà cung cấp - Áp dụng từ 1-1-2027",
     chuDe: "Hóa đơn điện tử",

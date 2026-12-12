@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261208a"
+CACHE_VER = "20261212a"
 OUT_DIR = ROOT / "p"
 
 
@@ -732,6 +732,62 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
           }}
         }});
       }});
+
+      (function initHqFaqFilter() {{
+        const toolbar = document.querySelector(".hq-faq-toolbar");
+        if (!toolbar) return;
+        const input = document.getElementById("hq-error-search-input");
+        const countEl = document.getElementById("hq-faq-count");
+        const emptyEl = document.getElementById("hq-faq-empty");
+        const items = Array.from(document.querySelectorAll("details.hq-faq-item"));
+        const groups = Array.from(document.querySelectorAll(".hq-faq-group"));
+        const filterBtns = Array.from(document.querySelectorAll(".hq-filter-btn"));
+        let activeCat = "all";
+        const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/đ/g, "d");
+
+        function applyFilter() {{
+          const q = norm(input ? input.value.trim() : "");
+          let shown = 0;
+          items.forEach(item => {{
+            const catOk = activeCat === "all" || item.dataset.cat === activeCat;
+            const textOk = !q || norm(item.textContent).includes(q);
+            const match = catOk && textOk;
+            item.style.display = match ? "" : "none";
+            if (match) shown++;
+          }});
+          groups.forEach(g => {{
+            const vis = Array.from(g.querySelectorAll("details.hq-faq-item")).filter(el => el.style.display !== "none").length;
+            g.style.display = vis > 0 ? "" : "none";
+          }});
+          if (q && shown > 0 && shown <= 5) {{
+            items.forEach(item => {{ if (item.style.display !== "none") item.open = true; }});
+          }}
+          if (countEl) countEl.textContent = `Đang hiển thị ${{shown}} / ${{items.length}} lỗi & thắc mắc`;
+          if (emptyEl) emptyEl.style.display = shown === 0 ? "block" : "none";
+        }}
+
+        input?.addEventListener("input", applyFilter);
+        filterBtns.forEach(btn => {{
+          btn.addEventListener("click", () => {{
+            filterBtns.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            activeCat = btn.dataset.filter || "all";
+            applyFilter();
+          }});
+        }});
+        document.getElementById("hq-expand-all")?.addEventListener("click", () => {{
+          items.forEach(i => {{ if (i.style.display !== "none") i.open = true; }});
+        }});
+        document.getElementById("hq-collapse-all")?.addEventListener("click", () => {{
+          items.forEach(i => {{ i.open = false; }});
+        }});
+        document.getElementById("hq-reset-filter")?.addEventListener("click", () => {{
+          if (input) input.value = "";
+          activeCat = "all";
+          filterBtns.forEach(b => b.classList.toggle("active", b.dataset.filter === "all"));
+          applyFilter();
+        }});
+      }})();
 
       document.addEventListener("click", (e) => {{
         const thumb = e.target.closest(".qr-donate-thumb");
