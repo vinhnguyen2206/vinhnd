@@ -591,12 +591,15 @@ document.addEventListener("DOMContentLoaded", () => {
     // Ensure array is sorted A-Z by name
     DANH_SACH_PHAN_MEM.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, "vi"));
 
+    const softwareMatchesCat = (item, cat) =>
+      cat === "Tất cả" ||
+      item.danhMuc === cat ||
+      (Array.isArray(item.tags) && item.tags.includes(cat));
+
     // Render Category Pills with File Counts
     if (softwarePills && typeof DANH_MUC_PHAN_MEM !== "undefined") {
       softwarePills.innerHTML = DANH_MUC_PHAN_MEM.map(cat => {
-        const count = cat === "Tất cả" 
-          ? DANH_SACH_PHAN_MEM.length 
-          : DANH_SACH_PHAN_MEM.filter(item => item.danhMuc === cat).length;
+        const count = DANH_SACH_PHAN_MEM.filter(item => softwareMatchesCat(item, cat)).length;
         return `
           <button class="cat-pill ${cat === currentSoftwareCategory ? "active" : ""}" data-cat="${cat}">
             ${cat} <span class="pill-count">${count}</span>
@@ -635,12 +638,15 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!softwareContainer) return;
 
       const filtered = DANH_SACH_PHAN_MEM.filter(item => {
-        const matchCat = currentSoftwareCategory === "Tất cả" || item.danhMuc === currentSoftwareCategory;
+        const matchCat = softwareMatchesCat(item, currentSoftwareCategory);
+        const q = softwareSearchQuery.toLowerCase();
+        const tagsStr = Array.isArray(item.tags) ? item.tags.join(" ").toLowerCase() : "";
         const matchSearch = softwareSearchQuery === "" ||
-          item.tenHienThi.toLowerCase().includes(softwareSearchQuery.toLowerCase()) ||
-          item.tenFile.toLowerCase().includes(softwareSearchQuery.toLowerCase()) ||
-          item.moTa.toLowerCase().includes(softwareSearchQuery.toLowerCase()) ||
-          item.danhMuc.toLowerCase().includes(softwareSearchQuery.toLowerCase());
+          item.tenHienThi.toLowerCase().includes(q) ||
+          item.tenFile.toLowerCase().includes(q) ||
+          item.moTa.toLowerCase().includes(q) ||
+          item.danhMuc.toLowerCase().includes(q) ||
+          tagsStr.includes(q);
         return matchCat && matchSearch;
       });
 
@@ -687,6 +693,9 @@ document.addEventListener("DOMContentLoaded", () => {
           const driveLink = getDriveViewLink(item.idDrive);
           const ext = item.loaiFile.toLowerCase();
           const badgeClass = `file-badge-${ext}`;
+          const extraTagsHtml = Array.isArray(item.tags)
+            ? item.tags.map(t => `<span class="software-cat-tag">${t}</span>`).join("")
+            : "";
 
           return `
             <article class="software-list-item">
@@ -696,7 +705,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div class="software-list-main">
                 <div class="software-list-title-row">
                   <h3 class="software-list-title">${item.tenHienThi}</h3>
-                  <span class="software-cat-tag">${item.danhMuc}</span>
+                  <span class="software-cat-tag">${item.danhMuc}</span>${extraTagsHtml}
                   <span class="software-filename-tag" title="Tên tệp gốc: ${item.tenFile}">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
                     ${item.tenFile}
@@ -724,11 +733,14 @@ document.addEventListener("DOMContentLoaded", () => {
           const driveLink = getDriveViewLink(item.idDrive);
           const ext = item.loaiFile.toLowerCase();
           const badgeClass = `file-badge-${ext}`;
+          const extraTagsHtml = Array.isArray(item.tags)
+            ? item.tags.map(t => `<span class="software-cat-tag">${t}</span>`).join("")
+            : "";
 
           return `
             <article class="software-card">
               <div class="software-card-top">
-                <span class="software-cat-tag">${item.danhMuc}</span>
+                <div style="display:flex; gap:6px; flex-wrap:wrap;"><span class="software-cat-tag">${item.danhMuc}</span>${extraTagsHtml}</div>
                 <span class="file-badge ${badgeClass}">.${item.loaiFile.toUpperCase()}</span>
               </div>
               <h3 class="software-title">${item.tenHienThi}</h3>
@@ -773,9 +785,12 @@ document.addEventListener("DOMContentLoaded", () => {
       function renderHdrDropdown(query = "") {
         const sorted = DANH_SACH_PHAN_MEM.filter(item => {
           if (!query) return true;
-          return item.tenHienThi.toLowerCase().includes(query.toLowerCase()) ||
-                 item.tenFile.toLowerCase().includes(query.toLowerCase()) ||
-                 item.danhMuc.toLowerCase().includes(query.toLowerCase());
+          const q = query.toLowerCase();
+          const tagsStr = Array.isArray(item.tags) ? item.tags.join(" ").toLowerCase() : "";
+          return item.tenHienThi.toLowerCase().includes(q) ||
+                 item.tenFile.toLowerCase().includes(q) ||
+                 item.danhMuc.toLowerCase().includes(q) ||
+                 tagsStr.includes(q);
         });
 
         if (sorted.length === 0) {

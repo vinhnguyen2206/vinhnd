@@ -5,6 +5,7 @@
 
 const DANH_MUC_PHAN_MEM = [
   "Tất cả",
+  "Hải Quan",
   "Driver USB Token",
   "Plugin Thuế, DVC & Ký Số",
   "Môi Trường Java",
@@ -186,7 +187,7 @@ const DANH_SACH_PHAN_MEM = [
     idDrive: "1kbm6TxcuHSRONUO5R_bySJHcVglgs5gI"
   },
 
-  // ================= 2. PLUGIN THUẾ, DVC & NGHIỆP VỤ (8 files) =================
+  // ================= 2. PLUGIN THUẾ, DVC & NGHIỆP VỤ (9 files) =================
   {
     id: 20,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
@@ -269,6 +270,44 @@ const DANH_SACH_PHAN_MEM = [
     idDrive: "1bLrdIwzHk5Vf-ty6TSa4LgJX7p8CJEio"
   },
 
+  // ================= 6. HẢI QUAN ĐIỆN TỬ & EPAYMENT (4 files + Java 7u3) =================
+  {
+    id: 49,
+    danhMuc: "Hải Quan",
+    tenHienThi: "Bộ cài ký số Epaymen đa trình duyệt 1.5.0.4",
+    tenFile: "Digital Signature Plugin Setup 1.5.0.4.exe",
+    loaiFile: "exe",
+    moTa: "Plugin ký số Hải quan ePayment phiên bản 1.5.0.4 (1504) hỗ trợ ký nộp thuế 24/7 trên trình duyệt Google Chrome 8.0 và Cốc Cốc 8.0.",
+    idDrive: "1AU7-TZBZkW5DbkFrxmaMXZznAt0i4YIe"
+  },
+  {
+    id: 50,
+    danhMuc: "Hải Quan",
+    tenHienThi: "Trình duyệt Google Chrome 8.0",
+    tenFile: "GoogleChrome_8.0.rar",
+    loaiFile: "rar",
+    moTa: "Phiên bản trình duyệt Google Chrome 8.0 (bản 80) tương thích Plugin ký số Hải quan ePayment 1.5.0.4 (giải nén trước khi cài đặt).",
+    idDrive: "1gkQ9rsBMBLLnAqckuG02sv5WFCWmlW6_"
+  },
+  {
+    id: 51,
+    danhMuc: "Hải Quan",
+    tenHienThi: "Trình duyệt Cốc Cốc 8.0",
+    tenFile: "Cốc Cốc_80.exe",
+    loaiFile: "exe",
+    moTa: "Phiên bản trình duyệt Cốc Cốc 8.0 (bản 80) tương thích Plugin ký số Hải quan ePayment 1.5.0.4 và các cổng dịch vụ công.",
+    idDrive: "1q__6mlcmZTSoUFRtiCwKhnYrWUX_rq-L"
+  },
+  {
+    id: 52,
+    danhMuc: "Hải Quan",
+    tenHienThi: "Tool làm sạch dữ liệu Hải Quan (v20261028)",
+    tenFile: "Tool_Lam_Sach_du_lieu_HQ_v20261028.zip",
+    loaiFile: "zip",
+    moTa: "Công cụ hỗ trợ rà soát, làm sạch dữ liệu tài khoản người sử dụng Hải quan VNACCS (dksd.customs.gov.vn) phiên bản v20261028.",
+    idDrive: "1r1ww4OL58UkyFQtqBzjVcondz_n1_lxr"
+  },
+
   // ================= 3. MÔI TRƯỜNG JAVA (THUẾ & HẢI QUAN) (9 files) =================
   {
     id: 28,
@@ -327,10 +366,11 @@ const DANH_SACH_PHAN_MEM = [
   {
     id: 34,
     danhMuc: "Môi Trường Java",
+    tags: ["Hải Quan"],
     tenHienThi: "Java 7 Update 3 (Bản 32-bit)",
     tenFile: "java_7u3-windows-x86.rar",
     loaiFile: "rar",
-    moTa: "Java 7u3 cho các phần mềm kê khai phiên bản cũ yêu cầu Java cấp thấp.",
+    moTa: "Java 7u3 dùng đăng ký/cập nhật chữ ký số trên cổng Hải quan (customs.gov.vn) và các phần mềm kê khai phiên bản cũ.",
     idDrive: "1YtSgTsQtn7t4uw8TmHeETFMsqN6Rw1Of"
   },
   {
