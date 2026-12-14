@@ -2342,6 +2342,57 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 52,
+    tieuDe: "Xử lý lỗi 'Smart App Control blocked an app that may be unsafe' — Hướng dẫn Bật, Tắt Smart App Control trên Win 11",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    ngayDang: "14/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/win11-smart-app-control/cover-smart-app-control-win11.jpg",
+    tomTat: "Hướng dẫn chi tiết cách xử lý lỗi Smart App Control blocked an app that may be unsafe khi mở HTKK hoặc phần mềm mới cài trên Windows 11: thao tác Bật / Tắt Smart App Control qua Windows Security và lưu ý quan trọng trước khi chuyển sang Off.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">💻 LỖI THƯỜNG GẶP KHI MỞ HTKK &amp; PHẦN MỀM MỚI TRÊN WINDOWS 11</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Khi mở phần mềm kê khai <strong>HTKK</strong> (<code>C:\\Program Files (x86)\\HTKK\\Project\\HTKK.exe</code>), Java Hải quan, bộ cài Chữ ký số hoặc phần mềm vừa tải về trên máy tính <strong>Windows 11</strong>, màn hình bất ngờ bật thông báo chặn: <strong>"Smart App Control blocked an app that may be unsafe"</strong> (kèm nút <em>Okay / Get apps from the Store</em>) khiến không thể chạy phần mềm.
+        </p>
+      </div>
+      <img src="assets/img/win11-smart-app-control/loi-smart-app-control-htkk.jpg" alt="Lỗi Smart App Control blocked an app that may be unsafe khi mở phần mềm HTKK trên Windows 11" class="post-img-step">
+
+      <h3>1. Nguyên nhân xuất hiện lỗi Smart App Control trên Win 11</h3>
+      <p style="line-height: 1.65;">
+        <strong>Smart App Control</strong> là lớp kiểm soát ứng dụng tích hợp sẵn trên Windows 11. Tính năng này mặc định chặn các tệp chạy (<code>.exe</code>) mà hệ thống chưa xác minh được chữ ký nhà phát hành (<em>"could not verify its publisher to confirm it was safe to run"</em>) hoặc phần mềm chuyên ngành cài từ ngoài Microsoft Store như <strong>HTKK, iTaxViewer, Java 7u3, Plugin ký số...</strong>
+      </p>
+
+      <h3>2. Hướng dẫn chi tiết cách Tắt Smart App Control trên Windows 11</h3>
+      <p style="line-height: 1.65;">Để mở lại HTKK và các phần mềm kế toán bình thường, anh/chị thao tác đúng 4 bước dưới đây trên Windows 11:</p>
+
+      <p style="line-height: 1.65;"><strong>Bước 1 — Mở Windows Security từ Settings:</strong> Nhấn tổ hợp phím <code>Windows + I</code> (hoặc vào <em>Start → Settings</em>). Ở cột bên trái bấm chọn <strong>Privacy &amp; security</strong> (1), sau đó nhấn vào <strong>Windows Security</strong> (2) ở khung bên phải:</p>
+      <img src="assets/img/win11-smart-app-control/b1-privacy-security-windows-security.jpg" alt="Vào Settings chọn Privacy and security rồi mở Windows Security trên Windows 11" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 2 — Mở cài đặt Smart App Control:</strong> Trong cửa sổ <em>Windows Security</em>, chọn mục <strong>App &amp; browser control</strong> (cột menu trái hoặc trang chủ Security) → nhìn dưới mục <em>Smart App Control</em> nhấn dòng chữ xanh <strong>Smart App Control settings</strong>:</p>
+      <img src="assets/img/win11-smart-app-control/b2-app-browser-control-smart-app-control.jpg" alt="Trong App and browser control bấm vào Smart App Control settings" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 3 — Chuyển Smart App Control sang Off:</strong> Tại màn hình thiết lập <em>Smart App Control</em>, tích chọn mục <strong>Off</strong> (nếu hộp thoại xác nhận quyền <em>User Account Control</em> bật lên thì bấm <strong>Yes</strong>):</p>
+      <img src="assets/img/win11-smart-app-control/b3-smart-app-control-off.jpg" alt="Chọn Off để tắt Smart App Control trên Windows 11" class="post-img-step">
+
+      <p style="line-height: 1.65;"><strong>Bước 4 — Mở lại HTKK hoặc phần mềm vừa cài:</strong> Quay lại màn hình desktop, bấm đúp mở lại <strong>HTKK</strong> hoặc bộ cài đặt đang cần chạy. Lúc này thông báo chặn đã biến mất và phần mềm hoạt động bình thường.</p>
+
+      <h3>3. Hướng dẫn Bật lại Smart App Control &amp; Lưu ý quan trọng trên Win 11</h3>
+      <p style="line-height: 1.65;">Trên giao diện <strong>Smart App Control settings</strong> có 3 tùy chọn: <strong>On</strong> (Bật bảo vệ), <strong>Evaluation</strong> (Chế độ tự đánh giá) và <strong>Off</strong> (Tắt hẳn). Khi thao tác Bật / Tắt, anh/chị cần lưu ý kỹ:</p>
+      <ul style="line-height: 1.75; padding-left: 20px; margin-bottom: 1.25rem;">
+        <li><strong>Trường hợp đang ở chế độ <code>On</code> hoặc <code>Evaluation</code>:</strong> Anh/chị có thể chủ động chuyển đổi giữa <strong>On</strong> / <strong>Evaluation</strong> hoặc chọn tắt <strong>Off</strong> ngay trong màn hình <em>Smart App Control settings</em>.</li>
+        <li><strong>Trường hợp đã tắt sang <code>Off</code> (hai nút <code>On</code> và <code>Evaluation</code> bị làm mờ):</strong> Như dòng cảnh báo ngay dưới nút Off trên Windows 11 (<em>"If Smart App Control is off it can't be turned on without reinstalling Windows"</em>), ở đa số bản Windows 11 hiện hành, một khi đã chuyển sang <strong>Off</strong> thì hệ thống sẽ khóa không cho bật lại trực tiếp trong Settings nếu không cài lại / Reset Windows.</li>
+      </ul>
+
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">🛡️ LỜI KHUYÊN BẢO MẬT SAU KHI TẮT SMART APP CONTROL</p>
+        <p style="margin: 0; font-size: 0.93rem; line-height: 1.65;">
+          Việc chuyển <strong>Smart App Control</strong> sang <code>Off</code> là cần thiết trên máy kế toán để chạy ổn định HTKK, iTaxViewer, Java và các phần mềm Thuế – BHXH – Hải quan. Anh/chị vẫn giữ bật mục <strong>Virus &amp; threat protection</strong> (Windows Defender) và <strong>Reputation-based protection</strong> trong <em>Windows Security</em>, đồng thời chỉ tải bộ cài đặt phần mềm từ trang chủ Tổng cục Thuế hoặc kho phần mềm chính thức của VinhND.
+        </p>
+      </div>
+    `
+  },
+  {
     id: 51,
     tieuDe: "Hướng dẫn Thay đổi Chữ ký số trên Cổng Thanh toán điện tử và thông quan 24/7 (epayment.customs.gov.vn)",
     chuDe: "Hải Quan",
