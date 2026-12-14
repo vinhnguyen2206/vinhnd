@@ -2342,6 +2342,119 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 53,
+    tieuDe: "Hướng dẫn thêm User ID khai báo Hải quan VNACCS (customs.gov.vn)",
+    chuDe: "Hải Quan",
+    ngayDang: "14/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/them-user-id/cover-them-user-id-vnaccs.jpg",
+    tomTat: "Hướng dẫn chi tiết cách đăng ký thêm User ID khai báo Hải quan trên hệ thống VNACCS (dknsd.customs.gov.vn): cài Java 7u3 & Edge IE Mode (p/47.html), vào mục OE2104 thêm người sử dụng, ký gửi OE4001 bằng chữ ký số Admin, tra cứu OE4002 lấy User ID mới và cấp mật khẩu qua OE1006.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🚢 MỤC ĐÍCH &amp; PHẠM VI ÁP DỤNG</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Bài viết hướng dẫn chi tiết cho Kế toán &amp; Nhân viên xuất nhập khẩu cách <strong>đăng ký thêm User ID khai báo Hải quan</strong> (khi doanh nghiệp có thêm nhân sự khai tờ khai hoặc dùng nhiều chữ ký số) trên hệ thống <strong>VNACCS</strong> (<code>https://dknsd.customs.gov.vn/Pages/dn.aspx</code>).
+        </p>
+      </div>
+
+      <h3>1. Cài đặt Java 7u3 &amp; Bật chế độ IE Mode trên Microsoft Edge</h3>
+      <p style="line-height: 1.65;">Trước khi đăng nhập trang Hải quan VNACCS để thêm User ID, máy tính bắt buộc phải được chuẩn bị đúng môi trường:</p>
+      <ul style="line-height: 1.75; padding-left: 20px; margin-bottom: 1rem;">
+        <li><strong>Cài đặt và kích hoạt USB Token</strong> chữ ký số của doanh nghiệp trên máy tính.</li>
+        <li><strong>Gỡ sạch các bản Java cũ xung đột</strong> và chỉ cài đúng bộ <strong>Java 7u3 (Java Hải quan)</strong>.</li>
+        <li><strong>Bật chế độ Internet Explorer Mode (IE Mode)</strong> trên trình duyệt Microsoft Edge và thêm 2 đường dẫn Hải quan vào danh sách chạy dưới dạng IE.</li>
+      </ul>
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 12px; padding: 14px 16px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;">👉 <strong>Xem hướng dẫn chi tiết cách cài Java 7u3 &amp; bật Edge IE Mode</strong> tại:</span>
+        <a href="post.html?id=47" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">📖 Hướng dẫn Cài Java 7u3 &amp; Bật Edge IE Mode (p/47.html) ↗</a>
+      </div>
+
+      <h3>2. Đăng ký thêm User ID trên hệ thống VNACCS (customs.gov.vn)</h3>
+
+      <h4>Bước 1: Truy cập và Đăng nhập hệ thống VNACCS</h4>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Mở trình duyệt Edge (chế độ IE Mode), truy cập địa chỉ: <a href="https://dknsd.customs.gov.vn/Pages/dn.aspx" target="_blank" rel="noopener"><strong>https://dknsd.customs.gov.vn/Pages/dn.aspx ↗</strong></a></li>
+        <li>Nhấn chọn mục <strong>Đăng nhập</strong> ở góc trên bên phải màn hình:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b1-nut-dang-nhap.png" alt="Bấm Đăng nhập ở góc trên phải hệ thống đăng ký người sử dụng VNACCS" class="post-img-step">
+      <ol start="3" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Nếu thanh thông báo Java hiện ở cuối màn hình, nhấn <strong>Run this time</strong> để chấp nhận chạy Java trên trang:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b1-java-run-this-time.png" alt="Nhấn Run this time để chấp nhận Java trên trang Hải quan" class="post-img-step">
+      <ol start="4" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Khi hộp thoại <em>Warning – Security</em> bật lên, tích chọn <strong>Always trust content from this publisher.</strong> rồi nhấn <strong>Run</strong>:</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b3-java-run.jpg" alt="Tích Always trust content from this publisher rồi bấm Run" class="post-img-step">
+      <ol start="5" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Tại mục <em>Lựa chọn chữ ký số</em> chọn đúng chữ ký số quản trị, nhập <strong>Mã số thuế</strong> và <strong>Mật khẩu tài khoản quản trị</strong> rồi bấm <strong>Đăng nhập</strong>:</li>
+      </ol>
+      <img src="assets/img/hai-quan/dang-ky-moi/p4-dang-nhap-trang2.jpg" alt="Chọn chữ ký số, nhập MST và mật khẩu rồi bấm Đăng nhập" class="post-img-step">
+
+      <h4>Bước 2: Đăng ký thêm User ID tại mục OE2104</h4>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Sau khi đăng nhập thành công tài khoản quản trị, từ thanh menu chính chọn <strong>II. Sửa thông tin đăng ký → 3. OE2104 Thêm người sử dụng (User ID)</strong>:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b2-menu-oe2104.png" alt="Chọn menu II. Sửa thông tin đăng ký rồi chọn 3. OE2104 Thêm người sử dụng (User ID)" class="post-img-step">
+      <ol start="2" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Tại tab <strong>Thông tin chung</strong>, điền lần lượt các thông số sau:
+          <ul>
+            <li><strong>Ô “Số lượng user code”:</strong> Thông thường mỗi doanh nghiệp có <code>1</code> User code. Nhập số <code>1</code> rồi nhấn phím <strong>TAB</strong> trên bàn phím để hiển thị bảng nhập liệu bên dưới.</li>
+            <li><strong>Số lượng User ID (khai báo VNACCS EDI):</strong> Nhập <strong>tổng số lượng chữ ký số muốn đăng ký</strong> (ví dụ thêm thành <code>2</code> CKS thì nhập <code>2</code> — phải nhập chính xác).</li>
+            <li><strong>Phần mềm đầu cuối:</strong> Nhập số lượng máy tính dùng phần mềm đầu cuối miễn phí do Hải quan cấp (nhập <code>1</code> nếu là 1 CKS).</li>
+            <li><strong>Hệ thống – hệ thống VNACCS-EDI:</strong> Nhập số lượng máy tính dùng phần mềm đầu cuối do hãng thứ 3 cung cấp (nhập <code>1</code> nếu là 1 CKS).</li>
+          </ul>
+        </li>
+        <li>Nhập xong, nhấn nút <strong>Ghi</strong> ở góc dưới phải để chuyển sang tab <strong>Thông tin người khai Hải quan</strong>:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b2-nhap-so-luong-user.png" alt="Nhập số lượng user code, số lượng User ID rồi nhấn Ghi" class="post-img-step">
+      <ol start="4" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Tại tab <strong>Thông tin người khai Hải quan</strong>: Tích chọn dòng <strong>User số 2</strong> vừa thêm (1) → nhập đầy đủ thông tin người khai mới (Họ tên, CMND/CCCD, Email, Ngày hiệu lực...) → chọn chữ ký số ở mục <em>Lựa chọn chữ ký số</em> (2) → nhấn <strong>Ghi</strong> (3):</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b2-chon-user2-ky-so.png" alt="Chọn User số 2 vừa thêm, lựa chọn chữ ký số rồi bấm Ghi" class="post-img-step">
+
+      <h4>Bước 3: Tra cứu &amp; Ký gửi bản khai lên Hải quan (OE4001)</h4>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>IV. Tra cứu → 1. OE4001. Tra cứu thông tin đăng ký</strong>:</li>
+      </ol>
+      <img src="assets/img/hai-quan/capnhat-tk/b6-menu-tra-cuu.jpg" alt="Vào menu IV. Tra cứu chọn 1. OE4001 Tra cứu thông tin đăng ký" class="post-img-step">
+      <ol start="2" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Tích chọn <strong>Đăng ký mới</strong> và <strong>Sửa sau phê duyệt</strong> (1) → nhấn <strong>Tìm kiếm</strong> (2) → trên dòng bản khai vừa lập, bấm chữ <strong>Gửi</strong> (3):</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b3-tim-kiem-va-gui.png" alt="Tích Đăng ký mới và Sửa sau phê duyệt, bấm Tìm kiếm rồi nhấn Gửi" class="post-img-step">
+      <ol start="3" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Trong màn hình xác nhận bản khai: Chọn chữ ký số tại <em>Lựa chọn chữ ký số</em> (1) → nhập <strong>Người gửi</strong>, <strong>Email</strong>, chọn cơ quan Hải quan nơi đăng ký (2) → bấm <strong>Ký chữ ký số</strong> (3) → bấm <strong>Gửi</strong> (4):</li>
+      </ol>
+      <div class="hq-faq-note" style="margin-bottom: 0.9rem;">⚠️ <strong>Bắt buộc:</strong> Khi ký gửi bản khai OE2104, <strong>phải dùng chữ ký số của USER có số thứ tự 1 (user admin)</strong> để ký chữ ký số rồi mới nhấn Gửi.</div>
+      <img src="assets/img/hai-quan/them-user-id/b3-ky-chu-ky-so-va-gui.png" alt="Nhập người gửi, email, ký bằng chữ ký số user admin số thứ tự 1 rồi bấm Gửi" class="post-img-step">
+      <ol start="4" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Màn hình xuất hiện thông báo <strong>“Đã gửi bản khai cho Hải quan”</strong> là đã gửi cập nhật thêm User ID lên hệ thống VNACCS thành công:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b3-da-gui-ban-khai.jpg" alt="Thông báo Đã gửi bản khai cho Hải quan thành công" class="post-img-step">
+
+      <h4>Bước 4: Lấy mã User ID mới (OE4002) &amp; Cấp mật khẩu cho User ID (OE1006)</h4>
+      <p style="line-height: 1.65;">Sau khi được Hải quan phê duyệt, anh/chị cần lấy mã User ID vừa tạo và cấp mật khẩu để khai báo tờ khai:</p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>IV. Tra cứu → 2. OE4002. Tra cứu kết quả đăng ký</strong> → mở tab <strong>Thông tin người khai Hải quan</strong> → lưu lại mã <strong>User ID</strong> mới được cấp ở dòng số 2 (ví dụ: <code>T0538002</code>):</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b4-oe4002-xem-user-id.png" alt="Vào OE4002 tab Thông tin người khai Hải quan lấy mã User ID mới tạo" class="post-img-step">
+      <ol start="2" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>I. Đăng ký → 3. OE1006. Cấp mới password cho người sử dụng (User ID)</strong>:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b4-menu-oe1006.png" alt="Vào I. Đăng ký chọn 3. OE1006 Cấp mới password cho người sử dụng User ID" class="post-img-step">
+      <ol start="3" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Nhập đúng <strong>User ID</strong> vừa lưu, nhập <strong>Mật khẩu mới</strong> &amp; <strong>Xác nhận lại mật khẩu</strong> <em>(theo yêu cầu phía Nhật, mật khẩu chỉ dùng các ký tự <code>[A–Z]</code> và <code>[0–9]</code>)</em> → bấm <strong>Cấp password mới</strong>. Hệ thống hiện thông báo xanh <strong>“Cập nhật mật khẩu thành công.”</strong> là hoàn tất:</li>
+      </ol>
+      <img src="assets/img/hai-quan/them-user-id/b4-cap-password-thanh-cong.png" alt="Nhập User ID, mật khẩu mới và bấm Cấp password mới đến khi báo Cập nhật mật khẩu thành công" class="post-img-step">
+
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 14px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">⏰ LƯU Ý QUAN TRỌNG SAU KHI THÊM USER ID</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Sau khi đăng ký thêm User ID và cập nhật mật khẩu thành công, doanh nghiệp cần <strong>chờ 24 giờ</strong> hệ thống đồng bộ xong mới có thể sử dụng chữ ký số và User ID mới này để gửi tờ khai Hải quan.
+        </p>
+      </div>
+    `
+  },
+  {
     id: 52,
     tieuDe: "Xử lý lỗi 'Smart App Control blocked an app that may be unsafe' — Hướng dẫn Bật, Tắt Smart App Control trên Win 11",
     chuDe: "Chữ ký số & Kỹ thuật",
