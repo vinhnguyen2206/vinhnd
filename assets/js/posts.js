@@ -6,6 +6,7 @@
 const CHUYEN_MUC_BAI_VIET = [
   "Tất cả",
   "Hướng dẫn dichvucong.gov.vn",
+  "Hướng dẫn dichvucong.gdt.gov.vn",
   "Hải Quan",
   "Thuế & Kê khai",
   "BHXH & Lao động",
@@ -2341,6 +2342,72 @@ const DANH_SACH_BAO_GIA_CTKT = [
 
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 54,
+    tieuDe: "Cách tra cứu Thông báo nghĩa vụ thuế 01/NVT trên dichvucong.gdt.gov.vn",
+    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    ngayDang: "15/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc-gdt/01-nvt/cover-tra-cuu-01-nvt.jpg",
+    tomTat: "Hướng dẫn nhanh 4 bước tra cứu và tải Thông báo nghĩa vụ thuế 01/NVT trên cổng dichvucong.gdt.gov.vn khi doanh nghiệp nhận được email thông báo từ Cơ quan Thuế.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🌐 TỔNG QUAN TRA CỨU THÔNG BÁO 01/NVT</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Khi có phát sinh thông báo nghĩa vụ tài chính hoặc đối chiếu nghĩa vụ thuế, Cơ quan Thuế sẽ ban hành mẫu <strong>Thông báo nghĩa vụ thuế 01/NVT</strong>. Kế toán có thể xem và tải bản chính thức trực tiếp trên <strong>Hệ thống thông tin giải quyết thủ tục hành chính – Cục Thuế (<code>dichvucong.gdt.gov.vn</code>)</strong> theo 4 bước dưới đây.
+        </p>
+      </div>
+
+      <h3>1. Tổng cục Thuế gửi email thông báo nghĩa vụ thuế tới email đăng ký thuế</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Khi Cơ quan Thuế phát hành thông báo mới, hệ thống của Tổng cục Thuế (Cục Thuế) sẽ tự động gửi email thông báo tới <strong>địa chỉ email đăng ký thuế của doanh nghiệp</strong> với nội dung báo đã có <em>Thông báo nghĩa vụ thuế 01/NVT</em> kèm <strong>Số thông báo</strong> và hướng dẫn truy cập vào cổng để chọn chức năng <strong>Tra cứu thông báo của CQT</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/01-nvt/b0-email-thong-bao-01nvt.png" alt="Email từ Cơ quan Thuế báo có Thông báo nghĩa vụ thuế 01/NVT" class="post-img-step" style="max-width: 460px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Mẫu email thông báo nghĩa vụ thuế 01/NVT gửi về email đăng ký thuế của doanh nghiệp.</p>
+
+      <h3>2. Các bước tra cứu Thông báo nghĩa vụ thuế 01/NVT</h3>
+
+      <h4>Bước 1: Truy cập cổng và đăng nhập tài khoản doanh nghiệp</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Mở trình duyệt web và truy cập địa chỉ cổng dịch vụ công của Cục Thuế, sau đó thực hiện <strong>đăng nhập bằng tài khoản doanh nghiệp</strong>:
+      </p>
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 12px; padding: 13px 16px; margin-bottom: 1.35rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;">🔗 Cổng tra cứu: <strong style="color: var(--brand);">https://dichvucong.gdt.gov.vn</strong></span>
+        <a href="https://dichvucong.gdt.gov.vn" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">🌐 Mở dichvucong.gdt.gov.vn ↗</a>
+      </div>
+
+      <h4>Bước 2: Chọn chức năng Tra cứu thông báo của CQT</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Sau khi đăng nhập thành công, nhìn lên góc trên bên phải màn hình, nhấn vào <strong>mũi tên (▾) bên cạnh tên doanh nghiệp</strong> rồi chọn dòng <strong>Tra cứu thông báo của CQT</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/01-nvt/b2-chon-tra-cuu-thong-bao-cqt.jpg" alt="Nhấn mũi tên cạnh tên doanh nghiệp chọn Tra cứu thông báo của CQT trên dichvucong.gdt.gov.vn" class="post-img-step">
+      <p class="img-caption">Nhấn mũi tên cạnh tên doanh nghiệp góc trên bên phải → chọn Tra cứu thông báo của CQT.</p>
+
+      <h4>Bước 3: Chọn loại thông báo 01/NVT - Thông báo nghĩa vụ thuế</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Tại màn hình <em>Tra cứu thông báo của cơ quan thuế</em>, ở ô <strong>Loại thông báo</strong>, nhấn xổ danh sách và chọn đúng mục <strong>01/NVT - Thông báo nghĩa vụ thuế</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/01-nvt/b3-chon-loai-01nvt-va-thoi-gian.jpg" alt="Chọn Loại thông báo 01/NVT - Thông báo nghĩa vụ thuế và chọn khoảng thời gian" class="post-img-step">
+      <p class="img-caption">Chọn Loại thông báo 01/NVT - Thông báo nghĩa vụ thuế tại màn hình tra cứu.</p>
+
+      <h4>Bước 4: Chọn khoảng thời gian và nhấn Tìm kiếm để xem, tải thông báo</h4>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Chọn khoảng thời gian phát sinh tại ô <strong>Từ ngày</strong> – <strong>Đến ngày</strong> <em>(có thể nhập thêm Mã hồ sơ hoặc Số thông báo từ email nếu muốn lọc nhanh)</em>.</li>
+        <li>Nhấn nút <strong>Tìm kiếm</strong>. Hệ thống sẽ trả về bảng danh sách gồm <strong>Tên thông báo (Thông báo nghĩa vụ thuế 01/NVT)</strong>, <strong>Số thông báo</strong>, <strong>Ngày gửi thông báo</strong>.</li>
+        <li>Nhấn chữ <strong>Tải thông báo</strong> ở cột ngoài cùng bên phải để tải file về máy và xem chi tiết nội dung:</li>
+      </ul>
+      <img src="assets/img/dvc-gdt/01-nvt/b4-ket-qua-tai-thong-bao-01nvt.png" alt="Nhấn Tìm kiếm và bấm Tải thông báo 01/NVT ở cột bên phải bảng kết quả" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Nhấn Tìm kiếm và bấm vào liên kết Tải thông báo ở cột cuối bên phải để tải file 01/NVT.</p>
+
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 14px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">💡 MẸO NHANH CHO KẾ TOÁN</p>
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.94rem; line-height: 1.65;">
+          <li>Nếu bấm <strong>Tìm kiếm</strong> chưa thấy dữ liệu, hãy mở rộng khoảng <strong>Từ ngày</strong> lùi về 1–3 tháng trước hoặc bỏ trống các ô <em>Mã hồ sơ / Số thông báo</em> rồi tra lại.</li>
+          <li>Nên đối chiếu kỹ số tiền, kỳ thuế trên file tải về trước khi lập giấy nộp tiền vào NSNN. Cần hỗ trợ kỹ thuật chữ ký số, nộp thuế điện tử liên hệ Zalo Vinh: <strong>0888 999 637</strong>.</li>
+        </ul>
+      </div>
+    `
+  },
   {
     id: 53,
     tieuDe: "Hướng dẫn thêm User ID khai báo Hải quan VNACCS (customs.gov.vn)",
