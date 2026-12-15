@@ -2343,6 +2343,128 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 55,
+    tieuDe: "Thông báo cấp bù thời hạn sử dụng Chứng thư chữ ký số HILO-CA (hạn trong token 04/01/2027)",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    ngayDang: "15/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/cks/hilo-cap-bu/cover-cap-bu-hilo-ca-2027.jpg",
+    tomTat: "Thông báo cấp bù miễn phí chứng thư chữ ký số HILO-CA (hạn trong USB Token cũ 04/01/2027): lý do cấp bù, lịch cấp bù Token & HSM (TB 12/2026), quy trình thực hiện và checklist cập nhật CKS lên Thuế, 01/ĐKTĐ-HĐĐT, BHXH, Hải quan, Đấu thầu.",
+    noiDungChiTiet: `
+      <div style="background: rgba(234, 88, 12, 0.09); border: 1.5px solid rgba(234, 88, 12, 0.35); border-left: 4px solid #ea580c; border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #c2410c; font-size: 1rem;">⚠️ LƯU Ý QUAN TRỌNG VỀ HẠN CHỨNG THƯ SỐ HILO-CA (04/01/2027)</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Chứng thư chữ ký số (CTCKS) HILO-CA cũ hiện có hạn trong USB Token đến ngày <strong>04/01/2027</strong> (và các chứng thư cũ đã cấp bù sẽ bị thu hồi trong ngày <strong>30 – 31/12/2026</strong>). Quý doanh nghiệp đang sử dụng <strong>HILO-CA</strong> cần chủ động kiểm tra, thực hiện cấp bù miễn phí và cập nhật chứng thư mới lên toàn bộ hệ thống kê khai để tránh gián đoạn giao dịch.
+        </p>
+      </div>
+
+      <img src="assets/img/cks/hilo-cap-bu/thong-bao-cap-bu-hilo-ca-vinhnd.jpg" alt="Thông báo cấp bù thời hạn chứng thư chữ ký số HILO-CA miễn phí — Hỗ trợ VinhND 0888 999 637" class="post-img-step">
+      <p class="img-caption">Thông báo cấp bù miễn phí thời hạn chứng thư chữ ký số HILO-CA (Token cũ hết hạn 04/01/2027).</p>
+
+      <h3>1. Lý do vì sao phải cấp bù thời hạn Chứng thư số HILO-CA?</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Sau khi được <strong>Trung tâm Chứng thực điện tử quốc gia (NEAC)</strong> gia hạn thời hạn chứng thư số gốc, <strong>HILO-CA</strong> triển khai chương trình <strong>cấp bù hoàn toàn miễn phí</strong> thời hạn sử dụng CTCKS cho khách hàng nhằm đảm bảo doanh nghiệp nhận đủ đúng thời hạn hợp đồng đã ký mà không phát sinh chi phí gia hạn thêm.
+      </p>
+
+      <h3>2. Cập nhật lịch cấp bù hàng loạt (Thông báo số 12/2026/TB-HILO)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Theo <strong>Thông báo số 12/2026/TB-HILO</strong> ngày 09/12/2026 của Công ty Cổ phần Dịch vụ T-Van Hilo (triển khai từ tháng 10/2026), lịch cấp bù hàng loạt cho các CTCKS chưa cấp bù như sau:
+      </p>
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 520px; font-size: 0.93rem;">
+          <thead>
+            <tr style="background: #0d2c6d; color: #fff; text-align: left;">
+              <th style="padding: 10px 14px; border-bottom: 1px solid var(--border); width: 34%;">Mốc thời gian</th>
+              <th style="padding: 10px 14px; border-bottom: 1px solid var(--border);">Nội dung thực hiện</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 10px 14px; border-bottom: 1px solid var(--border-light); font-weight: 700; color: var(--brand);">Ngày 10 – 11/12/2026</td>
+              <td style="padding: 10px 14px; border-bottom: 1px solid var(--border-light);">Cấp bù hàng loạt chứng thư số <strong>USB Token HILO-CA</strong>.</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 14px; border-bottom: 1px solid var(--border-light); font-weight: 700; color: var(--brand);">Ngày 14 – 16/12/2026</td>
+              <td style="padding: 10px 14px; border-bottom: 1px solid var(--border-light);">Cấp bù hàng loạt chứng thư số <strong>HSM</strong> (hoàn thành trước ngày <strong>20/12/2026</strong>).</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 14px; font-weight: 700; color: #dc2626;">Ngày 30 – 31/12/2026</td>
+              <td style="padding: 10px 14px;"><strong>Thu hồi CTCKS cũ</strong> đã được cấp bù thời hạn (hạn cũ trong token tối đa đến <strong>04/01/2027</strong>).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. Quy trình thực hiện cấp bù Chữ ký số HILO-CA</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1rem;">
+        <li>
+          <strong>Đối với Chữ ký số USB Token (lịch 10 – 11/12/2026):</strong><br>
+          Quý khách cắm <strong>USB Token HILO-CA</strong> vào máy tính (đảm bảo máy có kết nối Internet và đang bật phần mềm quản lý Token). Khi màn hình hiển thị giao diện thông báo cấp bù, Quý khách kiểm tra lại thông tin công ty rồi nhấn <strong>“Chấp nhận”</strong> để hoàn tất cấp chứng thư mới (Cert mới) vào Token.
+        </li>
+      </ul>
+      <img src="assets/img/cks/hilo-cap-bu/usb-token-hilo-ca.jpg" alt="Hình ảnh nhận diện thiết bị USB Token chữ ký số HILO-CA" class="post-img-step" style="max-width: 340px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Hình ảnh nhận diện USB Token chữ ký số HILO-CA (vỏ bạc nắp đen, logo tròn CA cam &amp; chữ HILO-CA xanh).</p>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li>
+          <strong>Đối với Chữ ký số HSM (lịch 14 – 16/12/2026):</strong><br>
+          Hệ thống của HILO tự động sinh chứng thư số mới (Cert mới), Quý khách <strong>không cần thao tác kích hoạt qua email</strong>:
+          <ul style="margin-top: 4px;">
+            <li>Nếu <em>không sinh khóa mới</em>: hệ thống tự cấp bù và kích hoạt luôn CTCKS mới.</li>
+            <li>Nếu <em>cần sinh khóa mới (tạo CSR mới)</em>: Đơn vị/Đại lý gửi danh sách trước ngày <strong>14/12/2026</strong> để Phòng Thẩm định sắp xếp xử lý; quá hạn trên, hệ thống mặc định cấp bù HSM không sinh khóa mới.</li>
+          </ul>
+        </li>
+      </ul>
+      <p style="font-size: 0.9rem; color: var(--text-muted); font-style: italic; margin-bottom: 1.25rem;">
+        * Lưu ý: Quý doanh nghiệp không dùng chữ ký số HILO-CA hoặc đã hoàn tất cấp bù thành công vui lòng bỏ qua thông báo này.
+      </p>
+
+      <h3>4. Sau khi cấp bù xong cần làm gì? (Danh sách 5 hệ thống phải cập nhật)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Sau khi Token/HSM đã có <strong>chứng thư số mới (số Serial mới)</strong>, Kế toán <strong>bắt buộc phải cập nhật lại chữ ký số mới</strong> trên tất cả các cổng dịch vụ công và phần mềm đang giao dịch dưới đây:
+      </p>
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.92rem;">
+          <thead>
+            <tr style="background: var(--brand); color: #fff; text-align: left;">
+              <th style="padding: 10px 12px; width: 28%;">Hệ thống cần cập nhật</th>
+              <th style="padding: 10px 12px;">Thao tác thực hiện &amp; Lưu ý quan trọng</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">1. Thuế điện tử (eTax)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Đăng nhập <code>thuedientu.gdt.gov.vn</code> → vào <em>Quản lý tài khoản → Thay đổi thông tin dịch vụ</em> → đọc lại Serial chữ ký số mới và ký gửi hoàn tất (xem thêm <a href="post.html?id=1" target="_blank" rel="noopener">xử lý lỗi Java eTax ↗</a>).</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">2. Hóa đơn điện tử (01/ĐKTĐ-HĐĐT)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);"><strong>Bắt buộc:</strong> Nộp tờ khai <strong>Mẫu số 01/ĐKTĐ-HĐĐT</strong> (theo Phụ lục III Thông tư 91/2026/TT-BTC căn cứ Nghị định 254/2026/NĐ-CP) lên Cơ quan Thuế và cập nhật Serial mới trên phần mềm xuất hóa đơn điện tử đang dùng.</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">3. Bảo hiểm xã hội (BHXH)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Cập nhật số Serial chứng thư mới trên phần mềm BHXH (Viettel, VNPT, EFY, BKAV...) và Cổng BHXH Việt Nam (xem <a href="post.html?id=26" target="_blank" rel="noopener">hướng dẫn ký số BHXH ↗</a>).</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">4. Hải quan điện tử &amp; ePayment 24/7</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Cập nhật chữ ký số mới tại <code>customs.gov.vn</code> (<a href="post.html?id=46" target="_blank" rel="noopener">xem hướng dẫn A–Z ↗</a>) và Cổng thanh toán Hải quan 24/7 <code>epayment.customs.gov.vn</code> (<a href="post.html?id=51" target="_blank" rel="noopener">xem chi tiết ↗</a>). <em>Lưu ý: Hệ thống Hải quan đồng bộ qua 12h đêm mới có hiệu lực.</em></td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; font-weight: 700;">5. Đấu thầu Quốc gia, DVC &amp; Ngân hàng</td>
+              <td style="padding: 10px 12px;">Cập nhật lại chứng thư số mới trên Mạng Đấu thầu Quốc gia (<code>muasamcong.mpi.gov.vn</code>), Dịch vụ công Quốc gia (<code>dichvucong.gov.vn</code>), Kho bạc Nhà nước và Internet Banking doanh nghiệp.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 15px 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand);">🛠️ HỖ TRỢ CẤP BÙ &amp; CẬP NHẬT CHỮ KÝ SỐ TRỌN GÓI</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.55;">Cần kiểm tra Token HILO-CA đã được cấp bù chưa hoặc hỗ trợ cập nhật nhanh lên Thuế, 01/ĐKTĐ-HĐĐT, BHXH, Hải quan, Đấu thầu qua UltraViewer, nhắn ngay Zalo Vinh: <strong>0888 999 637</strong>.</p>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">💬 Nhắn Zalo Vinh: 0888 999 637 ↗</a>
+      </div>
+    `
+  },
+  {
     id: 54,
     tieuDe: "Cách tra cứu Thông báo nghĩa vụ thuế 01/NVT trên dichvucong.gdt.gov.vn",
     chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
