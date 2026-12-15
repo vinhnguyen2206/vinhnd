@@ -2343,6 +2343,100 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 57,
+    tieuDe: "Hướng dẫn đăng ký tài khoản dịch vụ công bảo hiểm xã hội Việt Nam (dichvucong.baohiemxahoi.gov.vn)",
+    chuDe: "BHXH & Lao động",
+    ngayDang: "15/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/dvc-dang-ky/cover-dang-ky-dvc-bhxh.jpg",
+    tomTat: "Hướng dẫn chi tiết cho doanh nghiệp mới cài đặt ứng dụng nền ký số VSS (p/26.html) và 8 bước đăng ký, kích hoạt tài khoản giao dịch điện tử trên Cổng Dịch vụ công Bảo hiểm xã hội Việt Nam (dichvucong.baohiemxahoi.gov.vn).",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🛡️ MỤC ĐÍCH &amp; ĐỐI TƯỢNG ÁP DỤNG</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Hướng dẫn các doanh nghiệp, đơn vị mới thành lập (hoặc chuyển đổi sang giao dịch điện tử BHXH) thực hiện cài đặt ứng dụng ký số VSS và <strong>đăng ký tài khoản sử dụng chữ ký số USB Token</strong> trên <strong>Cổng Dịch vụ công Bảo hiểm xã hội Việt Nam</strong> (<code>https://dichvucong.baohiemxahoi.gov.vn/</code>).
+        </p>
+      </div>
+
+      <h3>1. Cài đặt ứng dụng nền VSS ký số trên Dịch vụ công BHXH</h3>
+      <p style="line-height: 1.68; margin-bottom: 0.85rem;">
+        Trước khi đăng ký tài khoản bằng chữ ký số, máy tính (yêu cầu <strong>Windows 10 phiên bản 1909 trở lên</strong> hoặc Windows 11) bắt buộc phải chuẩn bị đầy đủ:
+      </p>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1rem;">
+        <li><strong>Cắm và cài đặt Driver USB Token</strong> chữ ký số của doanh nghiệp trên máy tính.</li>
+        <li><strong>Tải và cài đặt ứng dụng nền</strong> <em>Vietnam Social Security Declaration</em> (file <code>.exe</code>) + cài đặt SSL + tạo mẫu chữ ký mặc định theo đúng hướng dẫn chuẩn.</li>
+      </ul>
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 12px; padding: 14px 16px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.94rem;">👉 <strong>Xem hướng dẫn cài đặt VSS chi tiết (4 bước từ A–Z)</strong> tại:</span>
+        <a href="post.html?id=26" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">📖 Hướng dẫn Cài đặt Ký số VSS BHXH (p/26.html) ↗</a>
+      </div>
+
+      <h3>2. Đăng ký tài khoản trên trang BHXH Việt Nam (dichvucong.baohiemxahoi.gov.vn)</h3>
+
+      <h4>Bước 1: Truy cập cổng BHXH &amp; chọn Đăng ký</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Mở trình duyệt và truy cập địa chỉ: <a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.baohiemxahoi.gov.vn/ ↗</strong></a>, nhấn nút <strong>Đăng ký</strong> ở góc trên bên phải màn hình:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b1-trang-chu-dang-ky.png" alt="Truy cập Cổng Dịch vụ công BHXH Việt Nam và nhấn nút Đăng ký góc trên bên phải" class="post-img-step">
+
+      <h4>Bước 2 &amp; Bước 3: Chọn đối tượng Cơ quan/Tổ chức &amp; Điền thông tin đăng ký</h4>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Tại mục <em>Đối tượng đăng ký</em>, chọn <strong>Cơ quan/Tổ chức</strong> → nhấn <strong>Tiếp</strong>.</li>
+        <li>Nhập đầy đủ các trường có dấu sao đỏ <code>(*)</code> bắt buộc: <em>Cơ quan BHXH quản lý, Tên Cơ quan/Tổ chức, Mã số thuế, Mã số bảo hiểm xã hội, Địa chỉ liên hệ, Người liên hệ, Địa chỉ thư điện tử (Email nhận tài khoản), Điện thoại di động</em>.</li>
+        <li>Tại mục <strong>Lựa chọn kiểu chứng thực</strong>: bắt buộc chọn <strong>Sử dụng chứng thư số</strong>.</li>
+        <li>Tại mục <strong>Đăng ký giao dịch tại</strong>: chọn <strong>Cổng thông tin điện tử của Bảo hiểm xã hội Việt Nam</strong> → tích vào ô cam kết → nhấn nút <strong>Đăng ký</strong> để mở màn hình ký số:</li>
+      </ol>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b3-nhap-thong-tin-chung-thu-so.png" alt="Chọn Cơ quan Tổ chức, điền thông tin bắt buộc, chọn Sử dụng chứng thư số rồi bấm Đăng ký" class="post-img-step" style="max-width: 620px; margin-left: auto; margin-right: auto;">
+
+      <h4>Bước 4: Chọn chữ ký số doanh nghiệp &amp; nhấn OK</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Hộp thoại <em>Vietnam Social Security</em> hiện danh sách chứng thư số đang cắm trên máy. Kiểm tra đúng tên công ty (nếu muốn đổi chứng thư số khác hãy bấm <em>Click here to view certificate properties</em>) → nhấn nút <strong>OK</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b4-chon-chu-ky-so-ok.png" alt="Chọn đúng chữ ký số doanh nghiệp trên cửa sổ Vietnam Social Security và bấm OK" class="post-img-step" style="max-width: 440px; margin-left: auto; margin-right: auto;">
+
+      <h4>Bước 5: Nhập mã PIN chữ ký số</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Nhập đúng <strong>Mã PIN</strong> của USB Token chữ ký số → nhấn <strong>OK</strong> để hoàn tất ký điện tử gửi hồ sơ đăng ký:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b5-nhap-ma-pin-token.png" alt="Nhập mã PIN USB Token chữ ký số và bấm OK" class="post-img-step" style="max-width: 360px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Hộp thoại nhập mã PIN của chữ ký số (giao diện thay đổi tùy theo hãng USB Token đang dùng).</p>
+
+      <h4>Bước 6: Hoàn thành gửi hồ sơ &amp; Chờ phản hồi qua Email</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Màn hình hiển thị thông báo tiếp nhận yêu cầu đăng ký giao dịch điện tử kèm <strong>Mã hồ sơ</strong>. Cơ quan BHXH sẽ kiểm tra và gửi kết quả phản hồi vào Email đơn vị trong vòng <strong>1 giờ làm việc</strong> → nhấn <strong>OK</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b6-hoan-thanh-gui-bhxh.png" alt="Thông báo đã tiếp nhận hồ sơ đăng ký tài khoản BHXH và chờ phản hồi qua Email" class="post-img-step" style="max-width: 620px; margin-left: auto; margin-right: auto;">
+
+      <h4>Bước 7: Mở Email bấm link kích hoạt tài khoản</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Kiểm tra hòm thư Email đã đăng ký ở Bước 3, mở thư từ <em>Bảo hiểm xã hội Việt Nam</em> (<code>thongbao@baohiemxahoi.gov.vn</code>), nhấn vào đường dẫn <strong>(bấm vào đây)</strong> và nhập <strong>Mã kích hoạt</strong> được cấp <em>(lưu ý: mã kích hoạt chỉ có giá trị trong vòng <strong>24 giờ</strong>)</em>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b7-email-kich-hoat.png" alt="Email xác nhận từ Bảo hiểm xã hội Việt Nam kèm đường link kích hoạt và mã kích hoạt có hạn 24 giờ" class="post-img-step" style="max-width: 620px; margin-left: auto; margin-right: auto;">
+
+      <h4>Bước 8: Nhận Tên đăng nhập &amp; Mật khẩu qua Email</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Ngay sau khi kích hoạt thành công, hệ thống sẽ gửi tiếp Email thông báo chấp nhận đăng ký kèm <strong>Tên đăng nhập</strong> và <strong>Mật khẩu</strong> để anh/chị đăng nhập sử dụng trên <code>dichvucong.baohiemxahoi.gov.vn</code>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-dang-ky/b8-email-ten-dang-nhap-mat-khau.png" alt="Email thông báo chấp nhận đăng ký giao dịch BHXH điện tử kèm Tên đăng nhập và Mật khẩu" class="post-img-step" style="max-width: 620px; margin-left: auto; margin-right: auto;">
+
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 14px 18px; margin-top: 1.25rem; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">⚠️ LƯU Ý XỬ LÝ LỖI KHI BẤM “ĐĂNG KÝ” KHÔNG PHẢN HỒI</p>
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.93rem; line-height: 1.68;">
+          <li>Cổng BHXH Việt Nam chỉ hỗ trợ công nghệ ký số mới trên máy <strong>Windows 10 từ phiên bản 1909 trở lên</strong> (hoặc Windows 11).</li>
+          <li>Nếu ở <strong>Bước 3</strong> bấm nút <strong>Đăng ký</strong> nhưng trình duyệt không phản hồi hoặc không bật cửa sổ chọn chứng thư số, nguyên nhân là máy chưa cài đủ ứng dụng nền VSS + SSL + cấu hình mẫu chữ ký — hãy xem lại bài <a href="post.html?id=26" target="_blank" rel="noopener"><strong>Cài đặt ký số VSS BHXH (p/26.html) ↗</strong></a>.</li>
+        </ul>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 15px 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand);">🛠️ HỖ TRỢ CÀI VSS &amp; ĐĂNG KÝ TÀI KHOẢN BHXH TỪ XA</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.55;">Gặp lỗi không ký số được khi đăng ký trên <code>dichvucong.baohiemxahoi.gov.vn</code> hoặc cần đăng ký phần mềm BHXH giá ưu đãi, nhắn ngay Zalo Vinh: <strong>0888 999 637</strong>.</p>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">💬 Nhắn Zalo Vinh: 0888 999 637 ↗</a>
+      </div>
+    `
+  },
+  {
     id: 56,
     tieuDe: "Hướng dẫn Cấp bù thời hạn Chứng thư số I-CA trên Token I-CA và Token VIN-CA",
     chuDe: "Chữ ký số & Kỹ thuật",
