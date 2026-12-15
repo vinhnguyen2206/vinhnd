@@ -2343,6 +2343,148 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 56,
+    tieuDe: "Hướng dẫn Cấp bù thời hạn Chứng thư số I-CA trên Token I-CA và Token VIN-CA",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    ngayDang: "15/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/cks/ica-vinca-cap-bu/cover-cap-bu-ica-vinca.jpg",
+    tomTat: "Hướng dẫn chi tiết cách cấp bù miễn phí chứng thư số I-CA trên cả USB Token I-CA (tự thao tác trên Token Manager) và USB Token VIN-CA (nhận Mã gent cấp bù từ Vinh + VINCA GentKey Tool), kèm cảnh báo thu hồi chứng thư cũ và checklist cập nhật Thuế, BHXH, Hải quan, Đấu thầu.",
+    noiDungChiTiet: `
+      <div style="background: rgba(220, 38, 38, 0.08); border: 1.5px solid rgba(220, 38, 38, 0.35); border-left: 4px solid #dc2626; border-radius: 12px; padding: 15px 18px; margin-bottom: 1.35rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 1rem;">⚠️ LÝ DO CẤP BÙ &amp; CẢNH BÁO THU HỒI CHỨNG THƯ SỐ CŨ</p>
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.94rem; line-height: 1.68;">
+          <li><strong>Lý do cấp bù:</strong> Do hạ tầng chứng thực số quốc gia (NEAC) gia hạn thời hạn chứng thư số gốc, nhà cung cấp <strong>I-CA</strong> triển khai <strong>cấp bù miễn phí</strong> thời hạn sử dụng chứng thư số (CTCKS) mới theo đúng hợp đồng đã ký của doanh nghiệp.</li>
+          <li><strong>Tại sao lại có Token VIN-CA trong đợt cấp bù I-CA?</strong> Vì <strong>VIN-CA hợp tác cung cấp chứng thư số I-CA</strong> cho khách hàng. Do đó, nhiều doanh nghiệp tuy đang cắm <strong>USB Token vỏ VIN-CA</strong> nhưng chứng thư số bên trong thuộc hệ thống <strong>I-CA</strong> và cũng cần thực hiện cấp bù thời hạn.</li>
+          <li><strong>Lưu ý thu hồi bắt buộc:</strong> Sau khi cấp bù xong, <strong>chứng thư số cũ chỉ còn hiệu lực tối đa 30 ngày rồi bị thu hồi vĩnh viễn</strong> (không thể ký nộp được nữa). Doanh nghiệp cần cập nhật ngay chứng thư mới lên toàn bộ các trang kê khai.</li>
+        </ul>
+      </div>
+
+      <h3>Phân biệt nhanh USB Token I-CA và USB Token VIN-CA</h3>
+      <p style="line-height: 1.65; margin-bottom: 0.85rem;">Anh/chị nhìn trực tiếp vào vỏ USB Token đang cắm trên máy tính để chọn đúng quy trình thực hiện ở <strong>Phần 1</strong> hoặc <strong>Phần 2</strong> bên dưới:</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 1.5rem;">
+        <div style="background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px; text-align: center;">
+          <p style="margin: 0 0 10px; font-weight: 800; color: #b91c1c; font-size: 0.96rem;">1. USB Token I-CA (Xem Phần 1)</p>
+          <img src="assets/img/cks/ica-vinca-cap-bu/token-ica.jpg" alt="Hình ảnh nhận diện USB Token chữ ký số I-CA vỏ đỏ nắp đen" class="post-img-step" style="max-width: 290px; margin: 0 auto 10px;">
+          <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted); line-height: 1.5;">Vỏ đỏ nắp đen, in biểu tượng ổ khóa &amp; chữ <strong>I-CA Chữ ký số công cộng</strong>.</p>
+        </div>
+        <div style="background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px; text-align: center;">
+          <p style="margin: 0 0 10px; font-weight: 800; color: #0d2c6d; font-size: 0.96rem;">2. USB Token VIN-CA (Xem Phần 2)</p>
+          <img src="assets/img/cks/ica-vinca-cap-bu/token-vinca.jpg" alt="Hình ảnh nhận diện USB Token VIN-CA vỏ đỏ nắp khói đen" class="post-img-step" style="max-width: 290px; margin: 0 auto 10px;">
+          <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted); line-height: 1.5;">Vỏ đỏ nắp khói, in chữ trắng <strong>V1N CA CHỮ KÝ SỐ</strong> (hợp tác cấp CTS I-CA).</p>
+        </div>
+      </div>
+
+      <h3>Phần 1: Hướng dẫn cấp bù CKS trên USB Token I-CA</h3>
+      <p style="line-height: 1.65; margin-bottom: 0.9rem;"><em>* Áp dụng cho khách hàng dùng USB Token I-CA (theo hướng dẫn chính thức từ <code>i-ca.vn</code>):</em></p>
+
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Bước 1: Cắm USB Token I-CA &amp; Xác nhận thông tin liên hệ:</strong> Cắm USB Token vào máy tính. Khi màn hình <em>Cấp bù thời hạn Chứng Thư Số</em> hiện lên (tích sẵn <em>Sao lưu khóa</em> &amp; <em>Sinh khóa mới</em>), bấm <strong>Chấp nhận</strong> → nhập đầy đủ <strong>Tên Cá Nhân, Số điện thoại, E-mail</strong> ở popup <em>Thông tin liên hệ</em> rồi bấm <strong>Chấp nhận</strong>:</li>
+      </ol>
+      <img src="assets/img/cks/ica-vinca-cap-bu/ica-b1a-nhap-thong-tin.png" alt="Màn hình Cấp bù thời hạn Chứng Thư Số I-CA bấm Chấp nhận" class="post-img-step">
+      <img src="assets/img/cks/ica-vinca-cap-bu/ica-b1b-popup-cap-bu.png" alt="Nhập thông tin liên hệ Tên cá nhân, Số điện thoại, Email và bấm Chấp nhận" class="post-img-step">
+
+      <ol start="2" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Bước 2: Nhập mã PIN Token:</strong> Tại hộp thoại <em>Xác nhận PIN</em>, nhập đúng <strong>Mã PIN</strong> của USB Token rồi bấm <strong>Đăng nhập</strong>:</li>
+      </ol>
+      <img src="assets/img/cks/ica-vinca-cap-bu/ica-b2-nhap-pin-dang-nhap.png" alt="Nhập mã PIN USB Token I-CA và bấm Đăng nhập" class="post-img-step">
+
+      <ol start="3" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Bước 3: Xác nhận sinh khóa mới &amp; Ghi chứng thư số:</strong> Kiểm tra thông tin trên bảng <em>Xác nhận thông tin chứng thư số</em> → tích chọn ô cam kết → bấm <strong>Xác nhận</strong> → chờ thông báo <em>“Đang ghi Chứng thư số, vui lòng chờ...”</em> cho đến khi hiện hộp thoại <strong>“Cấp Bù Thời Hạn Chứng Thư Số thành công.”</strong> thì bấm <strong>OK</strong>. <em>(Luôn cắm chặt Token trong suốt quá trình thao tác)</em>:</li>
+      </ol>
+      <img src="assets/img/cks/ica-vinca-cap-bu/ica-b3-xac-nhan-sinh-khoa.png" alt="Tích chọn xác nhận sinh khóa mới và chờ cấp bù thành công trên I-CA Token" class="post-img-step">
+
+      <ol start="4" style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li><strong>Bước 4: Kiểm tra 2 chứng thư sau cấp bù &amp; Thời hạn thu hồi CTS cũ:</strong> Mở <strong>I-CA Token Manager</strong> → vào <em>Chứng thư số → Quản lý chứng thư số</em> sẽ thấy Token hiển thị <strong>2 chứng thư số (CTS cũ &amp; CTS đã cấp bù)</strong>. Nhấn vào mục <strong>Thông tin</strong> để lấy <strong>Serial chứng thư số mới</strong> và kiểm tra <strong>Hiệu lực đến</strong> mới. Chứng thư cũ chỉ còn hiệu lực tối đa <strong>30 ngày</strong> trước khi bị thu hồi:</li>
+      </ol>
+      <img src="assets/img/cks/ica-vinca-cap-bu/ica-b4a-hien-thi-2-cer.png" alt="Token I-CA hiển thị 2 chứng thư số cũ và đã cấp bù kèm mục Thông tin Serial mới" class="post-img-step">
+      <img src="assets/img/cks/ica-vinca-cap-bu/ica-b4b-nhac-nho-cap-nhat.png" alt="Thông báo nhắc nhở chứng thư số cũ hết hiệu lực tối đa 30 ngày kể từ thời điểm cấp bù" class="post-img-step">
+
+      <h3>Phần 2: Hướng dẫn cấp bù CKS I-CA trên USB Token VIN-CA</h3>
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-left: 4px solid #0284c7; border-radius: 12px; padding: 14px 16px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #0369a1;">🔑 CƠ CHẾ BÁN TỰ ĐỘNG ĐỐI VỚI TOKEN VIN-CA</p>
+        <p style="margin: 0; font-size: 0.93rem; line-height: 1.65;">
+          Đối với <strong>Token VIN-CA</strong>, phần mềm không tự bật popup cấp bù mà cần thao tác <strong>bán tự động</strong>: bắt buộc phải có <strong>tài khoản đại lý VIN-CA</strong> để nhập yêu cầu cấp bù trên hệ thống và lấy <strong>Mã gent cấp bù (Mã cấp CTS)</strong> trước khi nạp vào Token.
+        </p>
+      </div>
+
+      <ol style="line-height: 1.78; padding-left: 1.35rem; margin-bottom: 1rem;">
+        <li>
+          <strong>Bước 1 — Liên hệ Vinh để nhập yêu cầu cấp bù &amp; nhận Mã gent cấp bù:</strong><br>
+          Nhắn qua Zalo Vinh <strong>0888 999 637</strong> và gửi <strong>Mã số thuế doanh nghiệp</strong> để Vinh đăng nhập tài khoản VIN-CA tạo lệnh cấp bù trên hệ thống, sau đó gửi lại cho bạn <strong>Mã cấp CTS (Mã gent cấp bù)</strong>.
+          <div style="margin: 10px 0 6px;">
+            <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-download-direct" style="display: inline-flex; text-decoration: none;">💬 Nhắn Zalo Vinh lấy Mã gent cấp bù: 0888 999 637 ↗</a>
+          </div>
+        </li>
+        <li style="margin-top: 8px;">
+          <strong>Bước 2 — Tải phần mềm VINCA GentKey Tool:</strong><br>
+          Tải bộ công cụ cấp phát chứng thư số <strong>VINCA GentKey Tool</strong> chính thức tại Google Drive:
+          <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.3); border-radius: 12px; padding: 12px 15px; margin: 10px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+            <span style="font-size: 0.92rem;">💾 <strong>VINCA GentKey Tool (V2.3.15)</strong></span>
+            <a href="https://drive.google.com/drive/u/0/folders/18LcvpvSGtwLp3QmgmTj7PyvYzy3bqn_C" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">⬇️ Tải VINCA GentKey Tool (Google Drive) ↗</a>
+          </div>
+        </li>
+        <li style="margin-top: 8px;">
+          <strong>Bước 3 — Cắm Token VIN-CA &amp; Nạp chứng thư số mới bằng GentKey Tool:</strong>
+          <ul>
+            <li>Cắm chặt <strong>USB Token VIN-CA</strong> vào máy tính, mở phần mềm <strong>Chương trình cấp phát chứng thư số VINCA V2.3.15</strong>.</li>
+            <li>Ô <strong>(1) Mã số thuế:</strong> Nhập đúng MST của doanh nghiệp.</li>
+            <li>Ô <strong>(2) Mã cấp CTS:</strong> Dán chính xác <strong>Mã gent cấp bù</strong> do Vinh gửi.</li>
+            <li>Ô <strong>(3) snToken:</strong> Kiểm tra tool đã tự nhận diện mã Serial USB Token hay chưa <em>(nếu hiện “Không tìm thấy Token”, kiểm tra lại cổng USB hoặc cài Driver VIN-CA Token Manager)</em>.</li>
+            <li>Nhấn nút <strong>(4) Gởi yêu cầu</strong> → tiếp tục nhấn nút <strong>(5) Nạp chứng thư số</strong> (nhập mã PIN Token nếu phần mềm yêu cầu) và chờ báo nạp thành công.</li>
+          </ul>
+        </li>
+      </ol>
+      <img src="assets/img/cks/ica-vinca-cap-bu/vinca-gentkey-tool-huong-dan.png" alt="Giao diện Chương trình cấp phát chứng thư số VINCA V2.3.15 (VINCA GentKey Tool) đánh số 5 bước thao tác" class="post-img-step" style="max-width: 625px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Giao diện VINCA GentKey Tool V2.3.15: điền (1) Mã số thuế, (2) Mã cấp CTS, kiểm tra (3) snToken rồi bấm (4) Gởi yêu cầu &amp; (5) Nạp chứng thư số.</p>
+
+      <h3>Phần 3: Sau khi cấp bù cần làm gì? (Cập nhật CKS lên các cổng kê khai)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Do <strong>chứng thư số cũ sẽ bị thu hồi</strong> sau khi cấp bù (không còn giá trị ký duyệt), anh/chị cần <strong>cập nhật ngay chứng thư số mới (Serial mới)</strong> lên toàn bộ các hệ thống sau:
+      </p>
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 560px; font-size: 0.92rem;">
+          <thead>
+            <tr style="background: var(--brand); color: #fff; text-align: left;">
+              <th style="padding: 10px 12px; width: 28%;">Hệ thống cần cập nhật</th>
+              <th style="padding: 10px 12px;">Thao tác cập nhật &amp; Lưu ý</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">1. Thuế điện tử (eTax)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Đăng nhập <code>thuedientu.gdt.gov.vn</code> → <em>Quản lý tài khoản → Thay đổi thông tin dịch vụ</em> → đọc lại Serial CKS mới và ký gửi (xem <a href="post.html?id=1" target="_blank" rel="noopener">sửa lỗi Java eTax ↗</a>).</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">2. Hóa đơn điện tử (01/ĐKTĐ-HĐĐT)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Cập nhật Serial chứng thư mới trên phần mềm xuất hóa đơn và lập nộp <strong>Mẫu 01/ĐKTĐ-HĐĐT</strong> lên Cơ quan Thuế để được ký phát hành hóa đơn bình thường.</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">3. Bảo hiểm xã hội (BHXH)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Cập nhật chứng thư số mới trên phần mềm kê khai BHXH (Viettel, VNPT, EFY, BKAV...) và Cổng BHXH Việt Nam (xem <a href="post.html?id=26" target="_blank" rel="noopener">hướng dẫn ký số VSS ↗</a>).</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light); font-weight: 700;">4. Hải quan (VNACCS &amp; ePayment)</td>
+              <td style="padding: 10px 12px; border-bottom: 1px solid var(--border-light);">Cập nhật CKS mới tại <code>customs.gov.vn</code> (<a href="post.html?id=46" target="_blank" rel="noopener">xem hướng dẫn A–Z ↗</a>) và Cổng thanh toán ePayment 24/7 (<a href="post.html?id=51" target="_blank" rel="noopener">xem chi tiết ↗</a>). <em>Lưu ý: Chờ qua 12h đêm hệ thống mới đồng bộ hiệu lực.</em></td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; font-weight: 700;">5. Đấu thầu Quốc gia, DVC &amp; Ngân hàng</td>
+              <td style="padding: 10px 12px;">Cập nhật Serial chứng thư mới trên Mạng Đấu thầu Quốc gia (<code>muasamcong.mpi.gov.vn</code>), DVC Quốc gia (<code>dichvucong.gov.vn</code>), Kho bạc Nhà nước và Internet Banking doanh nghiệp.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 15px 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand);">🛠️ HỖ TRỢ CẤP BÙ &amp; CẬP NHẬT CKS I-CA / VIN-CA TRỌN GÓI</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.55;">Cần tạo Mã gent cấp bù VIN-CA hoặc hỗ trợ cấp bù Token I-CA và cập nhật lên Thuế, HĐĐT, BHXH, Hải quan, Đấu thầu qua UltraViewer, liên hệ ngay Zalo Vinh: <strong>0888 999 637</strong>.</p>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">💬 Nhắn Zalo Vinh: 0888 999 637 ↗</a>
+      </div>
+    `
+  },
+  {
     id: 55,
     tieuDe: "Thông báo cấp bù thời hạn sử dụng Chứng thư chữ ký số HILO-CA (hạn trong token 04/01/2027)",
     chuDe: "Chữ ký số & Kỹ thuật",
