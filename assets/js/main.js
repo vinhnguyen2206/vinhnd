@@ -495,8 +495,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
       postsContainer.innerHTML = pagedItems.map(post => {
         const seriTotal = (post.seriId && typeof getSeriPosts === "function") ? getSeriPosts(post.seriId).length : 5;
+        const seriIcon = post.seriId === "hai-quan" ? "🚢" : (post.seriId === "dvc-gdt" ? "🏛️" : "📂");
+        const seriLabel = post.seriId === "dvc-gdt" ? `Bài ${post.seriOrder}` : `Bài ${post.seriOrder}/${seriTotal}`;
         const seriBadgeHtml = post.seriOrder
-          ? `<span class="software-filename-tag" style="color:var(--brand); font-weight:700;">${post.seriId === "hai-quan" ? "🚢" : "📂"} Bài ${post.seriOrder}/${seriTotal}</span>`
+          ? `<span class="software-filename-tag" style="color:var(--brand); font-weight:700;">${seriIcon} ${seriLabel}</span>`
           : "";
         return `
           <article class="article-list-item">

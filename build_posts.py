@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261216b"
+CACHE_VER = "20261217a"
 OUT_DIR = ROOT / "p"
 
 
@@ -79,7 +79,7 @@ def load_posts_via_node():
         "const vm=require('vm'), fs=require('fs');"
         "const ctx={}; vm.createContext(ctx);"
         f"vm.runInContext(fs.readFileSync({json.dumps(js_path)},'utf8')"
-        "+ '; this.all=DANH_SACH_TAT_CA_BAI_VIET; this.guides=DANH_SACH_BAI_VIET; this.seriMap={\"dvc-tncn\":getSeriPosts(\"dvc-tncn\"),\"hai-quan\":getSeriPosts(\"hai-quan\")};', ctx);"
+        "+ '; this.all=DANH_SACH_TAT_CA_BAI_VIET; this.guides=DANH_SACH_BAI_VIET; this.seriMap={\"dvc-gdt\":getSeriPosts(\"dvc-gdt\"),\"dvc-tncn\":getSeriPosts(\"dvc-tncn\"),\"hai-quan\":getSeriPosts(\"hai-quan\")};', ctx);"
         "process.stdout.write(JSON.stringify({all: ctx.all, guides: ctx.guides, seriMap: ctx.seriMap}));"
     )
     res = subprocess.run(
@@ -99,7 +99,7 @@ def rewrite_relative_paths(content_html: str) -> str:
     # Rewrite internal post links href="post.html?id=123" -> href="123.html"
     out = re.sub(r'href="post\.html\?id=(\d+)"', r'href="\1.html"', out)
     # Rewrite top-level page links
-    for page in ["index.html", "bai-viet.html", "phan-mem.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
+    for page in ["index.html", "bai-viet.html", "phan-mem.html", "seri-dvc-gdt.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
         out = out.replace(f'href="{page}', f'href="../{page}')
     return out
 
@@ -127,6 +127,14 @@ def to_iso_date(date_str: str) -> str:
 
 
 SERI_CONFIGS = {
+    "dvc-gdt": {
+        "page": "seri-dvc-gdt.html",
+        "short_name": "Seri dichvucong.gdt.gov.vn",
+        "badge_prefix": "🏛️ Seri dichvucong.gdt.gov.vn",
+        "heading": "🏛️ Mục lục Seri: Khai Thuế &amp; Nộp Thuế — dichvucong.gdt.gov.vn",
+        "complete_title": "Xem thư mục Seri dichvucong.gdt.gov.vn (đang cập nhật tiếp)",
+        "hide_total": True,
+    },
     "dvc-tncn": {
         "page": "seri-dvc-tncn.html",
         "short_name": "Seri DVCQG &amp; TNCN (5 Bài)",
@@ -151,6 +159,7 @@ def build_seri_nav_html(post: dict, seri_map: dict) -> str:
     if not cfg or not seri_posts:
         return ""
     total_seri = len(seri_posts)
+    hide_total = bool(cfg.get("hide_total"))
     current_idx = next((i for i, p in enumerate(seri_posts) if p["id"] == post["id"]), -1)
     prev_post = seri_posts[current_idx - 1] if current_idx > 0 else None
     next_post = seri_posts[current_idx + 1] if 0 <= current_idx < total_seri - 1 else None
@@ -168,35 +177,40 @@ def build_seri_nav_html(post: dict, seri_map: dict) -> str:
         )
 
     if prev_post:
+        prev_order = f'Bài {prev_post["seriOrder"]}' if hide_total else f'Bài {prev_post["seriOrder"]}/{total_seri}'
         prev_html = (
             f'<a href="{prev_post["id"]}.html" class="seri-pn-link prev">'
-            f'<span class="seri-pn-dir">← Bài trước (Bài {prev_post["seriOrder"]}/{total_seri})</span>'
+            f'<span class="seri-pn-dir">← Bài trước ({prev_order})</span>'
             f'<span class="seri-pn-title">{html.escape(prev_post["tieuDe"])}</span></a>'
         )
     else:
+        prev_desc = "Xem lộ trình các bài viết trong Seri" if hide_total else f"Xem tổng quan trọn bộ {total_seri} bài hướng dẫn"
         prev_html = (
             f'<a href="../{cfg["page"]}" class="seri-pn-link prev">'
             f'<span class="seri-pn-dir">📂 Danh sách Seri</span>'
-            f'<span class="seri-pn-title">Xem tổng quan trọn bộ {total_seri} bài hướng dẫn</span></a>'
+            f'<span class="seri-pn-title">{prev_desc}</span></a>'
         )
 
     if next_post:
+        next_order = f'Bài {next_post["seriOrder"]}' if hide_total else f'Bài {next_post["seriOrder"]}/{total_seri}'
         next_html = (
             f'<a href="{next_post["id"]}.html" class="seri-pn-link next">'
-            f'<span class="seri-pn-dir">Bài tiếp theo (Bài {next_post["seriOrder"]}/{total_seri}) →</span>'
+            f'<span class="seri-pn-dir">Bài tiếp theo ({next_order}) →</span>'
             f'<span class="seri-pn-title">{html.escape(next_post["tieuDe"])}</span></a>'
         )
     else:
+        next_dir = "📂 Thư mục Seri" if hide_total else f"✅ Hoàn thành Seri ({total_seri}/{total_seri})"
         next_html = (
             f'<a href="../{cfg["page"]}" class="seri-pn-link next">'
-            f'<span class="seri-pn-dir">✅ Hoàn thành Seri ({total_seri}/{total_seri})</span>'
+            f'<span class="seri-pn-dir">{next_dir}</span>'
             f'<span class="seri-pn-title">{cfg["complete_title"]}</span></a>'
         )
 
+    cur_label = f'Bài {post["seriOrder"]}' if hide_total else f'Bài {post["seriOrder"]}/{total_seri}'
     return f"""
       <div class="seri-nav-box">
         <div class="seri-nav-header">
-          <h4>{cfg["heading"]} (Bài {post["seriOrder"]}/{total_seri})</h4>
+          <h4>{cfg["heading"]} ({cur_label})</h4>
           <a href="../{cfg["page"]}" class="btn-action-small">Xem toàn bộ Seri ↗</a>
         </div>
         <ul class="seri-nav-list">{"".join(list_items)}</ul>
@@ -233,7 +247,13 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
     desc = post["tomTat"]
     seri_cfg = SERI_CONFIGS.get(post.get("seriId"))
     total_seri = len(seri_map.get(post.get("seriId"), [])) if seri_cfg else 5
-    badge_text = f'{seri_cfg["badge_prefix"]} · Bài {post["seriOrder"]}/{total_seri}' if (seri_cfg and post.get("seriOrder")) else post["chuDe"]
+    hide_total = bool(seri_cfg and seri_cfg.get("hide_total"))
+    seri_order = post.get("seriOrder")
+    if seri_cfg and seri_order:
+        order_str = f"Bài {seri_order}" if hide_total else f"Bài {seri_order}/{total_seri}"
+        badge_text = f'{seri_cfg["badge_prefix"]} · {order_str}'
+    else:
+        badge_text = post["chuDe"]
     author = post["tacGia"]
     date = post["ngayDang"]
     canonical_url = f"{SITE_URL}/p/{post_id}.html"
@@ -269,10 +289,11 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
     }, ensure_ascii=False)
 
     if seri_cfg and post.get("seriOrder"):
+        bc_order = f'Bài {post["seriOrder"]}' if hide_total else f'Bài {post["seriOrder"]}/{total_seri}'
         breadcrumb_html = (
             '<a href="../index.html">Trang chủ</a><span>/</span>'
             f'<a href="../{seri_cfg["page"]}">{seri_cfg["short_name"]}</a><span>/</span>'
-            f'<span>Bài {post["seriOrder"]}/{total_seri}</span>'
+            f'<span>{bc_order}</span>'
         )
     else:
         breadcrumb_html = (
@@ -580,6 +601,7 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
 
     <ul class="drawer-links">
       <li><a href="../index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
+      <li><a href="../seri-dvc-gdt.html" class="drawer-link" style="color: #2bd4ae; font-weight: 700;"><span>🏛️ Seri dichvucong.gdt.gov.vn</span> <span>→</span></a></li>
       <li><a href="../seri-hai-quan.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>🚢 Seri Hải Quan (6 Bài)</span> <span>→</span></a></li>
       <li><a href="../seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG &amp; Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
       <li><a href="19.html" target="_blank" rel="noopener" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>↗</span></a></li>
@@ -811,6 +833,7 @@ def generate_sitemap_and_robots(all_posts: list):
         ("", today, "daily", "1.0"),
         ("bai-viet.html", today, "weekly", "0.9"),
         ("phan-mem.html", today, "weekly", "0.9"),
+        ("seri-dvc-gdt.html", today, "weekly", "0.85"),
         ("seri-dvc-tncn.html", today, "monthly", "0.85"),
         ("seri-hai-quan.html", today, "monthly", "0.85"),
     ]

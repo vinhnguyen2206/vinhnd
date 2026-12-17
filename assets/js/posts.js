@@ -2343,6 +2343,106 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 58,
+    seriId: "dvc-gdt",
+    seriOrder: 1,
+    seriRole: "Cài đặt phần mềm & Kiểm tra CKS",
+    tieuDe: "Hướng dẫn tải, cài đặt, kiểm tra các phần mềm cần thiết để nộp tờ khai, nộp tiền thuế trên dichvucong.gdt.gov.vn",
+    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    ngayDang: "17/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc-gdt/seri-b1/cover-seri-dvc-gdt-b1.jpg",
+    tomTat: "Bài 1 trong Seri dichvucong.gdt.gov.vn: hướng dẫn tải CT SigningHub, eSigner, HTKK, iTaxViewer; kiểm tra phần mềm ký số & USB Token đã chạy; đăng nhập thuedientu.gdt.gov.vn kiểm tra chứng thư số và lấy lại mật khẩu thuế.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🏛️ SERI HƯỚNG DẪN KHAI THUẾ TRÊN DICHVUCONG.GDT.GOV.VN (BÀI 1)</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Để ký nộp tờ khai và nộp tiền thuế thành công trên cổng mới của Cục Thuế (<code>https://dichvucong.gdt.gov.vn</code>), bước đầu tiên bắt buộc là chuẩn bị đủ bộ phần mềm hỗ trợ ký số, kiểm tra USB Token hoạt động ổn định và đối chiếu khớp thông tin chứng thư số.
+        </p>
+      </div>
+
+      <div style="background: rgba(24, 119, 242, 0.07); border: 1px solid rgba(24, 119, 242, 0.25); border-radius: 10px; padding: 12px 16px; margin-bottom: 1.4rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.9rem;">🔵 Theo dõi nhóm hỗ trợ cập nhật lỗi mới nhất trên <strong>dichvucong.gdt.gov.vn</strong>:</span>
+        <a href="https://web.facebook.com/groups/dichvucong.gdt.gov.vn/" target="_blank" rel="noopener" class="btn-fb-primary" style="padding: 7px 14px; font-size: 0.84rem;">Tham gia Nhóm Facebook ↗</a>
+      </div>
+
+      <h3>1. Tải các phần mềm cần thiết trên dichvucong.gdt.gov.vn</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Truy cập cổng <a href="https://dichvucong.gdt.gov.vn" target="_blank" rel="noopener"><strong>dichvucong.gdt.gov.vn ↗</strong></a> → bấm vào tab <strong>TRỢ GIÚP</strong> ở thanh menu trên cùng → nhìn sang cột <strong>PHẦN MỀM HƯỚNG DẪN</strong> bên phải và tải về bản mới nhất của 4 phần mềm:
+      </p>
+      <ul style="line-height: 1.78; padding-left: 1.35rem; margin-bottom: 1rem;">
+        <li><strong>CT SigningHub:</strong> Phần mềm hỗ trợ ký điện tử khi nộp hồ sơ, tờ khai trên cổng <code>dichvucong.gdt.gov.vn</code>.</li>
+        <li><strong>eSigner (eSigner Java):</strong> Phần mềm hỗ trợ ký điện tử (cần thiết để nộp tiền thuế / giao dịch Thuế điện tử).</li>
+        <li><strong>Phần mềm HTKK:</strong> Phần mềm Hỗ trợ kê khai để lập và kết xuất tờ khai XML.</li>
+        <li><strong>iTaxViewer:</strong> Ứng dụng đọc, kiểm tra nội dung tờ khai thuế định dạng XML.</li>
+      </ul>
+      <img src="assets/img/dvc-gdt/seri-b1/b1-tro-giup-tai-phan-mem.jpg" alt="Vào mục Trợ giúp trên dichvucong.gdt.gov.vn tải CT SigningHub, HTKK, eSigner và iTaxViewer" class="post-img-step">
+      <p class="img-caption">Tab Trợ giúp trên dichvucong.gdt.gov.vn — tải 4 bộ cài: CT SigningHub, HTKK, eSigner và iTaxViewer.</p>
+
+      <h3>2. Kiểm tra phần mềm ký số &amp; USB Token đã chạy hay chưa</h3>
+
+      <h4>Bước 2.1: Kiểm tra shortcut ngoài Desktop</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Sau khi cài đặt xong, ra ngoài màn hình nền <strong>Desktop</strong> kiểm tra xem đã xuất hiện đầy đủ 2 biểu tượng <strong>CTSigning...</strong> (CT SigningHub) và <strong>eSigner Java</strong> hay chưa:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b1/b2a-desktop-ctsigning-esigner.png" alt="Kiểm tra biểu tượng CTSigningHub và eSigner Java ngoài màn hình Desktop" class="post-img-step" style="max-width: 480px; margin-left: auto; margin-right: auto;">
+
+      <h4>Bước 2.2: Kiểm tra công cụ đã bật chạy nền dưới khay hệ thống</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Nhấn vào mũi tên <code>^</code> ở <strong>góc dưới bên phải màn hình (Taskbar)</strong> để kiểm tra xem 2 biểu tượng <strong>CT SigningHub</strong> và <strong>eSigner Java</strong> đã chạy chưa. Nếu chưa thấy chạy, quay lại Desktop nhấp đúp chuột mở từng phần mềm lên trước khi thao tác trên trình duyệt:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b1/b2b-khay-he-thong-tool-chay.png" alt="Kiểm tra góc phải dưới màn hình xem eSigner và CT SigningHub đã bật chạy nền chưa" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+
+      <h4>Bước 2.3: Cắm USB Token &amp; Kiểm tra mã PIN + Thời hạn</h4>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Cắm <strong>USB Token chữ ký số</strong> vào cổng USB máy tính → mở <em>This PC</em> kiểm tra xem đã nhận ổ đĩa Token và cài <strong>Token Manager</strong> của nhà mạng hay chưa.</li>
+        <li>Mở phần mềm quản lý Token lên: nếu hiển thị được <strong>thời hạn chứng thư số</strong> nghĩa là Token đã cài đặt thành công.</li>
+        <li>Bấm <strong>Đăng nhập</strong> và nhập thử <strong>Mã PIN</strong> để kiểm tra chắc chắn mã PIN không bị sai hay bị khóa, đồng thời kiểm tra hạn chứng thư số còn hiệu lực hay không <em>(nếu hết hạn hoặc bị khóa PIN, liên hệ Zalo Vinh: <strong>0888 999 637</strong>)</em>:</li>
+      </ul>
+      <img src="assets/img/dvc-gdt/seri-b1/b2c-token-manager-check-pin.png" alt="Kiểm tra ổ đĩa USB Token, mở Token Manager nhập mã PIN và kiểm tra hạn chứng thư số" class="post-img-step">
+
+      <h3>3. Đăng nhập kiểm tra thông tin Chứng thư số &amp; Lấy lại mật khẩu thuế</h3>
+
+      <h4>Bước 3.1: Đăng nhập thuedientu.gdt.gov.vn kiểm tra số Serial CKS</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Truy cập <a href="https://thuedientu.gdt.gov.vn/etaxnnt/Request" target="_blank" rel="noopener"><strong>thuedientu.gdt.gov.vn ↗</strong></a> và đăng nhập bằng <strong>tài khoản thuế điện tử (tài khoản -QL)</strong> để đối chiếu lại thông tin chứng thư số:
+      </p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.9rem;">
+        <li>Vào menu <strong>Quản lý Tài khoản (1)</strong> → chọn <strong>Thay đổi thông tin dịch vụ (2)</strong>.</li>
+        <li>Tại mục <strong>Thông tin CKS (3)</strong> (ở cả 2 dịch vụ <em>Khai thuế điện tử</em> và <em>Nộp thuế điện tử</em>): kiểm tra <strong>Số serial</strong>, <strong>Tổ chức cấp</strong> và <strong>Ngày hết hạn</strong> xem đã khớp với USB Token đang cắm và còn hạn sử dụng chưa.</li>
+        <li>Nếu thông tin chưa khớp (do mới gia hạn, thay đổi thông tin hoặc cấp bù chưa cập nhật), bấm nút <strong>Thay đổi thông tin dịch vụ (4)</strong> để cập nhật lại chứng thư số mới chính xác trước khi sang cổng mới:</li>
+      </ol>
+      <img src="assets/img/dvc-gdt/seri-b1/b3a-dang-nhap-kiem-tra-cks.png" alt="Đăng nhập thuedientu.gdt.gov.vn vào Quản lý Tài khoản -> Thay đổi thông tin dịch vụ để kiểm tra Serial CKS" class="post-img-step">
+
+      <h4>Bước 3.2: Lấy lại mật khẩu thuế điện tử &amp; Xử lý lỗi hay gặp</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.85rem;">
+        Trường hợp USB Token còn hạn nhưng quên mật khẩu tài khoản <code>-QL</code>, sử dụng tính năng <strong>Lấy lại mật khẩu</strong> ngay tại màn hình đăng nhập <code>thuedientu.gdt.gov.vn</code> (nhập Mã số thuế, mật khẩu mới dài 8–15 ký tự gồm chữ hoa/thường, số và ký tự đặc biệt rồi bấm <strong>Cập nhật</strong>):
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b1/b3b-lay-lai-mat-khau-thue.png" alt="Hướng dẫn lấy lại mật khẩu thuế điện tử và cách xử lý khi chứng thư không khớp" class="post-img-step">
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 14px 18px; margin: 1rem 0 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">⚠️ XỬ LÝ 2 LỖI THƯỜNG GẶP KHI LẤY LẠI MẬT KHẨU THUẾ</p>
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.93rem; line-height: 1.68;">
+          <li><strong>Lỗi “Chứng thư không khớp với thuedientu”:</strong> Nguyên nhân do mới gia hạn/cấp bù CKS nhưng chưa cập nhật lên trang thuế.
+            <ul>
+              <li><em>Nếu đã định danh &amp; phân quyền đăng nhập bằng VNeID:</em> Đăng nhập bằng <strong>VNeID</strong> → cập nhật lại CKS mới → sau đó tiến hành lấy lại mật khẩu.</li>
+              <li><em>Nếu chưa phân quyền VNeID:</em> Liên hệ trực tiếp <strong>cán bộ thuế quản lý</strong> nhờ reset mật khẩu (không cố thao tác ký số bằng Token mới khi hệ thống chưa cập nhật Serial).</li>
+            </ul>
+          </li>
+          <li><strong>Lỗi “Mã PIN bị khóa”:</strong> Liên hệ đơn vị cung cấp chữ ký số (hoặc Zalo Vinh <strong>0888 999 637</strong>) để kiểm tra mở khóa PIN.</li>
+        </ul>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 15px 18px;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand);">✅ HOÀN TẤT BÀI 1 — SẴN SÀNG KÊ KHAI TRÊN DICHVUCONG.GDT.GOV.VN</p>
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.93rem; line-height: 1.68;">
+          <li>Máy tính đã cài và bật đủ: <strong>CT SigningHub</strong>, <strong>eSigner</strong>, <strong>HTKK</strong>, <strong>iTaxViewer</strong> và <strong>USB Token</strong>.</li>
+          <li>Có sẵn <strong>mật khẩu tài khoản <code>-QL</code></strong> để đăng nhập <code>thuedientu.gdt.gov.vn</code> / <code>dichvucong.gdt.gov.vn</code>.</li>
+          <li>Chứng thư số trên hệ thống Thuế đã <strong>khớp chính xác với USB Token</strong>, tránh lỗi không ký được hồ sơ về sau.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
     id: 57,
     tieuDe: "Hướng dẫn đăng ký tài khoản dịch vụ công bảo hiểm xã hội Việt Nam (dichvucong.baohiemxahoi.gov.vn)",
     chuDe: "BHXH & Lao động",
@@ -5992,4 +6092,9 @@ function getSeriDvcTncnPosts() {
 // Helper lấy trọn bộ 6 bài trong Seri Hải Quan đúng thứ tự Bài 1 -> Bài 6
 function getSeriHaiQuanPosts() {
   return getSeriPosts("hai-quan");
+}
+
+// Helper lấy các bài viết trong Seri dichvucong.gdt.gov.vn đúng thứ tự Bài 1 -> Bài N
+function getSeriDvcGdtPosts() {
+  return getSeriPosts("dvc-gdt");
 }
