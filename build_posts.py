@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261218a"
+CACHE_VER = "20261218c"
 OUT_DIR = ROOT / "p"
 
 
@@ -253,7 +253,8 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
         order_str = f"Bài {seri_order}" if hide_total else f"Bài {seri_order}/{total_seri}"
         badge_text = f'{seri_cfg["badge_prefix"]} · {order_str}'
     else:
-        badge_text = post["chuDe"]
+        tags = post.get("tags")
+        badge_text = " · ".join(tags) if isinstance(tags, list) and tags else post["chuDe"]
     author = post["tacGia"]
     date = post["ngayDang"]
     canonical_url = f"{SITE_URL}/p/{post_id}.html"

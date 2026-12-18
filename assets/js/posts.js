@@ -10,6 +10,7 @@ const CHUYEN_MUC_BAI_VIET = [
   "Hải Quan",
   "Thuế & Kê khai",
   "BHXH & Lao động",
+  "BHXH VNPT",
   "Hóa đơn điện tử",
   "Chữ ký số & Kỹ thuật"
 ];
@@ -2342,6 +2343,144 @@ const DANH_SACH_BAO_GIA_CTKT = [
 
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 60,
+    tieuDe: "Hướng dẫn cập nhật mã BHXH mới trên phần mềm VNPT BHXH phiên bản web https://kekhai.vnpt-bhxh.vn/",
+    chuDe: "BHXH & Lao động",
+    tags: ["BHXH & Lao động", "BHXH VNPT"],
+    ngayDang: "18/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/vnpt-ma-moi/cover-vnpt-cap-nhat-ma-bhxh.jpg",
+    tomTat: "Hướng dẫn chi tiết cài đặt VNPT-CA Plugin và cập nhật mã đơn vị BHXH mới trên VNPT BHXH web (kekhai.vnpt-bhxh.vn): đăng nhập mã cũ, ký số đổi mã mới, quy tắc tên đăng nhập mới và giữ nguyên mật khẩu.",
+    noiDungChiTiet: `
+      <h3>1. Tổng quan &amp; Lưu ý quan trọng trước khi thực hiện</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Thực hiện kế hoạch chuyển đổi bộ mã đơn vị quản lý mới của Bảo hiểm xã hội Việt Nam (<strong>Kế hoạch 3115/KH-BHXH</strong>), doanh nghiệp đang sử dụng phần mềm <strong>VNPT BHXH phiên bản web</strong> tại <a href="https://kekhai.vnpt-bhxh.vn/" target="_blank" rel="noopener"><strong>https://kekhai.vnpt-bhxh.vn/ ↗</strong></a> cần thực hiện <strong>cập nhật mã đơn vị BHXH mới</strong> và ký số xác nhận trên hệ thống.
+      </p>
+      <div style="background: rgba(14,165,233,0.08); border-left: 4px solid #0284c7; padding: 14px 16px; border-radius: 10px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 8px; font-weight: 700; color: var(--brand-dark);">📌 Quy tắc Tên đăng nhập mới &amp; Mật khẩu (bắt buộc nhớ):</p>
+        <ul style="margin: 0; padding-left: 1.25rem; line-height: 1.75;">
+          <li><strong>Tên đăng nhập mới</strong> sẽ tự động đổi theo công thức: <strong><code>Mã đơn vị BHXH mới + 1</code></strong> (thêm số <code>1</code> vào ngay sau mã mới — ví dụ mã đơn vị mới là <code>0101******QN71</code> thì tên đăng nhập mới là <code>0101******QN711</code>, phần mã số thuế ở giữa được che bớt để bảo mật).</li>
+          <li><strong>Mật khẩu giữ nguyên 100% như cũ</strong> (<code>********</code> — hệ thống <strong>không thay đổi mật khẩu</strong> sau khi đổi mã đơn vị).</li>
+          <li>Hệ thống cho phép cập nhật mã đơn vị tối đa <strong>3 lần</strong>, do đó cần đối chiếu kỹ mã mới trên thông báo của cơ quan BHXH trước khi ký số.</li>
+        </ul>
+      </div>
+
+      <h3>2. Bước 1: Tải và cài đặt phần mềm VNPT-CA Plugin ký số</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Để thực hiện ký số XML khi cập nhật mã đơn vị và nộp hồ sơ BHXH trên trình duyệt web, máy tính cần cài sẵn phần mềm ký số <strong>VNPT-CA Plugin</strong>:
+      </p>
+      <div style="background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.28); padding: 14px 16px; border-radius: 12px; margin-bottom: 1rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+        <div>
+          <strong style="display:block; color: var(--text);">VNPT-CA Plugin_Setup_1.0.2.7_PROD_signed.zip</strong>
+          <span style="font-size: 0.88rem; color: var(--text-muted);">Bộ cài chính thức hỗ trợ ký số USB Token trên VNPT BHXH Web</span>
+        </div>
+        <a href="https://drive.google.com/file/d/1K6c9t4V3AIiwPM1B5Q7tuiPZ0gllZiH6/view" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:6px; background: var(--brand); color: #fff; font-weight: 700; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-size: 0.92rem;">
+          <span>⬇ Tải VNPT-CA Plugin (Google Drive) ↗</span>
+        </a>
+      </div>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.85rem;">
+        <li>Tải file nén về máy tính, nhấn <strong>Vẫn tải xuống</strong> nếu Google Drive cảnh báo dung lượng (~78 MB), sau đó <strong>giải nén</strong> và chạy file <code>VNPT-CA Plugin_Setup_1.0.2.7.exe</code>.</li>
+        <li>Ở màn hình điều khoản sử dụng, tích chọn <strong>Tôi đã đọc và chấp nhận các điều khoản trên</strong> → nhấn <strong>Tiếp tục &gt;</strong> → bấm cài đặt cho tới khi hoàn tất.</li>
+      </ol>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/01-cai-vnpt-ca-plugin.jpg" alt="Cài đặt phần mềm VNPT-CA Plugin phục vụ ký số trên VNPT BHXH Web" class="post-img-step">
+
+      <h3>3. Bước 2: Đăng nhập VNPT BHXH Web bằng tài khoản mã cũ</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Mở trình duyệt (Edge hoặc Chrome) và truy cập <a href="https://kekhai.vnpt-bhxh.vn/" target="_blank" rel="noopener"><strong>https://kekhai.vnpt-bhxh.vn/ ↗</strong></a>:
+      </p>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.85rem;">
+        <li><strong>Tên đăng nhập:</strong> Nhập <strong>tên đăng nhập cũ</strong> hiện đang sử dụng (ví dụ <code>TG20****</code> — <em>đã che bớt ký tự cuối để bảo mật</em>).</li>
+        <li><strong>Mật khẩu:</strong> Nhập <strong>mật khẩu hiện tại</strong> (<code>********</code>) → nhấn <strong>ĐĂNG NHẬP</strong>.</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/02-dang-nhap-tai-khoan-cu.jpg" alt="Đăng nhập VNPT BHXH web bằng tên đăng nhập cũ và mật khẩu hiện tại" class="post-img-step">
+
+      <h3>4. Bước 3: Vào Hệ thống → Thông tin đơn vị → Đổi mã đơn vị</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Sau khi đăng nhập thành công, tại thanh menu trên cùng di chuột vào mục <strong>Hệ thống</strong> → nhấn chọn <strong>Thông tin đơn vị</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/03-he-thong-thong-tin-don-vi.jpg" alt="Chọn menu Hệ thống rồi vào Thông tin đơn vị trên VNPT BHXH" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.95rem 0 0.75rem;">
+        Tại trang <strong>Thông tin đơn vị</strong>, nhìn sang cột bên phải mục <em>Mã đơn vị</em> và nhấn nút xanh <strong>Đổi mã đơn vị</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/04-nhan-nut-doi-ma-don-vi.jpg" alt="Nhấn nút Đổi mã đơn vị ở góc phải trường Mã đơn vị" class="post-img-step">
+
+      <h3>5. Bước 4: Nhập mã đơn vị BHXH mới &amp; Thực hiện Ký số</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Cắm sẵn <strong>USB Token chữ ký số</strong> của doanh nghiệp vào máy tính, sau đó thao tác trên màn hình <strong>Cập nhật mã đơn vị</strong>:
+      </p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.85rem;">
+        <li>Tại ô <strong>* Mã đơn vị mới</strong>: nhập chính xác mã đơn vị mới theo thông báo từ cơ quan BHXH (ví dụ dạng <code>0101******QN71</code>).</li>
+        <li>Kiểm tra ô <strong>Tên đăng nhập mới</strong>: hệ thống sẽ <strong>tự động điền</strong> theo mẫu <code>Mã đơn vị mới + 1</code> (ví dụ <code>0101******QN711</code>).</li>
+        <li>Nhấn nút <strong>Ký số và Lưu thay đổi</strong> → khi hộp thoại nhắc tối đa 3 lần hiện ra, nhấn <strong>Đồng ý</strong>.</li>
+      </ol>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/05-nhap-ma-moi-va-ky-so.jpg" alt="Nhập mã đơn vị BHXH mới kiểm tra tên đăng nhập mới tự sinh rồi bấm Ký số và Lưu thay đổi" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.95rem 0 0.75rem;">
+        Cửa sổ <strong>PIN Verification (Thẩm tra PIN code)</strong> xuất hiện: nhập đúng <strong>mã PIN USB Token</strong> → nhấn <strong>Đăng nhập</strong> để phần mềm VNPT-CA Plugin thực hiện ký số dữ liệu XML:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/06-nhap-pin-usb-token.jpg" alt="Nhập mã PIN USB Token tại hộp thoại Thẩm tra PIN code để ký số" class="post-img-step">
+
+      <h3>6. Bước 5: Nhận Tên đăng nhập mới &amp; Đăng nhập lại (Mật khẩu giữ nguyên)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Khi ký số hoàn tất, hệ thống hiển thị thông báo xanh <strong>Cập nhật mã đơn vị thành công</strong> cùng hướng dẫn: <em>"Vui lòng đăng nhập lại bằng tên đăng nhập mới là '0101******QN711'"</em>. Hãy ghi chép lại <strong>Tên đăng nhập mới</strong> này rồi bấm <strong>Đóng và đăng nhập lại</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/07-thong-bao-ten-dang-nhap-moi.jpg" alt="Thông báo cập nhật mã đơn vị thành công và hiển thị tên đăng nhập mới" class="post-img-step">
+
+      <div style="background: rgba(245,158,11,0.1); border-left: 4px solid #d97706; padding: 13px 16px; border-radius: 10px; margin: 1rem 0;">
+        <p style="margin: 0 0 6px; font-weight: 700; color: #92400e;">🔐 Ghi chú đăng nhập sau khi đổi mã:</p>
+        <p style="margin: 0; line-height: 1.65;">
+          • <strong>Tên đăng nhập mới:</strong> Là mã đơn vị mới ghép thêm số <code>1</code> ở cuối (ví dụ <code>0101******QN711</code> — phần giữa đã che bảo mật).<br>
+          • <strong>Mật khẩu:</strong> <strong>Giữ nguyên mật khẩu cũ</strong> (<code>********</code>) bạn vừa dùng để đăng nhập trước đó.
+        </p>
+      </div>
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.75rem;">
+        Quay về màn hình đăng nhập <code>https://kekhai.vnpt-bhxh.vn/</code>, điền <strong>Tên đăng nhập mới</strong> + <strong>Mật khẩu cũ</strong> → nhấn <strong>ĐĂNG NHẬP</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/08-dang-nhap-lai-ma-moi.jpg" alt="Đăng nhập lại VNPT BHXH web bằng tên đăng nhập mới và mật khẩu giữ nguyên" class="post-img-step">
+
+      <h3>7. Bước 6: Kiểm tra lại mã BHXH mới trên Thông tin đơn vị</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Sau khi đăng nhập lại bằng tài khoản mới, vào <strong>Hệ thống → Thông tin đơn vị</strong> để xác nhận trường <strong>Mã đơn vị</strong> và thông tin tài khoản ở góc dưới đã đổi sang mã BHXH mới:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/09-kiem-tra-sau-cap-nhat.jpg" alt="Kiểm tra mã đơn vị mới đã cập nhật trong Hệ thống Thông tin đơn vị" class="post-img-step">
+
+      <h3>8. Bước 7 (Bắt buộc để hoàn tất): Đăng ký BHXH → Đăng ký giao dịch / Thay đổi thông tin</h3>
+      <div style="background: rgba(239,68,68,0.08); border-left: 4px solid #dc2626; padding: 13px 16px; border-radius: 10px; margin-bottom: 1rem;">
+        <p style="margin: 0; line-height: 1.68; color: #991b1b; font-weight: 600;">
+          ⚠️ Quan trọng: Đổi mã ở mục <em>Hệ thống</em> mới chỉ cập nhật trên tài khoản VNPT BHXH. Doanh nghiệp <strong>bắt buộc phải gửi tờ khai Thay đổi thông tin tại mục Đăng ký BHXH</strong> và được BHXH Việt Nam duyệt thành công thì mới chính thức hoàn tất đổi mã BHXH và nộp được hồ sơ điện tử.
+        </p>
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        <strong>7.1. Mở mục Thay đổi thông tin:</strong> Tại thanh menu trên cùng, vào <strong>Đăng ký BHXH → Thay đổi thông tin</strong> (trong màn hình <em>Đăng ký giao dịch</em>):
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/10-dang-ky-bhxh-thay-doi-thong-tin.jpg" alt="Chọn menu Đăng ký BHXH rồi chọn Thay đổi thông tin để cập nhật giao dịch mã BHXH mới" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.95rem 0 0.75rem;">
+        <strong>7.2. Kiểm tra thông tin &amp; Ký số gửi hồ sơ:</strong> Trên màn hình <em>Thông tin đơn vị đăng ký BHXH</em>, thực hiện lần lượt 4 bước sau:
+      </p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.85rem;">
+        <li>Kiểm tra nhập đúng <strong>Địa chỉ liên hệ</strong> và <strong>Địa chỉ</strong> hiện tại của doanh nghiệp.</li>
+        <li>Kiểm tra chính xác <strong>Mã đơn vị</strong> mới đã hiển thị đúng theo thông báo của cơ quan BHXH.</li>
+        <li>Nhấn nút <strong>Lấy thông tin chữ ký số</strong> (cắm sẵn USB Token) để điền thông tin chứng thư số vào khung bên phải.</li>
+        <li>Nhấn nút <strong>Thay đổi thông tin</strong> → nhập <strong>mã PIN USB Token</strong> để ký số và gửi hồ sơ lên cổng BHXH Việt Nam.</li>
+      </ol>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/11-dien-thong-tin-va-ky-so-giao-dich.jpg" alt="Kiểm tra địa chỉ, mã đơn vị, nhấn Lấy thông tin chữ ký số rồi bấm Thay đổi thông tin và nhập PIN ký số" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.95rem 0 0.75rem;">
+        <strong>7.3. Xem trạng thái xử lý hồ sơ:</strong> Sau khi ký số xong, hệ thống thông báo <em>"Gửi Thay đổi đăng ký giao dịch thành công. Vui lòng Xem tình trạng xử lý hồ sơ tại Lịch sử đăng ký"</em> (thường chờ ít phút để cổng BHXH trả kết quả) → nhấn nút <strong>Xem Lịch sử</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/12-gui-thay-doi-thanh-cong.jpg" alt="Thông báo Gửi Thay đổi đăng ký giao dịch thành công và nút Xem Lịch sử" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.95rem 0 0.75rem;">
+        <strong>7.4. Xác nhận hoàn tất tại Lịch sử đăng ký giao dịch BHXH:</strong> Theo dõi dòng tờ khai <em>Thay đổi thông tin</em> vừa gửi. Khi cột <strong>Mô tả kết quả</strong> hiển thị trạng thái <strong>"Thay đổi thông tin đơn vị thành công."</strong> thì việc cập nhật mã BHXH mới mới hoàn toàn xong và doanh nghiệp có thể sử dụng phần mềm kê khai bình thường:
+      </p>
+      <img src="assets/img/bhxh-vss/vnpt-ma-moi/13-kiem-tra-lich-su-thanh-cong.jpg" alt="Kiểm tra Lịch sử đăng ký giao dịch BHXH báo Thay đổi thông tin đơn vị thành công mới sử dụng được" class="post-img-step">
+    `
+  },
   {
     id: 59,
     seriId: "dvc-gdt",

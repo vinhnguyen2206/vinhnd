@@ -402,7 +402,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/posts.js?v=20261218a"></script>
+  <script src="assets/js/posts.js?v=20261218c"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       // 0. Slide-over Drawer Menu
@@ -513,7 +513,7 @@
         document.getElementById("breadcrumb-category").textContent = currentPost.chuDe;
         document.getElementById("post-badge").textContent = (seriCfg && currentPost.seriOrder)
           ? (seriHideTotal ? `${seriCfg.badgePrefix} · Bài ${currentPost.seriOrder}` : `${seriCfg.badgePrefix} · Bài ${currentPost.seriOrder}/${seriTotalCount}`)
-          : currentPost.chuDe;
+          : ((Array.isArray(currentPost.tags) && currentPost.tags.length) ? currentPost.tags.join(" · ") : currentPost.chuDe);
         document.getElementById("post-title").textContent = currentPost.tieuDe;
         document.getElementById("post-author").textContent = currentPost.tacGia;
         document.getElementById("post-date").textContent = currentPost.ngayDang;

@@ -190,7 +190,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const post = findAnyPost(postId);
     if (!post || !postModal) return;
 
-    document.getElementById("modal-post-badge").textContent = post.chuDe;
+    document.getElementById("modal-post-badge").textContent = Array.isArray(post.tags) && post.tags.length ? post.tags.join(" · ") : post.chuDe;
     document.getElementById("modal-post-date").textContent = post.ngayDang;
     document.getElementById("modal-post-title").textContent = post.tieuDe;
     document.getElementById("modal-post-author").textContent = post.tacGia;
@@ -451,6 +451,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const filtered = DANH_SACH_BAI_VIET.filter(post => {
         const matchCat = postCurrentCategory === "Tất cả" ||
           post.chuDe === postCurrentCategory ||
+          (Array.isArray(post.tags) && post.tags.includes(postCurrentCategory)) ||
           (postCurrentCategory === "Hướng dẫn dichvucong.gov.vn" && post.seriId === "dvc-tncn") ||
           (postCurrentCategory === "Hải Quan" && post.seriId === "hai-quan");
         const matchSearch = postSearchQuery === "" || 
