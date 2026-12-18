@@ -2343,6 +2343,81 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 59,
+    seriId: "dvc-gdt",
+    seriOrder: 2,
+    seriRole: "Cập nhật Serial CKS mới",
+    tieuDe: "Hướng dẫn cập nhật serial chứng thư số mới lên hệ thống thuedientu.gdt.gov.vn và dichvucong.gdt.gov.vn",
+    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    ngayDang: "18/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc-gdt/seri-b2/cover-seri-dvc-gdt-b2.jpg",
+    tomTat: "Hướng dẫn từng bước cập nhật Serial chứng thư số USB Token mới sau khi gia hạn, cấp bù hoặc thay đổi lên hệ thống dichvucong.gdt.gov.vn và thuedientu.gdt.gov.vn (áp dụng cho cả Khai thuế và Nộp thuế điện tử).",
+    noiDungChiTiet: `
+      <h3>1. Tổng quan</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Sau khi doanh nghiệp gia hạn, cấp bù hoặc đổi mới chữ ký số (USB Token), kế toán cần thực hiện <strong>cập nhật lại Serial chứng thư số mới</strong> trên hệ thống <code>dichvucong.gdt.gov.vn</code> (và <code>thuedientu.gdt.gov.vn</code>) cho cả 2 dịch vụ <strong>Khai thuế điện tử</strong> và <strong>Nộp thuế điện tử</strong> để ký nộp tờ khai, nộp tiền thuế bình thường.
+      </p>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.2rem;">
+        <li><strong>Điều kiện trước khi làm:</strong> Máy tính đã cài đầy đủ phần mềm ký số (<em>CT SigningHub, eSigner</em>) và nhận USB Token (xem lại <a href="post.html?id=58">Bài 1 ↗</a>).</li>
+        <li><strong>Tài khoản thực hiện:</strong> Đăng nhập bằng tài khoản quản lý <strong><code>MST-QL</code></strong> mới có quyền thay đổi thông tin dịch vụ.</li>
+      </ul>
+
+      <h3>2. Các bước cập nhật Serial chứng thư số mới</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">
+        <strong>Bước 1:</strong> Cắm USB Token chữ ký số mới vào máy tính (kiểm tra phần mềm quản lý Token đã nhận thiết bị).
+      </p>
+
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">
+        <strong>Bước 2:</strong> Truy cập <a href="https://dichvucong.gdt.gov.vn" target="_blank" rel="noopener"><strong>dichvucong.gdt.gov.vn ↗</strong></a> và đăng nhập bằng tài khoản thuế điện tử <strong><code>MST-QL</code></strong> (hoặc tài khoản định danh đã phân quyền quản lý).
+      </p>
+
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        <strong>Bước 3:</strong> Sau khi đăng nhập, nhấn vào <strong>mũi tên (▾) góc trên bên phải</strong> cạnh tên doanh nghiệp → chọn <strong>Quản lý thông tin</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b2/b3a-chon-quan-ly-thong-tin.jpg" alt="Nhấn mũi tên cạnh tên doanh nghiệp trên dichvucong.gdt.gov.vn và chọn Quản lý thông tin" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.75rem;">
+        Kéo thanh cuộn xuống cuối trang và nhấn chọn <strong>Thay đổi thông tin</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b2/b3b-bam-thay-doi-thong-tin.jpg" alt="Kéo xuống cuối trang Quản lý thông tin và bấm Thay đổi thông tin" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.75rem;">
+        <strong>Bước 4:</strong> Các bước tiếp theo thực hiện tương tự trên trang <code>thuedientu.gdt.gov.vn</code>. Tại mục <strong>Dịch vụ – Khai thuế điện tử</strong>, bấm nút <strong>Thay đổi thông tin dịch vụ</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b2/b4-khai-thue-thay-doi-dich-vu.jpg" alt="Chọn Thay đổi thông tin dịch vụ tại mục Dịch vụ Khai thuế điện tử" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.65rem;">
+        <strong>Bước 5:</strong> Tại bước <em>Nhập thông tin</em>: bấm <strong>Thay đổi CKS</strong> để hệ thống đọc chứng thư số mới từ USB Token → sau khi hiển thị đúng số Serial mới thì bấm <strong>Tiếp tục</strong>.
+      </p>
+      <p style="line-height: 1.68; font-size: 0.93rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+        <em>* Lưu ý: Trường hợp trong Token còn cả chứng thư cũ và mới, hãy chọn dòng Tên chủ thể CKS có <strong>Ngày hết hạn xa nhất</strong>.</em>
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b2/b5-bam-thay-doi-cks-tiep-tuc.jpg" alt="Bấm Thay đổi CKS để đọc Serial chứng thư mới rồi chọn Tiếp tục" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.75rem;">
+        <strong>Bước 6:</strong> Tại bước <em>Xác thực</em>, kiểm tra lại các thông tin trên tờ khai <strong>Mẫu 02/ĐK-TĐT</strong> (số Serial mới, thời hạn mới). Nếu đã chính xác, bấm <strong>Ký và gửi</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b2/b6-ky-va-gui-to-khai.png" alt="Kiểm tra tờ khai Mẫu 02/ĐK-TĐT và nhấn Ký và gửi" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.65rem;">
+        <strong>Bước 7:</strong> Hệ thống hiện hộp thoại nhập mã PIN → nhập đúng <strong>Mã PIN USB Token</strong> rồi nhấn <strong>OK</strong> (nếu dùng ký từ xa thì xác nhận ký trên ứng dụng ký số).
+      </p>
+
+      <p style="line-height: 1.7; margin-bottom: 1.15rem;">
+        <strong>Bước 8:</strong> Màn hình báo ký điện tử thành công → bấm <strong>OK</strong>. Hệ thống thông báo đã gửi tờ khai đăng ký thay đổi thông tin thành công.
+      </p>
+
+      <h3>3. Lưu ý quan trọng để tránh lỗi khi nộp thuế</h3>
+      <ul style="line-height: 1.78; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Cập nhật đủ cả 2 dịch vụ:</strong> Sau khi xong mục <em>Dịch vụ – Khai thuế điện tử</em>, thực hiện lặp lại y hệt từ <strong>Bước 4 → Bước 8</strong> cho mục <strong>Dịch vụ – Nộp thuế điện tử</strong>.</li>
+        <li><strong>Giữ gọn chứng thư trên tài khoản:</strong> Chỉ nên đăng ký <strong>1 chứng thư số duy nhất</strong> còn hạn cho mỗi dịch vụ Khai thuế và Nộp thuế điện tử.</li>
+        <li>Nếu bấm <em>Thay đổi CKS</em> không nhận Token hoặc gặp lỗi, liên hệ Zalo Vinh <strong>0888 999 637</strong> để được kiểm tra hỗ trợ từ xa.</li>
+      </ul>
+    `
+  },
+  {
     id: 58,
     seriId: "dvc-gdt",
     seriOrder: 1,
