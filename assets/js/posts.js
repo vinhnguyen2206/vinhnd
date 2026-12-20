@@ -2363,15 +2363,15 @@ const DANH_SACH_BAI_VIET = [
     tomTat: "Hướng dẫn chi tiết cách viết Bản cam kết 08/CK-TNCN theo mức giảm trừ gia cảnh mới 15,5 triệu/tháng (186 triệu/năm) và 6,2 triệu/người phụ thuộc, điều kiện áp dụng, ví dụ minh họa và link tải file Word (.docx) chuẩn.",
     noiDungChiTiet: `
       <p style="line-height: 1.7; margin-bottom: 1rem;">
-        Từ kỳ tính thuế năm 2026–2027 (theo <strong>Luật Thuế TNCN số 109/2025/QH15</strong> và <strong>Nghị quyết 110/2025/UBTVQH15</strong>), mức giảm trừ gia cảnh bản thân đã tăng lên <strong>15,5 triệu đồng/tháng (186 triệu đồng/năm)</strong>. Vì vậy, khi cá nhân ký hợp đồng lao động dưới 03 tháng hoặc làm việc thời vụ/khoán việc lập <strong>Bản cam kết Mẫu <code>08/CK-TNCN</code></strong> để tạm thời chưa bị khấu trừ 10% thuế TNCN, con số ước tính tổng thu nhập cả năm điền trên mẫu cũng tăng lên tương ứng từ mốc <strong>186 triệu đồng/năm</strong>.
+        Từ kỳ tính thuế năm 2026–2027 (theo <strong>Luật Thuế TNCN số 109/2025/QH15</strong> và <strong>Nghị quyết 110/2025/UBTVQH15</strong>), mức giảm trừ gia cảnh bản thân đã tăng lên <strong>15,5 triệu đồng/tháng (186 triệu đồng/năm)</strong>. Lưu ý rằng <strong>Thông tư 89/2026/TT-BTC không ban hành mẫu cam kết mới</strong>, nên doanh nghiệp và cá nhân vẫn dùng đúng biểu mẫu nguyên văn <strong>Mẫu số <code>08/CK-TNCN</code> (Phụ lục II Thông tư 80/2021/TT-BTC)</strong> và cập nhật số tiền khai tại chỉ tiêu <code>(*)</code> từ mốc <strong>186 triệu đồng/năm</strong>.
       </p>
 
       <div style="background: linear-gradient(135deg, rgba(8,127,112,0.09), rgba(43,212,174,0.12)); border: 1.5px solid rgba(8,127,112,0.32); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
         <div>
-          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand-dark); font-size: 0.98rem;">📥 Tải File Word Mẫu 08/CK-TNCN (Cập nhật ngưỡng 186 triệu/năm)</p>
-          <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted);">Định dạng <code>.docx</code> chuẩn khổ A4, soạn sẵn ghi chú mức giảm trừ 15,5tr / 6,2tr — mở Word điền thông tin và in ngay.</p>
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand-dark); font-size: 0.98rem;">📥 Tải File Word Mẫu 08/CK-TNCN (Chuẩn nguyên văn TT 80/2021 · Ghi chú 186 triệu)</p>
+          <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted);">Định dạng <code>.docx</code> chuẩn nguyên văn 100% từng chữ theo Phụ lục II Thông tư 80/2021/TT-BTC, cập nhật phần Ghi chú <code>(*)</code> mức 186 triệu / 260,4 triệu.</p>
         </div>
-        <a href="assets/docs/Mau-08-CK-TNCN-Cam-Ket-Thu-Nhap-186-Trieu-2026-2027.docx" download="Mau-08-CK-TNCN-Cam-Ket-Thu-Nhap-186-Trieu-2026-2027.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;">
+        <a href="assets/docs/Mau-08-CK-TNCN-Chuan-TT80-186-Trieu-2026-2027.docx" download="Mau-08-CK-TNCN-Chuan-TT80-186-Trieu-2026-2027.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;">
           <span>⬇️ Tải Mẫu 08/CK-TNCN (.docx)</span>
         </a>
       </div>
@@ -2389,8 +2389,14 @@ const DANH_SACH_BAI_VIET = [
         </li>
       </ul>
 
-      <h3>2. Cách điền số tiền tại chỉ tiêu (*) trên Mẫu 08/CK-TNCN (Năm 2026–2027)</h3>
-      <img src="assets/img/ctkt-tncn/bai6/mau-08-ck-tncn-186tr.jpg" alt="Hình ảnh minh họa Mẫu bản cam kết 08/CK-TNCN điền ngưỡng 186.000.000 đồng năm 2026–2027" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+      <h3>2. Nguyên văn Mẫu 08/CK-TNCN (TT 80/2021) &amp; Cách điền chỉ tiêu (*) năm 2026–2027</h3>
+      <img src="assets/img/ctkt-tncn/bai6/mau-08-ck-tncn-186tr.jpg" alt="Hình ảnh minh họa Mẫu bản cam kết 08/CK-TNCN chuẩn nguyên văn Thông tư 80/2021 điền ngưỡng 186 triệu đồng" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+      <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 0.75rem 0 1.1rem; font-size: 0.9rem; line-height: 1.7;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">📋 Nội dung nguyên văn phần cam kết trong Mẫu 08/CK-TNCN (TT 80/2021/TT-BTC):</p>
+        <p style="margin: 0; font-style: italic; color: var(--text);">
+          “Tôi cam kết rằng, năm .......... tôi có tổng thu nhập từ tiền lương, tiền công thuộc diện phải khấu trừ thuế theo tỷ lệ 10%, nhưng theo ước tính tổng thu nhập trong năm của tôi không quá ..........(*) triệu đồng (ghi bằng chữ..........................................) chưa đến mức phải nộp thuế TNCN. Vì vậy, tôi đề nghị (Tên tổ chức, cá nhân trả thu nhập).......................................... căn cứ vào bản cam kết này để không khấu trừ thuế TNCN khi trả thu nhập cho tôi. Tôi chịu trách nhiệm trước pháp luật về những số liệu đã khai./.”
+        </p>
+      </div>
       <div style="overflow-x: auto; margin: 0.75rem 0 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
         <table style="width: 100%; border-collapse: collapse; min-width: 540px; font-size: 0.9rem;">
           <thead>
@@ -2433,6 +2439,10 @@ const DANH_SACH_BAI_VIET = [
           • Trường hợp phát sinh nhân sự không đủ điều kiện lập cam kết 08 phải khấu trừ 10% và cấp chứng từ điện tử, tham khảo ngay <a href="post.html?id=40"><strong>Bảng giá gói chứng từ TNCN từ 50–1.000 số (EasyPIT 680.000đ, Viettel 544.000đ, Cyberbill giảm 20%) ↗</strong></a>.
         </p>
       </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: Phụ lục II Thông tư 80/2021/TT-BTC &amp; <a href="https://ketoanthienung.net/mau-ban-cam-ket-mau-so-23-ck-tncn-theo-tt-156.htm" target="_blank" rel="noopener">Kế toán Thiên Ưng — Mẫu cam kết thu nhập 08/CK-TNCN mới nhất ↗</a></em>
+      </p>
     `
   },
   {
@@ -2623,12 +2633,21 @@ const DANH_SACH_BAI_VIET = [
 
       <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1.5px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 14px 18px; margin-top: 0.9rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
         <div>
-          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand-dark); font-size: 0.95rem;">📥 Tải File Word Mẫu Thư Xác Nhận Thu Nhập (Dùng ngoài phần mềm)</p>
-          <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">Mẫu chuẩn đầy đủ MST, CCCD, bảng kê thu nhập, BHXH, giảm trừ 15,5tr/6,2tr và số thuế TNCN đã khấu trừ — dùng cho nhân viên quyết toán hoặc vay vốn.</p>
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand-dark); font-size: 0.95rem;">📥 Tải File Word Mẫu Thư Xác Nhận Thu Nhập Chuẩn [01]–[16]</p>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">Chuẩn cấu trúc [01]–[16] dùng cho cá nhân tự quyết toán thuế TNCN 2026–2027 (do TT 80/2021 &amp; TT 89/2026 không còn ban hành mẫu 20/TXN-TNCN).</p>
         </div>
-        <a href="assets/docs/Mau-Thu-Xac-Nhan-Thu-Nhap-TNCN-2026-2027.docx" download="Mau-Thu-Xac-Nhan-Thu-Nhap-TNCN-2026-2027.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+        <a href="assets/docs/Mau-Thu-Xac-Nhan-Thu-Nhap-Chuan-2026-2027.docx" download="Mau-Thu-Xac-Nhan-Thu-Nhap-Chuan-2026-2027.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
           <span>⬇️ Tải Thư Xác Nhận (.docx)</span>
         </a>
+      </div>
+
+      <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 13px 16px; margin-top: 0.85rem; font-size: 0.88rem; line-height: 1.65;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--text);">📋 Kết cấu chuẩn của Thư xác nhận thu nhập (tham khảo để điền đúng):</p>
+        <p style="margin: 0; color: var(--text);">
+          <strong>I. Thông tin tổ chức trả thu nhập:</strong> <code>[01]</code> Tên tổ chức, <code>[02]</code> MST, <code>[03]</code> Địa chỉ, <code>[04]</code> Điện thoại.<br>
+          <strong>II. Thông tin cá nhân có thu nhập:</strong> <code>[05]</code> Họ tên, <code>[06]</code> MST/CCCD, <code>[07]</code> Quốc tịch, <code>[08]/[09]</code> Cư trú / Không cư trú, <code>[10]</code> Điện thoại &amp; Địa chỉ.<br>
+          <strong>III. Xác nhận thu nhập:</strong> <code>[11]</code> Khoản thu nhập, <code>[12]</code> Thời điểm trả thu nhập, <code>[13]</code> Tổng thu nhập chịu thuế, <code>[14]</code> Khoản đóng bảo hiểm bắt buộc, <code>[15]</code> Tổng thu nhập tính thuế, <code>[16]</code> Số thuế TNCN đã khấu trừ → Đại diện hợp pháp ký, ghi rõ họ tên &amp; đóng dấu.
+        </p>
       </div>
 
       <div style="background: rgba(14, 165, 233, 0.08); border: 1px solid rgba(14, 165, 233, 0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
