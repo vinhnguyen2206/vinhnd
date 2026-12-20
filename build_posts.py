@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261218c"
+CACHE_VER = "20261220a"
 OUT_DIR = ROOT / "p"
 
 

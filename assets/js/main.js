@@ -430,6 +430,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Helper for category badge classes
     function getCategoryBadgeClass(category) {
+      if (category.includes("Hải Quan")) return "article-cat-hq";
       if (category.includes("Thuế") || category.includes("dichvucong")) return "article-cat-thue";
       if (category.includes("BHXH")) return "article-cat-bhxh";
       if (category.includes("Hóa đơn")) return "article-cat-hddt";
@@ -437,12 +438,84 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function getCategoryIcon(category) {
+      if (category.includes("Hải Quan")) return "🚢";
       if (category.includes("dichvucong")) return "🌐";
       if (category.includes("Thuế")) return "🏛️";
       if (category.includes("BHXH")) return "🛡️";
       if (category.includes("Hóa đơn")) return "🧾";
       return "🔑";
     }
+
+    function escapeHtmlText(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function normalizeAllCapsTitle(title) {
+      const letters = title.replace(/[^A-Za-zÀ-ỹ]/g, "");
+      if (!letters) return title;
+      const upperCount = (letters.match(/[A-ZÀÁẢÃẠÂẦẤẨẪẬĂẰẮẲẴẶĐÈÉẺẼẸÊỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢÙÚỦŨỤƯỪỨỬỮỰỲÝỶỸỴ]/g) || []).length;
+      if (upperCount / letters.length <= 0.72) return title;
+      const acronyms = new Set(["MST", "BĐS", "DVC", "DVCQG", "TNCN", "BHXH", "VNPT", "USB", "CKS", "VNACCS", "VNeID", "XML", "PDF", "QA", "Zalo", "OA", "HTKK", "I-CA", "VIN-CA", "HILO-CA"]);
+      return title.split(/(\s+)/).map((tok, idx) => {
+        if (/^\s+$/.test(tok)) return tok;
+        if (/^https?:\/\//i.test(tok) || /\.(gov\.vn|vn|com)/i.test(tok)) return tok.toLowerCase();
+        if (acronyms.has(tok.toUpperCase())) return tok.toUpperCase();
+        const lower = tok.toLocaleLowerCase("vi-VN");
+        if (idx === 0) return lower.charAt(0).toLocaleUpperCase("vi-VN") + lower.slice(1);
+        return lower;
+      }).join("");
+    }
+
+    function formatArticleTitle(rawTitle) {
+      const clean = normalizeAllCapsTitle(String(rawTitle || "").trim());
+      const tokenRe = /\(\s*(?:https?:\/\/[^\s)<>]+|(?:[a-z0-9-]+\.)+(?:gov\.vn|vnpt-bhxh\.vn|vn|com)(?:\/[^\s)<>]*)?)\s*\)|https?:\/\/[^\s)<>]+|\b(?:[a-z0-9-]+\.)+(?:gov\.vn|vnpt-bhxh\.vn)(?:\/[^\s)<>]*)?|'[^']{4,110}'|\b(?:Mẫu\s+[A-Za-zÀ-ỹ0-9/-]+|Thông tư\s+\d+\/\d+\/TT-BTC|Thông tư\s+\d+|\d{2}-\d{2}-\d{4}|\d{2}\/\d{2}\/\d{4}|\d-\d-\d{4}|01\/NVT|05-QTT-TNCN|20-ĐKT-TH|I-CA|VIN-CA|HILO-CA)\b/gi;
+      let htmlOut = "";
+      let lastIdx = 0;
+      let m;
+      while ((m = tokenRe.exec(clean)) !== null) {
+        if (m.index > lastIdx) {
+          htmlOut += escapeHtmlText(clean.slice(lastIdx, m.index));
+        }
+        const fullMatch = m[0];
+        if (/^\(/.test(fullMatch)) {
+          const inner = fullMatch.replace(/^\(\s*|\s*\)$/g, "");
+          const disp = inner.replace(/^https?:\/\//i, "").replace(/\/$/, "");
+          htmlOut += `<span class="title-link-chip">🌐 ${escapeHtmlText(disp)}</span>`;
+        } else if (/^https?:\/\//i.test(fullMatch) || /\.(?:gov\.vn|vnpt-bhxh\.vn)/i.test(fullMatch)) {
+          const disp = fullMatch.replace(/^https?:\/\//i, "").replace(/\/$/, "");
+          htmlOut += `<span class="title-link-chip">🌐 ${escapeHtmlText(disp)}</span>`;
+        } else if (fullMatch.startsWith("'") && fullMatch.endsWith("'")) {
+          htmlOut += `<span class="title-error-chip">${escapeHtmlText(fullMatch)}</span>`;
+        } else {
+          htmlOut += `<span class="title-key-hl">${escapeHtmlText(fullMatch)}</span>`;
+        }
+        lastIdx = tokenRe.lastIndex;
+      }
+      if (lastIdx < clean.length) {
+        htmlOut += escapeHtmlText(clean.slice(lastIdx));
+      }
+      return htmlOut;
+    }
+
+    function getArticleTypePill(post) {
+      const t = (post.tieuDe || "").toLowerCase();
+      if (t.includes("lỗi") || t.includes("reset") || t.includes("smart app control") || t.includes("khắc phục")) {
+        return `<span class="article-type-pill">🛠️ Xử lý lỗi</span>`;
+      }
+      if (t.includes("tổng hợp") || t.includes("chính sách")) {
+        return `<span class="article-type-pill">📊 Tổng hợp</span>`;
+      }
+      if (t.includes("thông báo")) {
+        return `<span class="article-type-pill">📢 Thông báo</span>`;
+      }
+      return "";
+    }
+
+    const newestPostIds = new Set(DANH_SACH_BAI_VIET.slice(0, 3).map(p => p.id));
 
     // Render Posts as Compact List Rows
     function renderPosts() {
@@ -499,16 +572,35 @@ document.addEventListener("DOMContentLoaded", () => {
         const seriIcon = post.seriId === "hai-quan" ? "🚢" : (post.seriId === "dvc-gdt" ? "🏛️" : "📂");
         const seriLabel = post.seriId === "dvc-gdt" ? `Bài ${post.seriOrder}` : `Bài ${post.seriOrder}/${seriTotal}`;
         const seriBadgeHtml = post.seriOrder
-          ? `<span class="software-filename-tag" style="color:var(--brand); font-weight:700;">${seriIcon} ${seriLabel}</span>`
+          ? `<span class="article-type-pill" style="color:var(--brand); font-weight:700; border-color:rgba(8,127,112,0.28);">${seriIcon} ${seriLabel}</span>`
+          : "";
+        const postCats = Array.isArray(post.tags) && post.tags.length ? post.tags : [post.chuDe];
+        const catBadgesHtml = postCats.map(cat =>
+          `<span class="article-cat-badge ${getCategoryBadgeClass(cat)}">${getCategoryIcon(cat)} ${escapeHtmlText(cat)}</span>`
+        ).join("");
+        const newBadgeHtml = newestPostIds.has(post.id)
+          ? `<span class="article-new-pill">🔥 Mới</span>`
+          : "";
+        const typePillHtml = getArticleTypePill(post);
+        const formattedTitle = formatArticleTitle(post.tieuDe);
+        const excerptHtml = post.tomTat
+          ? `<p class="article-list-excerpt">${escapeHtmlText(post.tomTat)}</p>`
           : "";
         return `
           <article class="article-list-item">
             <div class="article-list-main">
-              <h3 class="article-list-title" onclick="openPostModal(${post.id})">${post.tieuDe}</h3>
-              <div class="article-list-meta">
+              <div class="article-eyebrow">
+                ${catBadgesHtml}
+                ${newBadgeHtml}
                 ${seriBadgeHtml}
-                <span class="software-filename-tag">📅 ${post.ngayDang}</span>
-                <span class="software-filename-tag">✍️ ${post.tacGia}</span>
+                ${typePillHtml}
+              </div>
+              <h3 class="article-list-title" onclick="openPostModal(${post.id})">${formattedTitle}</h3>
+              ${excerptHtml}
+              <div class="article-list-meta">
+                <span class="article-meta-dot">📅 ${post.ngayDang}</span>
+                <span>·</span>
+                <span class="article-meta-dot">✍️ ${post.tacGia}</span>
               </div>
             </div>
             <div class="article-list-actions">
