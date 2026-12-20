@@ -9,6 +9,7 @@ const CHUYEN_MUC_BAI_VIET = [
   "Hướng dẫn dichvucong.gdt.gov.vn",
   "Hải Quan",
   "Thuế & Kê khai",
+  "Chứng từ TNCN",
   "BHXH & Lao động",
   "BHXH VNPT",
   "Hóa đơn điện tử",
@@ -2186,14 +2187,14 @@ const DANH_SACH_BAO_GIA_CTKT = [
   {
     id: 40,
     nhaCungCap: "Tổng Hợp 3 Nhà Mạng",
-    tieuDe: "Bảng tổng hợp Báo giá Chứng từ khấu trừ thuế TNCN điện tử (Viettel, EasyPIT, Cyberbill 2026)",
+    tieuDe: "Bảng tổng hợp Báo giá Chứng từ khấu trừ thuế TNCN điện tử (Viettel, EasyPIT, Cyberbill 2026–2027)",
     chuDe: "Báo giá Chứng từ khấu trừ thuế TNCN",
-    ngayDang: "08/12/2026",
+    ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/pricing/cover-ctkt.jpg",
-    tomTat: "So sánh nhanh báo giá Chứng từ khấu trừ thuế TNCN điện tử Viettel, EasyPIT (EasyInvoice) và Cyberbill 2026: ưu đãi 15%–20%, gói khởi điểm từ 50 chứng từ.",
+    tomTat: "So sánh nhanh báo giá Chứng từ khấu trừ thuế TNCN điện tử Viettel, EasyPIT (EasyInvoice) và Cyberbill chuẩn Nghị định 254/2026/NĐ-CP & Thông tư 91/2026/TT-BTC: ưu đãi 15%–20%, gói khởi điểm từ 50 chứng từ.",
     noiDungChiTiet: `
-      <p style="font-size: 1.02rem; line-height: 1.65; margin-bottom: 16px;">Theo Nghị định 123/2020/NĐ-CP và Thông tư 78/2021/TT-BTC, tổ chức chi trả thu nhập cấp <strong>Chứng từ khấu trừ thuế TNCN điện tử</strong> thay thế chứng từ giấy. Dưới đây là bảng so sánh 3 nhà cung cấp tiết kiệm và ổn định nhất 2026:</p>
+      <p style="font-size: 1.02rem; line-height: 1.65; margin-bottom: 16px;">Căn cứ <strong>Nghị định 254/2026/NĐ-CP</strong> và <strong>Thông tư 91/2026/TT-BTC</strong> (hiệu lực từ <strong>01/07/2026</strong>, áp dụng cho mùa khấu trừ &amp; quyết toán thuế TNCN <strong>2026–2027</strong>), tổ chức chi trả thu nhập đăng ký sử dụng Mẫu <code>01/ĐKTĐ-CTĐT</code> thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử để phát hành <strong>Chứng từ khấu trừ thuế TNCN điện tử (Mẫu 03/TNCN)</strong> và truyền nhận XML trực tiếp với Cơ quan Thuế. Dưới đây là bảng so sánh 3 nhà cung cấp tiết kiệm và ổn định nhất 2026–2027:</p>
       <div style="overflow-x: auto; margin-bottom: 22px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow-sm);">
         <table style="width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.92rem;">
           <thead>
@@ -2233,6 +2234,11 @@ const DANH_SACH_BAO_GIA_CTKT = [
             </tr>
           </tbody>
         </table>
+      </div>
+      <div style="background: rgba(8, 127, 112, 0.07); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 13px 16px; margin-bottom: 18px; font-size: 0.91rem; line-height: 1.65;">
+        <strong>🧾 Công cụ &amp; Hướng dẫn mùa quyết toán 2026–2027:</strong><br>
+        • Xem trọn bộ <a href="seri-ctkt-tncn.html"><strong>Seri 6 bài hướng dẫn Chứng từ khấu trừ TNCN (NĐ 254/2026 &amp; TT 91/2026) ↗</strong></a> (đăng ký <code>01/ĐKTĐ-CTĐT</code>, lập chứng từ, xử lý sai sót &amp; mẫu <code>08/CK-TNCN</code>).<br>
+        • Kiểm tra mức khấu trừ chuẩn 15,5 triệu/tháng &amp; biểu 5 bậc mới tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
       </div>
       ${renderVendorQuoteCta("Chứng từ khấu trừ thuế TNCN")}
     `
@@ -2343,6 +2349,518 @@ const DANH_SACH_BAO_GIA_CTKT = [
 
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 66,
+    seriId: "ctkt-tncn",
+    seriOrder: 6,
+    seriRole: "Mẫu cam kết 08/CK-TNCN (186tr/năm)",
+    tieuDe: "Hướng dẫn Mẫu cam kết 08/CK-TNCN mới (ngưỡng 186 triệu/năm) & Tải file Word chuẩn 2026–2027",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-seri-ctkt-6.jpg",
+    tomTat: "Hướng dẫn chi tiết cách viết Bản cam kết 08/CK-TNCN theo mức giảm trừ gia cảnh mới 15,5 triệu/tháng (186 triệu/năm) và 6,2 triệu/người phụ thuộc, điều kiện áp dụng, ví dụ minh họa và link tải file Word (.docx) chuẩn.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Từ kỳ tính thuế năm 2026–2027 (theo <strong>Luật Thuế TNCN số 109/2025/QH15</strong> và <strong>Nghị quyết 110/2025/UBTVQH15</strong>), mức giảm trừ gia cảnh bản thân đã tăng lên <strong>15,5 triệu đồng/tháng (186 triệu đồng/năm)</strong>. Vì vậy, khi cá nhân ký hợp đồng lao động dưới 03 tháng hoặc làm việc thời vụ/khoán việc lập <strong>Bản cam kết Mẫu <code>08/CK-TNCN</code></strong> để tạm thời chưa bị khấu trừ 10% thuế TNCN, con số ước tính tổng thu nhập cả năm điền trên mẫu cũng tăng lên tương ứng từ mốc <strong>186 triệu đồng/năm</strong>.
+      </p>
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.09), rgba(43,212,174,0.12)); border: 1.5px solid rgba(8,127,112,0.32); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div>
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand-dark); font-size: 0.98rem;">📥 Tải File Word Mẫu 08/CK-TNCN (Cập nhật ngưỡng 186 triệu/năm)</p>
+          <p style="margin: 0; font-size: 0.86rem; color: var(--text-muted);">Định dạng <code>.docx</code> chuẩn khổ A4, soạn sẵn ghi chú mức giảm trừ 15,5tr / 6,2tr — mở Word điền thông tin và in ngay.</p>
+        </div>
+        <a href="assets/docs/Mau-08-CK-TNCN-Cam-Ket-Thu-Nhap-186-Trieu-2026-2027.docx" download="Mau-08-CK-TNCN-Cam-Ket-Thu-Nhap-186-Trieu-2026-2027.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;">
+          <span>⬇️ Tải Mẫu 08/CK-TNCN (.docx)</span>
+        </a>
+      </div>
+
+      <h3>1. Ngưỡng khấu trừ 10% &amp; 4 điều kiện BẮT BUỘC khi lập Mẫu 08/CK-TNCN</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Về ngưỡng chi trả bị khấu trừ 10%:</strong> Đối với cá nhân cư trú không ký HĐLĐ hoặc ký HĐLĐ dưới 03 tháng (thời vụ, cộng tác viên, thử việc...), trước 01/07/2026 áp dụng ngưỡng khấu trừ từ <strong>2.000.000 đ/lần</strong> (Thông tư 111/2013/TT-BTC); từ <strong>01/07/2026</strong> theo <strong>Luật Thuế TNCN số 109/2025/QH15</strong> và <strong>khoản 2 Điều 50 Nghị định 253/2026/NĐ-CP</strong>, ngưỡng phải khấu trừ 10% được nâng lên <strong>5.000.000 đ/lần trở lên</strong>.</li>
+        <li><strong>4 điều kiện để được làm cam kết tạm không khấu trừ 10%:</strong>
+          <ol style="margin-top: 6px; padding-left: 1.25rem;">
+            <li>Là <strong>cá nhân cư trú</strong> không ký HĐLĐ hoặc ký HĐLĐ dưới 03 tháng;</li>
+            <li><strong>Chỉ có duy nhất một nguồn thu nhập</strong> thuộc diện phải khấu trừ theo tỷ lệ 10% trong năm dương lịch;</li>
+            <li>Đã có <strong>Mã số thuế cá nhân / Số định danh cá nhân (CCCD)</strong> đồng bộ tại thời điểm ký cam kết;</li>
+            <li>Ước tính tổng mức thu nhập chịu thuế cả năm sau khi trừ giảm trừ gia cảnh <strong>chưa đến mức phải nộp thuế</strong> (không vượt quá mức dưới đây).</li>
+          </ol>
+        </li>
+      </ul>
+
+      <h3>2. Cách điền số tiền tại chỉ tiêu (*) trên Mẫu 08/CK-TNCN (Năm 2026–2027)</h3>
+      <img src="assets/img/ctkt-tncn/bai6/mau-08-ck-tncn-186tr.jpg" alt="Hình ảnh minh họa Mẫu bản cam kết 08/CK-TNCN điền ngưỡng 186.000.000 đồng năm 2026–2027" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+      <div style="overflow-x: auto; margin: 0.75rem 0 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 540px; font-size: 0.9rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 10px 12px; text-align: left;">Trường hợp cá nhân</th>
+              <th style="padding: 10px 12px; text-align: left;">Công thức tính mức giảm trừ</th>
+              <th style="padding: 10px 12px; text-align: right;">Số tiền ghi mục (*)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>Không có người phụ thuộc</strong></td>
+              <td style="padding: 10px 12px;">15.500.000đ × 12 tháng</td>
+              <td style="padding: 10px 12px; text-align: right; font-weight: 800; color: var(--brand);">186.000.000 đồng</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
+              <td style="padding: 10px 12px;"><strong>Có 01 người phụ thuộc (đủ 12 tháng)</strong></td>
+              <td style="padding: 10px 12px;">186tr + (6.200.000đ × 12 tháng)</td>
+              <td style="padding: 10px 12px; text-align: right; font-weight: 800; color: var(--brand);">260.400.000 đồng</td>
+            </tr>
+            <tr style="background: #fff;">
+              <td style="padding: 10px 12px;"><strong>Có 02 người phụ thuộc (đủ 12 tháng)</strong></td>
+              <td style="padding: 10px 12px;">186tr + (6.200.000đ × 2 × 12 tháng)</td>
+              <td style="padding: 10px 12px; text-align: right; font-weight: 800; color: var(--brand);">334.800.000 đồng</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. Trách nhiệm quyết toán &amp; Khi nào phải cấp Chứng từ khấu trừ 03/TNCN?</h3>
+      <div style="background: rgba(245, 158, 11, 0.09); border-left: 4px solid #d97706; padding: 14px 18px; border-radius: 10px; margin-bottom: 1.15rem; font-size: 0.93rem; line-height: 1.7;">
+        • <strong>Cá nhân tự chịu trách nhiệm:</strong> Nếu cuối năm tổng thu nhập thực tế vượt ngưỡng đã cam kết (hoặc có thu nhập từ 2 nơi trở lên), cá nhân phải tự quyết toán và nộp bù số thuế TNCN còn thiếu.<br>
+        • <strong>Trách nhiệm của Doanh nghiệp:</strong> Lưu trữ bản cam kết <code>08/CK-TNCN</code> (kèm bản sao CCCD/chứng từ NPT nếu tính thêm NPT) và tổng hợp vào Phụ lục bảng kê khi quyết toán năm. Nếu người lao động <strong>không đủ điều kiện cam kết</strong> (nhận lương 2 nơi, chưa có MST/CCCD...), kế toán <strong>bắt buộc khấu trừ 10%</strong> và xuất <a href="post.html?id=64"><strong>Chứng từ khấu trừ thuế TNCN 03/TNCN ↗</strong></a> khi có yêu cầu.
+      </div>
+
+      <div style="background: rgba(14, 165, 233, 0.08); border: 1px solid rgba(14, 165, 233, 0.28); border-radius: 12px; padding: 15px 18px;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #0369a1;">🧮 Kiểm tra thuế TNCN &amp; Chuẩn bị gói Chứng từ khấu trừ dự phòng</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Tính nhanh cá nhân có bị vượt ngưỡng chịu thuế 186 triệu hay không tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.<br>
+          • Trường hợp phát sinh nhân sự không đủ điều kiện lập cam kết 08 phải khấu trừ 10% và cấp chứng từ điện tử, tham khảo ngay <a href="post.html?id=40"><strong>Bảng giá gói chứng từ TNCN từ 50–1.000 số (EasyPIT 680.000đ, Viettel 544.000đ, Cyberbill giảm 20%) ↗</strong></a>.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 65,
+    seriId: "ctkt-tncn",
+    seriOrder: 5,
+    seriRole: "Xử lý chứng từ lập sai (MISA)",
+    tieuDe: "Cách xử lý Chứng từ khấu trừ thuế TNCN đã lập sai trên MISA AMIS (Điều 20 Thông tư 91/2026/TT-BTC)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-seri-ctkt-5.jpg",
+    tomTat: "Xử lý dứt điểm chứng từ khấu trừ thuế TNCN lập sai trên MISA AMIS theo Nghị định 254/2026/NĐ-CP & Điều 20 Thông tư 91/2026/TT-BTC: phân biệt Thông báo sai sót 04/SS-CTĐT và Lập chứng từ thay thế (kèm đầy đủ ảnh thao tác từng bước).",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1.5px solid rgba(239, 68, 68, 0.35); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #991b1b;">⚠️ QUY TẮC SỐNG CÒN THEO ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Kể từ <strong>01/07/2026</strong>, chứng từ khấu trừ thuế TNCN điện tử lập mới <strong>KHÔNG CÒN hình thức lập chứng từ điều chỉnh</strong> (tăng/giảm như hóa đơn). Tùy lỗi sai nặng hay nhẹ, kế toán chỉ xử lý theo <strong>1 trong 2 cách</strong>: gửi <strong>Thông báo sai sót Mẫu <code>04/SS-CTĐT</code></strong> hoặc <strong>Lập chứng từ điện tử thay thế</strong>.
+        </p>
+      </div>
+
+      <div style="margin: 0.75rem 0 1.25rem; border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.06);">
+        <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.87rem; line-height: 1.6;">
+          <thead>
+            <tr>
+              <th colspan="2" style="background: #7f1d1d; color: #fff; padding: 11px 14px; text-align: center; font-size: 0.95rem; letter-spacing: 0.01em;">
+                MA TRẬN XỬ LÝ CHỨNG TỪ KHẤU TRỪ LẬP SAI (ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC)
+              </th>
+            </tr>
+            <tr>
+              <td colspan="2" style="background: #fef2f2; color: #991b1b; padding: 9px 14px; text-align: center; font-weight: 700; border-bottom: 1.5px solid #fecaca;">
+                ⚠️ NGUYÊN TẮC MỚI: TỪ 01/07/2026, TT 91/2026 KHÔNG CÒN CHỨNG TỪ ĐIỀU CHỈNH CHO CHỨNG TỪ LẬP MỚI!
+              </td>
+            </tr>
+            <tr>
+              <th style="width: 50%; background: #e0f2fe; color: #0369a1; padding: 10px 12px; text-align: left; border-right: 1px solid #cbd5e1; border-bottom: 1.5px solid #bae6fd; word-wrap: break-word;">
+                TRƯỜNG HỢP 1: SAI TÊN, ĐỊA CHỈ, SĐT, SỐ TIỀN BẰNG CHỮ
+              </th>
+              <th style="width: 50%; background: #fef3c7; color: #92400e; padding: 10px 12px; text-align: left; border-bottom: 1.5px solid #fde68a; word-wrap: break-word;">
+                TRƯỜNG HỢP 2: SAI MST / CCCD, SỐ TIỀN, THUẾ KHẤU TRỪ
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #ffffff;">
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-right: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> ĐÚNG Mã số thuế / CCCD và ĐÚNG số tiền bằng số.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> <strong>KHÔNG</strong> lập lại chứng từ mới.</p>
+                <p style="margin: 0 0 6px;"><strong>• Thao tác MISA:</strong> Xử lý chứng từ → Thông báo CTĐT đã lập sai → Lập thông báo (<strong>Mẫu 04/SS-CTĐT</strong>) → Lưu &amp; Ký nộp.</p>
+                <p style="margin: 0 0 6px;"><strong>• Kiểm tra:</strong> Lịch sử truyền nhận báo <em>“Tiếp nhận”</em> → Gửi NNT.</p>
+                <p style="margin: 0; color: #b91c1c;"><strong>• Cảnh báo:</strong> CQT đã Tiếp nhận thì <strong>KHÔNG thể xóa/thu hồi</strong>.</p>
+              </td>
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Áp dụng:</strong> Tất cả sai sót trọng yếu còn lại ngoài Trường hợp 1.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> Bắt buộc <strong>LẬP CHỨNG TỪ ĐIỆN TỬ THAY THẾ</strong>.</p>
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> Chứng từ gốc đang ở trạng thái <em>“Đã phát hành”</em> và trạng thái CQT là <em>“Chứng từ hợp lệ”</em>.</p>
+                <p style="margin: 0;"><strong>• Thao tác MISA:</strong> Xử lý chứng từ → Thay thế chứng từ → Chọn chứng từ sai → Nhập <em>Lý do thay thế</em> → Sửa đúng → <strong>Lưu &amp; Phát hành</strong>.</p>
+              </td>
+            </tr>
+            <tr style="background: #f8fafc;">
+              <td colspan="2" style="padding: 10px 14px; font-size: 0.84rem; color: #334155;">
+                <strong>Ngoại lệ:</strong> Chỉ những chứng từ <strong>ĐÃ TỪNG ĐIỀU CHỈNH</strong> trước khi TT 91/2026 có hiệu lực mới được tiếp tục lập Điều chỉnh lần sau. Chứng từ thay thế lập sai → phải lập Chứng từ thay thế tiếp.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>1. Trường hợp 1: Sai Tên, Địa chỉ, SĐT, Số tiền bằng chữ → Gửi Thông báo 04/SS-CTĐT</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">
+        Áp dụng khi chứng từ <strong>ĐÚNG Mã số thuế / Số định danh cá nhân (CCCD) và ĐÚNG số tiền bằng số</strong>, chỉ sai sót tên, địa chỉ, email, SĐT hoặc số tiền bằng chữ (Khoản 1 Điều 20 Thông tư 91/2026/TT-BTC). Không lập lại chứng từ mới.
+      </p>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>Bước 1:</strong> Vào phân hệ <strong>Xử lý chứng từ → Thông báo CTĐT đã lập sai → nhấn Lập thông báo</strong>:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c1-1-thong-bao-sai-sot.jpg" alt="Vào Xử lý chứng từ, chọn Thông báo CTĐT đã lập sai và nhấn Lập thông báo" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 2:</strong> Chọn loại thông báo <em>Thông báo của NNT</em>, nhấn <strong>+ Chọn chứng từ</strong> bị sai sót và nhập <strong>Lý do lập thông báo</strong>:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c1-2-chon-chung-tu-sai.jpg" alt="Chọn chứng từ sai sót và nhập lý do lập thông báo 04/SS-CTDT" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 3:</strong> Kiểm tra lại nội dung Mẫu <code>04/SS-CTĐT</code> → nhấn <strong>Lưu &amp; Ký nộp</strong> bằng USB Token tới Cơ quan Thuế:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c1-3-luu-ky-nop-04ss.jpg" alt="Nhấn Lưu và Ký nộp thông báo sai sót Mẫu 04/SS-CTĐT lên Cơ quan Thuế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 4:</strong> Nhấn <strong>Xem lịch sử truyền nhận</strong> theo dõi đến khi CQT phản hồi trạng thái <strong>“Tiếp nhận”</strong> (lưu ý: đã tiếp nhận thì không thể xóa hay thu hồi):</p>
+      <img src="assets/img/ctkt-tncn/bai5/c1-4-xem-lich-su-tiep-nhan.jpg" alt="Theo dõi lịch sử truyền nhận thấy trạng thái Cơ quan Thuế Tiếp nhận" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 5:</strong> Gửi thông báo sai sót qua Email cho người nộp thuế (gửi từng thông báo hoặc tích chọn gửi hàng loạt):</p>
+      <img src="assets/img/ctkt-tncn/bai5/c1-5-gui-tb-nnt-don-le.jpg" alt="Gửi từng thông báo CTĐT đã lập sai đến người nộp thuế qua Email" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai5/c1-6-gui-tb-nnt-hang-loat.jpg" alt="Tích chọn nhiều dòng để gửi hàng loạt thông báo sai sót cho người nộp thuế" class="post-img-step">
+
+      <h3>2. Trường hợp 2: Sai MST/CCCD, Số tiền thu nhập, Thuế khấu trừ → Lập Chứng từ thay thế</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">
+        Áp dụng cho toàn bộ các sai sót trọng yếu còn lại (Khoản 2 Điều 20 TT 91/2026/TT-BTC). <strong>Điều kiện:</strong> Chứng từ gốc đang ở trạng thái <strong>Đã phát hành</strong> và kết quả truyền CQT là <strong>Chứng từ hợp lệ</strong>.
+      </p>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>Bước 1:</strong> Vào <strong>Xử lý chứng từ → Thay thế chứng từ → nhấn Lập chứng từ thay thế</strong>:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c2-1-thay-the-chung-tu.jpg" alt="Vào Xử lý chứng từ, chọn Thay thế chứng từ và nhấn Lập chứng từ thay thế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 2:</strong> Chọn đúng chứng từ đã lập sai cần thay thế → nhấn <strong>Đồng ý</strong>:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c2-2-chon-chung-tu-thay-the.jpg" alt="Chọn chứng từ đã lập sai và nhấn Đồng ý để tạo chứng từ thay thế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 3:</strong> Nhập <strong>Lý do thay thế</strong> (ví dụ: sai số định danh cá nhân, sai số thuế khấu trừ...) và sửa lại toàn bộ thông tin đúng:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c2-3-nhap-ly-do-thay-the.jpg" alt="Nhập lý do thay thế và điền lại thông tin đúng trên chứng từ thay thế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 4:</strong> Nhấn <strong>Lưu &amp; Phát hành</strong> để ký số cấp chứng từ thay thế và tự động truyền lên Cơ quan Thuế:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c2-4-luu-phat-hanh-thay-the.jpg" alt="Nhấn Lưu và Phát hành để ký số gửi chứng từ thay thế lên Cơ quan Thuế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 5:</strong> Theo dõi trạng thái truyền nhận tại danh sách và mục <strong>Xem lịch sử truyền nhận</strong> đến khi CQT báo hợp lệ:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c2-5-theo-doi-trang-thai.jpg" alt="Theo dõi trạng thái chứng từ thay thế trên danh sách chứng từ" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai5/c2-6-lich-su-truyen-nhan.jpg" alt="Mở Xem lịch sử truyền nhận kiểm tra kết quả CQT chấp nhận chứng từ thay thế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 6:</strong> Nhấn <strong>Gửi chứng từ</strong> (lẻ từng người hoặc tích chọn nhiều dòng để gửi hàng loạt) qua Email cho người lao động:</p>
+      <img src="assets/img/ctkt-tncn/bai5/c2-7-gui-chung-tu-thay-the.jpg" alt="Nhấn Gửi chứng từ trên từng dòng để gửi chứng từ thay thế cho NNT" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai5/c2-8-gui-hang-loat-thay-the.jpg" alt="Tích chọn nhiều dòng để gửi hàng loạt chứng từ thay thế qua Email" class="post-img-step">
+
+      <div style="background: rgba(245, 158, 11, 0.09); border-left: 4px solid #d97706; padding: 13px 16px; border-radius: 10px; margin-bottom: 1.25rem;">
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          <strong>🔎 2 tình huống hay nhầm cần tránh:</strong><br>
+          • Nếu <strong>chứng từ thay thế vẫn tiếp tục bị sai</strong> → bắt buộc phải lập tiếp một <strong>chứng từ thay thế mới</strong> (không chuyển sang làm 04/SS-CTĐT hay điều chỉnh).<br>
+          • Ngoại lệ duy nhất được dùng luồng <strong>Điều chỉnh chứng từ</strong> trên MISA là các chứng từ cũ đã từng bị điều chỉnh từ giai đoạn trước khi Thông tư 91 có hiệu lực và cần điều chỉnh tiếp.
+        </p>
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Mẹo tối ưu số lượng chứng từ mùa quyết toán</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          Mỗi lần phát hành <strong>chứng từ thay thế</strong> đều tính trừ thêm <strong>01 số chứng từ</strong> trong gói tài nguyên đã mua. Doanh nghiệp nên rà lại chính xác số thuế phải nộp bằng <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a> trước khi xuất thay thế, đồng thời dự trù dư số hoặc tham khảo <a href="post.html?id=40"><strong>Bảng giá gói chứng từ TNCN linh hoạt từ 50–1.000 số (EasyPIT 680.000đ, Viettel 544.000đ, Cyberbill giảm 20%) ↗</strong></a> để tránh gián đoạn sát hạn 31/03.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://helpamis.misa.vn/amis-thue-tncn/kb/nghi-dinh-254-2026-nd-cp-va-thong-tu-91-2026-tt-btc-xu-ly-chung-tu-khau-tru-thue-tncn-da-lap-sai/" target="_blank" rel="noopener">MISA AMIS KB — Xử lý chứng từ lập sai theo NĐ 254/2026 &amp; TT 91/2026 ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 64,
+    seriId: "ctkt-tncn",
+    seriOrder: 4,
+    seriRole: "Lập & phát hành trên MISA",
+    tieuDe: "Hướng dẫn lập, phát hành & gửi email Chứng từ khấu trừ thuế TNCN trên MISA AMIS (2026–2027)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-seri-ctkt-4.jpg",
+    tomTat: "Quy trình từng bước lập chứng từ khấu trừ thuế TNCN mẫu 03/TNCN trên MISA AMIS theo Nghị định 254/2026/NĐ-CP & Thông tư 91/2026/TT-BTC kèm đầy đủ ảnh chụp màn hình: lấy Lịch sử thu nhập, ký số Lưu & Phát hành, sửa nháp, gửi Email & lập Thư xác nhận.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Sau khi hoàn tất khởi tạo mẫu ở <a href="post.html?id=63"><strong>Bài 3 ↗</strong></a> và kiểm tra số thuế theo chuẩn 2026–2027 bằng <a href="tinh-thue-tncn.html"><strong>Công cụ Tính thuế TNCN 2027 ↗</strong></a>, kế toán tiến hành lập, ký số phát hành và gửi chứng từ cho người lao động theo từng bước trực quan dưới đây.
+      </p>
+
+      <h3>1. Quy trình 5 bước lập và phát hành chứng từ (Mẫu 03/TNCN)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>Bước 1 — Tạo chứng từ mới:</strong> Vào phân hệ <strong>Chứng từ khấu trừ → Chứng từ → nhấn Lập chứng từ</strong>:</p>
+      <img src="assets/img/ctkt-tncn/bai4/b1-lap-chung-tu.jpg" alt="Vào Chứng từ khấu trừ, chọn Chứng từ và nhấn Lập chứng từ" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 2 — Chọn mẫu chứng từ:</strong> Lựa chọn đúng mẫu đang có trạng thái <em>Sử dụng</em> (hệ thống cho phép dùng nhiều mẫu trong 1 năm):</p>
+      <img src="assets/img/ctkt-tncn/bai4/b2-chon-mau-chung-tu.jpg" alt="Chọn mẫu chứng từ khấu trừ thuế TNCN từ danh sách đã thiết lập" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 3a — Khai báo Người nộp thuế:</strong> Nhấn <strong>Chọn người nộp thuế</strong> từ danh sách có sẵn hoặc bấm biểu tượng dấu <strong>(+)</strong> để thêm mới:</p>
+      <img src="assets/img/ctkt-tncn/bai4/b3a-chon-nguoi-nop-thue.jpg" alt="Nhấn Chọn người nộp thuế từ danh sách đã khai báo" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai4/b3b-them-nguoi-nop-thue.jpg" alt="Hoặc bấm dấu cộng để thêm mới người nộp thuế trực tiếp trên chứng từ" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 3b — Nhập thu nhập &amp; số thuế:</strong> Chọn <strong>Chọn lịch sử thu nhập</strong> để kéo tự động từ bảng lương hoặc nhập tay trực tiếp tại khung <em>Thông tin thuế TNCN khấu trừ</em>:</p>
+      <img src="assets/img/ctkt-tncn/bai4/b3c-chon-lich-su-thu-nhap.jpg" alt="Nhấn Chọn lịch sử thu nhập và tích chọn kỳ trả thu nhập cần kê khai" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai4/b3d-nhap-tay-thu-nhap.jpg" alt="Hoặc nhập tay đầy đủ các chỉ tiêu từ [13] đến [19] theo Thông tư 91/2026" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 4 — Ký số &amp; Truyền Cơ quan Thuế:</strong> Cắm USB Token chữ ký số → nhấn <strong>Lưu &amp; Phát hành</strong> → nhập mã PIN ký số. Dữ liệu XML truyền thẳng lên CQT và trả trạng thái <em>Hợp lệ</em> hoặc <em>Không hợp lệ</em>:</p>
+      <img src="assets/img/ctkt-tncn/bai4/b4-luu-va-phat-hanh.jpg" alt="Nhấn Lưu và Phát hành để ký số và truyền dữ liệu lên Cơ quan Thuế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;"><strong>Bước 5 — Gửi chứng từ qua Email cho người lao động:</strong> Tích chọn chứng từ trên danh sách nhấn <strong>Gửi email</strong> (hoặc mở chứng từ → bấm <code>...</code> → <strong>Gửi email</strong>):</p>
+      <img src="assets/img/ctkt-tncn/bai4/b5a-gui-email-danh-sach.jpg" alt="Tích chọn chứng từ trên danh sách và nhấn Gửi email" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai4/b5b-gui-email-chi-tiet.jpg" alt="Hoặc mở chi tiết chứng từ, chọn biểu tượng ba chấm và chọn Gửi email" class="post-img-step">
+
+      <h3>2. Cách sửa bản nháp &amp; cập nhật lại Thông tin đơn vị trên chứng từ chưa phát hành</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Khi vừa thay đổi tên/địa chỉ đơn vị tại <strong>Thiết lập (⚙) → Thông tin đơn vị</strong>, mở lại các chứng từ ở trạng thái <em>Chưa phát hành</em> → nhấn <strong>Chỉnh sửa</strong> → nhấn <strong>Cập nhật</strong> để đồng bộ trước khi phát hành:
+      </p>
+      <img src="assets/img/ctkt-tncn/bai4/m2a-chinh-sua-ban-nhap.jpg" alt="Chọn chứng từ chưa phát hành và nhấn Chỉnh sửa" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai4/m2b-cap-nhat-thong-tin.jpg" alt="Nhấn Cập nhật để đồng bộ thông tin đơn vị mới vào bản nháp" class="post-img-step">
+      <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+        <em>* Lưu ý: <strong>Ngày lập chứng từ</strong> là ngày tạo bản nháp ban đầu (không đổi khi sửa), còn <strong>Ngày chứng từ</strong> chính là <strong>Ngày phát hành ký số</strong>.</em>
+      </p>
+
+      <h3>3. Lập Thư xác nhận thu nhập, In &amp; Nhân bản nhanh</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">
+        Tích chọn hàng loạt hoặc nhấn nút <code>...</code> ở cuối mỗi dòng chứng từ để thực hiện: <strong>In</strong>, <strong>Lập thư xác nhận</strong> (cấp kèm cho nhân viên tự quyết toán thuế TNCN) hoặc <strong>Nhân bản</strong> nhanh:
+      </p>
+      <img src="assets/img/ctkt-tncn/bai4/m3-in-thu-xac-nhan-nhan-ban.jpg" alt="Thao tác In, Lập thư xác nhận thu nhập và Nhân bản chứng từ trên MISA AMIS" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1.5px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 14px 18px; margin-top: 0.9rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <div>
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand-dark); font-size: 0.95rem;">📥 Tải File Word Mẫu Thư Xác Nhận Thu Nhập (Dùng ngoài phần mềm)</p>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">Mẫu chuẩn đầy đủ MST, CCCD, bảng kê thu nhập, BHXH, giảm trừ 15,5tr/6,2tr và số thuế TNCN đã khấu trừ — dùng cho nhân viên quyết toán hoặc vay vốn.</p>
+        </div>
+        <a href="assets/docs/Mau-Thu-Xac-Nhan-Thu-Nhap-TNCN-2026-2027.docx" download="Mau-Thu-Xac-Nhan-Thu-Nhap-TNCN-2026-2027.docx" style="display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 9px; background: var(--brand); color: #fff; font-weight: 700; font-size: 0.86rem; text-decoration: none; white-space: nowrap;">
+          <span>⬇️ Tải Thư Xác Nhận (.docx)</span>
+        </a>
+      </div>
+
+      <div style="background: rgba(14, 165, 233, 0.08); border: 1px solid rgba(14, 165, 233, 0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #0369a1;">📌 Gợi ý chuẩn bị gói số chứng từ cho mùa quyết toán</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          Nếu đơn vị đang cần xuất bổ sung gấp chứng từ cho nhân sự nghỉ việc hoặc kiểm tra lại chi phí gia hạn so với các nền tảng khác (<strong>EasyPIT chỉ từ 50 số · Viettel từ 100 số · Cyberbill chiết khấu 20%</strong>), xem nhanh <a href="post.html?id=40"><strong>Bảng so sánh giá Chứng từ khấu trừ TNCN 2026–2027 tại đây ↗</strong></a> hoặc tính lại số thuế khấu trừ chuẩn tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://helpamis.misa.vn/amis-thue-tncn/kb/lap-chung-tu-khau-tru-thue-theo-nghi-dinh-254-2026-nd-cp-va-thong-tu-91-2026-tt-btc/" target="_blank" rel="noopener">MISA AMIS KB — Lập chứng từ khấu trừ thuế NĐ 254/2026 &amp; TT 91/2026 ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 63,
+    seriId: "ctkt-tncn",
+    seriOrder: 3,
+    seriRole: "Khởi tạo mẫu trên MISA",
+    tieuDe: "Hướng dẫn khởi tạo & thiết lập mẫu Chứng từ khấu trừ thuế TNCN trên MISA AMIS (NĐ 254/2026 & TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-seri-ctkt-3.jpg",
+    tomTat: "Hướng dẫn 4 bước khởi tạo, chỉnh sửa và kích hoạt mẫu chứng từ khấu trừ thuế TNCN 03/TNCN theo Nghị định 254/2026/NĐ-CP & Thông tư 91/2026/TT-BTC trên MISA AMIS Thuế TNCN kèm 8 ảnh hướng dẫn chi tiết từng thao tác.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Trước khi xuất chứng từ mới cho kỳ quyết toán, doanh nghiệp cần thiết lập và kích hoạt đúng <strong>Mẫu chứng từ khấu trừ <code>03/TNCN</code> chuẩn Nghị định 254/2026/NĐ-CP &amp; Thông tư 91/2026/TT-BTC</strong> trên phần mềm AMIS Thuế TNCN (thay thế hoàn toàn các mẫu cũ theo TT 32/2025 hoặc TT 78 trước đây).
+      </p>
+
+      <h3>1. Bước 1: Thiết lập chung (Mẫu số, Ký hiệu CT26xx, Logo, Song ngữ)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Vào phân hệ <strong>Chứng từ khấu trừ → Mẫu chứng từ</strong>, nhấp chọn mẫu năm hiện tại theo TT 91/2026 và bấm biểu tượng cây bút <strong>Chỉnh sửa</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/bai3/b1-1-mau-chung-tu.jpg" alt="Vào Chứng từ khấu trừ, tab Mẫu chứng từ và bấm biểu tượng cây bút Chỉnh sửa" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        Tại tab <strong>Thiết lập chung</strong>: chỉnh <em>Ký hiệu</em> (giữ 4 ký tự đầu <code>CT26</code> + tự đặt 2 ký tự cuối như <code>CT26CV</code> — đủ 6 ký tự chuẩn Phụ lục II TT 91/2026), chọn <em>Ngôn ngữ</em> (Tiếng Việt hoặc Song ngữ Việt – Anh), tải lên <strong>Logo công ty</strong> (PDF/PNG), đơn vị tiền tệ và font chữ:
+      </p>
+      <img src="assets/img/ctkt-tncn/bai3/b1-2-thiet-lap-chung.jpg" alt="Thiết lập chung Mẫu chứng từ 03/TNCN: Ký hiệu, Ngôn ngữ, Logo và Phông chữ" class="post-img-step">
+
+      <h3>2. Bước 2: Thiết lập khung viền, hình nền &amp; chữ chìm</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Chuyển sang tab <strong>Hình nền</strong> để tùy chỉnh thẩm mỹ đặc trưng riêng cho đơn vị (bạn có thể chọn mẫu khung viền, đổi màu, chèn hình nền hoặc chữ chìm watermark):
+      </p>
+      <img src="assets/img/ctkt-tncn/bai3/b2-1-khung-vien-hinh-nen.jpg" alt="Mở giao diện Thiết lập khung viền và hình nền trên mẫu chứng từ" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai3/b2-2-chon-khung-vien.jpg" alt="Chọn mẫu khung viền và đổi màu khung viền chứng từ" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai3/b2-3-chon-hinh-nen.jpg" alt="Thiết lập hình nền hoặc tạo chữ chìm bảo mật cho chứng từ" class="post-img-step">
+
+      <h3>3. Bước 3: Thiết lập nội dung &amp; chỉ tiêu</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Chuyển sang tab <strong>Nội dung</strong> để kiểm tra 19 chỉ tiêu chuẩn Thông tư 91/2026, bật/tắt <strong>Ẩn/hiện</strong> hoặc bấm <strong>+ Thêm chỉ tiêu</strong> (nếu cần), và căn chỉnh phông chữ/vị trí nhãn dữ liệu:
+      </p>
+      <img src="assets/img/ctkt-tncn/bai3/b3-1-thiet-lap-noi-dung.jpg" alt="Thiết lập ẩn hiện hoặc thêm mới chỉ tiêu trên tab Nội dung" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/bai3/b3-2-chinh-font-mau-nhan.jpg" alt="Chỉnh phông chữ, màu chữ và vị trí nhãn dữ liệu trên chứng từ" class="post-img-step">
+
+      <h3>4. Bước 4: Lưu &amp; Bật trạng thái “Sử dụng” mẫu chứng từ</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Sau khi hoàn tất chỉnh sửa, nhấn nút <strong>Lưu &amp; Sử dụng</strong> để chuyển trạng thái mẫu sang <strong>Đang sử dụng</strong> thì mẫu mới xuất hiện khi lập chứng từ:
+      </p>
+      <img src="assets/img/ctkt-tncn/bai3/b4-bat-trang-thai-su-dung.jpg" alt="Nhấn Lưu và Sử dụng để kích hoạt mẫu chứng từ 03/TNCN" class="post-img-step">
+
+      <h3>5. 4 lỗi thường gặp &amp; lưu ý thực chiến khi khởi tạo mẫu trên MISA</h3>
+      <div style="background: rgba(245, 158, 11, 0.09); border-left: 4px solid #d97706; padding: 14px 18px; border-radius: 10px; margin-bottom: 1.25rem;">
+        <ul style="margin: 0; padding-left: 1.2rem; line-height: 1.75; font-size: 0.94rem;">
+          <li><strong>Không cần bấm “+ Thêm mới” nếu đã có mẫu TT 91:</strong> Khi chuyển sang quy định mới, MISA đã tự nâng cấp mẫu (giữ lại logo, tên đơn vị, font, khung viền cũ) và ngừng mẫu TT 32/2025 cũ — kế toán chỉ cần nhấp đúp chuột hoặc bấm <em>Chỉnh sửa</em> trên dòng mẫu năm hiện hành.</li>
+          <li><strong>Không thấy mẫu khi Lập chứng từ?</strong> Nguyên nhân phổ biến nhất là quên chưa nhấn <strong>Lưu &amp; Sử dụng</strong> (đang ở trạng thái Ngừng sử dụng).</li>
+          <li><strong>Có thể dùng nhiều mẫu trong 1 năm:</strong> Doanh nghiệp được phép khởi tạo và kích hoạt song song nhiều mẫu ký hiệu khác nhau (VD: mẫu riêng cho nhân viên Việt Nam, mẫu song ngữ cho lao động nước ngoài).</li>
+          <li><strong>Chủ động thiết kế trước khi được CQT duyệt tờ khai:</strong> Kế toán có thể tùy biến sẵn Logo, viền, ngôn ngữ ngay cả trong lúc chờ Cơ quan Thuế duyệt tờ khai <code>01/ĐKTĐ-CTĐT</code>.</li>
+        </ul>
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Lựa chọn tiết kiệm cho doanh nghiệp phát sinh ít chứng từ</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          Nếu công ty chỉ cần cấp từ <strong>20–100 chứng từ TNCN/năm</strong>, thay vì duy trì gói lớn chi phí cao hàng năm, anh/chị có thể cân nhắc các gói nhỏ khởi điểm <strong>50 số (EasyPIT 680.000đ)</strong> hoặc <strong>100 số (Viettel 544.000đ)</strong> chuẩn TT 91/2026/TT-BTC — xem chi tiết tại <a href="post.html?id=40"><strong>Bảng so sánh báo giá 3 nhà cung cấp tại đây ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://helpamis.misa.vn/amis-thue-tncn/kb/thiet-lap-mau-chung-tu-khau-tru-thue-theo-nghi-dinh-254-2026-nd-cp-va-thong-tu-91-2026-tt-btc/" target="_blank" rel="noopener">MISA AMIS KB — Thiết lập mẫu chứng từ khấu trừ theo NĐ 254/2026 &amp; TT 91/2026 ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 62,
+    seriId: "ctkt-tncn",
+    seriOrder: 2,
+    seriRole: "Mẫu tờ khai 01/ĐKTĐ-CTĐT",
+    tieuDe: "Mẫu Tờ khai đăng ký sử dụng Chứng từ khấu trừ thuế TNCN điện tử (01/ĐKTĐ-CTĐT) & Thủ tục nộp",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-seri-ctkt-2.jpg",
+    tomTat: "Hướng dẫn chi tiết cách điền Mẫu 01/ĐKTĐ-CTĐT (Phụ lục III Thông tư 91/2026/TT-BTC) qua tổ chức cung cấp dịch vụ hóa đơn điện tử kèm ảnh mẫu chuẩn, so sánh điểm mới so với NĐ 70/2025 và quy trình nhận 01/TB-ĐKĐT trong 01 ngày làm việc.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Theo <strong>Điều 17 Thông tư 91/2026/TT-BTC</strong>, trước khi được phép phát hành chứng từ khấu trừ thuế TNCN điện tử (hoặc khi có thay đổi thông tin), doanh nghiệp bắt buộc phải lập và nộp <strong>Tờ khai Mẫu <code>01/ĐKTĐ-CTĐT</code></strong> (ban hành kèm Phụ lục III Thông tư 91/2026/TT-BTC) tới Cơ quan Thuế quản lý.
+      </p>
+
+      <h3>1. Điểm mới của Mẫu 01/ĐKTĐ-CTĐT (TT 91/2026) so với mẫu cũ (NĐ 70/2025)</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Mục 2 (Loại hình sử dụng):</strong> Bỏ ô tích riêng <em>“Chứng từ điện tử khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng TMĐT, nền tảng số”</em> của NĐ 70/2025; doanh nghiệp tích chọn chuẩn mục <strong>“Chứng từ điện tử khấu trừ thuế thu nhập cá nhân”</strong>.</li>
+        <li><strong>Mục 3 (Hình thức gửi dữ liệu):</strong> Tích chọn gửi dữ liệu <strong>thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử</strong> để phần mềm tự động truyền nhận chứng từ điện tử chuẩn XML trực tiếp với Cơ quan Thuế.</li>
+      </ul>
+
+      <h3>2. Hình ảnh Mẫu 01/ĐKTĐ-CTĐT &amp; Cách điền chuẩn từng mục</h3>
+      <img src="assets/img/ctkt-tncn/bai2/mau-01-dktd-ctdt-tt91.jpg" alt="Mẫu Tờ khai đăng ký sử dụng chứng từ điện tử khấu trừ thuế TNCN 01/ĐKTĐ-CTĐT theo Thông tư 91/2026/TT-BTC" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+      <ol style="line-height: 1.78; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Hình thức tờ khai &amp; Thông tin chung:</strong> Tích chọn <code>[x] Đăng ký mới</code> (nếu lần đầu áp dụng theo TT 91 hoặc mới thành lập) hoặc <code>[x] Thay đổi thông tin</code> (khi đổi tên công ty, đổi nhà cung cấp phần mềm hoặc gia hạn/thay USB Token mới). Điền đủ Tên NNT, MST, Cơ quan thuế quản lý, Người liên hệ, Điện thoại, Email nhận thông báo.</li>
+        <li><strong>Mục 1 — Đối tượng phát hành:</strong> Tích chọn <strong>Tổ chức, cá nhân phát hành</strong>.</li>
+        <li><strong>Mục 2 — Loại hình sử dụng:</strong> Tích chọn <strong>Chứng từ điện tử khấu trừ thuế thu nhập cá nhân</strong>.</li>
+        <li><strong>Mục 3 — Hình thức gửi dữ liệu chứng từ điện tử:</strong> Tích chọn <strong>Thông qua tổ chức cung cấp dịch vụ hóa đơn điện tử</strong> (khi đăng ký sử dụng phần mềm của Viettel, EasyPIT, Cyberbill, MISA...).</li>
+        <li><strong>Mục 4 — Danh sách chứng thư số sử dụng:</strong> Ghi chính xác <strong>Tên tổ chức chứng thực (Viettel-CA, VNPT-CA, BKAV-CA, EasyCA...)</strong>, <strong>Số Serial chứng thư số</strong> đang cắm trên USB Token, thời hạn <em>Từ ngày – Đến ngày</em> và cột hình thức (<em>Thêm mới / Gia hạn / Ngừng sử dụng</em>).</li>
+        <li><strong>Mục 5 (Đăng ký ủy nhiệm lập biên lai):</strong> Bỏ trống nếu doanh nghiệp chỉ sử dụng chứng từ khấu trừ thuế TNCN.</li>
+      </ol>
+
+      <h3>3. Quy trình gửi tờ khai &amp; xử lý khi chậm phản hồi</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Bước 1:</strong> Ký số nộp <code>01/ĐKTĐ-CTĐT</code> ngay trên phần mềm của tổ chức cung cấp dịch vụ hóa đơn điện tử → nhận ngay Thông báo tiếp nhận <strong>Mẫu <code>01/TB-TNĐT</code></strong>.</li>
+        <li><strong>Bước 2:</strong> Trong thời hạn <strong>01 ngày làm việc</strong> kể từ ngày nhận, Cơ quan Thuế gửi <strong>Thông báo <code>01/TB-ĐKĐT</code></strong> (Chấp nhận hoặc Không chấp nhận). Chỉ khi có <strong>01/TB-ĐKĐT Chấp nhận</strong> doanh nghiệp mới được phép phát hành chứng từ.</li>
+        <li><strong>Lưu ý khi gia hạn USB Token:</strong> Mỗi lần doanh nghiệp <strong>gia hạn, cấp bù hoặc đổi USB Token</strong> có số Serial mới mà không nộp lại <code>01/ĐKTĐ-CTĐT</code> (Thay đổi thông tin mục 4) thì khi phát hành chứng từ CQT sẽ trả lỗi <em>Chữ ký số chưa đăng ký</em>!</li>
+      </ul>
+
+      <div style="background: rgba(14, 165, 233, 0.08); border: 1px solid rgba(14, 165, 233, 0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #0369a1;">🚀 Chưa có phần mềm để nộp 01/ĐKTĐ-CTĐT? Chọn ngay gói tiết kiệm nhất</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          VinhND hỗ trợ khởi tạo tài khoản, khai mẫu <code>01/ĐKTĐ-CTĐT</code> và canh duyệt <code>01/TB-ĐKĐT</code> trọn gói từ A–Z với <a href="post.html?id=42"><strong>EasyPIT gói 50 số chỉ 680.000đ ↗</strong></a>, <a href="post.html?id=41"><strong>Viettel 100 số 544.000đ ↗</strong></a> hoặc <a href="post.html?id=40"><strong>Bảng so sánh tất cả nhà mạng ↗</strong></a> (ưu đãi 15%–20%).
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://ketoanthienung.net/mau-to-khai-dang-ky-su-dung-chung-tu-khau-tru-thue-tncn-dien-tu.htm" target="_blank" rel="noopener">Kế toán Thiên Ưng — Mẫu tờ khai 01/ĐKTĐ-CTĐT theo Thông tư 91/2026 ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 61,
+    seriId: "ctkt-tncn",
+    seriOrder: 1,
+    seriRole: "Quy định mới NĐ 254 & TT 91",
+    tieuDe: "Quy định mới về Chứng từ khấu trừ thuế TNCN điện tử (Nghị định 254/2026/NĐ-CP & Thông tư 91/2026/TT-BTC)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-seri-ctkt-1.jpg",
+    tomTat: "Tổng hợp đầy đủ quy định mới áp dụng cho mùa quyết toán 2026–2027: Nghị định 254/2026/NĐ-CP & Thông tư 91/2026/TT-BTC (hiệu lực từ 01/07/2026), hình ảnh mẫu 03/TNCN 19 chỉ tiêu, quy tắc ký hiệu CT26AA, thời điểm cấp & trách nhiệm truyền dữ liệu trong ngày.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Bước sang mùa khấu trừ &amp; quyết toán thuế TNCN 2026–2027, toàn bộ quy định về chứng từ khấu trừ thuế TNCN điện tử đã chuyển hẳn từ Nghị định 70/2025 &amp; Thông tư 32/2025 sang <strong>Nghị định 254/2026/NĐ-CP</strong> và <strong>Thông tư 91/2026/TT-BTC</strong> (cùng có hiệu lực từ ngày <strong>01/07/2026</strong>).
+      </p>
+
+      <div class="post-css-tabs" aria-label="Thay đổi cốt lõi chứng từ khấu trừ thuế TNCN từ 01/07/2026">
+        <div class="post-css-tabs-head">THAY ĐỔI CỐT LÕI VỀ CHỨNG TỪ KHẤU TRỪ THUẾ TNCN TỪ 01/07/2026</div>
+        <input type="radio" name="p61_core_tabs" id="p61-tab-1" class="post-css-tab-radio" checked>
+        <input type="radio" name="p61_core_tabs" id="p61-tab-2" class="post-css-tab-radio">
+        <input type="radio" name="p61_core_tabs" id="p61-tab-3" class="post-css-tab-radio">
+        <div class="post-css-tabs-nav">
+          <label for="p61-tab-1" class="post-css-tab-btn">1. Căn cứ pháp lý &amp; Mẫu biểu mới</label>
+          <label for="p61-tab-2" class="post-css-tab-btn">2. Quy tắc Ký hiệu &amp; Đánh số</label>
+          <label for="p61-tab-3" class="post-css-tab-btn">3. 3 trường hợp KHÔNG cấp</label>
+        </div>
+        <div class="post-css-tabs-panels">
+          <div class="post-css-tab-panel">
+            <table class="post-css-tabs-kv">
+              <tr><td>Hiệu lực:</td><td><strong>01/07/2026</strong> (Thay thế Nghị định 70/2025 &amp; Thông tư 32/2025)</td></tr>
+              <tr><td>Văn bản:</td><td><strong>Nghị định 254/2026/NĐ-CP</strong> &amp; <strong>Thông tư 91/2026/TT-BTC</strong></td></tr>
+              <tr><td>Mẫu số:</td><td><strong>03/TNCN</strong> (19 chỉ tiêu — bổ sung khoản mục Tài sản mã hóa, Vàng miếng)</td></tr>
+              <tr><td>Đăng ký:</td><td>Tờ khai <strong>01/ĐKTĐ-CTĐT</strong> (nhận phản hồi CQT trong 01 ngày làm việc)</td></tr>
+              <tr><td>Chuyển CQT:</td><td>Bắt buộc truyền dữ liệu XML lên Cơ quan Thuế <strong>ngay trong ngày lập chứng từ</strong></td></tr>
+            </table>
+          </div>
+          <div class="post-css-tab-panel">
+            <div class="post-css-tabs-code-banner">Mẫu: 03/TNCN &nbsp;|&nbsp; Ký hiệu: CT26AA</div>
+            <table class="post-css-tabs-kv">
+              <tr><td><code>CT</code> (2 ký tự):</td><td>Viết tắt bắt buộc của <em>Chứng từ điện tử</em></td></tr>
+              <tr><td><code>26</code> (2 chữ số):</td><td>Hai chữ số cuối của năm dương lịch lập chứng từ (năm 2026 → <code>26</code>, năm 2027 → <code>27</code>)</td></tr>
+              <tr><td><code>AA</code> (2 ký tự):</td><td>Hai chữ cái doanh nghiệp tự đặt để phân biệt các mẫu chứng từ</td></tr>
+              <tr><td>Số thứ tự:</td><td>Tối đa 8 chữ số Ả-rập, bắt đầu từ số <code>01</code> vào ngày 01/01 hằng năm</td></tr>
+            </table>
+          </div>
+          <div class="post-css-tab-panel">
+            <p style="margin: 0 0 8px; font-weight: 800; color: #92400e;">3 TRƯỜNG HỢP KHÔNG PHẢI CẤP CHỨNG TỪ KHẤU TRỪ (ĐIỀU 24 NĐ 254/2026):</p>
+            <ol style="margin: 0; padding-left: 1.25rem; line-height: 1.75;">
+              <li>Cá nhân <strong>đã ủy quyền quyết toán thuế TNCN</strong> cho tổ chức trả thu nhập quyết toán thay.</li>
+              <li>HĐLĐ từ <strong>03 tháng trở lên</strong> chỉ cấp tối đa <strong>01 chứng từ/năm</strong> (không cấp lẻ từng tháng; trừ trường hợp đã ủy quyền).</li>
+              <li>Đầu tư vốn, chứng khoán, chuyển nhượng vốn, bản quyền, nhượng quyền thương mại, trúng thưởng, thừa kế/quà tặng, <strong>tài sản mã hóa, vàng miếng</strong>... đã khấu trừ tại nguồn.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <h3>1. Mẫu 03/TNCN (19 chỉ tiêu) &amp; Quy tắc ghi Ký hiệu, Số chứng từ mới</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Mẫu chứng từ duy nhất:</strong> <strong>Mẫu số <code>03/TNCN</code></strong> gồm đầy đủ 19 chỉ tiêu từ <code>[01]–[19]</code> theo Khoản 1 Điều 23 Nghị định 254/2026/NĐ-CP. Đáng chú ý có mục <code>[12]</code> ghi <strong>Số định danh cá nhân / CCCD</strong> (nếu chưa có MST) và mục <code>[13]</code> chọn khoản thu nhập theo chuẩn Thông tư 91.</li>
+        <li><strong>Ký hiệu chứng từ (6 ký tự — Phụ lục II TT 91):</strong> Gồm <code>CT</code> + <em>2 chữ số cuối năm lập</em> + <em>2 ký tự chữ doanh nghiệp tự đặt</em> (Ví dụ năm 2026 ghi: <code>03/TNCNCT26AA</code>).</li>
+        <li><strong>Số thứ tự chứng từ:</strong> Ghi bằng chữ số Ả-rập tối đa 8 chữ số, bắt đầu từ số <code>01</code> (hoặc <code>1</code>) vào ngày 01/01 (hoặc ngày bắt đầu dùng) và kết thúc vào ngày 31/12 hằng năm.</li>
+        <li><strong>Định dạng &amp; Chuyển đổi giấy:</strong> Chuẩn XML gồm 2 thành phần (dữ liệu nghiệp vụ + chữ ký số). Bản chuyển đổi ra giấy (Khoản 4 Điều 5 NĐ 254) chỉ có giá trị lưu trữ ghi sổ, xuất trình kiểm tra chứ không dùng để thanh toán/giao dịch.</li>
+      </ul>
+      <img src="assets/img/ctkt-tncn/bai1/mau-03-tncn-tt91.jpg" alt="Hình ảnh minh họa Mẫu Chứng từ khấu trừ thuế TNCN 03/TNCN theo Thông tư 91/2026/TT-BTC" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+
+      <h3>2. Khi nào PHẢI lập &amp; Khi nào KHÔNG phải cấp chứng từ khấu trừ?</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">Theo <strong>Điều 24 Nghị định 254/2026/NĐ-CP</strong>, tổ chức trả thu nhập phải lập chứng từ tại thời điểm khấu trừ thuế và truyền dữ liệu tới cả người nộp thuế lẫn Cơ quan Thuế <strong>ngay trong ngày lập chứng từ</strong> (Điều 29), <strong>TRỪ 3 trường hợp sau</strong>:</p>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Người lao động đã ủy quyền quyết toán thuế TNCN</strong> cho tổ chức trả thu nhập quyết toán thay.</li>
+        <li><strong>Cá nhân ký HĐLĐ từ 03 tháng trở lên:</strong> Tổ chức chỉ cấp <strong>01 chứng từ cho một kỳ tính thuế năm</strong> (không cấp lẻ từng tháng); còn cá nhân không ký HĐLĐ hoặc ký &lt; 03 tháng có thể yêu cầu cấp từng lần khấu trừ hoặc 01 chứng từ cho nhiều lần trong kỳ.</li>
+        <li><strong>Khấu trừ tại nguồn một số khoản thu nhập đặc thù:</strong> Chuyển nhượng chứng khoán, đầu tư vốn, chuyển nhượng vốn, bản quyền, nhượng quyền thương mại, trúng thưởng, thừa kế/quà tặng, <strong>tài sản mã hóa và vàng miếng</strong> — không phải cấp chứng từ khấu trừ.</li>
+      </ol>
+
+      <h3>3. Tình huống hay vướng: Đã ủy quyền quyết toán nhưng sau phát hiện phải tự quyết toán (CV 1296/CT-NVT)</h3>
+      <div style="background: rgba(2, 132, 199, 0.08); border-left: 4px solid #0284c7; padding: 14px 18px; border-radius: 10px; margin-bottom: 1.25rem;">
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.68;">
+          Theo hướng dẫn tại <strong>Công văn 1296/CT-NVT</strong> (ngày 04/03/2026): nếu nhân viên đã ủy quyền và công ty đã quyết toán thay trên <code>05-1/BK-TNCN</code> nhưng sau đó nhân viên phát hiện thuộc diện trực tiếp quyết toán với Cơ quan Thuế → <strong>công ty KHÔNG khai điều chỉnh lại tờ khai quyết toán</strong> mà <strong>cấp bổ sung Chứng từ khấu trừ thuế TNCN</strong> theo đúng số liệu đã quyết toán, đồng thời ghi chú tại góc dưới bên trái chứng từ: <em>“Công ty ... đã quyết toán thuế TNCN thay cho Ông/Bà ... (theo ủy quyền) tại dòng (số thứ tự) ... của Phụ lục Bảng kê 05-1/BK-TNCN”</em>.
+        </p>
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">🧮 Tính lại thuế TNCN &amp; Chọn phần mềm phát hành chuẩn Thông tư 91/2026</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Kiểm tra lại mức khấu trừ mới 2026–2027 (giảm trừ 15,5 triệu/tháng, biểu 5 bậc) trước khi xuất chứng từ tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN Chuẩn 2027 ↗</strong></a>.<br>
+          • Nếu doanh nghiệp cần phần mềm cấp chứng từ điện tử đã nâng cấp sẵn chuẩn <strong>NĐ 254/2026 &amp; TT 91/2026</strong>, tham khảo ngay <a href="post.html?id=40"><strong>Bảng giá Chứng từ khấu trừ TNCN Viettel, EasyPIT &amp; Cyberbill (ưu đãi 15%–20%, gói từ 50 số) ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://ketoanthienung.net/chung-tu-khau-tru-thue-thu-nhap-ca-nhan-dien-tu.htm" target="_blank" rel="noopener">Kế toán Thiên Ưng — Quy định chứng từ khấu trừ thuế TNCN điện tử mới nhất ↗</a></em>
+      </p>
+    `
+  },
   {
     id: 60,
     tieuDe: "Hướng dẫn cập nhật mã BHXH mới trên phần mềm VNPT BHXH phiên bản web https://kekhai.vnpt-bhxh.vn/",
@@ -6311,4 +6829,9 @@ function getSeriHaiQuanPosts() {
 // Helper lấy các bài viết trong Seri dichvucong.gdt.gov.vn đúng thứ tự Bài 1 -> Bài N
 function getSeriDvcGdtPosts() {
   return getSeriPosts("dvc-gdt");
+}
+
+// Helper lấy trọn bộ 6 bài trong Seri Chứng từ khấu trừ thuế TNCN đúng thứ tự Bài 1 -> Bài 6
+function getSeriCtktTncnPosts() {
+  return getSeriPosts("ctkt-tncn");
 }

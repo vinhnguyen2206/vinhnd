@@ -3235,6 +3235,143 @@ details.hq-faq-item[open] .hq-faq-chevron {
   }
 }
 
+/* ================= Pure-CSS Interactive Tabs Inside Articles ================= */
+.post-css-tabs {
+  margin: 0.85rem 0 1.35rem;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  background: var(--paper);
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.post-css-tabs-head {
+  background: #0b1a2b;
+  color: #2bd4ae;
+  font-weight: 800;
+  font-size: 0.94rem;
+  letter-spacing: 0.02em;
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.post-css-tab-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  width: 0;
+  height: 0;
+}
+
+.post-css-tabs-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--bg);
+  border-bottom: 1.5px solid var(--border);
+}
+
+.post-css-tab-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 11px 10px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-right: 1px solid var(--border);
+  border-bottom: 3px solid transparent;
+  transition: var(--transition);
+  line-height: 1.35;
+  user-select: none;
+}
+
+.post-css-tab-btn:last-child {
+  border-right: none;
+}
+
+.post-css-tab-btn:hover {
+  color: var(--brand);
+  background: rgba(8, 127, 112, 0.05);
+}
+
+.post-css-tab-panel {
+  display: none;
+  padding: 16px 18px;
+  font-size: 0.92rem;
+  line-height: 1.68;
+  color: var(--text);
+}
+
+.post-css-tab-radio:nth-of-type(1):checked ~ .post-css-tabs-nav .post-css-tab-btn:nth-of-type(1),
+.post-css-tab-radio:nth-of-type(2):checked ~ .post-css-tabs-nav .post-css-tab-btn:nth-of-type(2),
+.post-css-tab-radio:nth-of-type(3):checked ~ .post-css-tabs-nav .post-css-tab-btn:nth-of-type(3) {
+  background: var(--paper);
+  color: var(--brand);
+  border-bottom-color: var(--brand);
+  font-weight: 800;
+}
+
+.post-css-tab-radio:nth-of-type(1):checked ~ .post-css-tabs-panels > .post-css-tab-panel:nth-of-type(1),
+.post-css-tab-radio:nth-of-type(2):checked ~ .post-css-tabs-panels > .post-css-tab-panel:nth-of-type(2),
+.post-css-tab-radio:nth-of-type(3):checked ~ .post-css-tabs-panels > .post-css-tab-panel:nth-of-type(3) {
+  display: block;
+}
+
+.post-css-tabs-kv {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.post-css-tabs-kv td {
+  padding: 7px 6px;
+  border-bottom: 1px dashed var(--border);
+  vertical-align: top;
+}
+
+.post-css-tabs-kv tr:last-child td {
+  border-bottom: none;
+}
+
+.post-css-tabs-kv td:first-child {
+  width: 145px;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.post-css-tabs-code-banner {
+  background: #0b1a2b;
+  color: #2bd4ae;
+  font-weight: 800;
+  font-size: 0.96rem;
+  text-align: center;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 640px) {
+  .post-css-tabs-nav {
+    grid-template-columns: 1fr;
+  }
+  .post-css-tab-btn {
+    justify-content: flex-start;
+    text-align: left;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 10px 14px;
+  }
+  .post-css-tabs-kv td:first-child {
+    width: 118px;
+    white-space: normal;
+  }
+}
+
+
 
 
 

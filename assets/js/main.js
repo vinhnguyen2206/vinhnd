@@ -440,6 +440,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function getCategoryIcon(category) {
       if (category.includes("Hải Quan")) return "🚢";
       if (category.includes("dichvucong")) return "🌐";
+      if (category.includes("Chứng từ")) return "🧾";
       if (category.includes("Thuế")) return "🏛️";
       if (category.includes("BHXH")) return "🛡️";
       if (category.includes("Hóa đơn")) return "🧾";
@@ -533,7 +534,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return matchCat && matchSearch;
       });
 
-      if (postCurrentCategory === "Hải Quan" || postCurrentCategory === "Hướng dẫn dichvucong.gov.vn") {
+      if (postCurrentCategory === "Hải Quan" || postCurrentCategory === "Hướng dẫn dichvucong.gov.vn" || postCurrentCategory === "Chứng từ TNCN") {
         filtered.sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
       }
 
@@ -569,7 +570,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       postsContainer.innerHTML = pagedItems.map(post => {
         const seriTotal = (post.seriId && typeof getSeriPosts === "function") ? getSeriPosts(post.seriId).length : 5;
-        const seriIcon = post.seriId === "hai-quan" ? "🚢" : (post.seriId === "dvc-gdt" ? "🏛️" : "📂");
+        const seriIcon = post.seriId === "hai-quan" ? "🚢" : (post.seriId === "dvc-gdt" ? "🏛️" : (post.seriId === "ctkt-tncn" ? "🧾" : "📂"));
         const seriLabel = post.seriId === "dvc-gdt" ? `Bài ${post.seriOrder}` : `Bài ${post.seriOrder}/${seriTotal}`;
         const seriBadgeHtml = post.seriOrder
           ? `<span class="article-type-pill" style="color:var(--brand); font-weight:700; border-color:rgba(8,127,112,0.28);">${seriIcon} ${seriLabel}</span>`

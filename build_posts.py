@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261220a"
+CACHE_VER = "20261220d"
 OUT_DIR = ROOT / "p"
 
 
@@ -79,7 +79,7 @@ def load_posts_via_node():
         "const vm=require('vm'), fs=require('fs');"
         "const ctx={}; vm.createContext(ctx);"
         f"vm.runInContext(fs.readFileSync({json.dumps(js_path)},'utf8')"
-        "+ '; this.all=DANH_SACH_TAT_CA_BAI_VIET; this.guides=DANH_SACH_BAI_VIET; this.seriMap={\"dvc-gdt\":getSeriPosts(\"dvc-gdt\"),\"dvc-tncn\":getSeriPosts(\"dvc-tncn\"),\"hai-quan\":getSeriPosts(\"hai-quan\")};', ctx);"
+        "+ '; this.all=DANH_SACH_TAT_CA_BAI_VIET; this.guides=DANH_SACH_BAI_VIET; this.seriMap={\"dvc-gdt\":getSeriPosts(\"dvc-gdt\"),\"dvc-tncn\":getSeriPosts(\"dvc-tncn\"),\"hai-quan\":getSeriPosts(\"hai-quan\"),\"ctkt-tncn\":getSeriPosts(\"ctkt-tncn\")};', ctx);"
         "process.stdout.write(JSON.stringify({all: ctx.all, guides: ctx.guides, seriMap: ctx.seriMap}));"
     )
     res = subprocess.run(
@@ -99,7 +99,7 @@ def rewrite_relative_paths(content_html: str) -> str:
     # Rewrite internal post links href="post.html?id=123" -> href="123.html"
     out = re.sub(r'href="post\.html\?id=(\d+)"', r'href="\1.html"', out)
     # Rewrite top-level page links
-    for page in ["index.html", "bai-viet.html", "phan-mem.html", "seri-dvc-gdt.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
+    for page in ["index.html", "bai-viet.html", "phan-mem.html", "tinh-thue-tncn.html", "seri-ctkt-tncn.html", "seri-dvc-gdt.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
         out = out.replace(f'href="{page}', f'href="../{page}')
     return out
 
@@ -148,6 +148,13 @@ SERI_CONFIGS = {
         "badge_prefix": "🚢 Seri Hải Quan",
         "heading": "🚢 Mục lục Seri: Hải Quan Điện Tử VNACCS — customs.gov.vn",
         "complete_title": "Quay lại trang tổng hợp Seri Hải Quan (6 Bài)",
+    },
+    "ctkt-tncn": {
+        "page": "seri-ctkt-tncn.html",
+        "short_name": "Seri Chứng Từ TNCN (6 Bài)",
+        "badge_prefix": "🧾 Seri Chứng Từ TNCN",
+        "heading": "🧾 Mục lục Seri: Chứng Từ Khấu Trừ Thuế TNCN (NĐ 254 &amp; TT 91)",
+        "complete_title": "Quay lại trang tổng hợp Seri Chứng Từ TNCN (6 Bài)",
     },
 }
 
@@ -834,6 +841,8 @@ def generate_sitemap_and_robots(all_posts: list):
         ("", today, "daily", "1.0"),
         ("bai-viet.html", today, "weekly", "0.9"),
         ("phan-mem.html", today, "weekly", "0.9"),
+        ("tinh-thue-tncn.html", today, "weekly", "0.9"),
+        ("seri-ctkt-tncn.html", today, "weekly", "0.85"),
         ("seri-dvc-gdt.html", today, "weekly", "0.85"),
         ("seri-dvc-tncn.html", today, "monthly", "0.85"),
         ("seri-hai-quan.html", today, "monthly", "0.85"),
