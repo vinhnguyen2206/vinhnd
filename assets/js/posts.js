@@ -2350,6 +2350,138 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 76,
+    tieuDe: "So sánh Chứng từ khấu trừ thuế TNCN trước và sau 01/07/2026 (NĐ 70/2025 & TT 32/2025 vs NĐ 254/2026 & TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-so-sanh-truoc-sau-01072026.jpg",
+    tomTat: "Bảng đối chiếu chi tiết toàn bộ điểm khác biệt về Chứng từ khấu trừ thuế TNCN giữa trước 01/07/2026 (NĐ 70/2025, TT 32/2025) và từ 01/07/2026 (NĐ 254/2026, TT 91/2026, Luật 109/2025, NĐ 253/2026): ký hiệu CT26AA, mã [13] 1–8, xử lý sai sót Điều 20, miễn lập Điều 24 và ngưỡng khấu trừ 5 triệu.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.72; margin-bottom: 1rem;">
+        Từ ngày <strong>01/07/2026</strong>, toàn bộ quy định về quản lý và sử dụng <strong>Chứng từ khấu trừ thuế thu nhập cá nhân (TNCN) điện tử</strong> chính thức chuyển đổi từ <strong>Nghị định 70/2025/NĐ-CP &amp; Thông tư 32/2025/TT-BTC</strong> sang <strong>Nghị định 254/2026/NĐ-CP &amp; Thông tư 91/2026/TT-BTC</strong> — đồng thời gắn với ngưỡng tính thuế mới tại <strong>Luật Thuế TNCN số 109/2025/QH15</strong> và <strong>Nghị định 253/2026/NĐ-CP</strong>. Dưới đây là bảng đối chiếu đầy đủ từng điều khoản để kế toán dễ tra cứu và tránh xuất sai mẫu.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border-left: 4px solid var(--brand); border-radius: 0 12px 12px 0; padding: 13px 17px; margin-bottom: 1.25rem; font-size: 0.93rem; line-height: 1.68;">
+        <strong>📌 Mốc thời gian bắt buộc nhớ:</strong><br>
+        • <strong>Đến hết 30/06/2026:</strong> Áp dụng theo <em>Nghị định 123/2020/NĐ-CP, Nghị định 70/2025/NĐ-CP &amp; Thông tư 32/2025/TT-BTC</em> (ký hiệu có dấu <code>/</code> như <code>CT/25E</code>, <code>CT/26E</code>; ngưỡng vãng lai 10% là 2 triệu đồng/lần).<br>
+        • <strong>Từ 01/07/2026 trở đi:</strong> Áp dụng hoàn toàn theo <em>Nghị định 254/2026/NĐ-CP &amp; Thông tư 91/2026/TT-BTC</em> (ký hiệu 6 ký tự liền <code>CT26AA</code>; không còn chứng từ điều chỉnh cho chứng từ lập mới; ngưỡng vãng lai 10% tăng lên 5 triệu đồng/lần).
+      </div>
+
+      <h3>1. Bảng tổng hợp 9 điểm khác biệt Chứng từ TNCN trước &amp; sau 01/07/2026</h3>
+      <div style="overflow-x: auto; margin-bottom: 1.35rem; border-radius: 12px; border: 1.5px solid #cbd5e1; box-shadow: 0 4px 14px rgba(15,23,42,0.06);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.89rem; line-height: 1.62;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="width: 22%; padding: 11px 12px; text-align: left; border-right: 1px solid rgba(255,255,255,0.15);">Nội dung / Căn cứ</th>
+              <th style="width: 39%; padding: 11px 12px; text-align: left; background: #334155; border-right: 1px solid rgba(255,255,255,0.15);">Trước 01/07/2026<br><span style="font-weight: 500; font-size: 0.8rem; color: #cbd5e1;">(NĐ 70/2025 &amp; TT 32/2025)</span></th>
+              <th style="width: 39%; padding: 11px 12px; text-align: left; background: #0f766e;">Từ 01/07/2026 trở đi<br><span style="font-weight: 500; font-size: 0.8rem; color: #ccfbf1;">(NĐ 254/2026 &amp; TT 91/2026)</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">1. Căn cứ pháp lý chính</td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">NĐ 123/2020/NĐ-CP, <strong>NĐ 70/2025/NĐ-CP</strong> (hiệu lực 01/06/2025) &amp; <strong>TT 32/2025/TT-BTC</strong>.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;"><strong>NĐ 254/2026/NĐ-CP</strong> &amp; <strong>TT 91/2026/TT-BTC</strong> (thay thế NĐ 70/2025 &amp; TT 32/2025 từ 01/07/2026).</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">2. Tờ khai đăng ký sử dụng<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Điều 17 &amp; Phụ lục III TT 91)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Mẫu <code>01/ĐKTĐ-CTĐT</code> theo NĐ 70/2025 có ô tích riêng cho hoạt động <em>“trên nền tảng TMĐT, nền tảng số”</em>.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;">Mẫu <code>01/ĐKTĐ-CTĐT</code> (Phụ lục III TT 91/2026): <strong>bỏ ô tích TMĐT riêng</strong> ở Mục 2, thống nhất tích <em>“Chứng từ điện tử khấu trừ thuế TNCN”</em>; nhận TB <code>01/TB-ĐKĐT</code> trong <strong>01 ngày làm việc</strong>.</td>
+            </tr>
+            <tr style="background: #fff; border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">3. Mẫu chứng từ &amp; Định danh NNT<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Khoản 1 Điều 23 NĐ 254)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Mẫu <code>03/TNCN</code> theo NĐ 70/2025 &amp; TT 32/2025.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;">Chuẩn hóa <strong>Mẫu số <code>03/TNCN</code> (19 chỉ tiêu <code>[01]–[19]</code>)</strong>; chỉ tiêu <code>[12]</code> ghi rõ <strong>Số định danh cá nhân / CCCD</strong> (nếu chưa có MST).</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">4. Cấu trúc Ký hiệu &amp; Đánh số<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Phụ lục II TT 91/2026)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Ký hiệu có dấu <code>/</code> và chữ <code>E</code> (VD: <code>CT/25E</code>, <code>CT/26E</code>).</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;"><strong>6 ký tự liền không có dấu <code>/</code></strong> theo công thức <code>CT + YY + XX</code> (VD: <code>CT26AA</code>, <code>CT26KT</code>; 2 ký tự cuối tự đặt). Số thứ tự tối đa <strong>8 chữ số</strong>, reset từ <code>01</code> ngày 01/01 hằng năm.</td>
+            </tr>
+            <tr style="background: #fff; border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">5. Chỉ tiêu [13] Khoản thu nhập</td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Ô nhập văn bản tự do.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;"><strong>Bắt buộc chọn theo danh mục mã <code>1–8</code></strong> (Tiền lương <code>1</code>, Xổ số <code>2</code>, Bảo hiểm <code>3</code>, Đa cấp <code>4</code>, Sàn TMĐT <code>5</code>, Hợp tác KD <code>6</code>, Môi giới <code>7</code>, Khác theo NĐ 70 <code>8</code>).</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">6. Trường hợp KHÔNG phải cấp chứng từ<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Điều 24 NĐ 254/2026)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Chủ yếu quy định với cá nhân đã ủy quyền quyết toán &amp; HĐLĐ từ 03 tháng trở lên (tối đa 1 tờ/năm).</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;">Giữ nguyên nhóm ủy quyền &amp; HĐLĐ &ge; 3 tháng, đồng thời <strong>bổ sung miễn lập diện rộng</strong> với các khoản đã khấu trừ tại nguồn: chứng khoán, đầu tư vốn, chuyển nhượng vốn, bản quyền, nhượng quyền TM, trúng thưởng, thừa kế/quà tặng, <strong>tài sản mã hóa &amp; vàng miếng</strong>.</td>
+            </tr>
+            <tr style="background: #fff; border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">7. Truyền dữ liệu lên Cơ quan Thuế<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Điều 29 NĐ 254/2026)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Chuyển dữ liệu theo quy chuẩn NĐ 70/2025.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;">Khẳng định rõ tổ chức trả thu nhập phải lập tại thời điểm khấu trừ và <strong>truyền dữ liệu XML tới Cơ quan Thuế ngay trong ngày lập chứng từ</strong>.</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">8. Xử lý chứng từ đã lập sai<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Điều 20 TT 91/2026)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Cho phép cả <strong>Điều chỉnh</strong> (tăng/giảm) và <strong>Thay thế</strong> khi có sai sót.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;"><strong>Chứng từ lập mới KHÔNG CÒN hình thức điều chỉnh!</strong><br>• Sai Tên/Địa chỉ (ĐÚNG MST &amp; tiền) → Gửi <strong>Mẫu <code>04/SS-CTĐT</code> (bảng 8 cột)</strong>.<br>• Sai MST/CCCD hoặc số tiền → Bắt buộc <strong>Lập chứng từ thay thế</strong> (chỉ chứng từ cũ NĐ 123/70 đã điều chỉnh mới được điều chỉnh tiếp).</td>
+            </tr>
+            <tr style="background: #fff;">
+              <td style="padding: 10px 12px; font-weight: 700; border-right: 1px solid #e2e8f0;">9. Ngưỡng khấu trừ 10% &amp; Giảm trừ gắn liền<br><span style="font-weight: 400; font-size: 0.8rem; color: var(--text-muted);">(Luật 109/2025 &amp; NĐ 253/2026)</span></td>
+              <td style="padding: 10px 12px; border-right: 1px solid #e2e8f0;">Vãng lai khấu trừ 10% từ <strong>2.000.000đ/lần</strong> (TT 111/2013); giảm trừ 11tr/tháng (132tr/năm) &amp; 4,4tr/NPT.</td>
+              <td style="padding: 10px 12px; background: #f0fdfa;">Vãng lai nâng lên từ <strong>5.000.000đ/lần</strong> (Khoản 2 Điều 50 NĐ 253/2026); giảm trừ tăng lên <strong>15,5tr/tháng (186tr/năm)</strong> &amp; <strong>6,2tr/NPT</strong> (NQ 110/2025; vẫn dùng nguyên văn <a href="post.html?id=66">Mẫu 08/CK-TNCN ↗</a>).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2. Phân biệt nhanh xử lý sai sót trước &amp; sau 01/07/2026 (Điều 20 TT 91/2026)</h3>
+      <div style="margin: 0.75rem 0 1.25rem; border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden;">
+        <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.88rem; line-height: 1.62;">
+          <thead>
+            <tr>
+              <th style="width: 50%; background: #e0f2fe; color: #0369a1; padding: 10px 12px; text-align: left; border-right: 1px solid #cbd5e1; border-bottom: 1.5px solid #bae6fd;">
+                LOẠI CHỨNG TỪ GỐC BỊ SAI
+              </th>
+              <th style="width: 50%; background: #fef3c7; color: #92400e; padding: 10px 12px; text-align: left; border-bottom: 1.5px solid #fde68a;">
+                CÁCH XỬ LÝ HỢP LỆ TỪ 01/07/2026
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; border-right: 1px solid #cbd5e1;">Chứng từ mới lập theo <strong>NĐ 254/2026 &amp; TT 91/2026</strong> (ký hiệu 6 ký tự như <code>CT26AA</code>, <code>CT26KT</code>)</td>
+              <td style="padding: 10px 12px;">• Sai Tên/Địa chỉ (đúng MST &amp; tiền): gửi <strong>Mẫu <code>04/SS-CTĐT</code></strong>.<br>• Sai MST/CCCD hoặc tiền: chỉ được <strong>Thay thế</strong> (không điều chỉnh).</td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid #e2e8f0;">
+              <td style="padding: 10px 12px; border-right: 1px solid #cbd5e1;">Chứng từ <strong>Gốc / Thay thế</strong> giai đoạn trước (NĐ 123/2020, NĐ 70/2025, ký hiệu <code>CT/25E</code>)</td>
+              <td style="padding: 10px 12px;">Áp dụng tương tự: sai nhẹ gửi <code>04/SS-CTĐT</code>, sai MST/tiền thì lập <strong>Thay thế theo NĐ 254</strong>.</td>
+            </tr>
+            <tr style="background: #fff;">
+              <td style="padding: 10px 12px; border-right: 1px solid #cbd5e1;">Chứng từ <strong>ĐÃ TỪNG ĐIỀU CHỈNH</strong> từ giai đoạn NĐ 123 / NĐ 70 trước 01/07/2026</td>
+              <td style="padding: 10px 12px;">Ngoại lệ duy nhất được phép tiếp tục lập <strong>Điều chỉnh</strong> theo NĐ 254 nếu phát sinh sai sót tiếp.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. Checklist 4 việc kế toán cần rà soát ngay</h3>
+      <ol style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.25rem;">
+        <li><strong>Nộp lại Tờ khai <code>01/ĐKTĐ-CTĐT</code></strong> nếu chuyển đổi phần mềm, gia hạn/đổi USB Token hoặc nâng cấp theo chuẩn TT 91/2026 (<a href="post.html?id=62">Xem mẫu &amp; cách điền tại đây ↗</a>).</li>
+        <li><strong>Khởi tạo dải ký hiệu mới 6 ký tự <code>CT26XX</code></strong> (hoặc <code>CT27XX</code> cho năm mới), ngừng phát hành ký hiệu có dấu <code>/</code> của giai đoạn NĐ 70/2025.</li>
+        <li><strong>Cập nhật đúng mã <code>1–8</code> ở chỉ tiêu <code>[13]</code></strong> khi lập trực tiếp hoặc khi Import file Excel hàng loạt.</li>
+        <li><strong>Cài đặt truyền CQT ngay trong ngày</strong> &amp; sử dụng đúng biểu thuế mới khi xuất chứng từ: kiểm tra nhanh bằng <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.</li>
+      </ol>
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">📚 Xem hướng dẫn thao tác theo từng phần mềm chuẩn NĐ 254/2026 &amp; TT 91/2026</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • <strong>M-Invoice (Trọn bộ 7 bài A–Z):</strong> <a href="post.html?id=69">Bài 1: Tờ khai &amp; CKS ↗</a> · <a href="post.html?id=70">Bài 2: Tạo ký hiệu ↗</a> · <a href="post.html?id=73">Bài 5: Thay thế ↗</a> · <a href="post.html?id=75">Bài 7: Mẫu 04/SS-CTĐT ↗</a><br>
+          • <strong>xCyber Bill:</strong> <a href="post.html?id=67">Lập &amp; phát hành ↗</a> · <a href="post.html?id=68">Thay thế &amp; 04/SS ↗</a> &nbsp;|&nbsp; <strong>MISA AMIS:</strong> <a href="post.html?id=63">Thiết lập mẫu ↗</a> · <a href="post.html?id=65">Xử lý sai sót ↗</a><br>
+          • Cần mua mới hoặc gia hạn gói Chứng từ TNCN đã nâng cấp sẵn TT 91/2026? Xem <a href="post.html?id=40"><strong>Bảng giá tổng hợp Chứng từ TNCN (Viettel, EasyPIT, Cyberbill) ↗</strong></a> hoặc <a href="post.html?id=33"><strong>Ưu đãi M-Invoice -25% (Zalo 0888 999 637) ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Căn cứ pháp lý dẫn chiếu: Nghị định 70/2025/NĐ-CP &amp; Thông tư 32/2025/TT-BTC; Nghị định 254/2026/NĐ-CP (Điều 23, 24, 29); Thông tư 91/2026/TT-BTC (Điều 17, Điều 20, Phụ lục II, Phụ lục III); Luật Thuế TNCN 109/2025/QH15 &amp; Nghị định 253/2026/NĐ-CP (Khoản 2 Điều 50).</em>
+      </p>
+    `
+  },
+  {
     id: 75,
     tieuDe: "Hướng dẫn lập Thông báo chứng từ sai sót Mẫu 04/SS-CTĐT trên M-Invoice (NĐ 254/2026 & TT 91/2026)",
     chuDe: "Thuế & Kê khai",
