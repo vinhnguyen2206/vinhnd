@@ -473,7 +473,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function formatArticleTitle(rawTitle) {
       const clean = normalizeAllCapsTitle(String(rawTitle || "").trim());
-      const tokenRe = /\(\s*(?:https?:\/\/[^\s)<>]+|(?:[a-z0-9-]+\.)+(?:gov\.vn|vnpt-bhxh\.vn|vn|com)(?:\/[^\s)<>]*)?)\s*\)|https?:\/\/[^\s)<>]+|\b(?:[a-z0-9-]+\.)+(?:gov\.vn|vnpt-bhxh\.vn)(?:\/[^\s)<>]*)?|'[^']{4,110}'|\b(?:Mẫu\s+[A-Za-zÀ-ỹ0-9/-]+|Thông tư\s+\d+\/\d+\/TT-BTC|Thông tư\s+\d+|\d{2}-\d{2}-\d{4}|\d{2}\/\d{2}\/\d{4}|\d-\d-\d{4}|01\/NVT|05-QTT-TNCN|20-ĐKT-TH|I-CA|VIN-CA|HILO-CA)\b/gi;
+      const tokenRe = /\(\s*(?:https?:\/\/[^\s)<>]+|(?:[a-z0-9-]+\.)+(?:gov\.vn|vnpt-bhxh\.vn|vn|com)(?:\/[^\s)<>]*)?)\s*\)|https?:\/\/[^\s)<>]+|\b(?:[a-z0-9-]+\.)+(?:gov\.vn|vnpt-bhxh\.vn)(?:\/[^\s)<>]*)?|'[^']{4,110}'|(?<![A-Za-zÀ-ỹ0-9_])(?:Mẫu\s+(?:cam\s+kết\s+)?(?=[A-Za-zÀ-ỹ0-9/-]*\d)[A-Za-zÀ-ỹ0-9/-]+|Nghị\s+định\s+\d+\/\d+(?:\/NĐ-CP)?|NĐ\s+\d+\/\d+(?:\/NĐ-CP)?|Thông\s+tư\s+\d+\/\d+\/TT-BTC|Thông\s+tư\s+\d+|TT\s+\d+\/\d+(?:\/TT-BTC)?|01\/ĐKTĐ-CTĐT|08\/CK-TNCN|04\/SS-CTĐT|03\/TNCN|\d{2}-\d{2}-\d{4}|\d{2}\/\d{2}\/\d{4}|\d-\d-\d{4}|01\/NVT|05-QTT-TNCN|20-ĐKT-TH|I-CA|VIN-CA|HILO-CA)(?![A-Za-zÀ-ỹ0-9_])/gi;
       let htmlOut = "";
       let lastIdx = 0;
       let m;

@@ -2350,6 +2350,576 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 75,
+    tieuDe: "Hướng dẫn lập Thông báo chứng từ sai sót Mẫu 04/SS-CTĐT trên M-Invoice (NĐ 254/2026 & TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-7.jpg",
+    tomTat: "Bài 7/7 Seri Chứng từ TNCN M-Invoice: Xử lý sai Tên, Địa chỉ nhưng ĐÚNG MST & số tiền bằng Mẫu 04/SS-CTĐT — 6 bước chọn chứng từ CTYYXX, ghi lý do, ký gửi CQT và gửi email NNT.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <a href="post.html?id=69">1. Tờ khai &amp; CKS</a> ·
+        <a href="post.html?id=70">2. Tạo ký hiệu</a> ·
+        <a href="post.html?id=71">3. Lập &amp; phát hành</a> ·
+        <a href="post.html?id=72">4. Nhập Excel</a> ·
+        <a href="post.html?id=73">5. Thay thế</a> ·
+        <a href="post.html?id=74">6. Điều chỉnh</a> ·
+        <strong>7. Mẫu 04/SS-CTĐT</strong>
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Theo Điều 20 <strong>Thông tư 91/2026/TT-BTC</strong>, nếu chứng từ khấu trừ thuế TNCN trên <strong>M-Invoice</strong> chỉ bị sai <strong>Tên hoặc Địa chỉ</strong> người nộp thuế nhưng <strong>ĐÚNG MST/CCCD và ĐÚNG số tiền</strong>, doanh nghiệp <strong>không lập chứng từ mới</strong> mà chỉ cần lập <strong>Thông báo sai sót Mẫu <code>04/SS-CTĐT</code></strong> gửi Cơ quan Thuế (CQT).
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1.5px solid rgba(239, 68, 68, 0.35); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #991b1b;">⚠️ QUY TẮC SỐNG CÒN THEO ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Kể từ <strong>01/07/2026</strong>, chứng từ khấu trừ thuế TNCN điện tử lập mới <strong>KHÔNG CÒN hình thức lập chứng từ điều chỉnh</strong> (tăng/giảm như hóa đơn). Tùy lỗi sai nặng hay nhẹ, kế toán chỉ xử lý theo <strong>1 trong 2 cách</strong>: gửi <strong>Thông báo sai sót Mẫu <code>04/SS-CTĐT</code></strong> hoặc <strong>Lập chứng từ điện tử thay thế</strong>.
+        </p>
+      </div>
+
+      <div style="margin: 0.75rem 0 1.25rem; border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.06);">
+        <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.87rem; line-height: 1.6;">
+          <thead>
+            <tr>
+              <th colspan="2" style="background: #7f1d1d; color: #fff; padding: 11px 14px; text-align: center; font-size: 0.95rem; letter-spacing: 0.01em;">
+                MA TRẬN XỬ LÝ CHỨNG TỪ KHẤU TRỪ LẬP SAI (ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC)
+              </th>
+            </tr>
+            <tr>
+              <td colspan="2" style="background: #fef2f2; color: #991b1b; padding: 9px 14px; text-align: center; font-weight: 700; border-bottom: 1.5px solid #fecaca;">
+                ⚠️ NGUYÊN TẮC MỚI: TỪ 01/07/2026, TT 91/2026 KHÔNG CÒN CHỨNG TỪ ĐIỀU CHỈNH CHO CHỨNG TỪ LẬP MỚI!
+              </td>
+            </tr>
+            <tr>
+              <th style="width: 50%; background: #e0f2fe; color: #0369a1; padding: 10px 12px; text-align: left; border-right: 1px solid #cbd5e1; border-bottom: 1.5px solid #bae6fd; word-wrap: break-word;">
+                TRƯỜNG HỢP 1: SAI TÊN, ĐỊA CHỈ, SĐT, SỐ TIỀN BẰNG CHỮ
+              </th>
+              <th style="width: 50%; background: #fef3c7; color: #92400e; padding: 10px 12px; text-align: left; border-bottom: 1.5px solid #fde68a; word-wrap: break-word;">
+                TRƯỜNG HỢP 2: SAI MST / CCCD, SỐ TIỀN, THUẾ KHẤU TRỪ
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #ffffff;">
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-right: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> ĐÚNG Mã số thuế / CCCD và ĐÚNG số tiền bằng số.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> <strong>KHÔNG</strong> lập lại chứng từ mới.</p>
+                <p style="margin: 0 0 6px;"><strong>• Thao tác M-Invoice:</strong> Xử lý sai sót → Thông báo chứng từ sai sót 04/SS → Thêm → Chọn chứng từ → Nhập Lý do &amp; Kiểm tra Loại chứng từ → <strong>Ký và gửi CQT</strong>.</p>
+                <p style="margin: 0 0 6px;"><strong>• Kiểm tra:</strong> CQT tiếp nhận → bấm <em>Xem in</em> (<strong>Mẫu 04/SS-CTĐT</strong>) → <strong>Gửi Email NNT</strong>.</p>
+                <p style="margin: 0; color: #b91c1c;"><strong>• Cảnh báo:</strong> CQT đã Tiếp nhận thì <strong>KHÔNG thể xóa/thu hồi</strong>.</p>
+              </td>
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Áp dụng:</strong> Tất cả sai sót trọng yếu còn lại ngoài Trường hợp 1.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> Bắt buộc <strong>LẬP CHỨNG TỪ ĐIỆN TỬ THAY THẾ</strong>.</p>
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> Chứng từ đã gửi CQT thành công, đang ở trạng thái <em>Gốc (Mới)</em> hoặc <em>Thay thế</em> (NĐ 123, NĐ 70, NĐ 254).</p>
+                <p style="margin: 0;"><strong>• Thao tác M-Invoice:</strong> Chọn chứng từ sai → Nghiệp vụ → Thay thế chứng từ → Nhập <em>Lý do</em> &amp; Sửa đúng → <strong>Lưu &amp; Ký gửi CQT</strong> (<a href="post.html?id=73">Xem Bài 5 ↗</a>).</p>
+              </td>
+            </tr>
+            <tr style="background: #f8fafc;">
+              <td colspan="2" style="padding: 10px 14px; font-size: 0.84rem; color: #334155;">
+                <strong>Ngoại lệ:</strong> Chỉ những chứng từ <strong>ĐÃ TỪNG ĐIỀU CHỈNH</strong> trước khi TT 91/2026 có hiệu lực mới được tiếp tục lập Điều chỉnh lần sau (<a href="post.html?id=74">Xem Bài 6 ↗</a>). Chứng từ thay thế lập sai → phải lập Chứng từ thay thế tiếp.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Các bước lập &amp; gửi Mẫu 04/SS-CTĐT trên M-Invoice</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;"><strong>Bước 1:</strong> Tại thanh menu trái, vào <strong>Xử lý sai sót → Thông báo chứng từ sai sót 04/SS</strong>:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_1.webp" alt="Vào menu Xử lý sai sót chọn Thông báo chứng từ sai sót 04/SS trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 2:</strong> Bấm nút <strong>Thêm</strong> trên thanh công cụ để tạo tờ thông báo sai sót mới:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_2.webp" alt="Bấm Thêm để lập thông báo Mẫu 04/SS mới trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 3:</strong> Tại bảng chi tiết thông báo, bấm nút <strong>Chọn chứng từ</strong>:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_3.webp" alt="Bấm Chọn chứng từ để tìm chứng từ sai sót" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 4:</strong> Chọn đúng <strong>Ký hiệu</strong> và <strong>Số chứng từ</strong> có sai sót cần giải trình, rồi bấm xác nhận:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_4.webp" alt="Chọn Ký hiệu và Số chứng từ sai sót trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5:</strong> Nhập ngắn gọn <strong>Lý do</strong> sai sót/giải trình. Kiểm tra cột <strong>Loại chứng từ áp dụng</strong> — với chứng từ ký hiệu chuẩn <code>CTYYXX</code>, phần mềm tự động chọn đúng <em>"Chứng từ điện tử khấu trừ thuế TNCN theo NĐ 254/2026/NĐ-CP"</em>:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_5.webp" alt="Nhập Lý do và kiểm tra Loại chứng từ áp dụng NĐ 254/2026/NĐ-CP" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 6:</strong> Bấm <strong>Ký và gửi CQT</strong>. Khi trạng thái chuyển sang CQT tiếp nhận, có thể bấm <strong>Xem in</strong> kiểm tra lại bản <code>04/SS-CTĐT</code> và <strong>Gửi Email</strong> thông báo cho người nộp thuế cùng chứng từ gốc:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_6.webp" alt="Bấm Ký và gửi CQT thông báo 04/SS trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_7.webp" alt="Xem in bản thông báo sai sót 04/SS-CTĐT đã ký số" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai6/ct_giaitrinh_8.webp" alt="Gửi email thông báo sai sót 04/SS cho người nộp thuế trên M-Invoice" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Dùng chung Chứng từ TNCN &amp; HĐĐT M-Invoice — Tiết kiệm chi phí đại lý</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Đơn vị đang dùng M-Invoice được hưởng chính sách <strong>mỗi MST chỉ thu 01 khoản phí duy trì kể cả dùng nhiều phân hệ</strong> (theo TB 0112/2026/TB-MINV). Xem thêm <a href="post.html?id=33"><strong>Bảng giá M-Invoice đại lý VinhND (Giảm tới 25%) ↗</strong></a> hoặc liên hệ Zalo <strong>0888 999 637</strong> để nhận báo giá gói Chứng từ TNCN M-Invoice.<br>
+          • Trường hợp sai MST/CCCD hoặc sai số tiền, xem lại <a href="post.html?id=73"><strong>Bài 5: Thay thế chứng từ TNCN ↗</strong></a> hoặc <a href="post.html?id=74"><strong>Bài 6: Điều chỉnh trên M-Invoice ↗</strong></a> và đối chiếu <a href="post.html?id=40"><strong>Bảng giá tổng hợp Chứng từ TNCN ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/giai-trinh-mau04ss/" target="_blank" rel="noopener">HDSD M-Invoice — Giải trình Mẫu 04/SS ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 74,
+    tieuDe: "Hướng dẫn điều chỉnh chứng từ khấu trừ thuế TNCN có sai sót trên M-Invoice (TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-6.jpg",
+    tomTat: "Bài 6/7 Seri Chứng từ TNCN M-Invoice: Điều kiện áp dụng Điều 20 TT 91/2026 (chứng từ cũ NĐ 70 / đã điều chỉnh), thao tác Điều chỉnh ghi âm số tiền & ký gửi CQT.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <a href="post.html?id=69">1. Tờ khai &amp; CKS</a> ·
+        <a href="post.html?id=70">2. Tạo ký hiệu</a> ·
+        <a href="post.html?id=71">3. Lập &amp; phát hành</a> ·
+        <a href="post.html?id=72">4. Nhập Excel</a> ·
+        <a href="post.html?id=73">5. Thay thế</a> ·
+        <strong>6. Điều chỉnh</strong> ·
+        <a href="post.html?id=75">7. Mẫu 04/SS-CTĐT</a>
+      </div>
+
+      <div style="background: #fff7ed; border-left: 4px solid #ea580c; border-radius: 0 10px 10px 0; padding: 12px 15px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>⚠️ Điều kiện bắt buộc trước khi Điều chỉnh (Điều 20 TT 91/2026):</strong><br>
+        • Chứng từ cần xử lý phải đã được <strong>gửi CQT thành công</strong>.<br>
+        • Chỉ lập <strong>Điều chỉnh</strong> đối với chứng từ theo quy định cũ đang ở trạng thái <em>Bị điều chỉnh</em> hoặc chứng từ trước đây đã từng điều chỉnh (VD ký hiệu cũ <code>CT/YYE</code> theo NĐ 70).<br>
+        • Nếu là chứng từ lập mới bị sai MST/CCCD hoặc số tiền theo <strong>NĐ 254/2026 &amp; TT 91/2026</strong>, doanh nghiệp dùng nghiệp vụ tại <a href="post.html?id=73"><strong>Bài 5: Lập chứng từ thay thế ↗</strong></a> (không lập điều chỉnh lần đầu). Nếu chỉ sai Tên/Địa chỉ, làm theo <a href="post.html?id=75"><strong>Bài 7: Mẫu 04/SS-CTĐT ↗</strong></a>.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Các bước lập chứng từ Điều chỉnh trên M-Invoice</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>Bước 1:</strong> Chọn đúng chứng từ cần xử lý trên danh sách → vào <strong>Nghiệp vụ → Điều chỉnh chứng từ</strong>. Khi hộp thoại cảnh báo quy định <strong>Điều 20</strong> hiện lên, đọc kỹ đúng trường hợp áp dụng rồi bấm <strong>Có</strong> để tiếp tục:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai5/ct_dieuchinh_1.webp" alt="Vào Nghiệp vụ chọn Điều chỉnh chứng từ trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai5/ct_dieuchinh_canhbao.webp" alt="Hộp thoại cảnh báo quy định Điều 20 khi điều chỉnh chứng từ trên M-Invoice" class="post-img-step" style="max-width: 420px;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 2:</strong> Tại phiếu điều chỉnh, nhập số chênh lệch theo đúng nguyên tắc kế toán: <strong>ghi âm (-)</strong> vào thu nhập chịu thuế và số thuế khấu trừ nếu điều chỉnh giảm, hoặc <strong>ghi dương (+)</strong> cho phần tăng thêm → kiểm tra lý do rồi bấm <strong>Lưu</strong> và <strong>Ký gửi CQT</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai5/ct_dieuchinh_2.webp" alt="Nhập giá trị điều chỉnh tăng hoặc ghi âm giảm trên chứng từ M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai5/ct_dieuchinh_3.webp" alt="Kiểm tra nội dung chứng từ điều chỉnh và hoàn tất ký gửi CQT" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Dự phòng số chứng từ điều chỉnh &amp; thay thế mùa quyết toán</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Mỗi lần điều chỉnh hoặc thay thế đều trừ thêm 01 số chứng từ mới. Nếu tài khoản sắp hết số hoặc cần mở mới gói Chứng từ TNCN M-Invoice chiết khấu tốt, xem <a href="post.html?id=33"><strong>Ưu đãi M-Invoice giảm tới 25% ↗</strong></a> hoặc nhắn Zalo <strong>0888 999 637</strong> để cấp thêm gói nhanh trong 5 phút.<br>
+          • Kiểm tra lại số thuế TNCN chính xác theo biểu thuế 2026–2027 tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/dieu-chinh-chung-tu/#huong-dan-ieu-chinh-chung-tu-co-sai-sot" target="_blank" rel="noopener">HDSD M-Invoice — Điều chỉnh chứng từ có sai sót ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 73,
+    tieuDe: "Hướng dẫn thay thế chứng từ khấu trừ thuế TNCN có sai sót trên M-Invoice (TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-5.jpg",
+    tomTat: "Bài 5/7 Seri Chứng từ TNCN M-Invoice: Điều kiện lập thay thế chứng từ Trạng thái Gốc/Thay thế khi sai MST, số tiền (NĐ 254/2026 & TT 91/2026), thao tác 3 bước & ký gửi CQT.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <a href="post.html?id=69">1. Tờ khai &amp; CKS</a> ·
+        <a href="post.html?id=70">2. Tạo ký hiệu</a> ·
+        <a href="post.html?id=71">3. Lập &amp; phát hành</a> ·
+        <a href="post.html?id=72">4. Nhập Excel</a> ·
+        <strong>5. Thay thế</strong> ·
+        <a href="post.html?id=74">6. Điều chỉnh</a> ·
+        <a href="post.html?id=75">7. Mẫu 04/SS-CTĐT</a>
+      </div>
+
+      <div style="background: #fff7ed; border-left: 4px solid #ea580c; border-radius: 0 10px 10px 0; padding: 12px 15px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>⚠️ 3 điều kiện bắt buộc khi Thay thế chứng từ (Điều 20 TT 91/2026):</strong><br>
+        • Chứng từ cần thay thế đã được <strong>gửi CQT thành công</strong>.<br>
+        • Chứng từ đang ở trạng thái <strong>Gốc (Mới)</strong> hoặc <strong>Thay thế</strong>, thuộc mọi ký hiệu (lập theo NĐ 123, NĐ 70 hoặc NĐ 254).<br>
+        • Áp dụng khi <strong>sai Mã số thuế / CCCD, sai số tiền</strong> hoặc các sai sót không thuộc diện gửi <a href="post.html?id=75"><strong>Mẫu 04/SS-CTĐT ↗</strong></a>. <em>Lưu ý:</em> Đã chọn Thay thế thì sau này không được lập Điều chỉnh lại cho chứng từ đó.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1.5px solid rgba(239, 68, 68, 0.35); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #991b1b;">⚠️ QUY TẮC SỐNG CÒN THEO ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Kể từ <strong>01/07/2026</strong>, chứng từ khấu trừ thuế TNCN điện tử lập mới <strong>KHÔNG CÒN hình thức lập chứng từ điều chỉnh</strong> (tăng/giảm như hóa đơn). Tùy lỗi sai nặng hay nhẹ, kế toán chỉ xử lý theo <strong>1 trong 2 cách</strong>: gửi <strong>Thông báo sai sót Mẫu <code>04/SS-CTĐT</code></strong> hoặc <strong>Lập chứng từ điện tử thay thế</strong>.
+        </p>
+      </div>
+
+      <div style="margin: 0.75rem 0 1.25rem; border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.06);">
+        <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.87rem; line-height: 1.6;">
+          <thead>
+            <tr>
+              <th colspan="2" style="background: #7f1d1d; color: #fff; padding: 11px 14px; text-align: center; font-size: 0.95rem; letter-spacing: 0.01em;">
+                MA TRẬN XỬ LÝ CHỨNG TỪ KHẤU TRỪ LẬP SAI (ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC)
+              </th>
+            </tr>
+            <tr>
+              <td colspan="2" style="background: #fef2f2; color: #991b1b; padding: 9px 14px; text-align: center; font-weight: 700; border-bottom: 1.5px solid #fecaca;">
+                ⚠️ NGUYÊN TẮC MỚI: TỪ 01/07/2026, TT 91/2026 KHÔNG CÒN CHỨNG TỪ ĐIỀU CHỈNH CHO CHỨNG TỪ LẬP MỚI!
+              </td>
+            </tr>
+            <tr>
+              <th style="width: 50%; background: #e0f2fe; color: #0369a1; padding: 10px 12px; text-align: left; border-right: 1px solid #cbd5e1; border-bottom: 1.5px solid #bae6fd; word-wrap: break-word;">
+                TRƯỜNG HỢP 1: SAI TÊN, ĐỊA CHỈ, SĐT, SỐ TIỀN BẰNG CHỮ
+              </th>
+              <th style="width: 50%; background: #fef3c7; color: #92400e; padding: 10px 12px; text-align: left; border-bottom: 1.5px solid #fde68a; word-wrap: break-word;">
+                TRƯỜNG HỢP 2: SAI MST / CCCD, SỐ TIỀN, THUẾ KHẤU TRỪ
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #ffffff;">
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-right: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> ĐÚNG Mã số thuế / CCCD và ĐÚNG số tiền bằng số.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> <strong>KHÔNG</strong> lập lại chứng từ mới.</p>
+                <p style="margin: 0 0 6px;"><strong>• Thao tác M-Invoice:</strong> Xử lý sai sót → Thông báo chứng từ sai sót 04/SS → Thêm → Chọn chứng từ → Nhập Lý do &amp; Kiểm tra Loại chứng từ → <strong>Ký và gửi CQT</strong> (<a href="post.html?id=75">Xem Bài 7 ↗</a>).</p>
+                <p style="margin: 0 0 6px;"><strong>• Kiểm tra:</strong> CQT tiếp nhận → bấm <em>Xem in</em> (<strong>Mẫu 04/SS-CTĐT</strong>) → <strong>Gửi Email NNT</strong>.</p>
+                <p style="margin: 0; color: #b91c1c;"><strong>• Cảnh báo:</strong> CQT đã Tiếp nhận thì <strong>KHÔNG thể xóa/thu hồi</strong>.</p>
+              </td>
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Áp dụng:</strong> Tất cả sai sót trọng yếu còn lại ngoài Trường hợp 1.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> Bắt buộc <strong>LẬP CHỨNG TỪ ĐIỆN TỬ THAY THẾ</strong>.</p>
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> Chứng từ đã gửi CQT thành công, đang ở trạng thái <em>Gốc (Mới)</em> hoặc <em>Thay thế</em> (NĐ 123, NĐ 70, NĐ 254).</p>
+                <p style="margin: 0;"><strong>• Thao tác M-Invoice:</strong> Chọn chứng từ sai → Nghiệp vụ → Thay thế chứng từ → Nhập <em>Lý do</em> &amp; Sửa đúng → <strong>Lưu &amp; Ký gửi CQT</strong>.</p>
+              </td>
+            </tr>
+            <tr style="background: #f8fafc;">
+              <td colspan="2" style="padding: 10px 14px; font-size: 0.84rem; color: #334155;">
+                <strong>Ngoại lệ:</strong> Chỉ những chứng từ <strong>ĐÃ TỪNG ĐIỀU CHỈNH</strong> trước khi TT 91/2026 có hiệu lực mới được tiếp tục lập Điều chỉnh lần sau (<a href="post.html?id=74">Xem Bài 6 ↗</a>). Chứng từ thay thế lập sai → phải lập Chứng từ thay thế tiếp.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3 bước thay thế chứng từ sai sót trên M-Invoice</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;"><strong>Bước 1:</strong> Chọn chứng từ bị sai → vào menu <strong>Nghiệp vụ → Thay thế chứng từ</strong>:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/thaythe/ct_thaythe_1.webp" alt="Chọn chứng từ sai sót vào Nghiệp vụ chọn Thay thế chứng từ trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 2:</strong> Điền rõ <strong>Lý do sai sót</strong>, sửa lại toàn bộ thông tin đúng cho chứng từ thay thế rồi bấm <strong>Lưu</strong>:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/thaythe/ct_thaythe_2.webp" alt="Nhập lý do sai sót, chỉnh sửa thông tin đúng và bấm Lưu trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 3:</strong> Kiểm tra lại chứng từ vừa lưu → bấm <strong>Ký gửi CQT</strong> ngay trong ngày để hoàn tất thay thế:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/thaythe/ct_thaythe_3.webp" alt="Kiểm tra thông tin chứng từ thay thế và bấm Ký gửi CQT trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Kiểm tra kết quả sau phát hành:</strong> Vào danh sách chứng từ đã lập để đối chiếu trạng thái <em>Thay thế / Bị thay thế</em> (hiện tại cơ quan thuế chưa quy định bắt buộc nộp kèm biên bản khi lập thay thế):
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/thaythe/ct_thaythe_5.webp" alt="Danh sách chứng từ sau khi lập thay thế thành công trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/thaythe/ct_thaythe_6.webp" alt="Chi tiết trạng thái chứng từ gốc bị thay thế và chứng từ thay thế mới" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Chủ động nguồn số chứng từ thay thế trên M-Invoice</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Mỗi lần lập thay thế hệ thống trừ 01 số chứng từ mới. Doanh nghiệp dùng nhiều phân hệ M-Invoice được hưởng chính sách <strong>mỗi MST chỉ thu 01 phí duy trì chung</strong> (xem <a href="post.html?id=33"><strong>Ưu đãi M-Invoice đại lý giảm tới 25% ↗</strong></a> hoặc nhắn Zalo <strong>0888 999 637</strong> để nạp thêm gói chứng từ nhanh).<br>
+          • Trường hợp chứng từ cũ đã từng điều chỉnh trước đây theo NĐ 70, xem tiếp <a href="post.html?id=74"><strong>Bài 6: Điều chỉnh chứng từ trên M-Invoice ↗</strong></a>; tính lại đúng số thuế trước khi thay thế tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/thay-the-chung-tu/" target="_blank" rel="noopener">HDSD M-Invoice — Thay thế chứng từ có sai sót ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 72,
+    tieuDe: "Hướng dẫn nhập Excel hàng loạt chứng từ khấu trừ thuế TNCN trên M-Invoice (2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-4.jpg",
+    tomTat: "Bài 4/7 Seri Chứng từ TNCN M-Invoice: Cách tải file Excel mẫu, điền sheet DuLieu với mã Khoản thu nhập 1–8 từ DM_KhoanThuNhap, ký hiệu C/K và nạp hàng loạt không lỗi.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <a href="post.html?id=69">1. Tờ khai &amp; CKS</a> ·
+        <a href="post.html?id=70">2. Tạo ký hiệu</a> ·
+        <a href="post.html?id=71">3. Lập &amp; phát hành</a> ·
+        <strong>4. Nhập Excel</strong> ·
+        <a href="post.html?id=73">5. Thay thế</a> ·
+        <a href="post.html?id=74">6. Điều chỉnh</a> ·
+        <a href="post.html?id=75">7. Mẫu 04/SS-CTĐT</a>
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Khi doanh nghiệp cần xuất nhiều chứng từ khấu trừ TNCN cùng lúc cho nhân viên hoặc cộng tác viên, tính năng <strong>Nhận Excel</strong> trên <strong>M-Invoice</strong> giúp nhập hàng loạt chỉ trong 1 lần nạp. Chỉ cần lưu ý đúng <strong>mã khoản thu nhập 1–8</strong> và trạng thái quyết toán <code>C / K</code> theo mẫu mới.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>6 bước nhập Excel chứng từ TNCN hàng loạt trên M-Invoice</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;"><strong>Bước 1:</strong> Tại giao diện quản lý Chứng từ TNCN, bấm <strong>Chức năng → Nhận Excel</strong>:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_1.webp" alt="Chọn Chức năng Nhận Excel trên phần mềm M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 2:</strong> Bấm nút <strong>Tải file mẫu</strong> để lấy đúng template Excel mới nhất của hệ thống (không tự ý thêm/bớt cột):</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_2.webp" alt="Tải file Excel mẫu nhập chứng từ TNCN trên M-Invoice" class="post-img-step" style="max-width: 420px;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 3:</strong> Mở sheet <code>DuLieu</code> để nhập danh sách người nộp thuế. Lưu ý 2 cột quan trọng dễ bị lỗi:<br>
+        • <strong>Cột <code>Khoản thu nhập *</code>:</strong> Nhập <strong>mã số <code>1–8</code></strong> tra cứu từ sheet <code>DM_KhoanThuNhap</code> (không gõ tên chữ).<br>
+        • <strong>Cột trạng thái quyết toán / cư trú:</strong> Điền đúng ký hiệu <code>C</code> (Có) hoặc <code>K</code> (Không) theo hướng dẫn trong file.
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_10.webp" alt="Sheet DuLieu và cột Khoản thu nhập bắt buộc nhập mã trên file Excel M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_11.webp" alt="Bảng tra mã Khoản thu nhập 1 đến 8 tại sheet DM_KhoanThuNhap" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_3.webp" alt="Hướng dẫn điền các cột thông tin người nộp thuế và tiền thuế trên sheet DuLieu" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_9.webp" alt="Kiểm tra công thức tính toán và định dạng C hoặc K trước khi lưu file Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 4:</strong> Quay lại màn hình phần mềm, chọn <strong>Nhận Excel → Chọn file</strong> đã điền xong, đối chiếu bản xem trước dữ liệu hệ thống đọc lên:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_5.webp" alt="Chọn Nhận Excel trên M-Invoice để tải tệp dữ liệu lên" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_6.webp" alt="Chọn tệp Excel chứng từ TNCN từ máy tính" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_7.webp" alt="Kiểm tra danh sách bản ghi chứng từ đọc từ Excel trước khi lưu" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5:</strong> Hệ thống thông báo <strong>nhập Excel thành công</strong>. Tiếp theo chỉ cần kiểm tra lại và <strong>Ký gửi CQT trong ngày</strong> theo hướng dẫn tại <a href="post.html?id=71"><strong>Bài 3: Lập &amp; phát hành chứng từ ↗</strong></a>:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai4/ct_excel_8.webp" alt="Thông báo nhập Excel chứng từ khấu trừ TNCN thành công trên M-Invoice" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Cần gói số lượng lớn khi xuất hàng loạt cuối năm?</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Nếu doanh nghiệp cần xuất số lượng lớn qua Excel (500 – 2.000+ chứng từ), nhắn Zalo <strong>0888 999 637</strong> để VinhND tư vấn gói <strong>M-Invoice</strong> chiết khấu đại lý (xem thêm ưu đãi đại lý tại <a href="post.html?id=33"><strong>Bảng giá M-Invoice -25% ↗</strong></a> &amp; <a href="post.html?id=40"><strong>Báo giá tổng hợp Chứng từ TNCN ↗</strong></a>).<br>
+          • Kiểm tra nhanh tiền thuế trước khi đưa vào file Excel tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/nhap-excel-hang-loat/#buoc-1-o-giao-dien-lap-chung-tu-chon-muc-chuc-nang-nhan-excel" target="_blank" rel="noopener">HDSD M-Invoice — Nhập Excel hàng loạt chứng từ ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 71,
+    tieuDe: "Hướng dẫn lập, sửa, xóa & phát hành chứng từ khấu trừ thuế TNCN trên M-Invoice",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-3.jpg",
+    tomTat: "Bài 3/7 Seri Chứng từ TNCN M-Invoice: Kiểm tra điều kiện bản quyền, lập mới NNT cư trú/không cư trú, chứng từ ngắt quãng, Xem in, Ký gửi CQT trong ngày, Sửa & Xóa khi Chờ ký.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <a href="post.html?id=69">1. Tờ khai &amp; CKS</a> ·
+        <a href="post.html?id=70">2. Tạo ký hiệu</a> ·
+        <strong>3. Lập &amp; phát hành</strong> ·
+        <a href="post.html?id=72">4. Nhập Excel</a> ·
+        <a href="post.html?id=73">5. Thay thế</a> ·
+        <a href="post.html?id=74">6. Điều chỉnh</a> ·
+        <a href="post.html?id=75">7. Mẫu 04/SS-CTĐT</a>
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Trước khi lập chứng từ trên <strong>M-Invoice</strong>, hãy chắc chắn doanh nghiệp đã hoàn tất 3 điều kiện: Tờ khai <code>01/ĐKTĐ-CTĐT</code> được CQT chấp nhận (<a href="post.html?id=69">Bài 1</a>), đã tạo ký hiệu <code>CTYYXX</code> (<a href="post.html?id=70">Bài 2</a>), và tài khoản <strong>còn hạn bản quyền &amp; còn số lượng chứng từ</strong>.
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_0.webp" alt="Kiểm tra thông tin bản quyền và số lượng chứng từ còn lại trên M-Invoice" class="post-img-step">
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin: 1rem 0 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>1. 5 bước lập &amp; phát hành chứng từ TNCN</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;"><strong>Bước 1:</strong> Vào menu <strong>Chứng từ TNCN → Thêm</strong> để mở biểu mẫu lập chứng từ mới:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_1.webp" alt="Vào Chứng từ TNCN chọn Thêm trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_2.webp" alt="Giao diện lập mới chứng từ khấu trừ thuế TNCN trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 2: Nhập thông tin Người nộp thuế (NNT) &amp; Lưu ý nghiệp vụ:</strong><br>
+        • Chọn đúng đối tượng <strong>Cá nhân cư trú</strong> hoặc <strong>Không cư trú</strong>, điền MST/CCCD, khoản thu nhập và thời điểm trả thu nhập.<br>
+        • Nếu cá nhân có thời gian làm việc <strong>ngắt quãng</strong> (VD chỉ nhận thu nhập vào tháng 1, tháng 5 và tháng 8) thì lập tách thành <strong>3 chứng từ riêng</strong> cho từng giai đoạn; lưu ý người ủy quyền quyết toán kiểm tra đúng dòng bảng kê <code>05-1/BK-TNCN</code>.<br>
+        • <em>Cập nhật chuẩn 01/07/2026 (NĐ 253/2026 &amp; Luật 109/2025):</em> Mức chi trả vãng lai / HĐLĐ dưới 3 tháng phải khấu trừ 10% là từ <strong>5.000.000đ/lần trở lên</strong> (thay cho ngưỡng 2.000.000đ trong ví dụ cũ). Tính thử nhanh mức thuế tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
+      </p>
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 3:</strong> Sau khi bấm Lưu, nhấn <strong>Xem in</strong> để rà soát kỹ số tiền, MST/CCCD và kỳ trả thu nhập:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_6.webp" alt="Nút Xem in chứng từ khấu trừ thuế TNCN trước khi ký" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_7.webp" alt="Bản xem trước chứng từ khấu trừ thuế TNCN chuẩn mẫu trên M-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 4:</strong> Chọn chứng từ ở trạng thái Chờ ký → cắm USB Token → bấm <strong>Ký và gửi CQT</strong> ngay <strong>trong ngày lập</strong> (bắt buộc theo NĐ 254/2026 &amp; TT 91/2026):
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_8.webp" alt="Bấm Ký và gửi CQT để phát hành chứng từ TNCN ngay trong ngày" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5:</strong> Khi muốn xuất bản in kèm Thư xác nhận thu nhập hoặc tùy chỉnh hiển thị tiêu thức <code>[20]</code> theo yêu cầu đơn vị, vào phần <strong>Tùy chọn mẫu / In PDF</strong> để xuất file gửi người lao động:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_10.webp" alt="Tùy chọn mẫu in và tiêu thức chứng từ trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_lapchungtu_11.webp" alt="Xuất PDF chứng từ và thư xác nhận bàn giao cho người nộp thuế" class="post-img-step">
+
+      <h3>2. Sửa hoặc Xóa chứng từ khi đang ở trạng thái "Chờ ký" (chưa gửi CQT)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">• <strong>Sửa chứng từ Chờ ký:</strong> Chọn dòng chứng từ → bấm <strong>Sửa</strong> → chỉnh lại thông tin → <strong>Lưu</strong>:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_suachungtu_1.webp" alt="Chọn Sửa chứng từ TNCN đang ở trạng thái Chờ ký trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_suachungtu_2.webp" alt="Cập nhật lại thông tin chứng từ và bấm Lưu" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">• <strong>Xóa chứng từ Chờ ký:</strong> Chọn dòng chứng từ chưa ký số → bấm <strong>Xóa</strong> → xác nhận xóa (<em>nếu đã ký gửi CQT thì phải xử lý theo <a href="post.html?id=73">Bài 5</a>, <a href="post.html?id=74">Bài 6</a> hoặc <a href="post.html?id=75">Bài 7</a></em>):</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_xoachungtu_1.webp" alt="Chọn Xóa chứng từ TNCN chưa ký trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai3/ct_xoachungtu_2.webp" alt="Xác nhận xóa bỏ chứng từ ở trạng thái Chờ ký" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Gần hết số chứng từ hoặc cần gia hạn M-Invoice giá đại lý?</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Xem chính sách gói M-Invoice giảm tới 25% (mỗi MST chỉ thu 01 phí duy trì chung khi dùng thêm phân hệ) tại <a href="post.html?id=33"><strong>Bảng giá M-Invoice VinhND ↗</strong></a> hoặc liên hệ Zalo <strong>0888 999 637</strong> để nạp thêm số chứng từ TNCN nhanh trong ngày.<br>
+          • Cần xuất cho nhiều nhân sự cùng lúc? Xem tiếp <a href="post.html?id=72"><strong>Bài 4: Nhập Excel hàng loạt chứng từ M-Invoice ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/lap-va-phat-hanh-chung-tu/" target="_blank" rel="noopener">HDSD M-Invoice — Lập và phát hành chứng từ ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 70,
+    tieuDe: "Hướng dẫn tạo ký hiệu chứng từ khấu trừ thuế TNCN M-Invoice (NĐ 254/2026 & TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-2.jpg",
+    tomTat: "Bài 2/7 Seri Chứng từ TNCN M-Invoice: Quy tắc đặt ký hiệu 6 ký tự liền CTYYXX (VD CT26KT), tránh đặt sai CT26A1 hay CT2026AA và thao tác Lưu phát hành.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <a href="post.html?id=69">1. Tờ khai &amp; CKS</a> ·
+        <strong>2. Tạo ký hiệu</strong> ·
+        <a href="post.html?id=71">3. Lập &amp; phát hành</a> ·
+        <a href="post.html?id=72">4. Nhập Excel</a> ·
+        <a href="post.html?id=73">5. Thay thế</a> ·
+        <a href="post.html?id=74">6. Điều chỉnh</a> ·
+        <a href="post.html?id=75">7. Mẫu 04/SS-CTĐT</a>
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Sau khi tờ khai <code>01/ĐKTĐ-CTĐT</code> được Cơ quan Thuế chấp nhận (<a href="post.html?id=69">Bài 1</a>), doanh nghiệp bắt buộc phải khởi tạo <strong>ký hiệu chứng từ chuẩn mới</strong> theo NĐ 254/2026 &amp; TT 91/2026 trước khi xuất tờ chứng từ đầu tiên trên <strong>M-Invoice</strong>.
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai2/ct_kyhieu_0.webp" alt="Thông báo áp dụng mẫu chứng từ mới theo NĐ 254/2026 trên hệ thống M-Invoice" class="post-img-step">
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin: 1rem 0 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>1. Quy tắc đặt ký hiệu chuẩn 6 ký tự (<code>CTYYXX</code>)</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.85rem;">
+        <li><strong><code>CT</code> (2 ký tự đầu):</strong> Bắt buộc viết hoa cố định, đại diện cho Chứng từ điện tử.</li>
+        <li><strong><code>YY</code> (2 chữ số):</strong> Hai chữ số cuối của năm phát hành (năm 2026 điền <code>26</code>).</li>
+        <li><strong><code>XX</code> (2 chữ cái cuối):</strong> Hai chữ cái do doanh nghiệp tự đặt để phân biệt mẫu (chỉ dùng chữ cái in hoa, <strong>không</strong> dùng số).</li>
+        <li><strong>Ví dụ đúng:</strong> <code>CT26KT</code>, <code>CT26AA</code>. <strong>Ví dụ sai (không hợp lệ):</strong> <code>CT26A1</code> (lẫn số ở cuối), <code>CT2026AA</code> (dư năm 4 chữ số).</li>
+      </ul>
+
+      <h3>2. Thao tác tạo &amp; lưu ký hiệu trên M-Invoice</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;"><strong>Bước 1:</strong> Vào menu <strong>Đăng ký phát hành → Chứng từ → Thêm</strong>, điền đúng ký hiệu theo quy tắc <code>CTYYXX</code> và chọn mẫu mặc định:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai2/ct_kyhieu_1.webp" alt="Vào menu Đăng ký phát hành chọn Chứng từ trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai2/ct_kyhieu_3.webp" alt="Điền ký hiệu 6 ký tự CTYYXX và thiết lập mẫu chứng từ mới" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;"><strong>Bước 2:</strong> Kiểm tra lại ký hiệu không sai định dạng rồi bấm <strong>Lưu</strong> để kích hoạt ký hiệu phát hành. Xem tiếp <a href="post.html?id=71"><strong>Bài 3: Lập &amp; phát hành chứng từ TNCN ↗</strong></a>.</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai2/ct_kyhieu_4.webp" alt="Bấm Lưu hoàn tất tạo ký hiệu chứng từ TNCN mới trên M-Invoice" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Mở mới phân hệ Chứng từ TNCN trên tài khoản M-Invoice hiện có</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Nếu vào mục <em>Đăng ký phát hành → Chứng từ</em> chưa thấy dải mẫu/chứng từ khả dụng, doanh nghiệp có thể kích hoạt thêm gói Chứng từ TNCN trực tiếp qua đại lý VinhND (Zalo <strong>0888 999 637</strong>) — tham khảo thêm <a href="post.html?id=33"><strong>Chính sách M-Invoice giảm tới 25% ↗</strong></a> &amp; <a href="post.html?id=40"><strong>Báo giá tổng hợp Chứng từ TNCN ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/tao-ky-hieu/#buoc-1-ang-ky-phat-hanh-chung-tu" target="_blank" rel="noopener">HDSD M-Invoice — Tạo ký hiệu chứng từ ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 69,
+    tieuDe: "Hướng dẫn đăng ký tờ khai 01/ĐKTĐ-CTĐT & cập nhật Chữ ký số trên M-Invoice (2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "21/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-minvoice-1.jpg",
+    tomTat: "Bài 1/7 Seri Chứng từ TNCN M-Invoice: Kiểm tra Plugin ký số v1.1.3, thêm USB Token mới và lập Tờ khai đăng ký / thay đổi 01/ĐKTĐ-CTĐT gửi CQT.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8,127,112,0.06); border: 1px solid rgba(8,127,112,0.22); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.87rem; line-height: 1.6;">
+        <strong>📚 Seri M-Invoice Chứng từ TNCN (NĐ 254/2026 &amp; TT 91/2026):</strong>
+        <strong>1. Tờ khai &amp; CKS</strong> ·
+        <a href="post.html?id=70">2. Tạo ký hiệu</a> ·
+        <a href="post.html?id=71">3. Lập &amp; phát hành</a> ·
+        <a href="post.html?id=72">4. Nhập Excel</a> ·
+        <a href="post.html?id=73">5. Thay thế</a> ·
+        <a href="post.html?id=74">6. Điều chỉnh</a> ·
+        <a href="post.html?id=75">7. Mẫu 04/SS-CTĐT</a>
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.9rem;">
+        Khi mới triển khai phân hệ Chứng từ khấu trừ thuế TNCN trên <strong>M-Invoice</strong> hoặc khi vừa <strong>gia hạn / đổi USB Token chữ ký số mới</strong>, doanh nghiệp cần nạp chứng thư số vào phần mềm và nộp <strong>Tờ khai <code>01/ĐKTĐ-CTĐT</code></strong> lên Cơ quan Thuế trước khi phát hành chứng từ.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: Kiểm tra Plugin ký số M-Invoice đang chạy</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">Kiểm tra khay hệ thống Windows đã bật Plugin ký số M-Invoice (phiên bản <code>v1.1.3</code> hoặc mới nhất) và USB Token đã cắm sẵn vào máy tính:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/2.0_them-cks-moi_1.webp" alt="Kiểm tra Plugin ký số M-Invoice phiên bản mới nhất đang hoạt động" class="post-img-step">
+
+      <h3>Bước 2: Thêm chứng thư số (USB Token) mới vào phần mềm</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">Vào mục <strong>Hệ thống → Đăng ký CKS → Thêm chứng thư số / USB Token</strong>, chọn đúng chữ ký số đang còn hạn và bấm lưu vào danh sách hệ thống:</p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_1.webp" alt="Vào Hệ thống chọn Đăng ký CKS trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_2.webp" alt="Chọn Thêm chứng thư số hoặc USB Token trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_3.webp" alt="Đọc và thêm chứng thư số mới từ USB Token vào M-Invoice" class="post-img-step">
+
+      <h3>Bước 3: Lập Tờ khai mẫu 01/ĐKTĐ-CTĐT (Đăng ký mới hoặc Thay đổi thông tin)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Vào <strong>Đăng ký phát hành → Tờ khai đăng ký → Thêm (F4)</strong>. Chọn <strong>Đăng ký mới</strong> (dùng lần đầu) hoặc <strong>Thay đổi thông tin</strong> (khi đổi CKS / đổi NCC / cập nhật thông tin), điền Tên đơn vị, MST, Email &amp; SĐT nhận thông báo CQT, tích chọn loại chứng từ sử dụng, bấm Add CKS vừa thêm ở Bước 2 rồi bấm <strong>Lưu</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_4.webp" alt="Vào Đăng ký phát hành chọn Tờ khai đăng ký trên M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_5.webp" alt="Bấm Thêm hoặc F4 để tạo tờ khai 01/ĐKTĐ-CTĐT mới" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_6.webp" alt="Chọn hình thức Đăng ký mới hoặc Thay đổi thông tin trên tờ khai M-Invoice" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_7.webp" alt="Điền đầy đủ Email, SĐT nhận phản hồi CQT và tích chọn loại chứng từ" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_8.webp" alt="Add chữ ký số vừa nạp vào tờ khai 01/ĐKTĐ-CTĐT và bấm Lưu" class="post-img-step">
+
+      <h3>Bước 4: Ký gửi CQT &amp; theo dõi kết quả Chấp nhận</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Chọn tờ khai vừa lưu rồi bấm <strong>Ký và gửi CQT</strong>. Khi trạng thái chuyển sang <strong>CQT chấp nhận</strong>, tiếp tục sang <a href="post.html?id=70"><strong>Bài 2: Tạo ký hiệu chứng từ chuẩn CTYYXX ↗</strong></a>.
+      </p>
+      <img src="assets/img/ctkt-tncn/minvoice/bai1/ct_tokhai_9.webp" alt="Bấm Ký và gửi CQT và chờ trạng thái CQT chấp nhận tờ khai M-Invoice" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Triển khai Chứng từ TNCN M-Invoice &amp; Tối ưu chi phí duy trì</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Nếu doanh nghiệp đang sử dụng Hóa đơn điện tử M-Invoice, theo thông báo <code>0112/2026/TB-MINV</code> <strong>mỗi MST chỉ thu 01 khoản phí duy trì kể cả dùng nhiều phân hệ</strong>. Xem chi tiết ưu đãi <a href="post.html?id=33"><strong>Bảng giá M-Invoice giảm tới 25% tại VinhND ↗</strong></a> hoặc nhắn Zalo <strong>0888 999 637</strong> để nhận báo giá &amp; hỗ trợ nộp tờ khai <code>01/ĐKTĐ-CTĐT</code>.<br>
+          • Tham khảo thêm mặt bằng giá các nhà cung cấp tại <a href="post.html?id=40"><strong>Bảng tổng hợp báo giá Chứng từ TNCN ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.minvoice.com.vn/chung-tu/them-cks-moi/#buoc-3-lam-to-khai-mau-so-01kt-ctt" target="_blank" rel="noopener">HDSD M-Invoice — Thêm CKS mới &amp; Làm tờ khai 01/ĐKTĐ-CTĐT ↗</a></em>
+      </p>
+    `
+  },
+  {
     id: 68,
     tieuDe: "Xử lý chứng từ khấu trừ thuế TNCN lập sai trên Cyberbill 2026 (Thay thế, Điều chỉnh & Mẫu 04/SS-CTĐT)",
     chuDe: "Thuế & Kê khai",
