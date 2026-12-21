@@ -2350,6 +2350,286 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 68,
+    tieuDe: "Xử lý chứng từ khấu trừ thuế TNCN lập sai trên Cyberbill 2026 (Thay thế, Điều chỉnh & Mẫu 04/SS-CTĐT)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-cyberbill-2.jpg",
+    tomTat: "Hướng dẫn chi tiết xử lý chứng từ khấu trừ thuế TNCN đã lập sai trên xCyber Bill theo NĐ 254/2026 & TT 91/2026: quy tắc thay thế/điều chỉnh, lập Thông báo sai sót Mẫu 04/SS-CTĐT (bảng 8 cột) cho cả NNT thông báo và NNT giải trình kèm 18 ảnh thực tế phóng to.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Khi đã phát hành chứng từ khấu trừ thuế TNCN trên phần mềm <strong>xCyber Bill</strong> (xem <a href="post.html?id=67"><strong>Bài 1: Hướng dẫn lập &amp; phát hành chứng từ TNCN Cyberbill ↗</strong></a>) mà phát hiện sai sót thông tin người nhận, số tiền hoặc nhận được văn bản yêu cầu giải trình từ Cơ quan Thuế, kế toán cần xử lý theo đúng quy định của <strong>Nghị định 254/2026/NĐ-CP</strong> và <strong>Thông tư 91/2026/TT-BTC</strong>.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100% và xem chi tiết từng nút thao tác!
+      </div>
+
+      <div style="background: rgba(239, 68, 68, 0.08); border: 1.5px solid rgba(239, 68, 68, 0.35); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #991b1b;">⚠️ QUY TẮC SỐNG CÒN THEO ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Kể từ <strong>01/07/2026</strong>, chứng từ khấu trừ thuế TNCN điện tử lập mới <strong>KHÔNG CÒN hình thức lập chứng từ điều chỉnh</strong> (tăng/giảm như hóa đơn). Tùy lỗi sai nặng hay nhẹ, kế toán chỉ xử lý theo <strong>1 trong 2 cách</strong>: gửi <strong>Thông báo sai sót Mẫu <code>04/SS-CTĐT</code></strong> hoặc <strong>Lập chứng từ điện tử thay thế</strong>.
+        </p>
+      </div>
+
+      <div style="margin: 0.75rem 0 1.35rem; border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.06);">
+        <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.87rem; line-height: 1.6;">
+          <thead>
+            <tr>
+              <th colspan="2" style="background: #7f1d1d; color: #fff; padding: 11px 14px; text-align: center; font-size: 0.95rem; letter-spacing: 0.01em;">
+                MA TRẬN XỬ LÝ CHỨNG TỪ KHẤU TRỪ LẬP SAI (ĐIỀU 20 THÔNG TƯ 91/2026/TT-BTC)
+              </th>
+            </tr>
+            <tr>
+              <td colspan="2" style="background: #fef2f2; color: #991b1b; padding: 9px 14px; text-align: center; font-weight: 700; border-bottom: 1.5px solid #fecaca;">
+                ⚠️ NGUYÊN TẮC MỚI: TỪ 01/07/2026, TT 91/2026 KHÔNG CÒN CHỨNG TỪ ĐIỀU CHỈNH CHO CHỨNG TỪ LẬP MỚI!
+              </td>
+            </tr>
+            <tr>
+              <th style="width: 50%; background: #e0f2fe; color: #0369a1; padding: 10px 12px; text-align: left; border-right: 1px solid #cbd5e1; border-bottom: 1.5px solid #bae6fd; word-wrap: break-word;">
+                TRƯỜNG HỢP 1: SAI TÊN, ĐỊA CHỈ, SĐT, SỐ TIỀN BẰNG CHỮ
+              </th>
+              <th style="width: 50%; background: #fef3c7; color: #92400e; padding: 10px 12px; text-align: left; border-bottom: 1.5px solid #fde68a; word-wrap: break-word;">
+                TRƯỜNG HỢP 2: SAI MST / CCCD, SỐ TIỀN, THUẾ KHẤU TRỪ
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #ffffff;">
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-right: 1px solid #cbd5e1; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> ĐÚNG Mã số thuế / CCCD và ĐÚNG số tiền bằng số.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> <strong>KHÔNG</strong> lập lại chứng từ mới.</p>
+                <p style="margin: 0 0 6px;"><strong>• Thao tác Cyberbill:</strong> Chứng từ → Thông báo chứng từ điện tử đã lập sai → Thêm mới → Tích <em>Gốc</em> → Lấy dữ liệu → Chọn loại (1–8) &amp; Lý do → <strong>Lưu và gửi CQT</strong>.</p>
+                <p style="margin: 0 0 6px;"><strong>• Kiểm tra:</strong> Bấm <em>Xem kết quả</em> tại cột Kết quả xử lý từ CQT (Mẫu <code>01/TB-SSĐT</code>).</p>
+                <p style="margin: 0; color: #b91c1c;"><strong>• Cảnh báo:</strong> Đã bấm <strong>Lưu và gửi CQT</strong> thì <strong>KHÔNG thể sửa/xóa</strong>.</p>
+              </td>
+              <td style="width: 50%; vertical-align: top; padding: 12px; border-bottom: 1px solid #e2e8f0; word-wrap: break-word;">
+                <p style="margin: 0 0 6px;"><strong>• Áp dụng:</strong> Tất cả sai sót trọng yếu còn lại ngoài Trường hợp 1.</p>
+                <p style="margin: 0 0 6px;"><strong>• Cách xử lý:</strong> Bắt buộc <strong>LẬP CHỨNG TỪ ĐIỆN TỬ THAY THẾ</strong>.</p>
+                <p style="margin: 0 0 6px;"><strong>• Điều kiện:</strong> Chứng từ gốc đã được ký phát hành hợp lệ.</p>
+                <p style="margin: 0;"><strong>• Thao tác Cyberbill:</strong> Chứng từ → Danh sách CTKTT (hoặc <em>Lập chứng từ thay thế</em>) → Chọn chứng từ mẫu TT 91 &amp; chứng từ gốc → Tạo chứng từ → Sửa đúng → <strong>Lưu và ký</strong>.</p>
+              </td>
+            </tr>
+            <tr style="background: #f8fafc;">
+              <td colspan="2" style="padding: 10px 14px; font-size: 0.84rem; color: #334155;">
+                <strong>Ngoại lệ:</strong> Chỉ những chứng từ <strong>ĐÃ TỪNG ĐIỀU CHỈNH</strong> từ giai đoạn trước (NĐ 123 / NĐ 70) mới được tiếp tục lập Điều chỉnh theo NĐ 254. Chứng từ thay thế lập sai → phải lập Chứng từ thay thế tiếp.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>1. Nguyên tắc lập Thay thế hay Điều chỉnh trên xCyber Bill (NĐ 254/2026)</h3>
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 520px; font-size: 0.9rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 10px 12px; text-align: left;">Chứng từ cần xử lý</th>
+              <th style="padding: 10px 12px; text-align: left;">Hướng xử lý được phép lập tiếp</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 9px 12px;">Chứng từ theo <strong>NĐ 254/2026</strong> (ký hiệu 6 ký tự liền, VD <code>CT26RR</code>)</td>
+              <td style="padding: 9px 12px;">Chỉ được lập chứng từ <strong>thay thế</strong></td>
+            </tr>
+            <tr style="background: var(--paper); border-bottom: 1px solid var(--border);">
+              <td style="padding: 9px 12px;">Chứng từ theo NĐ 123 &amp; NĐ 70: <strong>chứng từ gốc</strong></td>
+              <td style="padding: 9px 12px;">Chỉ được <strong>thay thế</strong> theo NĐ 254</td>
+            </tr>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 9px 12px;">Chứng từ theo NĐ 123 &amp; NĐ 70: <strong>chứng từ điều chỉnh trước đó</strong></td>
+              <td style="padding: 9px 12px;">Tiếp tục <strong>điều chỉnh</strong> theo NĐ 254</td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 9px 12px;">Chứng từ theo NĐ 123 &amp; NĐ 70: <strong>chứng từ thay thế trước đó</strong></td>
+              <td style="padding: 9px 12px;">Tiếp tục <strong>thay thế</strong> theo NĐ 254</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2. Phần 1: Lập chứng từ thay thế, điều chỉnh trên xCyber Bill</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>Bước 1 — Mở chức năng theo 1 trong 2 cách:</strong></p>
+      <ul style="line-height: 1.72; padding-left: 1.35rem; margin-bottom: 0.65rem;">
+        <li><strong>Cách 1:</strong> Mở <strong>Chứng từ → Danh sách CTKTT</strong>, tìm đúng chứng từ cần thay thế hoặc điều chỉnh rồi chọn thao tác ngay tại dòng chứng từ.</li>
+      </ul>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p1-b1-danh-sach-ctktt-thay-the.png" alt="Mở Chứng từ chọn Danh sách CTKTT trên xCyber Bill" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p1-b1-chon-thao-tac-thay-the-dieu-chinh.png" alt="Chọn thao tác Thay thế hoặc Điều chỉnh ngay tại Danh sách CTKTT" class="post-img-step">
+
+      <ul style="line-height: 1.72; padding-left: 1.35rem; margin: 0.9rem 0 0.5rem;">
+        <li><strong>Cách 2:</strong> Mở trực tiếp menu <strong>Chứng từ → Lập chứng từ thay thế</strong> hoặc <strong>Lập chứng từ điều chỉnh</strong>.</li>
+      </ul>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p1-b1-menu-lap-chung-tu-thay-the.png" alt="Menu Lập chứng từ thay thế hoặc Lập chứng từ điều chỉnh trên xCyber Bill" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        <strong>Bước 2 — Chọn chứng từ gốc &amp; lập chứng từ mới:</strong> Chọn <strong>Chứng từ mẫu</strong> (ký hiệu mẫu TT 91 đang sử dụng), chọn <strong>Mẫu chứng từ gốc</strong> của chứng từ bị sai → chọn <strong>Chứng từ gốc</strong> đã ký phát hành → bấm <strong>Tạo chứng từ</strong>. Sau đó chọn <em>Ngày lập</em>, kiểm tra dữ liệu (chú ý chọn mã 1–8 ở mục <code>[13]</code>) rồi bấm <strong>Lưu</strong> hoặc <strong>Lưu và ký</strong>.
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p1-b2-chon-mau-tt91-va-mau-goc.png" alt="Chọn Chứng từ mẫu TT 91 và Mẫu chứng từ gốc bị sai" class="post-img-step">
+
+      <h3>3. Phần 2: Lập Thông báo chứng từ điện tử đã lập sai (Mẫu 04/SS-CTĐT — bảng 8 cột)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.65rem;">
+        Theo NĐ 254/2026 &amp; TT 91/2026, Mẫu <code>04/SS-CTĐT</code> sử dụng <strong>bảng 8 cột</strong> và chia làm 2 loại: <strong>1. NNT thông báo</strong> (đơn vị tự phát hiện sai và báo CQT) và <strong>2. NNT giải trình</strong> (trả lời khi CQT gửi văn bản yêu cầu giải trình). Mở <strong>Chứng từ → Thông báo chứng từ điện tử đã lập sai → Thêm mới</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-menu-thong-bao-sai-sot.png" alt="Mở Chứng từ chọn Thông báo chứng từ điện tử đã lập sai" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-hai-loai-thong-bao-04ss.png" alt="Hai loại thông báo 04/SS-CTĐT: NNT thông báo và NNT giải trình" class="post-img-step">
+
+      <h4>Trường hợp 1: Đơn vị tự phát hiện sai (1. NNT thông báo)</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>• Bước 1:</strong> Bấm <strong>Thêm mới</strong> (Loại thông báo mặc định là <strong>1. NNT thông báo</strong>):</p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th1-cua-so-them-moi-thong-bao.png" alt="Cửa sổ Thêm mới thông báo chứng từ có sai sót trên Cyberbill" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        <strong>• Bước 2:</strong> Nhập <strong>Thời gian từ</strong> (bắt buộc) và <strong>Đến</strong> (<code>dd/mm/yyyy</code>). Tại ô <strong>Loại Chứng từ</strong>, tích chọn <strong>Gốc</strong> (<em>lưu ý: mặc định phần mềm chỉ tích sẵn Bị điều chỉnh &amp; Bị thay thế, với chứng từ gốc bắt buộc phải tích thêm <strong>Gốc</strong> mới tìm thấy dữ liệu</em>), sau đó nhập <strong>Số chứng từ</strong> → bấm <strong>Lấy dữ liệu</strong> (tối đa <strong>100</strong> chứng từ/lần):
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th1-tich-chon-goc-loai-chung-tu.png" alt="Tích chọn thêm Gốc trong ô Loại Chứng từ để tìm được chứng từ gốc" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th1-nhap-so-lay-du-lieu.png" alt="Nhập Số chứng từ và bấm Lấy dữ liệu trên Cyberbill" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        <strong>• Bước 3:</strong> Tại cột <strong>Loại chứng từ điện tử</strong> chọn đúng giá trị <code>1–8</code> (với chứng từ TNCN theo NĐ 254/2026 chọn mã <strong>8</strong>; theo NĐ 70/2025 chọn mã <strong>1</strong>; theo NĐ 123/2020 chọn mã <strong>7</strong>), nhập <strong>Lý do</strong> sai sót (tối đa 255 ký tự). Nếu cần bỏ bớt dòng, bấm biểu tượng <strong>thùng rác</strong> cột Hành động:
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th1-bieu-tuong-thung-rac-xoa-dong.png" alt="Chọn Loại chứng từ điện tử, nhập Lý do và bấm biểu tượng thùng rác nếu muốn bỏ dòng" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        <strong>• Bước 4:</strong> Kiểm tra kỹ dữ liệu rồi bấm <strong>Lưu và gửi CQT</strong> (hoặc <em>Lưu</em> nháp). Thông báo hiện ngay ở đầu danh sách với trạng thái <em>Đang xử lý</em> (<strong>cảnh báo:</strong> đã gửi CQT thì không thể sửa hoặc xóa):
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th1-nut-luu-va-gui-cqt.png" alt="Nhấn Lưu và gửi CQT thông báo sai sót 04/SS-CTĐT" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th1-thong-bao-moi-dau-danh-sach.png" alt="Thông báo 04/SS-CTĐT vừa lập hiển thị ở đầu danh sách trạng thái Đang xử lý" class="post-img-step">
+
+      <h4>Trường hợp 2: Giải trình theo văn bản yêu cầu của Cơ quan Thuế (2. NNT giải trình)</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Bấm <strong>Thêm mới</strong> → tại <strong>Loại thông báo</strong> chọn <strong>2. NNT giải trình</strong> → nhập đầy đủ <strong>Số thông báo</strong> (tối đa 30 ký tự, VD <code>123/TB-CQT</code>) và <strong>Ngày thông báo từ yêu cầu giải trình của CQT</strong> (không vượt ngày hiện tại &amp; không nhỏ hơn ngày lập chứng từ). Sau đó thực hiện tương tự: tích <strong>Gốc → Lấy dữ liệu → nhập Lý do giải trình → Lưu và gửi CQT</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th2-chon-2-nnt-giai-trinh.png" alt="Chọn Loại thông báo 2. NNT giải trình trên Cyberbill" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p2-th2-nhap-so-ngay-tb-giai-trinh.png" alt="Nhập Số thông báo và Ngày thông báo từ yêu cầu giải trình của Cơ quan Thuế" class="post-img-step">
+
+      <h3>4. Phần 3: Xem kết quả từ CQT (01/TB-SSĐT) &amp; In Mẫu 04/SS-CTĐT (8 cột)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        <strong>• Xem phản hồi của CQT:</strong> Khi trạng thái chuyển sang <em>CQT đã chấp nhận</em>, <em>CQT chấp nhận 1 phần</em> hoặc <em>Từ chối</em>, bấm <strong>Xem kết quả</strong> tại cột <em>Kết quả xử lý từ CQT</em> để xem thông báo <strong>Mẫu <code>01/TB-SSĐT</code></strong> (nếu bị từ chối hoặc chấp nhận 1 phần, cuộn xuống giữa xem chi tiết cột Lý do của từng chứng từ):
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p3-b1-cot-ket-qua-xu-ly-cqt.png" alt="Bấm Xem kết quả tại cột Kết quả xử lý từ CQT trên Cyberbill" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p3-b1-ket-qua-tiep-nhan-01-tb-ssdt.png" alt="Thông báo kết quả tiếp nhận Mẫu 01/TB-SSĐT của Cơ quan Thuế" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p3-b1-bang-chi-tiet-ly-do-tu-choi.png" alt="Bảng chi tiết nêu rõ lý do không tiếp nhận từng chứng từ trên 01/TB-SSĐT" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        <strong>• In hoặc Tải PDF Mẫu 04/SS-CTĐT (bảng 8 cột mới):</strong> Bấm biểu tượng máy in (<strong>In</strong>) ở cột Hành động để xem trước bản in <strong>Mẫu <code>04/SS-CTĐT</code> 8 cột</strong> kèm chữ ký số → chọn <strong>In thông báo</strong> hoặc <strong>Tải PDF</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai2/p3-b2-ban-xem-truoc-04ss-8-cot.png" alt="Bản xem trước Mẫu số 04/SS-CTĐT bảng 8 cột chi tiết trên xCyber Bill" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">💡 Tiết kiệm 20% chi phí gói Chứng từ khấu trừ TNCN Cyberbill</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Cần cấp mới hoặc gia hạn gói số chứng từ thay thế dự phòng mùa quyết toán? Xem ngay <a href="post.html?id=43"><strong>Bảng giá Chứng từ TNCN Cyberbill chiết khấu trực tiếp 20% (gia hạn từ 304.000đ) ↗</strong></a> hoặc so sánh thêm Viettel &amp; EasyPIT tại <a href="post.html?id=40"><strong>Bảng tổng hợp báo giá 3 nhà mạng ↗</strong></a>.<br>
+          • Kiểm tra lại số thuế TNCN chuẩn 2026–2027 trước khi lập thay thế bằng <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.xcyber.vn/s/bill/doc/10-thay-the-dieu-chinh-va-thong-bao-sai-sot-chung-tu-mau-04ss-ctdt-y7mTjEhbfr" target="_blank" rel="noopener">Tài liệu hướng dẫn xCyber Bill — Thay thế, điều chỉnh &amp; Mẫu 04/SS-CTĐT ↗</a></em>
+      </p>
+    `
+  },
+  {
+    id: 67,
+    tieuDe: "Hướng dẫn lập, phát hành chứng từ khấu trừ thuế TNCN Cyberbill (NĐ 254/2026 & TT 91/2026)",
+    chuDe: "Thuế & Kê khai",
+    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    ngayDang: "20/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/cover-cyberbill-1.jpg",
+    tomTat: "Hướng dẫn từng bước lập mới chứng từ khấu trừ thuế TNCN trên xCyber Bill chuẩn NĐ 254/2026 & TT 91/2026: điểm mới ký hiệu CT26xx, mã khoản thu nhập 1–8 tại mục [13], ký gửi CQT sau 30 giây & Import file Excel hàng loạt (ảnh rõ nét click để zoom).",
+    noiDungChiTiet: `
+      <p style="line-height: 1.7; margin-bottom: 1rem;">
+        Theo <strong>Nghị định 254/2026/NĐ-CP</strong> và <strong>Thông tư 91/2026/TT-BTC</strong>, khi phát hành chứng từ khấu trừ thuế TNCN trên hệ thống <strong>xCyber Bill</strong> (Cyberbill), doanh nghiệp sử dụng ký hiệu 6 ký tự liền (ví dụ <code>CT26RR</code>) và chọn mã khoản thu nhập <code>1–8</code> từ danh sách chuẩn tại chỉ tiêu <code>[13]</code>. Dưới đây là hướng dẫn đầy đủ cho cả 2 cách: <strong>lập trực tiếp từng chứng từ</strong> và <strong>Import từ file Excel hàng loạt</strong>.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100% cực nét!
+      </div>
+
+      <h3>1. Điểm mới của mẫu TT 91/2026 so với mẫu cũ (TT 32/2025)</h3>
+      <div style="overflow-x: auto; margin-bottom: 1.25rem; border-radius: 10px; border: 1px solid var(--border);">
+        <table style="width: 100%; border-collapse: collapse; min-width: 500px; font-size: 0.9rem;">
+          <thead>
+            <tr style="background: var(--navy); color: #fff;">
+              <th style="padding: 10px 12px; text-align: left;">Vị trí</th>
+              <th style="padding: 10px 12px; text-align: left;">Mẫu cũ (TT 32/2025)</th>
+              <th style="padding: 10px 12px; text-align: left;">Mẫu mới (TT 91/2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="background: #fff; border-bottom: 1px solid var(--border);">
+              <td style="padding: 9px 12px;"><strong>Ký hiệu chứng từ</strong></td>
+              <td style="padding: 9px 12px;">Có dấu <code>/</code> (VD: <code>CT/26E</code>)</td>
+              <td style="padding: 9px 12px;"><strong>6 ký tự liền</strong> (VD: <code>CT26RR</code>)</td>
+            </tr>
+            <tr style="background: var(--paper);">
+              <td style="padding: 9px 12px;"><strong>[13] Khoản thu nhập</strong></td>
+              <td style="padding: 9px 12px;">Ô nhập chữ tự do</td>
+              <td style="padding: 9px 12px;"><strong>Danh sách chọn mã 1–8</strong> bắt buộc</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2. Cách 1: Lập và ký phát hành trực tiếp từng chứng từ</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>Bước 1 — Mở màn hình tạo chứng từ mới:</strong> Vào menu <strong>Chứng từ → Lập mới CTKTT</strong>:</p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai1/b1-menu-lap-moi-ctktt.png" alt="Chọn menu Chứng từ rồi chọn Lập mới CTKTT trên xCyber Bill" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        Chọn <strong>Ký hiệu</strong> (góc trên bên phải, VD <code>CT26RR</code>) và <strong>Ngày lập</strong>. Nhập đầy đủ các trường có dấu <code>(*)</code>: Họ và tên, Mã số thuế hoặc Số CMND/CCCD/Hộ chiếu (kèm <em>Nơi cấp</em>, <em>Ngày cấp</em>), xác định nơi cư trú, Địa chỉ liên hệ (tối đa 400 ký tự), SĐT, Email, <strong>[13] Khoản thu nhập (mã 1–8)</strong> và các chỉ tiêu tiền <code>[14]–[19]</code>:
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai1/b1-man-hinh-tao-chung-tu-moi-tt91.png" alt="Màn hình Tạo mới chứng từ khấu trừ thuế Mẫu 03/TNCN theo Thông tư 91/2026 trên xCyber Bill" class="post-img-step">
+
+      <div style="background: rgba(14, 165, 233, 0.07); border-left: 4px solid #0284c7; padding: 12px 16px; border-radius: 10px; margin: 0.85rem 0 1.15rem; font-size: 0.91rem; line-height: 1.68;">
+        <strong>📌 Bảng mã 1–8 của chỉ tiêu [13] Khoản thu nhập (bắt buộc chọn đúng):</strong><br>
+        • <strong>1</strong> – Thu nhập từ tiền lương, tiền công &nbsp;|&nbsp; <strong>2</strong> – Hoạt động kinh doanh xổ số<br>
+        • <strong>3</strong> – Hoạt động bảo hiểm &nbsp;|&nbsp; <strong>4</strong> – Hoạt động bán hàng đa cấp<br>
+        • <strong>5</strong> – Kinh doanh trên sàn thương mại điện tử &nbsp;|&nbsp; <strong>6</strong> – Hợp tác kinh doanh với tổ chức<br>
+        • <strong>7</strong> – Hoạt động môi giới &nbsp;|&nbsp; <strong>8</strong> – Thu nhập khác đã lập chứng từ theo NĐ 70
+      </div>
+
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;"><strong>Bước 2 — Chọn thao tác sau khi nhập:</strong></p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai1/b2-cac-nut-thao-tac-luu-ky.png" alt="Các nút Lưu, Trình ký, Lưu và ký, Xem trước, Trở lại trên Cyberbill" class="post-img-step">
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1.15rem;">
+        <li><strong>Lưu:</strong> Tạo chứng từ nháp (trạng thái <em>Mới tạo</em>). Nếu thiếu trường bắt buộc hoặc Ngày lập không khớp Ngày hiệu lực/năm ký hiệu sẽ báo lỗi ngay.</li>
+        <li><strong>Trình ký:</strong> Chuyển trạng thái <em>Trình ký</em> cho người có thẩm quyền ký duyệt hàng loạt.</li>
+        <li><strong>Lưu và ký:</strong> Ký số và truyền dữ liệu lên Cơ quan Thuế ngay. Sau khoảng <strong>30 giây</strong>, tải lại <em>Danh sách chứng từ</em> để xem trạng thái <strong>CQT đã chấp nhận</strong> hoặc <strong>CQT từ chối</strong> (có thể chọn nhiều chứng từ <em>Mới tạo / Trình ký</em> bấm <strong>Ký số</strong> hàng loạt).</li>
+      </ul>
+
+      <h3>3. Cách 2: Lập hàng loạt bằng file Excel (Import Excel)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        <strong>Bước 1 — Tải và điền file mẫu:</strong> Nhấn nút <strong>Import chứng từ</strong> → tải file Excel mẫu, điền đúng từng cột (chú ý cột màu đỏ là bắt buộc; cột <em>Xác định cư trú</em> điền <code>0</code> nếu cư trú, <code>1</code> nếu không cư trú; cột <em>Khoản thu nhập</em> điền mã <code>1–8</code>):
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai1/excel-b1-chuc-nang-import.png" alt="Nút chức năng Import chứng từ hàng loạt trên xCyber Bill" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.5rem;">
+        <strong>Bước 2 — Kiểm tra kỹ dữ liệu &amp; Import:</strong> Kiểm tra khớp mẫu, Ngày lập, năm ký hiệu và thông tin cá nhân rồi chọn file Import vào hệ thống, sau đó mở <em>Danh sách chứng từ</em> để kiểm tra và ký số.
+      </p>
+      <img src="assets/img/ctkt-tncn/cyberbill/bai1/excel-b2-import-file-excel.png" alt="File Excel mẫu Import chứng từ khấu trừ thuế trên Cyberbill" class="post-img-step">
+
+      <div style="background: rgba(245, 158, 11, 0.09); border-left: 4px solid #d97706; padding: 13px 16px; border-radius: 10px; margin-bottom: 1.2rem; font-size: 0.92rem; line-height: 1.68;">
+        <strong>⚠️ 3 lỗi hay gặp cần lưu ý:</strong><br>
+        • <em>“Khoản thu nhập là thông tin bắt buộc!”</em>: Quên chưa chọn mã <code>1–8</code> từ danh sách tại mục <code>[13]</code>.<br>
+        • <em>Không lưu được, báo lỗi ngày</em>: Ngày lập không khớp Ngày hiệu lực hoặc năm trên ký hiệu mẫu (VD mẫu <code>CT26xx</code> chỉ nhận năm 2026).<br>
+        • <em>Import Excel không tạo được chứng từ nào</em>: Nếu có dù chỉ <strong>01 dòng dữ liệu lỗi</strong>, toàn bộ file sẽ không được tạo — cần sửa dòng lỗi rồi Import lại cả file.
+      </div>
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">🚀 Xem tiếp Bài 2 &amp; Bảng giá Cyberbill giảm 20%</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Nếu lỡ lập sai thông tin, xem ngay <a href="post.html?id=68"><strong>Bài 2: Cách xử lý chứng từ TNCN lập sai trên Cyberbill (Thay thế &amp; Mẫu 04/SS-CTĐT 8 cột) ↗</strong></a>.<br>
+          • Đăng ký mới hoặc gia hạn gói Chứng từ TNCN Cyberbill với ưu đãi <strong>giảm trực tiếp 20%</strong> (cấp mới từ 200 số chỉ <code>704.000đ</code>, gia hạn chỉ từ <code>304.000đ</code>) tại <a href="post.html?id=43"><strong>Bảng giá Chứng từ TNCN Cyberbill ↗</strong></a> · Kiểm tra thuế chuẩn 2027 tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN ↗</strong></a>.
+        </p>
+      </div>
+
+      <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 1.25rem;">
+        <em>Nguồn tham khảo: <a href="https://hdsd.xcyber.vn/s/bill/doc/41-lap-chung-tu-khau-tru-thue-theo-nd-2542026-va-tt-912026-seU42lWjIY" target="_blank" rel="noopener">Tài liệu hướng dẫn xCyber Bill — Lập chứng từ khấu trừ thuế theo NĐ 254/2026 &amp; TT 91/2026 ↗</a></em>
+      </p>
+    `
+  },
+  {
     id: 66,
     seriId: "ctkt-tncn",
     seriOrder: 6,

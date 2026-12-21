@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261220d"
+CACHE_VER = "20261220f"
 OUT_DIR = ROOT / "p"
 
 
@@ -829,6 +829,7 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
       }});
     }});
   </script>
+  <script src="../assets/js/img-zoom.js?v={CACHE_VER}"></script>
 </body>
 </html>
 """
