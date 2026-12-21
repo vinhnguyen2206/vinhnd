@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261221a"
+CACHE_VER = "20261221b"
 OUT_DIR = ROOT / "p"
 
 
@@ -357,6 +357,9 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
   <script type="application/ld+json">{schema_json}</script>
 
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css?v={CACHE_VER}">
   <style>
     .single-post-wrapper {{
@@ -394,14 +397,18 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
       text-decoration: underline;
     }}
     .single-title {{
-      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
-      font-weight: 800;
-      line-height: 1.35;
-      color: var(--text);
+      font-family: var(--font-title);
+      font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1.42;
+      color: #1e293b;
       margin-bottom: 1.25rem;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.015em;
       overflow-wrap: anywhere;
       word-break: break-word;
+    }}
+    @media (prefers-color-scheme: dark) {{
+      .single-title {{ color: #f1f5f9; }}
     }}
     .single-meta-bar {{
       display: flex;

@@ -41,7 +41,10 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Sửa lỗi 'Plugin chưa được chạy hoặc chưa đúng phiên bản' trên Hải quan ePayment (epayment.customs.gov.vn)", "description": "Hướng dẫn khắc phục triệt để lỗi Plugin chưa được chạy hoặc chưa đúng phiên bản trên Cổng thanh toán điện tử Hải quan (epayment.customs.gov.vn): tải Plugin 1.5.0.4, Chrome 80 / Cốc Cốc 80 từ Google Drive và tắt tự động cập nhật trình duyệt qua msconfig & Task Scheduler.", "image": ["https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/epayment/cover-epayment-plugin.jpg"], "datePublished": "2026-12-12T09:00:00+07:00", "dateModified": "2026-12-12T09:00:00+07:00", "author": {"@type": "Person", "name": "VinhND"}, "publisher": {"@type": "Organization", "name": "VinhND Tax & BHXH"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinhnguyen2206.github.io/vinhnd/p/50.html"}, "articleSection": "Hải Quan", "inLanguage": "vi-VN"}</script>
 
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261221a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261221b">
   <style>
     .single-post-wrapper {
       max-width: 860px;
@@ -78,14 +81,18 @@
       text-decoration: underline;
     }
     .single-title {
-      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
-      font-weight: 800;
-      line-height: 1.35;
-      color: var(--text);
+      font-family: var(--font-title);
+      font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1.42;
+      color: #1e293b;
       margin-bottom: 1.25rem;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.015em;
       overflow-wrap: anywhere;
       word-break: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      .single-title { color: #f1f5f9; }
     }
     .single-meta-bar {
       display: flex;
@@ -617,6 +624,6 @@
       });
     });
   </script>
-  <script src="../assets/js/img-zoom.js?v=20261221a"></script>
+  <script src="../assets/js/img-zoom.js?v=20261221b"></script>
 </body>
 </html>

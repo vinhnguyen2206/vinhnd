@@ -41,7 +41,10 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hướng dẫn Cấp bù thời hạn Chứng thư số I-CA trên Token I-CA và Token VIN-CA", "description": "Hướng dẫn chi tiết cách cấp bù miễn phí chứng thư số I-CA trên cả USB Token I-CA (tự thao tác trên Token Manager) và USB Token VIN-CA (nhận Mã gent cấp bù từ Vinh + VINCA GentKey Tool), kèm cảnh báo thu hồi chứng thư cũ và checklist cập nhật Thuế, BHXH, Hải quan, Đấu thầu.", "image": ["https://vinhnguyen2206.github.io/vinhnd/assets/img/cks/ica-vinca-cap-bu/cover-cap-bu-ica-vinca.jpg"], "datePublished": "2026-12-15T09:00:00+07:00", "dateModified": "2026-12-15T09:00:00+07:00", "author": {"@type": "Person", "name": "VinhND"}, "publisher": {"@type": "Organization", "name": "VinhND Tax & BHXH"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinhnguyen2206.github.io/vinhnd/p/56.html"}, "articleSection": "Chữ ký số & Kỹ thuật", "inLanguage": "vi-VN"}</script>
 
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261221a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261221b">
   <style>
     .single-post-wrapper {
       max-width: 860px;
@@ -78,14 +81,18 @@
       text-decoration: underline;
     }
     .single-title {
-      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
-      font-weight: 800;
-      line-height: 1.35;
-      color: var(--text);
+      font-family: var(--font-title);
+      font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1.42;
+      color: #1e293b;
       margin-bottom: 1.25rem;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.015em;
       overflow-wrap: anywhere;
       word-break: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      .single-title { color: #f1f5f9; }
     }
     .single-meta-bar {
       display: flex;
@@ -690,6 +697,6 @@
       });
     });
   </script>
-  <script src="../assets/js/img-zoom.js?v=20261221a"></script>
+  <script src="../assets/js/img-zoom.js?v=20261221b"></script>
 </body>
 </html>

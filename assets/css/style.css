@@ -20,6 +20,7 @@
   --border-light: #edf2f7;
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  --font-title: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
   --font-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
 
   --radius-sm: 8px;
@@ -981,10 +982,11 @@ html {
 }
 
 .post-title {
-  font-size: 1.15rem;
-  font-weight: 700;
-  line-height: 1.45;
-  color: var(--text);
+  font-family: var(--font-title);
+  font-size: 1.06rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #1e293b;
   margin-bottom: 0.75rem;
   cursor: pointer;
   transition: var(--transition);
@@ -1129,10 +1131,12 @@ html {
 }
 
 .modal-post-title {
-  font-size: 1.6rem;
-  font-weight: 800;
-  line-height: 1.35;
-  color: var(--text);
+  font-family: var(--font-title);
+  font-size: 1.52rem;
+  font-weight: 600;
+  line-height: 1.42;
+  letter-spacing: -0.015em;
+  color: #1e293b;
   margin-bottom: 1rem;
 }
 
@@ -2056,10 +2060,12 @@ html {
 }
 
 .article-list-title {
-  font-size: 1.04rem;
-  font-weight: 700;
-  color: var(--text);
-  line-height: 1.48;
+  font-family: var(--font-title);
+  font-size: 1.03rem;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.54;
+  letter-spacing: -0.005em;
   margin: 0;
   cursor: pointer;
   transition: var(--transition);
@@ -2080,8 +2086,9 @@ html {
   background: rgba(2, 132, 199, 0.1);
   color: #0284c7;
   border: 1px solid rgba(2, 132, 199, 0.26);
+  font-family: var(--font-title);
   font-size: 0.9em;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.38;
   vertical-align: baseline;
   max-width: 100%;
@@ -2104,7 +2111,8 @@ html {
   background: rgba(234, 88, 12, 0.1);
   color: #c2410c;
   border: 1px solid rgba(234, 88, 12, 0.22);
-  font-weight: 700;
+  font-family: var(--font-title);
+  font-weight: 600;
   font-size: 0.94em;
 }
 
@@ -2113,7 +2121,8 @@ html {
   background: rgba(43, 212, 174, 0.14);
   padding: 1px 6px;
   border-radius: 5px;
-  font-weight: 800;
+  font-family: var(--font-title);
+  font-weight: 600;
 }
 
 .article-list-excerpt {
@@ -2144,6 +2153,10 @@ html {
 }
 
 @media (prefers-color-scheme: dark) {
+  .post-title,
+  .modal-post-title,
+  .article-list-title,
+  .seri-step-title { color: #f1f5f9; }
   .article-cat-thue { background: rgba(43, 212, 174, 0.14); color: #5eead4; border-color: rgba(43, 212, 174, 0.28); }
   .article-cat-bhxh { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.28); }
   .article-cat-hddt { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.28); }
@@ -2472,6 +2485,106 @@ html {
   }
 }
 
+/* ================= Compact Top Bar & 4-Card Seri Grid (PA 1) ================= */
+.compact-top-bar {
+  background: linear-gradient(135deg, #0e2744 0%, #087f70 100%);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-md);
+}
+.compact-top-bar > div {
+  min-width: 0;
+  max-width: 100%;
+}
+.compact-top-title {
+  font-family: var(--font-title);
+  font-size: clamp(1.26rem, 2.2vw, 1.56rem);
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 4px;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+}
+.compact-top-sub {
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  margin: 0;
+}
+.compact-top-cta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.compact-top-cta .btn {
+  padding: 7px 13px;
+  font-size: 0.83rem;
+  max-width: 100%;
+}
+
+.seri-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+.seri-mini-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 13px;
+  text-decoration: none;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  transition: all 0.16s ease;
+  box-shadow: var(--shadow-sm);
+}
+.seri-mini-card:hover {
+  border-color: var(--brand);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.seri-mini-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--brand);
+}
+.seri-mini-name {
+  font-family: var(--font-title);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.38;
+}
+.seri-mini-foot {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+@media (max-width: 900px) {
+  .seri-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .seri-grid-4 { grid-template-columns: 1fr; }
+}
+
 /* ================= Series Folder Banner & Roadmap ================= */
 .seri-folder-banner {
   background: linear-gradient(135deg, #0b1a2b 0%, #0d4b5a 55%, #087f70 100%);
@@ -2605,11 +2718,12 @@ html {
 }
 
 .seri-step-title {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--text);
+  font-family: var(--font-title);
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: #1e293b;
   margin: 0 0 6px;
-  line-height: 1.38;
+  line-height: 1.48;
   cursor: pointer;
   transition: var(--transition);
 }
