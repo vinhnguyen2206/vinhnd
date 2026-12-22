@@ -9,6 +9,7 @@ const CHUYEN_MUC_BAI_VIET = [
   "Hướng dẫn dichvucong.gdt.gov.vn",
   "Hải Quan",
   "Thuế & Kê khai",
+  "Etax Mobile",
   "Chứng từ TNCN",
   "BHXH & Lao động",
   "BHXH VNPT",
@@ -2349,6 +2350,72 @@ const DANH_SACH_BAO_GIA_CTKT = [
 
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 77,
+    tieuDe: "Hướng dẫn cá nhân tự đăng ký người phụ thuộc trên Etax Mobile mới nhất 2026",
+    chuDe: "Etax Mobile",
+    tags: ["Etax Mobile", "Thuế & Kê khai"],
+    ngayDang: "22/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/etax-mobile/cover-etax-mobile-npt-2026.jpg",
+    tomTat: "Hướng dẫn chi tiết 6 bước cá nhân tự đăng ký người phụ thuộc giảm trừ gia cảnh (Tờ khai 20-ĐK-TCT) trực tiếp trên app eTax Mobile giao diện mới 2026: đăng nhập VNeID, chọn CQT, nhập thông tin định danh NPT, Captcha và xác thực 8 số OTP.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.72; margin-bottom: 0.9rem;">
+        Trên phiên bản <strong>eTax Mobile mới nhất 2026</strong>, cá nhân có thu nhập từ tiền lương, tiền công có thể tự kê khai <strong>Đăng ký người phụ thuộc (NPT)</strong> qua Tờ khai <code>20-ĐK-TCT</code> ngay trên điện thoại mà không cần nộp bản giấy. Lưu ý thời hạn đăng ký người phụ thuộc tính giảm trừ gia cảnh cho năm 2026 là hết ngày <strong>31/12/2026</strong>.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng hình ảnh hướng dẫn bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Chuẩn bị trước khi thực hiện</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 1rem;">
+        <li>Tài khoản định danh điện tử <strong>VNeID mức 2</strong> (hoặc tài khoản MST cá nhân đã đăng ký eTax Mobile).</li>
+        <li>Thông tin người phụ thuộc: Họ tên, ngày sinh, <strong>Số định danh cá nhân / CCCD</strong>, quan hệ (Con, Vợ/chồng, Cha/mẹ...).</li>
+        <li>Nếu người phụ thuộc không có số định danh (quốc tịch nước ngoài hoặc người Việt sống ở nước ngoài) hoặc cần nộp kèm <em>Bảng kê 07/XN-NPT-TNCN</em>: chuẩn bị sẵn bản chụp/scan <strong>Hộ chiếu</strong> (<code>.pdf, .jpg, .jpeg, .png, .doc, .docx</code>, dung lượng tối đa <strong>2MB</strong>).</li>
+      </ul>
+
+      <h3>6 bước tự đăng ký người phụ thuộc trên eTax Mobile</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>Bước 1 — Đăng nhập &amp; mở mục Đăng ký thuế:</strong> Mở eTax Mobile → chọn <strong>Đăng nhập bằng tài khoản Định danh điện tử (VNeID)</strong>. Tại màn hình chính, bấm <strong>Xem tất cả chức năng</strong> → chọn tab <strong>Cá nhân</strong> → chọn <strong>Đăng ký thuế (5 chức năng)</strong>:
+      </p>
+      <img src="assets/img/etax-mobile/b1-dang-nhap-va-mo-dang-ky-thue.jpg" alt="Màn hình chính eTax Mobile chọn Xem tất cả chức năng và vào Cá nhân chọn Đăng ký thuế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.45rem;">
+        <strong>Bước 2 — Tra cứu (nếu cần) &amp; chọn Đăng ký người phụ thuộc:</strong> Có thể bấm <strong>Tra cứu thông tin người phụ thuộc</strong> để kiểm tra xem NPT đã có trên hệ thống hay chưa. Nếu chưa có (báo <em>Không tìm thấy dữ liệu</em>), quay lại bấm <strong>Đăng ký, thay đổi thông tin người phụ thuộc</strong>:
+      </p>
+      <img src="assets/img/etax-mobile/b2-tra-cuu-va-chon-dang-ky-npt.jpg" alt="Chọn Tra cứu thông tin người phụ thuộc hoặc Đăng ký thay đổi thông tin người phụ thuộc trên eTax Mobile" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.45rem;">
+        <strong>Bước 3 — Xác nhận thông báo &amp; chọn Cơ quan thuế nơi đăng ký:</strong> Đọc lưu ý hồ sơ đính kèm → bấm <strong>Đồng ý</strong>. Tiếp theo chọn <em>CQT theo địa chỉ thường trú</em> (hoặc tạm trú), kiểm tra <em>Tỉnh/Thành phố</em>, <em>Xã/phường/đặc khu</em>. Nếu nộp kèm qua công ty thì nhập <strong>Mã số thuế của tổ chức trả thu nhập</strong> (nếu tự nộp trực tiếp CQT thì bỏ trống) → bấm <strong>Thêm mới người phụ thuộc</strong>:
+      </p>
+      <img src="assets/img/etax-mobile/b3-thong-bao-va-noi-dang-ky-cqt.jpg" alt="Xác nhận thông báo hồ sơ, chọn cơ quan thuế nơi đăng ký và bấm Thêm mới người phụ thuộc" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.45rem;">
+        <strong>Bước 4 — Chọn quốc tịch &amp; điền thông tin người phụ thuộc:</strong> Chọn quốc tịch (VD <strong>Việt Nam</strong>) → bấm <strong>Đồng ý</strong>. Nhập đầy đủ các mục bắt buộc có dấu <code>(*)</code>: Họ và tên, Ngày sinh, Quốc tịch, <strong>Số định danh cá nhân</strong>, <strong>Quan hệ với NNT</strong> (Con, Vợ/chồng, Cha/mẹ...), <strong>Thời điểm bắt đầu tính giảm trừ (tháng/năm)</strong> (VD <code>1/2026</code>), nhập <strong>Mã Captcha</strong> → bấm Lưu/Hoàn thành:
+      </p>
+      <img src="assets/img/etax-mobile/b4-chon-quoc-tich-va-nhap-thong-tin-npt.jpg" alt="Chọn quốc tịch Việt Nam và điền thông tin định danh người phụ thuộc cùng mã Captcha" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.45rem;">
+        <strong>Bước 5 — Đối chiếu danh sách, đính kèm file (nếu có) &amp; kiểm tra Tờ khai 20-ĐK-TCT:</strong> Kiểm tra lại thông tin người phụ thuộc vừa tạo (có thể bấm <em>Sửa / Xóa</em> hoặc <em>Thêm mới</em> nếu đăng ký nhiều người), đính kèm Hộ chiếu / Bảng kê <code>07/XN-NPT-TNCN</code> nếu thuộc diện bắt buộc → bấm tiếp để kiểm tra bản dự thảo <strong>Tờ khai <code>20-ĐK-TCT</code></strong> rồi chọn <strong>Nộp hồ ĐKT</strong>:
+      </p>
+      <img src="assets/img/etax-mobile/b5-kiem-tra-danh-sach-va-to-khai-20dk.jpg" alt="Kiểm tra danh sách người phụ thuộc vừa thêm và rà soát Tờ khai 20-ĐK-TCT" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.45rem;">
+        <strong>Bước 6 — Xác thực 8 số OTP &amp; hoàn tất:</strong> Nhập <strong>mã xác thực 8 số OTP</strong> gửi về số điện thoại đã đăng ký (hiệu lực <code>300 giây</code>) → bấm <strong>Xác nhận</strong>. Màn hình hiện dấu tích xanh <strong>Nộp tờ khai thành công!</strong> kèm <em>Mã giao dịch</em>, <em>Mã hồ sơ</em> và tên <em>Tờ khai 20-ĐK-TCT</em>:
+      </p>
+      <img src="assets/img/etax-mobile/b6-xac-thuc-otp-va-hoan-tat.jpg" alt="Nhập 8 số OTP xác nhận và màn hình Nộp tờ khai 20-ĐK-TCT thành công trên eTax Mobile" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.08), rgba(43,212,174,0.1)); border: 1px solid rgba(8,127,112,0.28); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand-dark);">🧮 Tính thử mức giảm trừ người phụ thuộc mới (6,2 triệu/người/tháng)</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65;">
+          • Sau khi đăng ký người phụ thuộc thành công, anh/chị tính nhanh số thuế TNCN được giảm theo mức mới (bản thân 15,5 triệu + <strong>6,2 triệu/NPT/tháng</strong>) tại <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN 2027 ↗</strong></a>.<br>
+          • Doanh nghiệp cần đăng ký người phụ thuộc hàng loạt trên Cổng DVC Quốc gia? Xem thêm <a href="post.html?id=25"><strong>Hướng dẫn Doanh nghiệp đăng ký NPT trên DVC Quốc gia ↗</strong></a>.
+        </p>
+      </div>
+    `
+  },
   {
     id: 76,
     tieuDe: "So sánh Chứng từ khấu trừ thuế TNCN trước và sau 01/07/2026 (NĐ 70/2025 & TT 32/2025 vs NĐ 254/2026 & TT 91/2026)",
