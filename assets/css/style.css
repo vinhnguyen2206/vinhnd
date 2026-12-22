@@ -1344,10 +1344,12 @@ html {
 }
 
 .software-title {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--text);
-  line-height: 1.4;
+  font-family: var(--font-title);
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.48;
+  letter-spacing: -0.005em;
   margin-bottom: 0.5rem;
 }
 
@@ -1742,10 +1744,12 @@ html {
 }
 
 .software-list-title {
-  font-size: 0.98rem;
-  font-weight: 700;
-  color: var(--text);
-  line-height: 1.35;
+  font-family: var(--font-title);
+  font-size: 1.01rem;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.48;
+  letter-spacing: -0.005em;
   margin: 0;
 }
 
@@ -2174,7 +2178,9 @@ html {
   .post-title,
   .modal-post-title,
   .article-list-title,
-  .seri-step-title { color: #f1f5f9; }
+  .seri-step-title,
+  .software-list-title,
+  .software-title { color: #f1f5f9; }
   .article-cat-thue { background: rgba(43, 212, 174, 0.14); color: #5eead4; border-color: rgba(43, 212, 174, 0.28); }
   .article-cat-bhxh { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.28); }
   .article-cat-hddt { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.28); }
