@@ -2351,6 +2351,146 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 78,
+    tieuDe: "Hướng dẫn tạo mẫu, phát hành chứng từ khấu trừ thuế TNCN Viettel - Sinvoice",
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN", "Thuế & Kê khai"],
+    ngayDang: "22/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/ctkt-tncn/viettel/cover-viettel-sinvoice-tncn.jpg",
+    tomTat: "Hướng dẫn từng bước từ A–Z trên Viettel S-Invoice (NĐ 254/2026 & TT 91/2026): tạo mẫu 03/TNCN, thêm ký hiệu CT26..., tích chọn nộp tờ khai 01/ĐKTĐ-CTĐT, kiểm tra CQT duyệt Hoạt động, lập và phát hành chứng từ khấu trừ thuế TNCN.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.72; margin-bottom: 0.9rem;">
+        Doanh nghiệp đang sử dụng hóa đơn điện tử <strong>Viettel S-Invoice</strong> (<code>vinvoice.viettel.vn</code>) có thể khởi tạo và phát hành <strong>Chứng từ khấu trừ thuế TNCN điện tử (Mẫu 03/TNCN)</strong> ngay trên cùng hệ thống theo chuẩn <strong>Nghị định 254/2026/NĐ-CP</strong> và <strong>Thông tư 91/2026/TT-BTC</strong> mà không cần cài phần mềm rời.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh chụp màn hình nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: Tạo mẫu chứng từ khấu trừ thuế TNCN (03/TNCN)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>1.1.</strong> Đăng nhập Viettel S-Invoice → vào menu trái <strong>Quản lý phát hành → Thông tin phát hành</strong> (tab <em>Mẫu hóa đơn</em>) → bấm nút đỏ <strong>+ Thêm mới</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b1-tao-mau-chung-tu.jpg" alt="Vào Quản lý phát hành, Thông tin phát hành và bấm Thêm mới mẫu trên Viettel S-Invoice" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>1.2.</strong> Tại ô <strong>Loại hóa đơn</strong>, gõ hoặc chọn <strong>Nghị định 70 - Chứng từ điện tử khấu trừ thuế TNCN</strong> → bấm <strong>Tìm kiếm</strong> → chọn 1 trong 2 mẫu <code>Mẫu số: 03/TNCN</code> hiển thị bên dưới:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b2-chon-loai-chung-tu-tncn.jpg" alt="Chọn loại Nghị định 70 Chứng từ điện tử khấu trừ thuế TNCN và bấm Tìm kiếm" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>1.3.</strong> Đặt <strong>Tên mẫu hóa đơn *</strong> dễ phân biệt (VD: <code>CT KT THUE TNCN</code>, mã mẫu mặc định <code>030/001</code>) → bấm <strong>Ghi lại</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b3-dat-ten-va-luu-mau.jpg" alt="Đặt tên mẫu chứng từ khấu trừ thuế TNCN và bấm Ghi lại" class="post-img-step">
+
+      <h3>Bước 2: Thêm ký hiệu chứng từ chuẩn Thông tư 91/2026</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Vào <strong>Quản lý phát hành → Ký hiệu hóa đơn</strong> → bấm <strong>+ Thêm mới</strong>:
+        <br>• <strong>Mẫu hóa đơn *:</strong> Chọn mẫu vừa tạo (<code>030/001 - CT KT THUE TNCN</code>).
+        <br>• <strong>Ký hiệu hóa đơn *:</strong> Nhập đúng định dạng 6 ký tự theo <em>Phụ lục I, II Thông tư 91/2026/TT-BTC</em> gồm: 2 chữ đầu bắt buộc <code>CT</code> + 2 số cuối năm dương lịch (<code>26</code>) + 2 chữ cái viết hoa tự đặt theo đơn vị (VD: <code>CT26NV</code> hoặc <code>CT26AB</code>). Kiểm tra 2 dấu tích xanh hợp lệ → bấm <strong>Ghi lại</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b4-them-ky-hieu-tt91.jpg" alt="Thêm mới ký hiệu chứng từ khấu trừ thuế TNCN CT26xx trên Viettel S-Invoice" class="post-img-step">
+
+      <h3>Bước 3: Tích chọn loại chứng từ &amp; nộp tờ khai đăng ký lên Cơ quan thuế</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>3.1.</strong> Vào <strong>Quản lý phát hành → Tờ khai đăng ký / thay đổi hóa đơn, chứng từ điện tử</strong> → bấm <strong>+ Lập tờ khai</strong> → chọn <strong>+ Đăng ký chứng từ Nghị định 254</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b5-lap-to-khai-nd254.jpg" alt="Chọn Lập tờ khai và nhấn Đăng ký chứng từ Nghị định 254" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>3.2. Điền thông tin trên Tờ khai chứng từ điện tử (01/ĐKTĐ-CTĐT):</strong>
+        <br>• <strong>Hình thức đăng ký *:</strong> Chọn <em>Đăng ký mới</em> (nếu công ty đăng ký chứng từ lần đầu) hoặc <em>Thay đổi thông tin</em> (nếu trước đây đã từng sử dụng chứng từ điện tử).
+        <br>• <strong>Loại hình sử dụng *:</strong> Tick chọn <strong>☑ Chứng từ điện tử khấu trừ thuế thu nhập cá nhân</strong>.
+        <br>• <strong>Danh sách chứng thư số sử dụng:</strong> Kiểm tra kỹ USB Token đang dùng còn hạn (để hình thức <em>Thêm mới</em>); nếu còn dòng CKS cũ đã hết hạn thì bấm <em>Ngừng sử dụng</em> hoặc xóa bỏ để tránh lỗi ký gửi:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b6-tich-loai-va-chon-cks.jpg" alt="Chọn hình thức đăng ký, tick Chứng từ điện tử khấu trừ thuế thu nhập cá nhân và kiểm tra chữ ký số" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>3.3.</strong> Kéo xuống mục <strong>Danh sách mẫu số, ký hiệu biên lai/chứng từ sử dụng *</strong> → bấm <strong>+ Thêm mới</strong> → chọn đúng mẫu <code>030/001 - CT KT THUE TNCN</code> và ký hiệu vừa tạo (<code>CT26...</code>) → bấm <strong>Ghi lại</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b7-chon-mau-ky-hieu-va-ghi.jpg" alt="Chọn mẫu số, ký hiệu chứng từ sử dụng trên tờ khai rồi bấm Ghi lại" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>3.4. Ký số gửi CQT &amp; kiểm tra duyệt:</strong> Cắm USB Token (đảm bảo đã cài Driver/Tool ký số), bấm icon <strong>mũi tên Gửi CQT</strong> ở dòng tờ khai vừa tạo → nhập <strong>Mã PIN</strong> → chọn đúng chứng thư số còn hạn để gửi. Chờ ít phút và nhấn <strong>F5</strong> tải lại trang: khi cột trạng thái chuyển sang màu xanh lá <strong>Hoạt động</strong> nghĩa là CQT đã chấp thuận:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b8-ky-so-gui-cqt.jpg" alt="Bấm mũi tên gửi cơ quan thuế và nhập mã PIN USB Token để ký tờ khai" class="post-img-step">
+      <img src="assets/img/ctkt-tncn/viettel/b9-duyet-hoat-dong-mo-menu.jpg" alt="Tờ khai chuyển trạng thái Hoạt động và mở menu CT khấu trừ Thuế TNCN" class="post-img-step">
+
+      <div style="background: linear-gradient(135deg, rgba(8,127,112,0.06), rgba(43,212,174,0.09)); border: 1px solid rgba(8,127,112,0.25); border-radius: 12px; padding: 14px 16px; margin: 1.15rem 0;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: var(--brand-dark); font-size: 0.95rem;">
+          💼 Bảng giá ưu đãi Chứng từ khấu trừ thuế TNCN Viettel S-Invoice (Giảm 15%)
+        </p>
+        <p style="margin: 0 0 10px; font-size: 0.87rem; line-height: 1.6; color: var(--text);">
+          Nếu tài khoản Viettel S-Invoice của anh/chị mới chỉ có gói Hóa đơn GTGT và chưa mua gói Chứng từ khấu trừ thuế TNCN (hoặc cần gia hạn thêm số), tham khảo nhanh mức giá chiết khấu <strong>15%</strong> qua VinhND:
+        </p>
+        <div style="overflow-x: auto;">
+          <table style="width: 100%; min-width: 460px; border-collapse: collapse; font-size: 0.85rem; background: #fff; border-radius: 8px; overflow: hidden; border: 1px solid var(--border);">
+            <thead>
+              <tr style="background: #0f172a; color: #fff; text-align: left;">
+                <th style="padding: 8px 10px;">Gói chứng từ Viettel</th>
+                <th style="padding: 8px 10px;">Cấp mới (gồm 500k khởi tạo, -15%)</th>
+                <th style="padding: 8px 10px;">Gia hạn (-15%)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 7px 10px; font-weight: 700;">Gói 100 chứng từ</td>
+                <td style="padding: 7px 10px; color: #b91c1c; font-weight: 700;">544.000đ <span style="font-weight:400; color:#64748b; text-decoration:line-through; font-size:0.78rem;">640.000đ</span></td>
+                <td style="padding: 7px 10px; color: #64748b;">Theo gói từ 300 số</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border); background: #f8fafc;">
+                <td style="padding: 7px 10px; font-weight: 700;">Gói 200 chứng từ</td>
+                <td style="padding: 7px 10px; color: #b91c1c; font-weight: 700;">663.000đ <span style="font-weight:400; color:#64748b; text-decoration:line-through; font-size:0.78rem;">780.000đ</span></td>
+                <td style="padding: 7px 10px; color: #64748b;">Theo gói từ 300 số</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border);">
+                <td style="padding: 7px 10px; font-weight: 700;">Gói 300 chứng từ 🔥</td>
+                <td style="padding: 7px 10px; color: #b91c1c; font-weight: 700;">782.850đ</td>
+                <td style="padding: 7px 10px; color: var(--brand-dark); font-weight: 700;">357.850đ</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border); background: #f8fafc;">
+                <td style="padding: 7px 10px; font-weight: 700;">Gói 500 chứng từ 🔥</td>
+                <td style="padding: 7px 10px; color: #b91c1c; font-weight: 700;">911.200đ</td>
+                <td style="padding: 7px 10px; color: var(--brand-dark); font-weight: 700;">486.200đ</td>
+              </tr>
+              <tr>
+                <td style="padding: 7px 10px; font-weight: 700;">Gói 1.000 chứng từ</td>
+                <td style="padding: 7px 10px; color: #b91c1c; font-weight: 700;">1.186.600đ</td>
+                <td style="padding: 7px 10px; color: var(--brand-dark); font-weight: 700;">761.600đ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin: 9px 0 0; font-size: 0.85rem; line-height: 1.6;">
+          👉 <a href="post.html?id=41"><strong>Xem chi tiết bảng giá Viettel (tới 10.000 số) ↗</strong></a> ·
+          <a href="post.html?id=40"><strong>So sánh giá các nhà mạng ↗</strong></a> · Hỗ trợ khởi tạo &amp; hướng dẫn trực tiếp Zalo <strong>0888 999 637</strong>.
+        </p>
+      </div>
+
+      <h3>Bước 4: Lập tờ mẫu &amp; Phát hành chứng từ khấu trừ thuế TNCN</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>4.1.</strong> Trên menu trái, chọn <strong>CT khấu trừ Thuế TNCN → Chứng từ chưa phát hành</strong> → bấm nút đỏ <strong>+ Lập chứng từ</strong> (hoặc chọn <em>Import chứng từ</em> từ file Excel nếu cấp hàng loạt nhiều lao động):
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b10-lap-va-phat-hanh-ct.jpg" alt="Vào menu CT khấu trừ Thuế TNCN chọn Chứng từ chưa phát hành và bấm Lập chứng từ" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>4.2.</strong> Trên giao diện <em>Lập chứng từ nháp</em>, chọn đúng <strong>Mẫu chứng từ *</strong> (<code>030/001</code>) &amp; <strong>Ký hiệu *</strong> (<code>CT26...</code>). Kiểm tra <em>Mục I</em> (thông tin đơn vị), điền đầy đủ <em>Mục II</em> (Họ tên, MST/CCCD, tick Cá nhân cư trú/không cư trú, địa chỉ, email) và <em>Mục III</em> (Khoản thu nhập, Tháng/Năm trả thu nhập, Tổng thu nhập chịu thuế, Tổng thu nhập tính thuế, Số thuế đã khấu trừ). Sau đó bấm <strong>Xem trước</strong> để rà soát kỹ rồi bấm <strong>Lập chứng từ nháp</strong>:
+      </p>
+      <img src="assets/img/ctkt-tncn/viettel/b11-dien-thong-tin-luu-nhap.jpg" alt="Điền đầy đủ Mục I, II, III trên tờ mẫu chứng từ và bấm Xem trước rồi Lập chứng từ nháp" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>4.3. Phát hành chứng từ:</strong> Quay ra màn hình <em>Chứng từ chưa phát hành</em>, tích chọn các dòng chứng từ nháp vừa lập → bấm nút <strong>Phát hành</strong> ở góc trái phía trên danh sách (xem chú thích ③ trên ảnh Bước 4.1) → nhập mã PIN USB Token để ký số và tự động truyền dữ liệu chứng từ lên CQT ngay <strong>trong ngày lập</strong>.
+      </p>
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 13px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.65;">
+        <strong>📌 Công cụ &amp; bài viết hữu ích mùa quyết toán 2026–2027:</strong><br>
+        • <a href="tinh-thue-tncn.html"><strong>Công cụ Tính Thuế TNCN chuẩn mới 2027 ↗</strong></a> (đã cập nhật giảm trừ gia cảnh 15,5 triệu + 6,2 triệu/NPT &amp; biểu thuế 5 bậc).<br>
+        • <a href="post.html?id=76"><strong>So sánh điểm mới Chứng từ TNCN trước &amp; sau 01/07/2026 ↗</strong></a> · <a href="post.html?id=66"><strong>Hướng dẫn Mẫu cam kết 08/CK-TNCN mới (186 triệu/năm) ↗</strong></a>.
+      </div>
+    `
+  },
+  {
     id: 77,
     tieuDe: "Hướng dẫn cá nhân tự đăng ký người phụ thuộc trên Etax Mobile mới nhất 2026",
     chuDe: "Etax Mobile",
