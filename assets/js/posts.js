@@ -2352,6 +2352,82 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 81,
+    tieuDe: "Hướng dẫn tải và cài đặt Ecus5vnaccs - thaison.vn",
+    chuDe: "Hải Quan",
+    tags: ["Hải Quan"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/ecus5-cai-dat/cover-tai-cai-ecus5vnaccs.jpg",
+    tomTat: "Hướng dẫn nhanh cách tải bộ cài phần mềm khai báo Hải quan ECUS5VNACCS chính chủ từ thaison.vn, cài đặt .NET Framework 3.5, SQL Server 2008, tạo CSDL, kết nối phần mềm và cập nhật danh mục mới trên Windows 7/8/10/11.",
+    noiDungChiTiet: `
+      <p style="line-height: 1.72; margin-bottom: 0.9rem;">
+        Phần mềm khai báo Hải quan điện tử <strong>ECUS5VNACCS</strong> (Thái Sơn) là công cụ phổ biến nhất để truyền tờ khai tới Tổng cục Hải quan. Bài viết hướng dẫn nhanh <strong>6 bước tải và cài đặt trọn bộ ECUS5VNACCS từ <code>thaison.vn</code></strong> cho máy tính <strong>Windows 7, 8, 10 và 11</strong>.
+      </p>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ ảnh hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: Tải bộ cài ECUS5VNACCS từ thaison.vn</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Truy cập <a href="https://thaison.vn/" target="_blank" rel="noopener"><strong>https://thaison.vn/ ↗</strong></a> → chọn menu <strong>Sản phẩm → ECUS - Hải quan điện tử → Download</strong> → bấm tải dòng số <strong>2. Download bản cài đặt hỗ trợ SQL2008 (<code>ECUS5VNACCSSetup_SQL2008.exe</code>)</strong> dùng cho Windows 7, 8, 10 và 11:
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b1-tai-ecus-thaison.jpg" alt="Tải bộ cài ECUS5VNACCSSetup_SQL2008.exe từ trang chủ thaison.vn" class="post-img-step">
+      <div style="background: rgba(245, 158, 11, 0.08); border-left: 4px solid #d97706; border-radius: 8px; padding: 10px 14px; margin: 0.7rem 0 1rem; font-size: 0.89rem; line-height: 1.62;">
+        <strong>💡 Mẹo xử lý nhanh nếu không tải được file:</strong>
+        <br>• Nếu máy cài <strong>Avast Antivirus</strong> chặn nhầm trang tải: chuột phải vào biểu tượng Avast góc dưới màn hình → <em>Avast shields control → Disable for 1 hour → OK</em>.
+        <br>• Nếu bấm link trên Chrome mà trình duyệt đứng im: chuột phải vào link tải → chọn <strong>Sao chép địa chỉ liên kết</strong> → dán lên thanh địa chỉ trình duyệt và nhấn <strong>Enter</strong>.
+      </div>
+
+      <h3>Bước 2: Giải nén file &amp; cài đặt .NET Framework 3.5 (nếu thiếu)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Mở file <code>ECUS5VNACCSSetup_SQL2008.exe</code> vừa tải để tự giải nén. Nếu Windows bật thông báo yêu cầu <strong>.NET Framework 3.5</strong>, bấm <strong>Download and install this feature</strong>, chờ cài đặt báo thành công thì bấm <strong>Close</strong> rồi chạy lại file cài đặt:
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b2-cai-dotnet-35.jpg" alt="Bấm Download and install this feature để cài .NET Framework 3.5 trên Windows" class="post-img-step">
+
+      <h3>Bước 3: Thực hiện lần lượt 3 bước cài đặt ECUS5VNACCS</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Trên cửa sổ <em>ECUS5VNACCS Setup</em>, bấm thực hiện <strong>từ trên xuống dưới</strong> theo đúng 3 bước:
+        <br><strong>1. Cài đặt SQL 2008:</strong> Yêu cầu kết nối Internet để hệ thống tự tải SQL Express; hiện bảng <em>Đã cài đặt SQL Server 2008 thành công</em> → bấm <strong>Đóng</strong>.
+        <br><strong>2. Tạo cơ sở dữ liệu:</strong> Chọn thư mục lưu dữ liệu → bấm <strong>Tạo mới CSDL → OK → Đóng</strong>.
+        <br><strong>3. Cài đặt phần mềm ECUS5 - VNACCS:</strong> Mặc định cài vào ổ <code>D:</code> (nếu máy chỉ có ổ <code>C:</code> hãy bấm <em>Browse...</em> chuyển sang ổ <code>C:</code>) → bấm <em>Next</em> liên tục tới khi hoàn tất → bấm <strong>Close</strong> đóng cửa sổ (nếu có hộp thoại nhắc <em>Restart</em>, bấm dấu <code>X</code> góc trên đóng bỏ qua):
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b3-3-buoc-cai-ecus.jpg" alt="3 bước cài SQL 2008, tạo cơ sở dữ liệu và cài phần mềm ECUS5-VNACCS" class="post-img-step">
+
+      <h3>Bước 4: Mở phần mềm &amp; Thiết lập kết nối Cơ sở dữ liệu</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Mở biểu tượng <strong>ECUS5VNACCS</strong> ngoài màn hình Desktop (bấm <em>Bỏ qua</em> nếu hiện bảng cấu hình 3 bước ban đầu). Tại màn hình đăng nhập, bấm <strong>Thiết lập thông số kết nối CSDL</strong> và kiểm tra đúng các thông số sau → bấm <strong>Ghi → Đăng nhập</strong>:
+        <br>• <strong>Tên máy chủ:</strong> <code>.\\ECUSSQL2008</code> <em>(hoặc <code>&lt;Tên máy tính&gt;\\ECUSSQL2008</code>)</em>
+        <br>• <strong>Tên CSDL:</strong> <code>ECUS5VNACCS</code> · <strong>Tên truy cập:</strong> <code>sa</code> · <strong>Mật khẩu:</strong> <code>123456</code>
+        <br><em>(Nếu sau khi đăng nhập hiện bảng yêu cầu <strong>Cập nhật phiên bản CSDL</strong>, bấm nút <strong>Cập nhật</strong> cho tới khi 2 dòng phiên bản bằng nhau rồi bấm <strong>Đóng</strong>.)</em>
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b4-ket-noi-csdl-ecus.jpg" alt="Thiết lập thông số kết nối CSDL SQL Server trên phần mềm ECUS5VNACCS" class="post-img-step">
+
+      <h3>Bước 5: Nhập thông tin doanh nghiệp &amp; chọn Thử nghiệm / Bản quyền</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>5.1.</strong> Điền đầy đủ thông tin đơn vị có dấu sao đỏ (<em>Mã số thuế, Tên doanh nghiệp, Mã bưu chính, Địa chỉ, Điện thoại, Người liên hệ, Chi cục Hải quan khai báo</em> — mục tài khoản VNACCS có thể bổ sung sau) → bấm <strong>Đăng ký</strong>:
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b5-khai-bao-thong-tin-dn.jpg" alt="Nhập thông tin doanh nghiệp và chi cục hải quan khai báo trên ECUS5VNACCS" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.8rem 0 0.45rem;">
+        <strong>5.2.</strong> Chọn <strong>Thử nghiệm</strong> (miễn phí tối đa <strong>40 tờ khai</strong>) hoặc bấm <strong>Đăng ký bản quyền</strong> nếu doanh nghiệp đã có hợp đồng bản quyền → đóng cửa sổ thông báo:
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b6-chon-thu-nghiem-ban-quyen.jpg" alt="Chọn Thử nghiệm 40 tờ khai hoặc Đăng ký bản quyền sử dụng phần mềm ECUS5VNACCS" class="post-img-step">
+
+      <h3>Bước 6: Cập nhật danh mục Hải quan mới nhất để sử dụng</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Tại thanh menu trên cùng vào <strong>Danh mục → 1. Cập nhật tất cả danh mục mới từ Internet → bấm Thực hiện → Yes</strong>. Chờ khoảng <strong>5–10 phút</strong> để phần mềm tải đủ danh mục biểu thuế, chi cục, cảng cửa khẩu và báo <em>Đã thực hiện xong</em> là có thể khai báo bình thường:
+      </p>
+      <img src="assets/img/hai-quan/ecus5-cai-dat/b7-cap-nhat-danh-muc-internet.jpg" alt="Vào Danh mục chọn Cập nhật tất cả danh mục mới từ Internet trên ECUS5VNACCS" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 13px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.65;">
+        <strong>📌 Bước tiếp theo sau khi cài đặt ECUS5VNACCS:</strong><br>
+        • Chưa có 4 thông số tài khoản VNACCS (User Code, Password, Terminal ID, Access Key)? Xem <a href="post.html?id=47" target="_blank" rel="noopener"><strong>Hướng dẫn đăng ký &amp; lấy thông số khai Hải quan ↗</strong></a>.<br>
+        • Mới đổi hoặc gia hạn USB Token? Xem <a href="post.html?id=46" target="_blank" rel="noopener"><strong>Cập nhật Chữ ký số Hải quan customs.gov.vn ↗</strong></a> · Cần hỗ trợ cài ECUS từ xa nhắn Zalo VinhND: <strong>0888 999 637</strong>.
+      </div>
+    `
+  },
+  {
     id: 80,
     tieuDe: "Hướng dẫn nộp tờ khai Tăng, Giảm, Điều chỉnh trên dvc BHXH (https://dichvucong.baohiemxahoi.gov.vn/)",
     chuDe: "Dịch vụ công BHXH",
