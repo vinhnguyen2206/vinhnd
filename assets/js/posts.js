@@ -8,6 +8,7 @@ const CHUYEN_MUC_BAI_VIET = [
   "Hướng dẫn dichvucong.gov.vn",
   "Hướng dẫn dichvucong.gdt.gov.vn",
   "Hải Quan",
+  "ECUS5VNACCS",
   "Thuế & Kê khai",
   "Etax Mobile",
   "Chứng từ TNCN",
@@ -2352,10 +2353,94 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 82,
+    tieuDe: "Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn",
+    chuDe: "Hải Quan",
+    tags: ["Hải Quan", "ECUS5VNACCS"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/hai-quan/ecus28-fix/cover-xu-ly-loi-ecus28.jpg",
+    tomTat: "Cách sửa nhanh lỗi mã tình huống ECUS28 ('SQL Server trên máy có thể đang bị tạm dừng') khi mới cài đặt ECUS5VNACCS: mở lại Thông số cấu hình SQL lấy đúng Tên máy chủ & Mã truy nhập rồi cập nhật vào Thiết lập thông số kết nối CSDL.",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.07); border: 1.5px solid rgba(239, 68, 68, 0.28); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 0.98rem;">🚨 NGUYÊN NHÂN GÂY LỖI ECUS28 KHI MỚI CÀI ĐẶT</p>
+        <p style="margin: 0; font-size: 0.93rem; line-height: 1.65;">
+          Khi mở <strong>ECUS5VNACCS</strong> sau cài đặt và bấm Đăng nhập ngay, nhiều máy báo lỗi <strong><code>Mã tình huống: ECUS28</code></strong> (<em>"SQL Server trên máy có thể đang bị tạm dừng"</em>). Thực tế lỗi này <strong>không phải do SQL Server bị tắt</strong>, mà do phần mềm đang kết nối theo <strong>Tên máy chủ / Mật khẩu mặc định cũ</strong>, khác với thông số SQL mới sinh ra khi cài (VD: <code>ECUSSQL2019</code>). Bấm <em>Sửa lỗi</em> ngay trên thông báo cũng không khắc phục được — cần cập nhật lại đúng thông số kết nối SQL.
+        </p>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Các bước xử lý dứt điểm lỗi ECUS28</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>Bước 1 — Đóng thông báo lỗi ECUS28:</strong> Khi màn hình báo <em>Mã tình huống: ECUS28</em>, bấm nút <strong>Đóng</strong> ở góc dưới bên phải:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b1-loi-ecus28.jpg" alt="Màn hình báo lỗi ECUS28 SQL Server trên máy có thể đang bị tạm dừng và bấm Đóng" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 2 — Mở lại bảng Thông số cấu hình SQL từ bộ cài đặt:</strong> Chạy lại file bộ cài <code>ECUS5VNACCS</code> vừa tải/giải nén, rồi thao tác tuần tự theo 5 màn hình dưới đây:
+      </p>
+      <p style="line-height: 1.65; margin: 0.5rem 0 0.35rem;">
+        <strong>2.1.</strong> Trên cửa sổ <em>ECUS5VNACCS Setup</em>, bấm vào mục <strong>1. Cài đặt SQL 2008</strong>:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b2a-chon-cai-dat-sql.jpg" alt="Bấm mục 1. Cài đặt SQL 2008 trên cửa sổ ECUS5VNACCS Setup" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.2.</strong> Nếu hệ thống hỏi <em>"Bạn có muốn khởi động lại máy tính không?"</em> → bấm <strong>Không</strong>:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b2b-khong-khoi-dong-lai.jpg" alt="Thông báo hỏi khởi động lại máy tính bấm Không" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.3.</strong> Hiện thông báo <em>"Đã tồn tại SQL Server với tên [ECUSSQL2019], bạn có muốn cài lại không?"</em> → bấm <strong>Có</strong>:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b2c-chon-co-cai-lai-sql.jpg" alt="Thông báo Đã tồn tại SQL Server bạn có muốn cài lại không bấm Có" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.4.</strong> Ở hộp thoại chọn phiên bản SQL <em>(giữ mặc định SQL EXP 2019 cho Win 10/11)</em> → bấm <strong>Thực hiện</strong>:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b2d-chon-thuc-hien-sql.jpg" alt="Chọn phiên bản SQL mặc định và bấm Thực hiện" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.5.</strong> Khi hiện bảng <em>Đã tồn tại Instance ECUSSQL2019...</em> → bấm nút <strong>Xem cấu hình</strong> để mở bảng thông số SQL:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b2-mo-lai-cau-hinh-sql.jpg" alt="Bấm Xem cấu hình trên bộ cài ECUS5VNACCS Setup để mở lại thông số SQL" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 3 — Lấy đúng Tên máy chủ &amp; Mã truy nhập (Mật khẩu SQL):</strong> Trên cửa sổ <em>Thông số cấu hình SQL</em> vừa mở, tick vào ô <strong>☑ Hiển thị mật khẩu</strong> rồi copy lưu lại 2 dòng quan trọng nhất sau trước khi bấm <strong>Đóng</strong>:
+        <br>• <strong>Mã truy nhập</strong> <em>(VD: <code>Ecus@2008</code>)</em>
+        <br>• <strong>Tên máy chủ</strong> <em>(VD: <code>192.168.100.18\\ECUSSQL2019,56843</code>)</em>
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b3-lay-ten-may-chu-va-ma-truy-nhap.jpg" alt="Tick Hiển thị mật khẩu và copy Mã truy nhập cùng Tên máy chủ trong Thông số cấu hình SQL" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 4 — Mở mục Thiết lập kết nối trên phần mềm:</strong> Quay lại màn hình đăng nhập <em>ECUS Login</em>, bấm vào dòng chữ <strong>(Thiết lập thông số kết nối CSDL)</strong> nằm ngay phía dưới ô mật khẩu:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b4-mo-thiet-lap-ket-noi-csdl.jpg" alt="Bấm Thiết lập thông số kết nối CSDL trên màn hình đăng nhập ECUS5VNACCS" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5 — Cập nhật Tên máy chủ &amp; Mật khẩu mới:</strong> Giữ nguyên <em>Tên CSDL</em> (<code>ECUS5VNACCS</code>) và <em>Tên truy cập</em> (<code>sa</code>), dán đúng <strong>Tên máy chủ</strong> và <strong>Mật khẩu</strong> <em>(chính là Mã truy nhập lấy ở Bước 3)</em> vào hai ô tương ứng → bấm nút <strong>Ghi</strong>:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b5-dan-thong-so-va-bam-ghi.jpg" alt="Dán đúng Tên máy chủ và Mật khẩu từ cấu hình SQL vào rồi bấm Ghi" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 6 — Hoàn tất &amp; Đăng nhập thành công:</strong> Khi hộp thoại hiện <strong>Đã ghi xong</strong> → bấm <strong>OK</strong>, sau đó quay ra bấm <strong>Đăng nhập</strong> lại là vào được phần mềm bình thường, hết hoàn toàn lỗi <code>ECUS28</code>:
+      </p>
+      <img src="assets/img/hai-quan/ecus28-fix/b6-luu-xong-va-dang-nhap-lai.jpg" alt="Thông báo Đã ghi xong bấm OK và đăng nhập lại ECUS5VNACCS thành công" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.65;">
+        <p style="margin: 0 0 0.4rem;"><strong>📌 Tài liệu liên quan:</strong> Xem lại toàn bộ quy trình cài mới tại <a href="post.html?id=81" target="_blank" rel="noopener"><strong>Hướng dẫn tải và cài đặt ECUS5VNACCS - thaison.vn ↗</strong></a> · Gặp lỗi cài SQL khác nhắn Zalo hỗ trợ kỹ thuật VinhND: <strong>0888 999 637</strong>.</p>
+        <p style="margin: 0;"><strong>📮 Tra cứu Mã bưu chính khi khai báo thông tin DN:</strong> Vào <a href="https://mabuuchinh.vn/" target="_blank" rel="noopener"><strong>mabuuchinh.vn ↗</strong></a> lấy đúng mã <strong>5 chữ số</strong> theo Phường/Xã mới nhất (xem chi tiết tại <a href="post.html?id=81#ma-buu-chinh" target="_blank" rel="noopener">Bước 5.1 bài cài đặt ECUS5VNACCS</a> hoặc <a href="https://ecus.vn/tin-tuc/ma-buu-chinh" target="_blank" rel="noopener">ecus.vn ↗</a>).</p>
+      </div>
+    `
+  },
+  {
     id: 81,
     tieuDe: "Hướng dẫn tải và cài đặt Ecus5vnaccs - thaison.vn",
     chuDe: "Hải Quan",
-    tags: ["Hải Quan"],
+    tags: ["Hải Quan", "ECUS5VNACCS"],
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/hai-quan/ecus5-cai-dat/cover-tai-cai-ecus5vnaccs.jpg",
@@ -2409,6 +2494,15 @@ const DANH_SACH_BAI_VIET = [
         <strong>5.1.</strong> Điền đầy đủ thông tin đơn vị có dấu sao đỏ (<em>Mã số thuế, Tên doanh nghiệp, Mã bưu chính, Địa chỉ, Điện thoại, Người liên hệ, Chi cục Hải quan khai báo</em> — mục tài khoản VNACCS có thể bổ sung sau) → bấm <strong>Đăng ký</strong>:
       </p>
       <img src="assets/img/hai-quan/ecus5-cai-dat/b5-khai-bao-thong-tin-dn.jpg" alt="Nhập thông tin doanh nghiệp và chi cục hải quan khai báo trên ECUS5VNACCS" class="post-img-step">
+      <div id="ma-buu-chinh" style="background: #eff6ff; border-left: 4px solid #0284c7; border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 0.75rem 0 0.85rem; font-size: 0.93rem; line-height: 1.65;">
+        <p style="margin: 0 0 0.45rem;"><strong>📮 Cách tra cứu nhanh Mã bưu chính (5 chữ số) để nhập vào ECUS5VNACCS:</strong></p>
+        <ol style="margin: 0 0 0.45rem; padding-left: 1.25rem;">
+          <li>Truy cập cổng tra cứu chính thức <a href="https://mabuuchinh.vn/" target="_blank" rel="noopener"><strong>mabuuchinh.vn ↗</strong></a>, nhập tên <strong>Phường/Xã</strong> hoặc <strong>Tỉnh/Thành phố</strong> đúng theo địa chỉ trên Giấy phép kinh doanh (cập nhật theo <em>Quyết định 2334/QĐ-BKHCN</em> ngày 24/08/2025).</li>
+          <li>Đối chiếu khớp cả <strong>Phường/Xã</strong> và <strong>Tỉnh/Thành phố</strong> để lấy đúng <strong>mã bưu chính gồm 5 chữ số</strong> (không dùng mã 6 số cũ, không tự suy diễn theo địa giới cũ, không nhập mã điện thoại <code>+84</code> hay <code>024/028</code>; giữ nguyên số <code>0</code> ở đầu nếu có).</li>
+          <li>Nếu khai báo cho chi nhánh/kho hàng/nhà máy khác trụ sở, hãy tra đúng mã theo địa chỉ phát sinh thủ tục thực tế.</li>
+        </ol>
+        <p style="margin: 0; font-size: 0.88rem; color: var(--text-muted);">Nguồn hướng dẫn chi tiết (kèm tra cứu ZIP đối tác nước ngoài nếu có): <a href="https://ecus.vn/tin-tuc/ma-buu-chinh" target="_blank" rel="noopener">ecus.vn/tin-tuc/ma-buu-chinh ↗</a></p>
+      </div>
       <p style="line-height: 1.7; margin: 0.8rem 0 0.45rem;">
         <strong>5.2.</strong> Chọn <strong>Thử nghiệm</strong> (miễn phí tối đa <strong>40 tờ khai</strong>) hoặc bấm <strong>Đăng ký bản quyền</strong> nếu doanh nghiệp đã có hợp đồng bản quyền → đóng cửa sổ thông báo:
       </p>

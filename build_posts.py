@@ -96,8 +96,12 @@ def rewrite_relative_paths(content_html: str) -> str:
     """Rewrite root-relative paths inside article HTML so they resolve cleanly from /p/<id>.html."""
     # Rewrite img/video/source src="assets/...", video poster="assets/...", and doc download href="assets/..." -> ../assets/...
     out = re.sub(r'(src|poster|href)="assets/', r'\1="../assets/', content_html)
-    # Rewrite internal post links href="post.html?id=123" -> href="123.html"
-    out = re.sub(r'href="post\.html\?id=(\d+)"', r'href="\1.html"', out)
+    # Rewrite internal post links href="post.html?id=123" (with optional #anchor) -> href="123.html"
+    out = re.sub(
+        r'href="post\.html\?id=(\d+)(#[^"]*)?"',
+        lambda m: f'href="{m.group(1)}.html{m.group(2) or ""}"',
+        out,
+    )
     # Rewrite top-level page links
     for page in ["index.html", "bai-viet.html", "phan-mem.html", "tinh-thue-tncn.html", "seri-ctkt-tncn.html", "seri-dvc-gdt.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
         out = out.replace(f'href="{page}', f'href="../{page}')

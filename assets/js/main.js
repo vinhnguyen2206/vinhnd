@@ -493,7 +493,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Helper for category badge classes
     function getCategoryBadgeClass(category) {
-      if (category.includes("Hải Quan")) return "article-cat-hq";
+      if (category.includes("Hải Quan") || category.includes("ECUS5")) return "article-cat-hq";
       if (category.includes("Thuế") || category.includes("dichvucong")) return "article-cat-thue";
       if (category.includes("BHXH")) return "article-cat-bhxh";
       if (category.includes("Hóa đơn")) return "article-cat-hddt";
@@ -501,7 +501,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function getCategoryIcon(category) {
-      if (category.includes("Hải Quan")) return "🚢";
+      if (category.includes("Hải Quan") || category.includes("ECUS5")) return "🚢";
       if (category.includes("dichvucong")) return "🌐";
       if (category.includes("Chứng từ")) return "🧾";
       if (category.includes("Thuế")) return "🏛️";

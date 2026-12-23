@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-770ED9XBN8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-770ED9XBN8');
+  </script>
+  <title>Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn · VinhND</title>
+  <meta name="description" content="Cách sửa nhanh lỗi mã tình huống ECUS28 (&#x27;SQL Server trên máy có thể đang bị tạm dừng&#x27;) khi mới cài đặt ECUS5VNACCS: mở lại Thông số cấu hình SQL lấy đúng Tên máy chủ &amp; Mã truy nhập rồi cập nhật vào Thiết lập thông số kết nối CSDL.">
+  <link rel="canonical" href="https://vinhnguyen2206.github.io/vinhnd/p/82.html">
+
+  <!-- Open Graph / Facebook / Zalo Preview Meta Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="VinhND Tax &amp; BHXH">
+  <meta property="og:url" content="https://vinhnguyen2206.github.io/vinhnd/p/82.html">
+  <meta property="og:title" content="Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn">
+  <meta property="og:description" content="Cách sửa nhanh lỗi mã tình huống ECUS28 (&#x27;SQL Server trên máy có thể đang bị tạm dừng&#x27;) khi mới cài đặt ECUS5VNACCS: mở lại Thông số cấu hình SQL lấy đúng Tên máy chủ &amp; Mã truy nhập rồi cập nhật vào Thiết lập thông số kết nối CSDL.">
+  <meta property="og:image" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/ecus28-fix/cover-xu-ly-loi-ecus28.jpg">
+  <meta property="og:image:secure_url" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/ecus28-fix/cover-xu-ly-loi-ecus28.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn">
+  <meta property="article:published_time" content="2026-12-23T09:00:00+07:00">
+  <meta property="article:section" content="Hải Quan">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn">
+  <meta name="twitter:description" content="Cách sửa nhanh lỗi mã tình huống ECUS28 (&#x27;SQL Server trên máy có thể đang bị tạm dừng&#x27;) khi mới cài đặt ECUS5VNACCS: mở lại Thông số cấu hình SQL lấy đúng Tên máy chủ &amp; Mã truy nhập rồi cập nhật vào Thiết lập thông số kết nối CSDL.">
+  <meta name="twitter:image" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/ecus28-fix/cover-xu-ly-loi-ecus28.jpg">
+  <meta name="twitter:image:alt" content="Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn">
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn", "description": "Cách sửa nhanh lỗi mã tình huống ECUS28 ('SQL Server trên máy có thể đang bị tạm dừng') khi mới cài đặt ECUS5VNACCS: mở lại Thông số cấu hình SQL lấy đúng Tên máy chủ & Mã truy nhập rồi cập nhật vào Thiết lập thông số kết nối CSDL.", "image": ["https://vinhnguyen2206.github.io/vinhnd/assets/img/hai-quan/ecus28-fix/cover-xu-ly-loi-ecus28.jpg"], "datePublished": "2026-12-23T09:00:00+07:00", "dateModified": "2026-12-23T09:00:00+07:00", "author": {"@type": "Person", "name": "VinhND"}, "publisher": {"@type": "Organization", "name": "VinhND Tax & BHXH"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://vinhnguyen2206.github.io/vinhnd/p/82.html"}, "articleSection": "Hải Quan", "inLanguage": "vi-VN"}</script>
+
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261223a">
+  <style>
+    .single-post-wrapper {
+      max-width: 860px;
+      margin: 2.5rem auto 5rem;
+      padding: 0 1.25rem;
+    }
+    .single-post-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem 2.5rem;
+      box-shadow: var(--shadow-md);
+    }
+    @media (max-width: 768px) {
+      .single-post-card {
+        padding: 1.5rem 1.25rem;
+      }
+    }
+    .single-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .single-breadcrumb a {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .single-breadcrumb a:hover {
+      text-decoration: underline;
+    }
+    .single-title {
+      font-family: var(--font-title);
+      font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1.42;
+      color: #1e293b;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.015em;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    @media (prefers-color-scheme: dark) {
+      .single-title { color: #f1f5f9; }
+    }
+    .single-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .single-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .single-share-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-action-small {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .btn-action-small:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    .single-content {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+    .single-content code,
+    .single-content a {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    .single-content h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2rem 0 0.85rem;
+      color: var(--brand);
+    }
+    .single-content h4 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 1.5rem 0 0.65rem;
+      color: var(--text);
+    }
+    .single-content p {
+      margin-bottom: 1.15rem;
+    }
+    .single-content ul, .single-content ol {
+      margin: 0.85rem 0 1.5rem 1.5rem;
+    }
+    .single-content li {
+      margin-bottom: 0.5rem;
+    }
+    .single-author-card {
+      margin-top: 3rem;
+      background: linear-gradient(135deg, rgba(8, 127, 112, 0.08) 0%, rgba(43, 212, 174, 0.06) 100%);
+      border: 1px solid rgba(8, 127, 112, 0.2);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+    .single-author-info h4 {
+      font-size: 1.1rem;
+      color: var(--brand);
+      margin-bottom: 4px;
+    }
+    .single-author-info p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+    .other-posts-sec {
+      margin-top: 3.5rem;
+    }
+    .other-posts-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+    }
+    #toast-msg {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--navy);
+      color: var(--mint);
+      border: 1px solid var(--mint);
+      padding: 10px 20px;
+      border-radius: var(--radius-full);
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(100px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 10000;
+    }
+    #toast-msg.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="pbar"></div>
+
+  <!-- Sticky Header -->
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/img/logo.svg" alt="VinhND Tax Logo" class="brand-logo">
+        <span>VinhND Tax &amp; BHXH</span>
+      </a>
+
+      <div class="hdr-actions">
+        <a href="../index.html" class="btn btn-outline">
+          <span>← Về trang chủ</span>
+        </a>
+        <div class="hdr-dropdown" id="quotes-dropdown">
+          <a href="../index.html#bao-gia-cks" class="btn btn-outline hdr-dropdown-btn" style="border-color: var(--mint); color: var(--mint);">
+            <span>🏷️ Báo Giá ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" style="width: 320px;">
+            <div class="hdr-dropdown-header">
+              <span>Bảng Giá Dịch Vụ 2026</span>
+              <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="hdr-dropdown-link-all">Chat Zalo ↗</a>
+            </div>
+            <div class="hdr-dropdown-list" style="max-height: none;">
+              <a href="19.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🏷️ Báo Giá Chữ Ký Số (11 Nhà Mạng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="31.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🧾 Báo Giá Hóa Đơn Điện Tử (4 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="36.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🛡️ Báo Giá Phần Mềm BHXH (3 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="40.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="../bai-viet.html" class="btn btn-outline" style="border-color: #a78bfa; color: #a78bfa;">
+          <span>📚 Bài Viết</span>
+        </a>
+        <a href="../phan-mem.html" class="btn btn-outline" style="border-color: #38bdf8; color: #38bdf8;">
+          <span>💾 Phần Mềm</span>
+        </a>
+        <a href="../tao-ho-so.html" target="_blank" rel="noopener" class="btn btn-outline" style="border-color: #fbbf24; color: #fbbf24;">
+          <span>📝 Tạo Hồ Sơ</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand">
+          <span>Nhắn Zalo ↗</span>
+        </a>
+        <button id="btn-menu-open" class="btn btn-menu" aria-label="Mở Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-over Drawer Navigation -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="drawer" class="drawer">
+    <div class="drawer-header">
+      <div class="brand">
+        <img src="../assets/img/logo.svg" alt="Logo" class="brand-logo">
+        <span>VinhND Tax &amp; BHXH</span>
+      </div>
+      <button id="btn-menu-close" class="drawer-close" aria-label="Đóng Menu">✕</button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="../index.html" class="drawer-link"><span>🏠 Trang chủ</span> <span>→</span></a></li>
+      <li><a href="../seri-dvc-gdt.html" class="drawer-link" style="color: #2bd4ae; font-weight: 700;"><span>🏛️ Seri dichvucong.gdt.gov.vn</span> <span>→</span></a></li>
+      <li><a href="../seri-hai-quan.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>🚢 Seri Hải Quan (6 Bài)</span> <span>→</span></a></li>
+      <li><a href="../seri-dvc-tncn.html" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📂 Seri DVCQG &amp; Thuế TNCN (5 Bài)</span> <span>→</span></a></li>
+      <li><a href="19.html" target="_blank" rel="noopener" class="drawer-link" style="color: var(--mint); font-weight: 700;"><span>🏷️ Báo Giá Chữ Ký Số</span> <span>↗</span></a></li>
+      <li><a href="31.html" target="_blank" rel="noopener" class="drawer-link" style="color: #2dd4bf; font-weight: 700;"><span>🧾 Báo Giá Hóa Đơn Điện Tử</span> <span>↗</span></a></li>
+      <li><a href="36.html" target="_blank" rel="noopener" class="drawer-link" style="color: #34d399; font-weight: 700;"><span>🛡️ Báo Giá Phần Mềm BHXH</span> <span>↗</span></a></li>
+      <li><a href="40.html" target="_blank" rel="noopener" class="drawer-link" style="color: #60a5fa; font-weight: 700;"><span>📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span> <span>↗</span></a></li>
+      <li><a href="../bai-viet.html" class="drawer-link" style="color: #a78bfa; font-weight: 700;"><span>📚 Thư Viện Bài Viết Hướng Dẫn</span> <span>→</span></a></li>
+      <li><a href="../phan-mem.html" class="drawer-link" style="color: #38bdf8; font-weight: 700;"><span>💾 Phần Mềm &amp; Driver (52 File)</span> <span>→</span></a></li>
+      <li><a href="../tao-ho-so.html" target="_blank" rel="noopener" class="drawer-link" style="color: #fbbf24; font-weight: 700;"><span>📝 Auto Tạo Hồ Sơ CKS &amp; BHXH</span> <span>↗</span></a></li>
+      <li><a href="../index.html#dich-vu" class="drawer-link"><span>💼 Lĩnh vực chuyên môn</span> <span>→</span></a></li>
+      <li><a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="drawer-link"><span>🔵 Facebook: vinhndchukyso</span> <span>↗</span></a></li>
+    </ul>
+
+    <div class="drawer-card">
+      <p style="font-size:0.9rem; font-weight:700; color:#fff; margin-bottom:4px;">Đồng hành: VinhND</p>
+      <p style="font-size:0.85rem; color:#94a3b8; margin-bottom:12px;">Tư vấn Thuế • Kế toán • BHXH</p>
+      <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="width:100%; margin-bottom:8px;">
+        Chat Zalo: 0888 999 637 ↗
+      </a>
+      <a href="tel:0888999637" class="btn btn-outline" style="width:100%;">
+        Gọi điện trực tiếp
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Single Post Content -->
+  <main class="single-post-wrapper">
+    <nav class="single-breadcrumb"><a href="../index.html">Trang chủ</a><span>/</span><a href="../bai-viet.html">Thư viện bài viết</a><span>/</span><span>Hải Quan</span></nav>
+
+    <article class="single-post-card">
+      <span class="post-badge" style="display:inline-block; margin-bottom:12px;">Hải Quan · ECUS5VNACCS</span>
+      <h1 class="single-title">Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn</h1>
+
+      <div class="single-meta-bar">
+        <div class="single-meta-left">
+          <span>✍️ Tác giả: <strong style="color:var(--text);">VinhND</strong></span>
+          <span>•</span>
+          <span>📅 Ngày đăng: <span>23/12/2026</span></span>
+        </div>
+
+        <div class="single-share-actions">
+          <button id="btn-copy-url" class="btn-action-small" title="Sao chép đường dẫn bài viết">
+            <span>📋 Copy link</span>
+          </button>
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-action-small">
+            <span>💬 Tư vấn Zalo</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="single-content">
+      <div style="background: rgba(239, 68, 68, 0.07); border: 1.5px solid rgba(239, 68, 68, 0.28); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 0.98rem;">🚨 NGUYÊN NHÂN GÂY LỖI ECUS28 KHI MỚI CÀI ĐẶT</p>
+        <p style="margin: 0; font-size: 0.93rem; line-height: 1.65;">
+          Khi mở <strong>ECUS5VNACCS</strong> sau cài đặt và bấm Đăng nhập ngay, nhiều máy báo lỗi <strong><code>Mã tình huống: ECUS28</code></strong> (<em>"SQL Server trên máy có thể đang bị tạm dừng"</em>). Thực tế lỗi này <strong>không phải do SQL Server bị tắt</strong>, mà do phần mềm đang kết nối theo <strong>Tên máy chủ / Mật khẩu mặc định cũ</strong>, khác với thông số SQL mới sinh ra khi cài (VD: <code>ECUSSQL2019</code>). Bấm <em>Sửa lỗi</em> ngay trên thông báo cũng không khắc phục được — cần cập nhật lại đúng thông số kết nối SQL.
+        </p>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Các bước xử lý dứt điểm lỗi ECUS28</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>Bước 1 — Đóng thông báo lỗi ECUS28:</strong> Khi màn hình báo <em>Mã tình huống: ECUS28</em>, bấm nút <strong>Đóng</strong> ở góc dưới bên phải:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b1-loi-ecus28.jpg" alt="Màn hình báo lỗi ECUS28 SQL Server trên máy có thể đang bị tạm dừng và bấm Đóng" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 2 — Mở lại bảng Thông số cấu hình SQL từ bộ cài đặt:</strong> Chạy lại file bộ cài <code>ECUS5VNACCS</code> vừa tải/giải nén, rồi thao tác tuần tự theo 5 màn hình dưới đây:
+      </p>
+      <p style="line-height: 1.65; margin: 0.5rem 0 0.35rem;">
+        <strong>2.1.</strong> Trên cửa sổ <em>ECUS5VNACCS Setup</em>, bấm vào mục <strong>1. Cài đặt SQL 2008</strong>:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b2a-chon-cai-dat-sql.jpg" alt="Bấm mục 1. Cài đặt SQL 2008 trên cửa sổ ECUS5VNACCS Setup" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.2.</strong> Nếu hệ thống hỏi <em>"Bạn có muốn khởi động lại máy tính không?"</em> → bấm <strong>Không</strong>:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b2b-khong-khoi-dong-lai.jpg" alt="Thông báo hỏi khởi động lại máy tính bấm Không" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.3.</strong> Hiện thông báo <em>"Đã tồn tại SQL Server với tên [ECUSSQL2019], bạn có muốn cài lại không?"</em> → bấm <strong>Có</strong>:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b2c-chon-co-cai-lai-sql.jpg" alt="Thông báo Đã tồn tại SQL Server bạn có muốn cài lại không bấm Có" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.4.</strong> Ở hộp thoại chọn phiên bản SQL <em>(giữ mặc định SQL EXP 2019 cho Win 10/11)</em> → bấm <strong>Thực hiện</strong>:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b2d-chon-thuc-hien-sql.jpg" alt="Chọn phiên bản SQL mặc định và bấm Thực hiện" class="post-img-step">
+
+      <p style="line-height: 1.65; margin: 0.7rem 0 0.35rem;">
+        <strong>2.5.</strong> Khi hiện bảng <em>Đã tồn tại Instance ECUSSQL2019...</em> → bấm nút <strong>Xem cấu hình</strong> để mở bảng thông số SQL:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b2-mo-lai-cau-hinh-sql.jpg" alt="Bấm Xem cấu hình trên bộ cài ECUS5VNACCS Setup để mở lại thông số SQL" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 3 — Lấy đúng Tên máy chủ &amp; Mã truy nhập (Mật khẩu SQL):</strong> Trên cửa sổ <em>Thông số cấu hình SQL</em> vừa mở, tick vào ô <strong>☑ Hiển thị mật khẩu</strong> rồi copy lưu lại 2 dòng quan trọng nhất sau trước khi bấm <strong>Đóng</strong>:
+        <br>• <strong>Mã truy nhập</strong> <em>(VD: <code>Ecus@2008</code>)</em>
+        <br>• <strong>Tên máy chủ</strong> <em>(VD: <code>192.168.100.18\ECUSSQL2019,56843</code>)</em>
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b3-lay-ten-may-chu-va-ma-truy-nhap.jpg" alt="Tick Hiển thị mật khẩu và copy Mã truy nhập cùng Tên máy chủ trong Thông số cấu hình SQL" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 4 — Mở mục Thiết lập kết nối trên phần mềm:</strong> Quay lại màn hình đăng nhập <em>ECUS Login</em>, bấm vào dòng chữ <strong>(Thiết lập thông số kết nối CSDL)</strong> nằm ngay phía dưới ô mật khẩu:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b4-mo-thiet-lap-ket-noi-csdl.jpg" alt="Bấm Thiết lập thông số kết nối CSDL trên màn hình đăng nhập ECUS5VNACCS" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5 — Cập nhật Tên máy chủ &amp; Mật khẩu mới:</strong> Giữ nguyên <em>Tên CSDL</em> (<code>ECUS5VNACCS</code>) và <em>Tên truy cập</em> (<code>sa</code>), dán đúng <strong>Tên máy chủ</strong> và <strong>Mật khẩu</strong> <em>(chính là Mã truy nhập lấy ở Bước 3)</em> vào hai ô tương ứng → bấm nút <strong>Ghi</strong>:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b5-dan-thong-so-va-bam-ghi.jpg" alt="Dán đúng Tên máy chủ và Mật khẩu từ cấu hình SQL vào rồi bấm Ghi" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 6 — Hoàn tất &amp; Đăng nhập thành công:</strong> Khi hộp thoại hiện <strong>Đã ghi xong</strong> → bấm <strong>OK</strong>, sau đó quay ra bấm <strong>Đăng nhập</strong> lại là vào được phần mềm bình thường, hết hoàn toàn lỗi <code>ECUS28</code>:
+      </p>
+      <img src="../assets/img/hai-quan/ecus28-fix/b6-luu-xong-va-dang-nhap-lai.jpg" alt="Thông báo Đã ghi xong bấm OK và đăng nhập lại ECUS5VNACCS thành công" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.65;">
+        <p style="margin: 0 0 0.4rem;"><strong>📌 Tài liệu liên quan:</strong> Xem lại toàn bộ quy trình cài mới tại <a href="81.html" target="_blank" rel="noopener"><strong>Hướng dẫn tải và cài đặt ECUS5VNACCS - thaison.vn ↗</strong></a> · Gặp lỗi cài SQL khác nhắn Zalo hỗ trợ kỹ thuật VinhND: <strong>0888 999 637</strong>.</p>
+        <p style="margin: 0;"><strong>📮 Tra cứu Mã bưu chính khi khai báo thông tin DN:</strong> Vào <a href="https://mabuuchinh.vn/" target="_blank" rel="noopener"><strong>mabuuchinh.vn ↗</strong></a> lấy đúng mã <strong>5 chữ số</strong> theo Phường/Xã mới nhất (xem chi tiết tại <a href="81.html#ma-buu-chinh" target="_blank" rel="noopener">Bước 5.1 bài cài đặt ECUS5VNACCS</a> hoặc <a href="https://ecus.vn/tin-tuc/ma-buu-chinh" target="_blank" rel="noopener">ecus.vn ↗</a>).</p>
+      </div>
+    </div>
+      
+      
+      <div class="fb-connect-card">
+        <div class="fb-connect-info">
+          <p class="fb-connect-desc">Theo dõi <strong>VINHND</strong> trên facebook để cập nhật nhanh mẹo xử lý lỗi Thuế điện tử, BHXH, Hải quan, Hóa đơn điện tử &amp; Chữ ký số mới nhất.</p>
+        </div>
+        <a href="https://www.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="btn-fb-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <span>Facebook VinhND ↗</span>
+        </a>
+      </div>
+
+      <div class="single-author-card">
+        <div class="single-author-info">
+          <h4>Cần hỗ trợ nghiệp vụ hoặc cài đặt Chữ ký số / BHXH?</h4>
+          <p>Liên hệ trực tiếp: <strong>VinhND</strong> để được hỗ trợ từ xa nhanh chóng 24/7.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint">
+            <span>Chat Zalo: 0888 999 637</span>
+          </a>
+          <a href="tel:0888999637" class="btn btn-outline" style="color:var(--navy); border-color:var(--brand);">
+            <span>Gọi điện</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <section class="other-posts-sec">
+      <h3 class="other-posts-title">Các bài viết hướng dẫn khác</h3>
+      <div class="posts-grid">
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Hải Quan</span>
+              <span class="post-date">23/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="81.html" style="color:inherit; text-decoration:none;">Hướng dẫn tải và cài đặt Ecus5vnaccs - thaison.vn</a></h3>
+            <p class="post-summary">Hướng dẫn nhanh cách tải bộ cài phần mềm khai báo Hải quan ECUS5VNACCS chính chủ từ thaison.vn, cài đặt .NET Framework 3.5, SQL Server 2008, tạo CSDL, kết nối phần mềm và cập nhật danh mục mới trên Windows 7/8/10/11.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="81.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Dịch vụ công BHXH</span>
+              <span class="post-date">23/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="80.html" style="color:inherit; text-decoration:none;">Hướng dẫn nộp tờ khai Tăng, Giảm, Điều chỉnh trên dvc BHXH (https://dichvucong.baohiemxahoi.gov.vn/)</a></h3>
+            <p class="post-summary">Hướng dẫn chi tiết 8 bước lập và nộp tờ khai Tăng, Giảm, Điều chỉnh BHXH (Thủ tục 600, 600a, 600b) trên Cổng Dịch vụ công BHXH Việt Nam (dichvucong.baohiemxahoi.gov.vn): chọn kỳ kê khai, chọn lao động, nhập bảng D02-TS/TK1-TS/D01-TS và ký số USB Token.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="80.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <div class="post-header-meta">
+              <span class="post-badge">Dịch vụ công BHXH</span>
+              <span class="post-date">23/12/2026</span>
+            </div>
+            <h3 class="post-title"><a href="79.html" style="color:inherit; text-decoration:none;">Hướng dẫn cập nhật chứng thư số mới lên hệ thống DVC BHXH (https://dichvucong.baohiemxahoi.gov.vn/)</a></h3>
+            <p class="post-summary">Hướng dẫn cài đặt ứng dụng nền ký số VSS (p/26.html) và 6 bước cập nhật chứng thư số USB Token mới lên Cổng Dịch vụ công BHXH Việt Nam (dichvucong.baohiemxahoi.gov.vn) cho doanh nghiệp đang hoạt động.</p>
+            <div class="post-footer">
+              <span class="post-author">✍️ VinhND</span>
+              <a href="79.html" class="btn-read-post" style="text-decoration:none;">Đọc tiếp →</a>
+            </div>
+          </article></div>
+    </section>
+  </main>
+
+  <div id="toast-msg">✓ Đã sao chép liên kết bài viết!</div>
+
+  <footer class="ftr">
+    <div class="ftr-inner">
+      <p style="font-weight:700; color:#fff; font-size:1.15rem; margin-bottom: 6px;">VinhND · Chuyên Cung Cấp &amp; Hỗ Trợ Chữ Ký Số, BHXH, Hóa Đơn Điện Tử</p>
+      <p style="margin: 6px 0; color: #cbd5e1;">Phụ trách chuyên môn: <strong>VinhND</strong> · Hotline / Zalo: <strong>0888 999 637</strong></p>
+      <div style="margin: 14px 0; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <a href="https://web.facebook.com/vinhndchukyso/" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 7px 18px; font-size: 0.9rem; border-color: rgba(255,255,255,0.25);">
+          <span>Facebook: vinhndchukyso ↗</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand" style="padding: 7px 18px; font-size: 0.9rem;">
+          <span>Zalo: 0888 999 637 ↗</span>
+        </a>
+      </div>
+      <p style="font-size:0.8rem; margin-top:1.25rem; opacity:0.75;">
+        © 2026 VinhND. Xuất bản và phân phối trực tiếp qua GitHub Pages.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const btnMenuOpen = document.getElementById("btn-menu-open");
+      const btnMenuClose = document.getElementById("btn-menu-close");
+      const drawer = document.getElementById("drawer");
+      const drawerBackdrop = document.getElementById("drawer-backdrop");
+      const drawerLinks = document.querySelectorAll(".drawer-link");
+
+      function openDrawer() {
+        drawer?.classList.add("active");
+        drawerBackdrop?.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+      function closeDrawer() {
+        drawer?.classList.remove("active");
+        drawerBackdrop?.classList.remove("active");
+        document.body.style.overflow = "";
+      }
+
+      btnMenuOpen?.addEventListener("click", openDrawer);
+      btnMenuClose?.addEventListener("click", closeDrawer);
+      drawerBackdrop?.addEventListener("click", closeDrawer);
+      drawerLinks.forEach(link => link.addEventListener("click", closeDrawer));
+
+      document.querySelectorAll(".hdr-dropdown").forEach(dd => {
+        const btn = dd.querySelector(".hdr-dropdown-btn");
+        btn?.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          dd.classList.toggle("open");
+        });
+      });
+      document.addEventListener("click", (e) => {
+        document.querySelectorAll(".hdr-dropdown").forEach(dd => {
+          if (!dd.contains(e.target)) dd.classList.remove("open");
+        });
+      });
+
+      const pbar = document.getElementById("pbar");
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        if (pbar) pbar.style.width = `${scrollPercent}%`;
+      });
+
+      const copyBtn = document.getElementById("btn-copy-url");
+      const toast = document.getElementById("toast-msg");
+      copyBtn?.addEventListener("click", () => {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          if (toast) {
+            toast.classList.add("show");
+            setTimeout(() => toast.classList.remove("show"), 2500);
+          }
+        });
+      });
+
+      (function initHqFaqFilter() {
+        const toolbar = document.querySelector(".hq-faq-toolbar");
+        if (!toolbar) return;
+        const input = document.getElementById("hq-error-search-input");
+        const countEl = document.getElementById("hq-faq-count");
+        const emptyEl = document.getElementById("hq-faq-empty");
+        const items = Array.from(document.querySelectorAll("details.hq-faq-item"));
+        const groups = Array.from(document.querySelectorAll(".hq-faq-group"));
+        const filterBtns = Array.from(document.querySelectorAll(".hq-filter-btn"));
+        let activeCat = "all";
+        const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+
+        function applyFilter() {
+          const q = norm(input ? input.value.trim() : "");
+          let shown = 0;
+          items.forEach(item => {
+            const catOk = activeCat === "all" || item.dataset.cat === activeCat;
+            const textOk = !q || norm(item.textContent).includes(q);
+            const match = catOk && textOk;
+            item.style.display = match ? "" : "none";
+            if (match) shown++;
+          });
+          groups.forEach(g => {
+            const vis = Array.from(g.querySelectorAll("details.hq-faq-item")).filter(el => el.style.display !== "none").length;
+            g.style.display = vis > 0 ? "" : "none";
+          });
+          if (q && shown > 0 && shown <= 5) {
+            items.forEach(item => { if (item.style.display !== "none") item.open = true; });
+          }
+          if (countEl) countEl.textContent = `Đang hiển thị ${shown} / ${items.length} lỗi & thắc mắc`;
+          if (emptyEl) emptyEl.style.display = shown === 0 ? "block" : "none";
+        }
+
+        input?.addEventListener("input", applyFilter);
+        filterBtns.forEach(btn => {
+          btn.addEventListener("click", () => {
+            filterBtns.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            activeCat = btn.dataset.filter || "all";
+            applyFilter();
+          });
+        });
+        document.getElementById("hq-expand-all")?.addEventListener("click", () => {
+          items.forEach(i => { if (i.style.display !== "none") i.open = true; });
+        });
+        document.getElementById("hq-collapse-all")?.addEventListener("click", () => {
+          items.forEach(i => { i.open = false; });
+        });
+        document.getElementById("hq-reset-filter")?.addEventListener("click", () => {
+          if (input) input.value = "";
+          activeCat = "all";
+          filterBtns.forEach(b => b.classList.toggle("active", b.dataset.filter === "all"));
+          applyFilter();
+        });
+      })();
+
+      document.addEventListener("click", (e) => {
+        const link = e.target.closest("a[href]");
+        if (!link || typeof gtag !== "function") return;
+        const href = link.getAttribute("href") || "";
+        if (href.includes("zalo.me/")) {
+          gtag("event", "click_zalo", { link_url: href, page_path: window.location.pathname });
+        }
+      });
+    });
+  </script>
+  <script src="../assets/js/img-zoom.js?v=20261223a"></script>
+</body>
+</html>
