@@ -16,6 +16,7 @@ const CHUYEN_MUC_BAI_VIET = [
   "Dịch vụ công BHXH",
   "BHXH VNPT",
   "Hóa đơn điện tử",
+  "Kho bạc nhà nước dvc.vst.mof.gov.vn",
   "Chữ ký số & Kỹ thuật"
 ];
 
@@ -2352,6 +2353,556 @@ const DANH_SACH_BAO_GIA_CTKT = [
 
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
+  {
+    id: 87,
+    tieuDe: "Hướng dẫn đăng ký sử dụng dịch vụ công Kho bạc nhà nước https://dvc.vst.mof.gov.vn/",
+    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    seriOrder: 1,
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/kbnn/cover-kbnn-dang-ky.jpg",
+    tomTat: "Hướng dẫn đầy đủ từ A-Z cách tải cài phần mềm tiện ích Kho bạc Nhà nước (KBNN) và 6 bước đăng ký sử dụng Dịch vụ công trực tuyến (dvc.vst.mof.gov.vn) bằng chữ ký số USB Token cho ĐVSDNS mới.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-left: 4px solid #087f70; border-radius: 10px; padding: 12px 16px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>💡 Tổng quan quy trình đăng ký DVC Kho bạc Nhà nước:</strong>
+        <br>Để giao dịch ký số trên Cổng Dịch vụ công KBNN (<a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a>), đơn vị sử dụng ngân sách (ĐVSDNS) cần thực hiện lần lượt:
+        <br>1. Tải &amp; cài đặt <strong>Phần mềm tiện ích ký số KBNN</strong>.
+        <br>2. Kê khai <strong>Thông tin đơn vị → Thông tin dự án/tài khoản → Thành viên (CTK, KTT, Nhân viên)</strong> → Lưu lấy <strong>Mã hồ sơ</strong> → Hoàn thiện, ký phê duyệt gửi KBNN.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Phần I: Cài đặt phần mềm tiện ích của Kho bạc Nhà nước</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.5rem;">
+        Trước khi đăng ký hoặc ký số hồ sơ, máy tính cần cài đặt chương trình ký số chuyên dụng của KBNN:
+      </p>
+      <ol style="line-height: 1.75; margin: 0 0 0.75rem; padding-left: 1.35rem;">
+        <li>Truy cập trang Dịch vụ công Kho bạc Nhà nước tại <a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a>.</li>
+        <li>Ở menu bên trái, nhấn chọn mục <strong>Phần mềm tiện ích</strong>.</li>
+        <li>Tại dòng <strong>“Trường hợp người dùng sử dụng chứng thư số công cộng”</strong>, nhấn <strong>Tải về</strong> bộ cài tương thích (dùng cho mọi USB Token chứng thư số công cộng tại Việt Nam).</li>
+        <li>Tải kèm tài liệu hướng dẫn cài đặt tại mục <strong>Dành cho ĐVSDNS đăng ký mới tham gia DVCTT KBNN → Tải về</strong> và làm theo hướng dẫn để hoàn tất cài plugin ký số trên máy trạm.</li>
+      </ol>
+      <img src="assets/img/kbnn/dang-ky/pm-01-phan-mem-tien-ich.png" alt="Tải phần mềm tiện ích và tài liệu hướng dẫn ký số công cộng trên dvc.vst.mof.gov.vn" class="post-img-step">
+
+      <h3>Phần II: Hướng dẫn đăng ký sử dụng Dịch vụ công Kho bạc Nhà nước</h3>
+
+      <h4>2.1. Truy cập trang Dịch vụ công Kho bạc Nhà nước</h4>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Truy cập <a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a> → ở mục <em>THÔNG TIN SỬ DỤNG DVC-TBĐĐ</em> bên trái chọn <strong>Đăng ký sử dụng</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-01-truy-cap-dvc-kbnn.png" alt="Chọn Đăng ký sử dụng trên trang Dịch vụ công Kho bạc Nhà nước" class="post-img-step">
+
+      <h4>2.2. Kê khai thông tin đơn vị (Bước 1 trên cổng DVC)</h4>
+      <ul style="line-height: 1.75; margin: 0 0 0.65rem; padding-left: 1.35rem;">
+        <li>Nhập đầy đủ các trường thông tin đơn vị có gắn dấu sao đỏ <code>*</code> (Kính gửi KBNN, Mã ĐVQHNS, Số điện thoại, Email...).</li>
+        <li>Tích chọn mục <strong>Sử dụng dịch vụ công trực tuyến</strong> và chọn các loại dịch vụ đơn vị cần giao dịch.</li>
+        <li>Nhấn nút <strong>Tiếp tục</strong>.</li>
+      </ul>
+      <img src="assets/img/kbnn/dang-ky/dk-02-ke-khai-don-vi.png" alt="Kê khai thông tin đơn vị đăng ký sử dụng DVC Kho bạc Nhà nước" class="post-img-step">
+
+      <h4>2.3. Kê khai thông tin dự án &amp; tài khoản đơn vị (Bước 2 trên cổng DVC)</h4>
+      <ul style="line-height: 1.75; margin: 0 0 0.65rem; padding-left: 1.35rem;">
+        <li>Kê khai thông tin tài khoản đã mở tại Kho bạc Nhà nước và thông tin <strong>ĐVQHNS / Dự án</strong> của đơn vị giao dịch.</li>
+        <li>Nhấn nút <strong>Tạo số tài khoản của đơn vị</strong> để điền chi tiết số tài khoản giao dịch tại KBNN.</li>
+        <li>Kiểm tra lại danh sách tài khoản → bấm <strong>Tiếp tục</strong>.</li>
+      </ul>
+      <img src="assets/img/kbnn/dang-ky/dk-03-ke-khai-du-an.png" alt="Kê khai thông tin dự án và tạo số tài khoản đơn vị trên DVC KBNN" class="post-img-step">
+
+      <h4>2.4. Kê khai thông tin thành viên (Bước 3 trên cổng DVC)</h4>
+      <p style="line-height: 1.7; margin: 0.45rem 0 0.4rem;">
+        <strong>2.4.1. Khai báo Chủ tài khoản / Ủy quyền Chủ tài khoản:</strong>
+      </p>
+      <ul style="line-height: 1.75; margin: 0 0 0.65rem; padding-left: 1.35rem;">
+        <li>Nhập đầy đủ thông tin cá nhân: <em>Họ tên, Số CMND/CCCD, Ngày cấp, Nơi cấp, Email, Điện thoại...</em></li>
+        <li>Chọn <strong>Chức danh tham gia DVC</strong> và gán quyền sử dụng tương ứng (<em>Chủ tài khoản / Ủy quyền Chủ tài khoản</em>).</li>
+        <li>Cắm USB Token (hoặc đăng nhập phần mềm ký số của nhà cung cấp), bấm biểu tượng <strong>cây bút ký số</strong> ở dòng <em>Serial chứng thư số</em>:</li>
+      </ul>
+      <img src="assets/img/kbnn/dang-ky/dk-04-tv-ctk-ky-so.png" alt="Khai báo thông tin Chủ tài khoản và chọn biểu tượng ký số để lấy Serial CTS" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        • Chọn đúng chứng thư số → nhấn <strong>Lấy thông tin</strong>, sau đó nhập <strong>Mã PIN</strong> USB Token và bấm <strong>OK</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-05-lay-thong-tin-pin.png" alt="Nhấn Lấy thông tin và nhập mã PIN USB Token để nạp chứng thư số" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        • Hệ thống hiển thị đầy đủ thông tin chứng thư số (Serial, Ngày hiệu lực, Ngày hết hạn) của Chủ tài khoản → tích chọn các tài khoản sử dụng ở bảng dưới rồi nhấn <strong>Ghi</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-06-ghi-cts-ctk.png" alt="Thông tin CTS Chủ tài khoản đã nạp thành công và bấm Ghi" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.4.2. Thêm Kế toán trưởng / Ủy quyền Kế toán trưởng / Thành viên khác:</strong>
+      </p>
+      <ul style="line-height: 1.75; margin: 0 0 0.55rem; padding-left: 1.35rem;">
+        <li>Nhấn nút dấu cộng <strong>+</strong> tại bảng <em>Danh sách thành viên</em> bên trái:</li>
+      </ul>
+      <img src="assets/img/kbnn/dang-ky/dk-07-them-tv-ktt.png" alt="Bấm nút dấu cộng để thêm thành viên mới vào danh sách DVC KBNN" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.5rem 0 0.4rem;">
+        • Khai báo thông tin thành viên và nạp chứng thư số tương tự như hướng dẫn tại mục 2.4.1 rồi bấm <strong>Ghi</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-08-nhap-tv-thu-hai.png" alt="Nhập thông tin và quyền sử dụng cho thành viên thứ hai" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.4.3. Thêm Nhân viên (Kế toán viên):</strong> Nhấn <strong>+</strong> thêm mới, khai báo đầy đủ thông tin cá nhân, chọn quyền <em>Nhân viên</em>, bỏ qua bước lấy chứng thư số (nếu chỉ lập chứng từ không ký số), bấm <strong>Ghi → Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-09-nhap-nhan-vien.png" alt="Khai báo thông tin Nhân viên và nhấn Tiếp tục sang bước lưu hồ sơ" class="post-img-step">
+
+      <h4>2.5. Lưu lại thông tin hồ sơ để lấy Mã hồ sơ</h4>
+      <ul style="line-height: 1.75; margin: 0 0 0.65rem; padding-left: 1.35rem;">
+        <li>Nhấn nút <strong>Lưu</strong> ở bước <em>4. Hoàn thành và gửi hồ sơ</em>:</li>
+      </ul>
+      <img src="assets/img/kbnn/dang-ky/dk-10-luu-ho-so.png" alt="Nhấn Lưu ở bước Hoàn thành và gửi hồ sơ để tạo Mã hồ sơ" class="post-img-step">
+      <ul style="line-height: 1.75; margin: 0.55rem 0; padding-left: 1.35rem;">
+        <li>Hệ thống trả về <strong>Mã hồ sơ</strong> (VD: <code>99999Z7200321105542</code>). Hãy copy lưu lại mã này để kiểm tra, hoàn thiện và ký phê duyệt hồ sơ:</li>
+      </ul>
+      <img src="assets/img/kbnn/dang-ky/dk-11-ma-ho-so.png" alt="Thông báo Mã hồ sơ đã được lưu thành công trên DVC Kho bạc" class="post-img-step">
+
+      <h4>2.6. Kiểm tra, cập nhật &amp; ký số gửi hồ sơ sang KBNN</h4>
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Truy cập lại <a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a> → chọn menu <strong>Tra cứu tình trạng hồ sơ đăng ký sử dụng</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-12-tra-cuu-ho-so.png" alt="Chọn Tra cứu tình trạng hồ sơ đăng ký sử dụng trên trang chủ DVC KBNN" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Dán <strong>Mã hồ sơ</strong> vào ô tìm kiếm → nhấn <strong>Tìm kiếm</strong> → bấm trực tiếp vào <strong>Mã hồ sơ</strong> hiển thị ở bảng danh sách bên dưới:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-13-tim-kiem-ma-ho-so.png" alt="Tìm kiếm và bấm vào Mã hồ sơ đang ở trạng thái Chờ hoàn thiện" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>Bước 3 &amp; Bước 4:</strong> Màn hình mở lại giao diện hồ sơ → kiểm tra thông tin qua từng tab và nhấn <strong>Tiếp tục</strong> cho tới bước <strong>4. Hoàn thành và gửi hồ sơ</strong> → nhấn nút <strong>Lưu</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-15-luu-hoan-thanh.png" alt="Nhấn Lưu để hoàn tất cập nhật thông tin trước khi ký số hồ sơ" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>Bước 5:</strong> Tiếp tục truy cập mục hoàn thành gửi hồ sơ và nhấn nút <strong>Ký số</strong>:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-16-ky-so-ho-so.png" alt="Nhấn nút Ký số ở bước 4 Hoàn thành và gửi hồ sơ" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>Bước 6:</strong> Chọn đúng chứng thư số của <strong>Chủ tài khoản</strong> → nhấn <strong>Phê duyệt</strong> và nhập <strong>Mã PIN</strong> USB Token:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-17-phe-duyet-pin.png" alt="Chọn chứng thư số Chủ tài khoản và nhấn Phê duyệt nhập mã PIN" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>Bước 7:</strong> Hệ thống thông báo hồ sơ đã được gửi tới KBNN. Đơn vị theo dõi <strong>Email</strong> đã đăng ký để nhận kết quả phê duyệt và thông tin tài khoản từ Kho bạc Nhà nước:
+      </p>
+      <img src="assets/img/kbnn/dang-ky/dk-18-trang-thai-email.png" alt="Thông báo hồ sơ đã được gửi tới Kho bạc Nhà nước để xét duyệt qua Email" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Loạt bài nghiệp vụ Kho bạc Nhà nước (dvc.vst.mof.gov.vn):</strong>
+        <br>• <a href="post.html?id=88" target="_blank" rel="noopener">Bài 2: Thay đổi Chứng thư số Chủ tài khoản (CTK) ↗</a>
+        <br>• <a href="post.html?id=89" target="_blank" rel="noopener">Bài 3: Thay đổi Chứng thư số Kế toán trưởng (KTT) ↗</a>
+        <br>• <a href="post.html?id=90" target="_blank" rel="noopener">Bài 4: Thay đổi Chủ tài khoản (CTK) cũ sang CTK mới ↗</a>
+        <br>• <a href="post.html?id=91" target="_blank" rel="noopener">Bài 5: Thay đổi Kế toán trưởng (KTT) cũ sang KTT mới ↗</a>
+        <br><em>Hỗ trợ kỹ thuật cài đặt &amp; ký số Kho bạc liên hệ Zalo VinhND: <strong>0888 999 637</strong>.</em>
+      </div>
+    `
+  },
+  {
+    id: 88,
+    tieuDe: "Hướng dẫn thay đổi Chứng thư số Chủ tài khoản(CTK) - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    seriOrder: 2,
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/kbnn/cover-kbnn-thay-cts-ctk.jpg",
+    tomTat: "Hướng dẫn chi tiết quy trình thay đổi / gia hạn Chứng thư số của Chủ tài khoản (CTK) trên Dịch vụ công Kho bạc Nhà nước (dvc.vst.mof.gov.vn) đầy đủ cho cả USB Token và chữ ký số từ xa.",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.07); border: 1.5px solid rgba(239, 68, 68, 0.28); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 0.98rem;">🚨 NGUYÊN TẮC BẮT BUỘC KHI THAY ĐỔI CHỨNG THƯ SỐ CHỦ TÀI KHOẢN (CTK)</p>
+        <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.92rem; line-height: 1.65;">
+          <li>Hồ sơ thay đổi CTS phải được lập <strong>TRƯỚC KHI CTS cũ hết hạn</strong>.</li>
+          <li><strong>Chủ tài khoản (CTK) phải đăng nhập vào DVC và dùng CTS cũ (còn hạn)</strong> để ký số hồ sơ thay đổi rồi gửi sang KBNN phê duyệt.</li>
+          <li>Nếu CTS cũ đã hết hạn hoặc mất thiết bị không ký được: vui lòng liên hệ cán bộ DVC KBNN qua Tổng đài <strong>024 6276 4300</strong> (máy lẻ <code>88323</code>, <code>88617</code>, <code>88610</code>) để được hỗ trợ cập nhật trực tiếp trên hệ thống.</li>
+        </ul>
+      </div>
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 1rem; font-size: 0.88rem; line-height: 1.65;">
+        <strong>📖 Chú thích viết tắt:</strong> <strong>ĐVQHNS</strong> (Đơn vị quan hệ ngân sách) · <strong>KBNN</strong> (Kho bạc Nhà nước) · <strong>KTV</strong> (Kế toán viên) · <strong>KTT</strong> (Kế toán trưởng) · <strong>CTK</strong> (Chủ tài khoản) · <strong>CTS</strong> (Chứng thư số) · <strong>DVC</strong> (Dịch vụ công).
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: KTV vào chức năng đăng ký thay đổi / bổ sung DVC</h3>
+      <ul style="line-height: 1.75; margin: 0 0 0.65rem; padding-left: 1.35rem;">
+        <li><strong>KTV</strong> đăng nhập vào trang DVC KBNN (<a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>dvc.vst.mof.gov.vn ↗</strong></a>), chọn mã <strong>ĐVQHNS</strong> → bấm biểu tượng <strong>DANH SÁCH DVC</strong> → chọn chức năng <strong>Đăng ký thay đổi sử dụng DVC</strong>:</li>
+      </ul>
+      <img src="assets/img/kbnn/thay-doi/td-01-danh-sach-dvc.png" alt="KTV đăng nhập DVC chọn mã ĐVQHNS và nhấn DANH SÁCH DVC" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.7rem; font-size: 0.92rem; background: rgba(245, 158, 11, 0.09); border-left: 4px solid #d97706; border-radius: 8px; padding: 10px 14px;">
+        <strong>💡 Ghi nhớ:</strong> Ở bước cuối sau khi hoàn thiện hồ sơ, CTK có thể dùng CTS cũ ký duyệt khi đăng nhập DVC, hoặc mở trang DVC (không đăng nhập) vào chức năng <em>“Tra cứu tình trạng hồ sơ đăng ký sử dụng”</em> → mục <em>“4. Hoàn thành và gửi hồ sơ”</em> để ký số bằng CTS mới khi cần.
+      </p>
+
+      <h3>Bước 2: KTV nhập các thông tin thay đổi cho hồ sơ</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>2.1. Nhập lý do thay đổi (Mục 1):</strong> Trên màn hình <em>Đăng ký thay đổi/bổ sung thông tin DVC</em>, tại mục 1 nhập lý do thay đổi CTS (VD: gia hạn / đổi CTS CTK) rồi nhấn <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-03-ly-do-thay-doi.png" alt="Nhập lý do thay đổi ở Mục 1 và nhấn Tiếp tục" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.2. Cập nhật thông tin dự án &amp; tài khoản đơn vị (Mục 2 — Bắt buộc):</strong> Nhấn vào hai nút <strong>“Cập nhật thông tin dự án”</strong> và <strong>“Cập nhật thông tin tài khoản đơn vị”</strong> để chọn và lấy ra dữ liệu đã có <em>(bước này bắt buộc phải làm nếu hồ sơ liên quan đến thay đổi thông tin thành viên của ĐVQHNS)</em>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-04-cap-nhat-du-an-tk.png" alt="Nhấn Cập nhật thông tin dự án và Cập nhật thông tin tài khoản đơn vị tại Mục 2" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        Tích chọn đầy đủ các thông tin đã có của ĐVQHNS → nhấn <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-05-tich-chon-dvqhns.png" alt="Tích chọn thông tin dự án và tài khoản đơn vị rồi nhấn Tiếp tục" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.3. Tìm thành viên Chủ tài khoản (Mục 3):</strong> Nhấn biểu tượng <strong>kính lúp</strong> để lấy lại thông tin thành viên là CTK đã đăng ký trước đó:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-06-kinh-lup-ctk.png" alt="Nhấn biểu tượng kính lúp tại Mục 3 để tìm thông tin Chủ tài khoản" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        Chọn đúng thành viên là <strong>CTK (Chủ tài khoản)</strong> trong danh sách:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-07-chon-tv-ctk.png" alt="Chọn thành viên Chủ tài khoản CTK trong danh sách" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.4. Lấy thông tin Chứng thư số mới cho CTK (chọn 1 trong 2 hình thức):</strong>
+      </p>
+      <p style="line-height: 1.7; margin: 0.45rem 0 0.4rem;">
+        • <strong>Trường hợp A — Dùng Chữ ký số USB Token:</strong> Tích ô <strong>Đăng ký chứng thư số token</strong> → nhấn biểu tượng <strong>cây bút ký</strong> trên dòng <em>Serial chứng thư số</em> → chọn CTS mới từ danh sách → nhấn <strong>Lấy thông tin</strong> và nhập <strong>Mã PIN</strong> → <strong>OK</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-token-01-tich-o-token.png" alt="Tích ô Đăng ký chứng thư số token" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-token-02-but-ky-serial.png" alt="Nhấn biểu tượng bút ký trên dòng Serial chứng thư số" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-token-03-chon-cts-ds.png" alt="Chọn chứng thư số từ danh sách và nhấn Lấy thông tin" class="post-img-step">
+      <img src="assets/img/kbnn/dang-ky/dk-05-lay-thong-tin-pin.png" alt="Nhập mã PIN USB Token và nhấn OK" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        • <strong>Trường hợp B — Dùng Chữ ký số từ xa (Remote Signing):</strong> Tích ô <strong>Đăng ký chứng thư số từ xa</strong> → nhấn biểu tượng bút ký trên dòng <em>Serial chứng thư số</em> → chọn Nhà cung cấp CTS (VD: <em>MISA SMART CA</em>), nhập <em>Tên đăng nhập CTS</em> và <em>Mật khẩu</em> → nhấn <strong>Lấy thông tin</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-tu-xa-01-tich-o-tu-xa.png" alt="Tích chọn Đăng ký chứng thư số từ xa và bấm biểu tượng bút ký" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-tu-xa-02-chon-ncc-lay-tt.png" alt="Chọn nhà cung cấp, nhập Tên đăng nhập mật khẩu CTS từ xa và bấm Lấy thông tin" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>2.5. Ghi thông tin CTS &amp; Lưu hồ sơ:</strong> Khi màn hình hiển thị đúng thông tin chứng thư số mới của Chủ tài khoản → nhấn nút <strong>Ghi</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-09-ghi-cts-moi.png" alt="Kiểm tra Serial chứng thư số mới của CTK và nhấn Ghi" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-10-cap-nhat-thanh-cong.png" alt="Hệ thống báo cập nhật thông tin thành viên CTK thành công" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        Nhấn <strong>Tiếp tục</strong> → nhấn nút <strong>Lưu</strong> ở bước cuối để lưu hồ sơ. Hồ sơ lúc này chuyển sang trạng thái <strong>“Chờ hoàn thiện”</strong> và sinh ra Mã hồ sơ:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-11-luu-cho-hoan-thien.png" alt="Lưu hồ sơ thay đổi CTS CTK sang trạng thái Chờ hoàn thiện" class="post-img-step">
+
+      <h3>Bước 3: KTV hoàn thiện &amp; CTK ký số phê duyệt gửi KBNN</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.1.</strong> KTV sao chép <strong>Mã hồ sơ</strong>, đăng xuất khỏi DVC rồi nhấn vào mục <strong>TRA CỨU HỒ SƠ</strong> ngoài màn hình trang chủ → dán Mã hồ sơ và bấm <strong>Tìm kiếm</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-12-tra-cuu-ho-so.png" alt="Đăng xuất khỏi DVC và nhấn nút Tra cứu hồ sơ" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-13-tim-kiem-ma-ho-so.png" alt="Dán mã hồ sơ vào ô tra cứu và nhấn Tìm kiếm" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.2.</strong> Bấm vào <strong>Mã hồ sơ</strong> → chuyển tới Mục 3 (thông tin thành viên), tìm tới thành viên <strong>CTK</strong> và nhấn nút <strong>Ghi</strong> để xác nhận lại thông tin → lưu hoàn thiện. Hồ sơ chuyển sang trạng thái <strong>“Chờ phê duyệt”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-14-vao-muc-3-ghi.png" alt="Vào Mục 3 tìm thành viên CTK và nhấn Ghi để xác nhận lại thông tin" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-15-cho-phe-duyet.png" alt="Hồ sơ chuyển sang trạng thái Chờ phê duyệt sau khi hoàn thiện" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.3.</strong> <strong>Chủ tài khoản (CTK) đăng nhập vào DVC</strong> → chọn biểu tượng <strong>DANH SÁCH DVC</strong> → chọn <strong>“Đăng ký thay đổi sử dụng DVC”</strong> để tra cứu hồ sơ → nhấn <strong>Ký số</strong> và thực hiện ký duyệt hồ sơ bằng <strong>CTS cũ</strong>, sau đó gửi sang KBNN phê duyệt:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-16-ctk-ky-so-duyet.png" alt="CTK đăng nhập DVC chọn Đăng ký thay đổi sử dụng DVC để tra cứu và ký số" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-17-chon-cks-ky.png" alt="Chọn chữ ký số và ký phê duyệt hồ sơ thay đổi CTS" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.4. Hoàn tất:</strong> Màn hình thông báo CTK ký số thành công. Sau khi KBNN phê duyệt, CTK nhận Email thông báo hoàn thành và chính thức sử dụng CTS mới để ký chứng từ trên DVC:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-18-ky-so-thanh-cong.png" alt="Màn hình thông báo CTK ký số gửi hồ sơ tới KBNN thành công" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Các bài khác cùng chuyên mục Kho bạc Nhà nước (dvc.vst.mof.gov.vn):</strong>
+        <br>• <a href="post.html?id=87" target="_blank" rel="noopener">Bài 1: Cài phần mềm &amp; Đăng ký sử dụng DVC Kho bạc Nhà nước ↗</a>
+        <br>• <a href="post.html?id=89" target="_blank" rel="noopener">Bài 3: Thay đổi Chứng thư số Kế toán trưởng (KTT) ↗</a>
+        <br>• <a href="post.html?id=90" target="_blank" rel="noopener">Bài 4: Thay đổi Chủ tài khoản (CTK) cũ sang CTK mới ↗</a>
+        <br>• <a href="post.html?id=91" target="_blank" rel="noopener">Bài 5: Thay đổi Kế toán trưởng (KTT) cũ sang KTT mới ↗</a>
+      </div>
+    `
+  },
+  {
+    id: 89,
+    tieuDe: "Hướng dẫn thay đổi Chứng thư số Kế toán trưởng(KTT) - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    seriOrder: 3,
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/kbnn/cover-kbnn-thay-cts-ktt.jpg",
+    tomTat: "Hướng dẫn đầy đủ các bước thay đổi Chứng thư số mới cho Kế toán trưởng (KTT) trên Dịch vụ công Kho bạc Nhà nước dvc.vst.mof.gov.vn và để Chủ tài khoản ký số phê duyệt gửi KBNN.",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.07); border: 1.5px solid rgba(239, 68, 68, 0.28); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 0.98rem;">🚨 NGUYÊN TẮC CẦN LƯU Ý KHI THAY ĐỔI CTS KẾ TOÁN TRƯỞNG (KTT)</p>
+        <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.92rem; line-height: 1.65;">
+          <li>Hồ sơ thay đổi CTS của KTT nên được lập <strong>trước khi CTS cũ của KTT hết hạn</strong>.</li>
+          <li>Sau khi KTV lập &amp; hoàn thiện hồ sơ cho KTT xong, <strong>Chủ tài khoản (CTK) sẽ đăng nhập vào DVC bằng CTS của CTK</strong> để ký số phê duyệt và gửi hồ sơ sang KBNN.</li>
+          <li>Nếu gặp vướng mắc chứng thư số đã hết hạn không ký được, liên hệ cán bộ DVC KBNN qua Tổng đài <strong>024 6276 4300</strong> (máy lẻ <code>88323</code>, <code>88617</code>, <code>88610</code>).</li>
+        </ul>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: KTV đăng nhập &amp; mở chức năng Đăng ký thay đổi DVC</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>KTV</strong> đăng nhập <a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a>, chọn mã <strong>ĐVQHNS</strong> → nhấn biểu tượng <strong>DANH SÁCH DVC</strong> → chọn <strong>Đăng ký thay đổi sử dụng DVC</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-01-danh-sach-dvc.png" alt="Chọn DANH SÁCH DVC trên trang Dịch vụ công Kho bạc Nhà nước" class="post-img-step">
+
+      <h3>Bước 2: KTV kê khai thông tin &amp; cập nhật CTS mới cho Kế toán trưởng (KTT)</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>2.1. Nhập lý do thay đổi (Mục 1):</strong> Nhập rõ lý do (VD: <em>Thay đổi chứng thư số Kế toán trưởng</em>) rồi nhấn <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-03-ly-do-thay-doi.png" alt="Nhập lý do thay đổi CTS Kế toán trưởng tại Mục 1" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.2. Cập nhật thông tin dự án &amp; tài khoản đơn vị (Mục 2 — Bắt buộc):</strong> Nhấn vào hai nút <strong>“Cập nhật thông tin dự án”</strong> và <strong>“Cập nhật thông tin tài khoản đơn vị”</strong> để lấy thông tin hiện hành → tích chọn đầy đủ và nhấn <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-04-cap-nhat-du-an-tk.png" alt="Bấm Cập nhật thông tin dự án và Cập nhật thông tin tài khoản đơn vị" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-05-tich-chon-dvqhns.png" alt="Tích chọn các tài khoản ĐVQHNS và nhấn Tiếp tục" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.3. Chọn thành viên Kế toán trưởng (Mục 3):</strong> Bấm biểu tượng <strong>kính lúp</strong> để lấy lại thông tin thành viên và chọn đúng người dùng đang giữ chức danh <strong>Kế toán trưởng (KTT)</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-06-kinh-lup-ctk.png" alt="Bấm biểu tượng kính lúp ở Mục 3 để chọn thành viên Kế toán trưởng" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.4. Lấy thông tin CTS mới cho KTT (USB Token hoặc Ký số từ xa):</strong>
+        <br>• <em>USB Token:</em> Tích <strong>Đăng ký chứng thư số token</strong> → bấm biểu tượng <strong>bút ký</strong> ở dòng Serial CTS → chọn chứng thư số mới của KTT → nhấn <strong>Lấy thông tin</strong> và nhập <strong>Mã PIN</strong> → <strong>OK</strong>.
+        <br>• <em>Chữ ký số từ xa:</em> Tích <strong>Đăng ký chứng thư số từ xa</strong> → bấm bút ký → chọn nhà cung cấp, nhập Tên đăng nhập &amp; Mật khẩu CTS → <strong>Lấy thông tin</strong>.
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-token-01-tich-o-token.png" alt="Chọn hình thức Đăng ký chứng thư số token" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-token-02-but-ky-serial.png" alt="Bấm biểu tượng bút ký để nạp Serial CTS mới của KTT" class="post-img-step">
+      <img src="assets/img/kbnn/dang-ky/dk-05-lay-thong-tin-pin.png" alt="Nhấn Lấy thông tin và nhập mã PIN USB Token của KTT" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>2.5. Ghi xác nhận &amp; Lưu hồ sơ:</strong> Khi CTS mới của KTT đã hiển thị đầy đủ Serial &amp; thời hạn → bấm <strong>Ghi</strong> → nhận thông báo cập nhật thành công → <strong>Tiếp tục</strong> → nhấn <strong>Lưu</strong> để hồ sơ chuyển sang trạng thái <strong>“Chờ hoàn thiện”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-09-ghi-cts-moi.png" alt="Nhấn Ghi lưu thông tin chứng thư số mới cho KTT" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-11-luu-cho-hoan-thien.png" alt="Nhấn Lưu để chuyển hồ sơ sang trạng thái Chờ hoàn thiện" class="post-img-step">
+
+      <h3>Bước 3: Hoàn thiện hồ sơ &amp; Chủ tài khoản (CTK) ký duyệt gửi KBNN</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.1.</strong> KTV sao chép <strong>Mã hồ sơ</strong>, đăng xuất rồi vào mục <strong>TRA CỨU HỒ SƠ</strong> tìm theo mã vừa lưu → mở Mục 3 chọn thành viên <strong>KTT</strong> → bấm <strong>Ghi</strong> để xác nhận lại thông tin. Hồ sơ chuyển sang trạng thái <strong>“Chờ phê duyệt”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-13-tim-kiem-ma-ho-so.png" alt="Tra cứu mã hồ sơ thay đổi CTS KTT để hoàn thiện" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-15-cho-phe-duyet.png" alt="Hồ sơ chuyển sang trạng thái Chờ phê duyệt sau khi nhấn Ghi ở Mục 3" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.2. CTK ký duyệt gửi KBNN:</strong> Cuối cùng, <strong>Chủ tài khoản (CTK) đăng nhập vào DVC</strong> → vào biểu tượng <strong>DANH SÁCH DVC</strong> → chọn <strong>“Đăng ký thay đổi sử dụng DVC”</strong> để tra cứu hồ sơ thay đổi CTS KTT, nhấn <strong>Ký số</strong> bằng CTS của CTK và gửi sang KBNN phê duyệt:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-19-thay-doi-cts-ktt.png" alt="CTK đăng nhập DVC vào DANH SÁCH DVC chọn Đăng ký thay đổi sử dụng DVC để ký duyệt hồ sơ KTT" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-18-ky-so-thanh-cong.png" alt="Thông báo ký số gửi hồ sơ thay đổi CTS KTT sang KBNN thành công" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Các bài khác cùng chuyên mục Kho bạc Nhà nước (dvc.vst.mof.gov.vn):</strong>
+        <br>• <a href="post.html?id=87" target="_blank" rel="noopener">Bài 1: Cài phần mềm &amp; Đăng ký sử dụng DVC Kho bạc Nhà nước ↗</a>
+        <br>• <a href="post.html?id=88" target="_blank" rel="noopener">Bài 2: Thay đổi Chứng thư số Chủ tài khoản (CTK) ↗</a>
+        <br>• <a href="post.html?id=90" target="_blank" rel="noopener">Bài 4: Thay đổi Chủ tài khoản (CTK) cũ sang CTK mới ↗</a>
+        <br>• <a href="post.html?id=91" target="_blank" rel="noopener">Bài 5: Thay đổi Kế toán trưởng (KTT) cũ sang KTT mới ↗</a>
+      </div>
+    `
+  },
+  {
+    id: 90,
+    tieuDe: "Hướng dẫn thay đổi Chủ tài khoản(CTK) cũ sang Chủ tài khoản(CTK) mới - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    seriOrder: 4,
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/kbnn/cover-kbnn-doi-ctk-moi.jpg",
+    tomTat: "Hướng dẫn chi tiết quy trình đăng ký ngừng sử dụng Chủ tài khoản (CTK) cũ, thêm mới thông tin + Chứng thư số Chủ tài khoản mới và thực hiện ký duyệt hồ sơ trên Dịch vụ công Kho bạc Nhà nước.",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.07); border: 1.5px solid rgba(239, 68, 68, 0.28); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 0.98rem;">🚨 NGUYÊN TẮC QUAN TRỌNG KHI THAY ĐỔI CHỦ TÀI KHOẢN (CTK) MỚI</p>
+        <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.92rem; line-height: 1.65;">
+          <li><strong>Chủ tài khoản cũ (CTK cũ)</strong> phải còn chữ ký số đang hoạt động để đăng nhập DVC và <strong>ký số hồ sơ thay đổi</strong>, sau đó gửi sang KBNN phê duyệt.</li>
+          <li>Nếu CTK cũ không thể ký số (CTS hết hạn / bàn giao không còn thiết bị): liên hệ trực tiếp cán bộ DVC KBNN qua Tổng đài <strong>024 6276 4300</strong> (máy lẻ <code>88323</code>, <code>88617</code>, <code>88610</code>) để được hướng dẫn xử lý.</li>
+        </ul>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: KTV vào chức năng Đăng ký thay đổi / bổ sung DVC</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>KTV</strong> đăng nhập <a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a>, chọn mã <strong>ĐVQHNS</strong> → bấm biểu tượng <strong>DANH SÁCH DVC</strong> → chọn <strong>“Đăng ký thay đổi sử dụng DVC”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-02-chon-thay-doi-dvc-ctk.png" alt="KTV chọn DANH SÁCH DVC trên trang Dịch vụ công Kho bạc Nhà nước" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-02b-chon-dang-ky-thay-doi.png" alt="Chọn mục Đăng ký thay đổi sử dụng DVC" class="post-img-step">
+
+      <h3>Bước 2: KTV nhập thông tin ngừng CTK cũ &amp; thêm mới CTK mới</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>2.1. Nhập lý do thay đổi (Mục 1):</strong> Nhập lý do (VD: <em>Thay đổi CTK mới</em>) → nhấn <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-21-ly-do-thay-ctk-moi.png" alt="Nhập lý do Thay đổi CTK mới tại Mục 1 và bấm Tiếp tục" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.2. Cập nhật thông tin dự án &amp; tài khoản (Mục 2 — Bắt buộc):</strong> Bấm <strong>“Cập nhật thông tin dự án”</strong> và <strong>“Cập nhật thông tin tài khoản đơn vị”</strong> để lấy thông tin đã có → kiểm tra và bấm <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-04-cap-nhat-du-an-tk.png" alt="Cập nhật thông tin dự án và thông tin tài khoản đơn vị" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-22-tiep-tuc-du-an-ctk.png" alt="Nhấn Tiếp tục sau khi đã cập nhật dự án và tài khoản đơn vị" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.3. Ngừng sử dụng Chủ tài khoản cũ (Mục 3):</strong> Bấm biểu tượng <strong>kính lúp</strong> lấy thông tin CTK cũ → chọn mục <strong>“Đăng ký ngừng sử dụng”</strong> → nhập lý do ngừng sử dụng rồi bấm <strong>Ghi</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-23-ngung-su-dung-ctk-cu.png" alt="Chọn Đăng ký ngừng sử dụng đối với Chủ tài khoản cũ" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-24-ly-do-ngung-ghi.png" alt="Nhập lý do ngừng sử dụng CTK cũ và nhấn Ghi" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-25-ngung-thanh-cong.png" alt="Màn hình thông báo đăng ký ngừng sử dụng CTK cũ thành công" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.4. Nhập đầy đủ thông tin &amp; Chứng thư số của CTK mới:</strong> Nhấn nút <strong>+</strong> thêm mới thành viên, nhập họ tên, CMND/CCCD, ngày cấp, nơi cấp, Email, chức danh <em>Chủ tài khoản</em>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-26-nhap-ctk-moi.png" alt="Nhập đầy đủ thông tin cá nhân của Chủ tài khoản mới" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        Tích chọn hình thức đăng ký chữ ký số của CTK mới:
+        <br>• <strong>USB Token:</strong> Tích <em>Đăng ký chứng thư số token</em> → bấm biểu tượng <strong>bút ký</strong> ở dòng Serial CTS → chọn CTS từ danh sách, bấm <strong>Lấy thông tin</strong> và nhập mã PIN:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-token-01-tich-o-token.png" alt="Tích ô Đăng ký chứng thư số token cho CTK mới" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-token-02-but-ky-serial.png" alt="Bấm biểu tượng bút ký trên dòng Serial chứng thư số" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-token-03-chon-cts-ds.png" alt="Chọn chứng thư số từ danh sách" class="post-img-step">
+      <img src="assets/img/kbnn/dang-ky/dk-05-lay-thong-tin-pin.png" alt="Nhấn Lấy thông tin và nhập mã PIN USB Token" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        • <strong>Chữ ký số từ xa (Remote Signing):</strong> Tích <em>Đăng ký chứng thư số từ xa</em> → bấm bút ký → chọn Nhà cung cấp, nhập Tên đăng nhập &amp; Mật khẩu CTS → nhấn <strong>Lấy thông tin</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-tu-xa-01-tich-o-tu-xa.png" alt="Tích chọn Đăng ký chứng thư số từ xa" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-tu-xa-02-chon-ncc-lay-tt.png" alt="Chọn nhà cung cấp và nhập thông tin CTS từ xa nhấn Lấy thông tin" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>2.5. Ghi &amp; Lưu hồ sơ:</strong> Kiểm tra thông tin CTS CTK mới → bấm <strong>Ghi</strong> → nhận thông báo thêm mới thành công → nhấn <strong>Tiếp tục</strong> → nhấn <strong>Lưu</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-09-ghi-cts-moi.png" alt="Kiểm tra chứng thư số CTK mới và nhấn Ghi" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-27-them-ctk-thanh-cong.png" alt="Thông báo thêm mới Chủ tài khoản mới thành công" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-28-luu-ho-so-ctk-moi.png" alt="Nhấn Tiếp tục và Lưu để sinh Mã hồ sơ thay đổi CTK" class="post-img-step">
+
+      <h3>Bước 3: Hoàn thiện hồ sơ &amp; CTK cũ ký số phê duyệt gửi KBNN</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.1.</strong> KTV sao chép <strong>Mã hồ sơ</strong>, đăng xuất rồi bấm <strong>TRA CỨU HỒ SƠ</strong> tìm theo mã vừa lưu → vào Mục 3 chọn tới thành viên <strong>CTK mới</strong> nhấn <strong>Ghi</strong> xác nhận lại thông tin. Sau khi lưu, hồ sơ chuyển sang trạng thái <strong>“Chờ phê duyệt”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-12-tra-cuu-ho-so.png" alt="Đăng xuất và vào Tra cứu hồ sơ" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-29-xac-nhan-ctk-moi.png" alt="Vào Mục 3 chọn CTK mới nhấn Ghi xác nhận lại thông tin" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-30-cho-phe-duyet-ctk.png" alt="Hồ sơ chuyển sang trạng thái Chờ phê duyệt" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.2. CTK cũ đăng nhập ký phê duyệt:</strong> <strong>CTK cũ</strong> đăng nhập vào DVC, tra cứu hồ sơ thay đổi → nhấn <strong>Ký số</strong> bằng <strong>CTS cũ</strong> để gửi sang KBNN phê duyệt:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-31-ctk-cu-ky-duyet.png" alt="CTK cũ đăng nhập DVC tra cứu hồ sơ và thực hiện ký duyệt" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        Chọn <strong>Thông tin người duyệt</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-13b-chon-nguoi-duyet.png" alt="Chọn thông tin người duyệt trên DVC KBNN" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        • <em>Nếu CTK cũ dùng USB Token:</em> Chọn chứng thư số trong danh sách, nhập <strong>Mã PIN</strong> rồi nhấn <strong>Phê duyệt</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-32-token-pin-phe-duyet.png" alt="Chọn USB Token nhập mã PIN và nhấn Phê duyệt gửi KBNN" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        • <em>Nếu CTK cũ dùng Chữ ký số từ xa:</em> Nhập nhà cung cấp, Tên đăng nhập &amp; Mật khẩu CTS → mở app ký số trên điện thoại, bấm <strong>Đồng ý</strong> và xác thực Face ID / Touch ID:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-14b-ky-tu-xa-nhap-tt.png" alt="Nhập thông tin ký số từ xa để phê duyệt hồ sơ" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-15b-app-esign.png" alt="Đăng nhập ứng dụng ký số từ xa trên điện thoại" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-16b-xac-thuc-esign.png" alt="Nhấn Đồng ý và xác thực sinh trắc học để hoàn tất ký duyệt" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        Sau khi KBNN phê duyệt, <strong>CTK mới</strong> sẽ nhận được Email thông báo và từ đó dùng CTS mới để ký số hồ sơ giao dịch trên DVC KBNN.
+      </p>
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Các bài khác cùng chuyên mục Kho bạc Nhà nước (dvc.vst.mof.gov.vn):</strong>
+        <br>• <a href="post.html?id=87" target="_blank" rel="noopener">Bài 1: Cài phần mềm &amp; Đăng ký sử dụng DVC Kho bạc Nhà nước ↗</a>
+        <br>• <a href="post.html?id=88" target="_blank" rel="noopener">Bài 2: Thay đổi Chứng thư số Chủ tài khoản (CTK) ↗</a>
+        <br>• <a href="post.html?id=89" target="_blank" rel="noopener">Bài 3: Thay đổi Chứng thư số Kế toán trưởng (KTT) ↗</a>
+        <br>• <a href="post.html?id=91" target="_blank" rel="noopener">Bài 5: Thay đổi Kế toán trưởng (KTT) cũ sang KTT mới ↗</a>
+      </div>
+    `
+  },
+  {
+    id: 91,
+    tieuDe: "Hướng dẫn thay đổi Kế toán trưởng(KTT) cũ sang Kế toán trưởng(KTT) mới - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    seriOrder: 5,
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/kbnn/cover-kbnn-doi-ktt-moi.jpg",
+    tomTat: "Hướng dẫn đầy đủ quy trình đăng ký ngừng sử dụng Kế toán trưởng (KTT) cũ, thêm mới KTT mới (kèm lưu ý tích đủ quyền NHÂN VIÊN + KTT nếu kiêm KTV) và ký duyệt trên dvc.vst.mof.gov.vn.",
+    noiDungChiTiet: `
+      <div style="background: rgba(239, 68, 68, 0.07); border: 1.5px solid rgba(239, 68, 68, 0.28); border-left: 4px solid #dc2626; border-radius: 12px; padding: 14px 18px; margin-bottom: 1rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b91c1c; font-size: 0.98rem;">🚨 LƯU Ý ĐẶC BIỆT KHI THAY ĐỔI KẾ TOÁN TRƯỞNG (KTT) MỚI</p>
+        <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.92rem; line-height: 1.65;">
+          <li><strong>Trường hợp KTT mới kiêm Kế toán viên (KTV):</strong> Khi thêm mới thông tin KTT tại Mục 3, ở phần <em>Gán quyền sử dụng</em> bắt buộc phải <strong>tích chọn cả hai quyền <code>Nhân viên</code> và <code>Kế toán trưởng</code></strong> để KTT có chức năng nhập hồ sơ chứng từ trên DVC.</li>
+          <li>Sau khi hoàn thiện hồ sơ thay đổi KTT, <strong>Chủ tài khoản (CTK)</strong> sẽ đăng nhập vào DVC bằng CTS của CTK để tra cứu, ký số và gửi sang KBNN phê duyệt.</li>
+        </ul>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: Mở chức năng Đăng ký thay đổi sử dụng DVC</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Đăng nhập vào trang <a href="https://dvc.vst.mof.gov.vn/" target="_blank" rel="noopener"><strong>https://dvc.vst.mof.gov.vn/ ↗</strong></a>, chọn mã <strong>ĐVQHNS</strong> → bấm biểu tượng <strong>DANH SÁCH DVC</strong> → chọn chức năng <strong>“Đăng ký thay đổi sử dụng DVC”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-01-danh-sach-dvc.png" alt="Chọn DANH SÁCH DVC trên trang Dịch vụ công Kho bạc Nhà nước" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-02c-thay-doi-ktt-moi.png" alt="Chọn Đăng ký thay đổi sử dụng DVC để đổi Kế toán trưởng mới" class="post-img-step">
+
+      <h3>Bước 2: Ngừng sử dụng KTT cũ &amp; Thêm mới KTT mới (kèm phân quyền chuẩn)</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>2.1. Nhập lý do thay đổi (Mục 1):</strong> Nhập rõ lý do (VD: <em>Thay đổi Kế toán trưởng mới</em>) → bấm <strong>Tiếp tục</strong>.
+      </p>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>2.2. Cập nhật thông tin dự án &amp; tài khoản (Mục 2 — Bắt buộc):</strong> Nhấn vào hai nút <strong>“Cập nhật thông tin dự án”</strong> và <strong>“Cập nhật thông tin tài khoản đơn vị”</strong> → kiểm tra chọn đủ thông tin đơn vị → bấm <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-04-cap-nhat-du-an-tk.png" alt="Bắt buộc cập nhật thông tin dự án và tài khoản đơn vị tại Mục 2" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.3. Ngừng sử dụng KTT cũ (Mục 3):</strong> Bấm biểu tượng <strong>kính lúp</strong> tìm thành viên là <strong>Kế toán trưởng cũ</strong> → chọn mục <strong>“Đăng ký ngừng sử dụng”</strong> → nhập lý do ngừng → bấm <strong>Ghi</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-23-ngung-su-dung-ctk-cu.png" alt="Chọn Đăng ký ngừng sử dụng đối với Kế toán trưởng cũ" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-24-ly-do-ngung-ghi.png" alt="Nhập lý do ngừng sử dụng KTT cũ và nhấn Ghi" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>2.4. Thêm mới thông tin KTT mới &amp; Gán quyền chuẩn:</strong> Nhấn nút <strong>+</strong> thêm thành viên mới, nhập đầy đủ Họ tên, CMND/CCCD, Email, chọn <em>Chức danh tham gia DVC</em> là <strong>Kế toán trưởng</strong>.
+        <br>⚠️ <strong>Quan trọng:</strong> Nếu KTT kiêm luôn KTV lập chứng từ, tại mục <em>Gán quyền sử dụng</em> phải <strong>tích chọn cả ô <code>Nhân viên</code> và ô <code>Kế toán trưởng</code></strong> như hình dưới:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-33-tich-quyen-nv-ktt.png" alt="Tích chọn cả quyền Nhân viên và Kế toán trưởng nếu KTT kiêm KTV" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>2.5. Lấy Chứng thư số mới cho KTT mới &amp; Lưu hồ sơ:</strong> Tích <em>Đăng ký chứng thư số token</em> (hoặc từ xa), bấm biểu tượng bút ký ở dòng Serial CTS để chọn chứng thư số mới của KTT, nhấn <strong>Lấy thông tin</strong> + nhập mã PIN → bấm <strong>Ghi</strong> → <strong>Tiếp tục</strong> → nhấn <strong>Lưu</strong> để lấy Mã hồ sơ:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-token-01-tich-o-token.png" alt="Chọn hình thức đăng ký chứng thư số token cho KTT mới" class="post-img-step">
+      <img src="assets/img/kbnn/dang-ky/dk-05-lay-thong-tin-pin.png" alt="Nhấn Lấy thông tin và nhập mã PIN USB Token cho KTT mới" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-28-luu-ho-so-ctk-moi.png" alt="Lưu hồ sơ thay đổi KTT mới để sinh Mã hồ sơ" class="post-img-step">
+
+      <h3>Bước 3: Hoàn thiện hồ sơ &amp; CTK ký số gửi KBNN phê duyệt</h3>
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.1.</strong> Copy <strong>Mã hồ sơ</strong>, đăng xuất và dùng tính năng <strong>TRA CỨU HỒ SƠ</strong> tìm theo mã → vào Mục 3 tìm tới thành viên <strong>KTT mới</strong> bấm <strong>Ghi</strong> để xác nhận lại thông tin → hồ sơ chuyển sang trạng thái <strong>“Chờ phê duyệt”</strong>:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-13-tim-kiem-ma-ho-so.png" alt="Tra cứu mã hồ sơ thay đổi KTT để hoàn thiện tại Mục 3" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-30-cho-phe-duyet-ctk.png" alt="Hồ sơ chuyển sang trạng thái Chờ phê duyệt" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.65rem 0 0.4rem;">
+        <strong>3.2. CTK đăng nhập ký duyệt:</strong> <strong>Chủ tài khoản (CTK)</strong> đăng nhập DVC, vào <strong>DANH SÁCH DVC → “Đăng ký thay đổi sử dụng DVC”</strong> để tra cứu hồ sơ thay đổi KTT, nhấn <strong>Ký số</strong> bằng chứng thư số của CTK và gửi sang KBNN phê duyệt:
+      </p>
+      <img src="assets/img/kbnn/thay-doi/td-31-ctk-cu-ky-duyet.png" alt="CTK đăng nhập DVC tra cứu và ký số phê duyệt thay đổi KTT" class="post-img-step">
+      <img src="assets/img/kbnn/thay-doi/td-32-token-pin-phe-duyet.png" alt="Nhập mã PIN Token CTK và nhấn Phê duyệt gửi KBNN" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.55rem 0 0.4rem;">
+        Sau khi KBNN phê duyệt, KTT mới sẽ nhận Email thông báo và sử dụng tài khoản cùng chứng thư số mới để giao dịch trên DVC Kho bạc Nhà nước.
+      </p>
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Các bài khác cùng chuyên mục Kho bạc Nhà nước (dvc.vst.mof.gov.vn):</strong>
+        <br>• <a href="post.html?id=87" target="_blank" rel="noopener">Bài 1: Cài phần mềm &amp; Đăng ký sử dụng DVC Kho bạc Nhà nước ↗</a>
+        <br>• <a href="post.html?id=88" target="_blank" rel="noopener">Bài 2: Thay đổi Chứng thư số Chủ tài khoản (CTK) ↗</a>
+        <br>• <a href="post.html?id=89" target="_blank" rel="noopener">Bài 3: Thay đổi Chứng thư số Kế toán trưởng (KTT) ↗</a>
+        <br>• <a href="post.html?id=90" target="_blank" rel="noopener">Bài 4: Thay đổi Chủ tài khoản (CTK) cũ sang CTK mới ↗</a>
+      </div>
+    `
+  },
   {
     id: 83,
     tieuDe: "Hướng dẫn ký Chữ ký số lên file Excel",

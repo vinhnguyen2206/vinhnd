@@ -494,7 +494,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // Helper for category badge classes
     function getCategoryBadgeClass(category) {
       if (category.includes("Hải Quan") || category.includes("ECUS5")) return "article-cat-hq";
-      if (category.includes("Thuế") || category.includes("dichvucong")) return "article-cat-thue";
+      if (category.includes("Kho bạc") || category.includes("Thuế") || category.includes("dichvucong")) return "article-cat-thue";
       if (category.includes("BHXH")) return "article-cat-bhxh";
       if (category.includes("Hóa đơn")) return "article-cat-hddt";
       return "article-cat-cks";
@@ -502,6 +502,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function getCategoryIcon(category) {
       if (category.includes("Hải Quan") || category.includes("ECUS5")) return "🚢";
+      if (category.includes("Kho bạc")) return "🏦";
       if (category.includes("dichvucong")) return "🌐";
       if (category.includes("Chứng từ")) return "🧾";
       if (category.includes("Thuế")) return "🏛️";
@@ -622,8 +623,8 @@ document.addEventListener("DOMContentLoaded", () => {
         filtered.sort((a, b) => a.id - b.id);
       } else if (postSortMode === "title-az") {
         filtered.sort((a, b) => a.tieuDe.localeCompare(b.tieuDe, "vi"));
-      } else if (postCurrentCategory === "Hải Quan" || postCurrentCategory === "Hướng dẫn dichvucong.gov.vn" || postCurrentCategory === "Chứng từ TNCN") {
-        filtered.sort((a, b) => (a.seriOrder || 99) - (b.seriOrder || 99));
+      } else if (postCurrentCategory === "Hải Quan" || postCurrentCategory === "Hướng dẫn dichvucong.gov.vn" || postCurrentCategory === "Chứng từ TNCN" || postCurrentCategory === "Kho bạc nhà nước dvc.vst.mof.gov.vn") {
+        filtered.sort((a, b) => (a.seriOrder || a.id) - (b.seriOrder || b.id));
       }
 
       const totalItems = filtered.length;
@@ -784,8 +785,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const tagGroups = (typeof CHUYEN_MUC_BAI_VIET !== "undefined" ? CHUYEN_MUC_BAI_VIET.slice(1) : []).map(tag => {
         const items = DANH_SACH_BAI_VIET.filter(p => postMatchesCategory(p, tag));
-        if (tag === "Hải Quan" || tag === "Hướng dẫn dichvucong.gov.vn" || tag === "Hướng dẫn dichvucong.gdt.gov.vn" || tag === "Chứng từ TNCN") {
-          items.sort((a, b) => (a.seriOrder || 999) - (b.seriOrder || 999) || b.id - a.id);
+        if (tag === "Hải Quan" || tag === "Hướng dẫn dichvucong.gov.vn" || tag === "Hướng dẫn dichvucong.gdt.gov.vn" || tag === "Chứng từ TNCN" || tag === "Kho bạc nhà nước dvc.vst.mof.gov.vn") {
+          items.sort((a, b) => (a.seriOrder || 999) - (b.seriOrder || 999) || a.id - b.id);
         }
         return { label: tag, filterCat: tag, items };
       });
