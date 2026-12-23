@@ -2353,6 +2353,368 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 83,
+    tieuDe: "Hướng dẫn ký Chữ ký số lên file Excel",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    tags: ["Chữ ký số & Kỹ thuật"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/cks/ky-so-file/cover-ky-so-excel.jpg",
+    tomTat: "Hướng dẫn chi tiết 2 cách ký Chữ ký số USB Token lên file Microsoft Excel (ký ẩn toàn tệp qua Protect Workbook và ký có vị trí hiển thị trực tiếp bằng Insert Signature Line), xem chi tiết và gỡ chữ ký khi cần.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-left: 4px solid #087f70; border-radius: 10px; padding: 12px 16px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>💡 Điều kiện &amp; Lưu ý trước khi ký số Excel:</strong> Hỗ trợ từ <strong>Microsoft Excel 2013 trở lên</strong> (khuyến nghị Office 2016+). Máy tính đã cắm USB Token và cài đặt đầy đủ driver chữ ký số.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Cách 1: Ký số Excel không xác định vị trí hiển thị (chữ ký ẩn trong tệp)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        Cách này gắn chữ ký số vào file để xác thực tính toàn vẹn dữ liệu, thông tin chữ ký hiển thị ở thanh bên phải (không hiện trực tiếp lên ô bảng tính).
+      </p>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Mở file Excel cần ký → chọn tab <strong>File</strong> → <strong>Info</strong> → <strong>Protect Workbook</strong> → <strong>Add a Digital Signature</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-01-file-info-add-sig.png" alt="Vào File Info Protect Workbook Add a Digital Signature trên Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Tại hộp thoại <em>Sign</em>: ở mục <em>Commitment Type</em> chọn <strong>Approved this document</strong> → nếu máy cắm nhiều USB Token nhấn <strong>Change...</strong> để chọn đúng chữ ký số cần ký → nhấn <strong>Sign</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-02-chon-muc-dich-ky.png" alt="Chọn Approved this document, Change Token và nhấn Sign trên Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3:</strong> Nhập <strong>Mã PIN USB Token</strong> → bấm <strong>Đăng nhập</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-03-nhap-ma-pin.png" alt="Nhập mã PIN USB Token để ký file Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4:</strong> Hệ thống hiện hộp thoại <em>Signature Confirmation</em> báo đã lưu chữ ký thành công → bấm <strong>OK</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-04-ky-thanh-cong-ok.png" alt="Thông báo Signature Confirmation bấm OK trên Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 5:</strong> Để kiểm tra lại chữ ký, vào <strong>File → Info → View Signatures</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-05-view-signatures.png" alt="Vào File Info View Signatures để xem chữ ký trên Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        Bảng <em>Signatures</em> sẽ hiện ở góc phải màn hình; bấm mũi tên cạnh chữ ký chọn <strong>Signature Details...</strong> để xem chi tiết chứng thư hoặc <strong>Remove Signature</strong> để gỡ chữ ký:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-06-chi-tiet-xoa-chu-ky.png" alt="Xem Signature Details hoặc Remove Signature trong khung Signatures Excel" class="post-img-step">
+
+      <h3>Cách 2: Ký số Excel có xác định vị trí hiển thị trực tiếp trên bảng tính</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Đặt con trỏ vào vùng cần đặt chữ ký → vào tab <strong>Insert → Signature Line → Microsoft Office Signature Line...</strong> → điền thông tin người ký vào bảng <em>Signature Setup</em> → bấm <strong>OK</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-07-insert-signature-line.png" alt="Insert Signature Line và điền Signature Setup trong Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Nhấn chuột phải vào khung chữ ký vừa tạo → chọn <strong>Sign...</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-08-chuot-phai-sign.png" alt="Nhấn chuột phải vào khung chữ ký Excel chọn Sign" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3:</strong> Nhập tên người ký hoặc bấm <strong>Select Image...</strong> để chèn ảnh chữ ký / con dấu → bấm <strong>Sign</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-09-select-image-logo.png" alt="Bấm Select Image để chọn ảnh chữ ký hoặc logo trên Excel" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4:</strong> Nhập <strong>Mã PIN</strong> → bấm <strong>Đăng nhập → OK</strong>. Chữ ký số sẽ hiển thị trực tiếp ngay trên bảng tính Excel như hình dưới:
+      </p>
+      <img src="assets/img/cks/ky-so-file/excel/excel-10-ket-qua-tren-bang.png" alt="Kết quả chữ ký số hiển thị trực tiếp trên trang bảng tính Excel" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Xem thêm hướng dẫn ký số các định dạng khác:</strong>
+        <br>• <a href="post.html?id=84" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file Word ↗</a>
+        <br>• <a href="post.html?id=85" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file PDF (Foxit Reader &amp; Adobe PDF) ↗</a>
+        <br>• <a href="post.html?id=86" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số chèn con dấu, logo, hình ảnh lên file PDF ↗</a>
+        <br><em>Cần hỗ trợ cài driver USB Token hoặc xử lý lỗi ký số nhắn Zalo VinhND: <strong>0888 999 637</strong>.</em>
+      </div>
+    `
+  },
+  {
+    id: 84,
+    tieuDe: "Hướng dẫn ký Chữ ký số lên file Word",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    tags: ["Chữ ký số & Kỹ thuật"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/cks/ky-so-file/cover-ky-so-word.jpg",
+    tomTat: "Hướng dẫn chi tiết 2 cách ký Chữ ký số lên tài liệu Microsoft Word bằng USB Token: ký ẩn qua Add a Digital Signature và ký hiện khung trực tiếp qua Insert Signature Line.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-left: 4px solid #087f70; border-radius: 10px; padding: 12px 16px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>💡 Điều kiện áp dụng:</strong> Hỗ trợ trên <strong>Microsoft Word 2013 trở lên</strong> (khuyến nghị Office 2016+). Thiết bị USB Token đã cắm sẵn và cài đủ driver trên máy tính.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh để phóng to 100%!
+      </div>
+
+      <h3>Cách 1: Ký số file Word không xác định vị trí hiển thị</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Mở tài liệu Word cần ký → nhấn chọn tab <strong>File</strong> ở góc trên bên trái:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-01-mo-file-menu-file.png" alt="Mở file Word cần ký và nhấn chọn menu File" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Chọn <strong>Info</strong> → bấm <strong>Protect Document</strong> → chọn <strong>Add a Digital Signature</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-02-info-add-digital-sig.png" alt="Chọn Info Protect Document Add a Digital Signature trong Word" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3:</strong> Tại bảng <em>Sign</em>: chọn mục <em>Commitment Type</em> là <strong>Approved this document</strong>; nếu máy cắm nhiều chữ ký số thì bấm <strong>Change...</strong> để chọn đúng Token cần ký → nhấn <strong>Sign</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-03-sign-chon-token.png" alt="Chọn Approved this document, Change USB Token và nhấn Sign" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4:</strong> Nhập <strong>Mã PIN</strong> USB Token → nhấn <strong>Đăng nhập</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-04-nhap-ma-pin.png" alt="Nhập mã PIN USB Token khi ký số Word" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 5:</strong> Màn hình hiện hộp thoại <em>Signature Confirmation</em> báo lưu chữ ký thành công → bấm <strong>OK</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-05-thong-bao-ok.png" alt="Thông báo xác nhận đã ký thành công trên Word bấm OK" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 6:</strong> Vào lại <strong>File → Info → View Signatures</strong> để kiểm tra chữ ký vừa tạo:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-06-view-signatures.png" alt="Vào File Info View Signatures để xem lại chữ ký Word" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        Khung <em>Signatures</em> xuất hiện ở góc phải văn bản (chữ ký không hiển thị trực tiếp trong nội dung trang). Tại đây có thể bấm chuột phải vào chữ ký chọn <em>Signature Details...</em> để xem thông tin hoặc <em>Remove Signature</em> để gỡ chữ ký:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-07-khung-chu-ky-ben-phai.png" alt="Khung Signatures hiển thị ở góc phải tài liệu Word" class="post-img-step">
+
+      <h3>Cách 2: Ký số file Word có định vị vị trí (hiển thị ngay trên văn bản)</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Đặt con trỏ vào đúng vị trí cần ký trên trang Word → vào tab <strong>Insert → Signature Line</strong> → điền thông tin người ký vào bảng <em>Signature Setup</em> → bấm <strong>OK</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-08-insert-signature-line.png" alt="Chọn Insert Signature Line và điền Signature Setup trong Word" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Nhấn chuột phải vào khung chữ ký vừa chèn → chọn <strong>Sign...</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-09-chuot-phai-sign.png" alt="Chuột phải khung chữ ký trên Word chọn Sign" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3:</strong> Nhập tên hoặc bấm <strong>Select Image...</strong> để chọn ảnh chữ ký / logo → bấm <strong>Sign</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-10-select-image-logo.png" alt="Chọn Select Image để thêm ảnh chữ ký trong Word" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4:</strong> Nhập <strong>Mã PIN</strong> USB Token → nhấn <strong>Đăng nhập</strong> → hiện thông báo thành công nhấn <strong>OK</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-11-nhap-mat-khau-ok.png" alt="Nhập mật khẩu PIN và bấm OK hoàn tất ký Word" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 5:</strong> Chữ ký số hiển thị trực tiếp tại vị trí đã chọn trên văn bản Word:
+      </p>
+      <img src="assets/img/cks/ky-so-file/word/word-12-ket-qua-tren-word.png" alt="Chữ ký số hiển thị trực tiếp trên văn bản Word" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Xem thêm hướng dẫn liên quan:</strong>
+        <br>• <a href="post.html?id=83" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file Excel ↗</a>
+        <br>• <a href="post.html?id=85" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file PDF (Foxit Reader &amp; Adobe PDF) ↗</a>
+        <br>• <a href="post.html?id=86" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số chèn con dấu, logo, hình ảnh lên file PDF ↗</a>
+      </div>
+    `
+  },
+  {
+    id: 85,
+    tieuDe: "Hướng dẫn ký Chữ ký số lên file PDF (Foxit Reader và Adobe PDF)",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    tags: ["Chữ ký số & Kỹ thuật"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/cks/ky-so-file/cover-ky-so-pdf.jpg",
+    tomTat: "Hướng dẫn từng bước ký Chữ ký số USB Token lên file PDF nhanh chuẩn trên cả Foxit Reader và Adobe Acrobat Reader (2 giao diện thông dụng).",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-left: 4px solid #087f70; border-radius: 10px; padding: 12px 16px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>💡 Chuẩn bị trước khi thực hiện:</strong> Cắm USB Token vào máy tính, đảm bảo đã cài driver chữ ký số và cài đặt sẵn phần mềm đọc PDF là <strong>Foxit PDF Reader</strong> hoặc <strong>Adobe Acrobat Reader</strong>.
+        <br>📥 <strong>Tải phần mềm từ kho VinhND:</strong> <a href="https://drive.usercontent.google.com/download?id=1w6S4QqIKhYnydvkiaL5hB5xQfnyWv4mn&export=download&authuser=0" target="_blank" rel="noopener"><strong>Tải Foxit PDF Reader 12.0.2 (bản ổn định) ↗</strong></a> · <a href="https://drive.google.com/file/d/1w6S4QqIKhYnydvkiaL5hB5xQfnyWv4mn/view?usp=drive_web" target="_blank" rel="noopener">Link Google Drive ↗</a> · hoặc xem trong <a href="phan-mem.html?q=Foxit" target="_blank" rel="noopener"><strong>Kho Phần Mềm ↗</strong></a>.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Phần 1: Ký chữ ký số trên file PDF bằng Foxit Reader</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>Bước 1 — Mở file PDF:</strong> Mở phần mềm Foxit Reader → chọn <strong>File → Open</strong>, chọn tệp PDF cần ký rồi bấm <strong>Open</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-07-foxit-file-open.png" alt="Mở file PDF cần ký trong Foxit Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2 — Khoanh vùng đặt chữ ký:</strong> Trên thanh công cụ chọn tab <strong>Protect → Sign &amp; Certify → Place Signature...</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-08-foxit-place-signature.png" alt="Chọn Protect Sign and Certify Place Signature trên Foxit Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        Di chuyển chuột tới vị trí cần ký trên trang PDF, nhấn giữ chuột trái kéo tạo thành một khung chữ nhật:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-09-foxit-keo-o-chu-ky.png" alt="Giữ chuột trái kéo vẽ ô chữ ký trên Foxit Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3 — Chọn chứng thư số &amp; lưu file:</strong> Hộp thoại <em>Sign Document</em> mở ra → ở mục <em>Sign As</em> chọn đúng tên doanh nghiệp / chữ ký số cần ký → nhấn <strong>Sign</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-10-foxit-chon-cks-sign.png" alt="Chọn chữ ký số đúng tên công ty và bấm Sign trên Foxit Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        Chọn thư mục lưu file mới, đặt tên tệp PDF sau ký → bấm <strong>Save</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-11-foxit-luu-file.png" alt="Chọn vị trí lưu và bấm Save trong Foxit Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4 — Nhập mã PIN hoàn tất:</strong> Nhập <strong>Mã PIN</strong> USB Token → bấm <strong>Đăng nhập</strong> là hoàn tất ký số trên Foxit Reader:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-12-foxit-nhap-pin.png" alt="Nhập mã PIN USB Token để hoàn tất ký PDF trên Foxit Reader" class="post-img-step">
+
+      <h3>Phần 2: Ký chữ ký số trên file PDF bằng Adobe Acrobat Reader</h3>
+      <p style="line-height: 1.7; margin: 0.5rem 0 0.7rem;">
+        Tùy phiên bản Adobe Acrobat Reader đang cài trên máy, bạn thực hiện theo 1 trong 2 giao diện dưới đây:
+      </p>
+
+      <h4>2A. Giao diện Acrobat Reader DC (Certificates → Digitally Sign)</h4>
+      <p style="line-height: 1.7; margin: 0.6rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Vào <strong>File → Open</strong> để mở file PDF cần ký → nhấn vào mục <strong>Tools → Certificates</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-01-acrobat-file-open.png" alt="Mở file PDF cần ký trong Adobe Acrobat Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Nhấn <strong>Digitally Sign</strong> trên thanh công cụ → giữ chuột trái khoanh vùng cần đặt chữ ký trên văn bản:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-02-acrobat-digitally-sign.png" alt="Bấm Digitally Sign và kéo vùng ký trên Adobe Acrobat Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        Chọn đúng chứng thư số muốn dùng → nhấn <strong>Continue</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-03-acrobat-continue.png" alt="Chọn chữ ký số và bấm Continue trong Adobe Acrobat Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3:</strong> Kiểm tra lại thông tin chữ ký hiển thị → nhấn <strong>Sign</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-04-acrobat-sign.png" alt="Kiểm tra thông tin chữ ký và bấm Sign trên Acrobat Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        Chọn vị trí lưu file PDF sau khi ký → bấm <strong>Save</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-05-acrobat-save.png" alt="Lưu file PDF đã ký trên Adobe Acrobat Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4:</strong> Nhập <strong>Mã PIN</strong> USB Token → nhấn <strong>Đăng nhập</strong>. Chữ ký sẽ hiển thị ngay tại khung vừa chọn trên file PDF:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-06-acrobat-pin.png" alt="Nhập PIN và xem chữ ký số hiển thị trên file PDF" class="post-img-step">
+
+      <h4>2B. Giao diện Adobe Reader cổ điển (Fill &amp; Sign / Work with Certificates)</h4>
+      <p style="line-height: 1.7; margin: 0.6rem 0 0.4rem;">
+        <strong>Bước 1:</strong> Mở Adobe Reader → nhấn <strong>Open → My Computer</strong> → chọn file PDF cần ký → <strong>Open</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-13-adobe-open-file.png" alt="Mở file PDF từ My Computer trong Adobe Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 2:</strong> Nhấn mục <strong>Fill &amp; Sign</strong> (hoặc <strong>Work with Certificates → Place Signature</strong>) ở thanh công cụ bên phải:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-14-adobe-dien-va-ky-1.png" alt="Chọn Fill and Sign trên thanh công cụ bên phải Adobe Reader" class="post-img-step">
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-15-adobe-dien-va-ky-2.png" alt="Chọn Work with Certificates Place Signature trên Adobe Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        Bấm nút <strong>Drag New Signature Rectangle</strong> → giữ chuột trái kéo tạo khung chữ ký tại vị trí mong muốn:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-16-adobe-draw-new-signature.png" alt="Chọn Drag New Signature Rectangle trên Adobe Reader" class="post-img-step">
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-17-adobe-keo-o-chu-ky.png" alt="Kéo khung chữ ký lên tài liệu PDF trên Adobe Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 3:</strong> Tại ô <em>Sign As</em> chọn đúng chứng thư số doanh nghiệp → nhấn <strong>Sign</strong> → chọn thư mục lưu và bấm <strong>Save</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-18-adobe-chon-cks-sign.png" alt="Chọn chứng thư số ở mục Sign As và bấm Sign" class="post-img-step">
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-19-adobe-luu-file.png" alt="Chọn tên file lưu và bấm Save" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>Bước 4:</strong> Nhập <strong>Mã PIN</strong> USB Token → nhấn <strong>Đăng nhập</strong> để hoàn tất và xem chữ ký hiển thị trên trang PDF:
+      </p>
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-20-adobe-nhap-pin-1.png" alt="Nhập mã PIN USB Token và bấm Đăng nhập" class="post-img-step">
+      <img src="assets/img/cks/ky-so-file/pdf/pdf-21-adobe-ket-qua.png" alt="Kết quả ký chữ ký số thành công trên Adobe Reader" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Muốn chèn thêm hình ảnh con dấu đỏ / logo vào chữ ký PDF?</strong>
+        <br>Xem ngay: <a href="post.html?id=86" target="_blank" rel="noopener"><strong>Hướng dẫn ký Chữ ký số chèn con dấu, logo, hình ảnh lên file PDF ↗</strong></a>
+      </div>
+    `
+  },
+  {
+    id: 86,
+    tieuDe: "Hướng dẫn ký Chữ ký số chèn con dấu, logo, hình ảnh lên file PDF",
+    chuDe: "Chữ ký số & Kỹ thuật",
+    tags: ["Chữ ký số & Kỹ thuật"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/cks/ky-so-file/cover-ky-so-chen-dau-do-pdf.jpg",
+    tomTat: "Hướng dẫn chi tiết cách tạo mẫu chữ ký số chèn ảnh con dấu đỏ, chữ ký tay hoặc logo công ty khi ký PDF trên Foxit Reader, đồng thời bỏ chữ mặc định để không bị đè lên dấu.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-left: 4px solid #087f70; border-radius: 10px; padding: 12px 16px; margin-bottom: 1rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>💡 Chuẩn bị trước khi thực hiện:</strong>
+        <br>• File văn bản cần ký định dạng <strong>PDF</strong>.
+        <br>• File ảnh <strong>con dấu đỏ / logo / chữ ký tay</strong> sắc nét (ưu tiên ảnh nền trắng hoặc tách nền trong suốt <code>.png</code>).
+        <br>• Máy tính đã cắm USB Token, cài đủ driver chữ ký số và có sẵn phần mềm <strong>Foxit PDF Reader</strong>.
+        <br>• 📥 <strong>Tải phần mềm từ kho VinhND:</strong> <a href="https://drive.usercontent.google.com/download?id=1w6S4QqIKhYnydvkiaL5hB5xQfnyWv4mn&export=download&authuser=0" target="_blank" rel="noopener"><strong>Tải Foxit PDF Reader 12.0.2 (bản ổn định) ↗</strong></a> · <a href="https://drive.google.com/file/d/1w6S4QqIKhYnydvkiaL5hB5xQfnyWv4mn/view?usp=drive_web" target="_blank" rel="noopener">Link Google Drive ↗</a> · hoặc mở <a href="phan-mem.html?q=Foxit" target="_blank" rel="noopener"><strong>Kho Phần Mềm ↗</strong></a>.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.1rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào bất kỳ hình hướng dẫn nào bên dưới để phóng to 100%!
+      </div>
+
+      <h3>Bước 1: Chọn vị trí ký &amp; Tạo mẫu chữ ký mới</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>1.1.</strong> Mở file PDF trên Foxit Reader → vào tab <strong>Protect → Sign &amp; Certify → Place Signature...</strong> rồi kéo chuột vẽ khung tại nơi muốn đóng dấu:
+      </p>
+      <img src="assets/img/cks/ky-so-file/logo-pdf/logo-01-foxit-place-signature.png" alt="Chọn Protect Sign and Certify Place Signature trong Foxit Reader" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>1.2.</strong> Trên hộp thoại <em>Sign Document</em>: tại ô <strong>Sign As</strong> chọn đúng tên công ty cần ký → bấm nút <strong>Create</strong> bên cạnh mục <em>Appearance Type</em>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/logo-pdf/logo-02-chon-ten-cks-create.png" alt="Chọn đúng tên công ty ở Sign As và bấm Create để tạo mẫu hiển thị" class="post-img-step">
+
+      <h3>Bước 2: Chèn ảnh con dấu / logo &amp; Bỏ chữ mặc định</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        Trên cửa sổ <em>Configure Signature Style</em> vừa mở, thao tác đúng 4 mục sau:
+      </p>
+      <ol style="line-height: 1.75; margin: 0 0 0.7rem; padding-left: 1.35rem;">
+        <li>Tại mục <em>Configure Graphic</em>: chọn biểu tượng <strong>Image</strong> (hình ảnh).</li>
+        <li>Tại mục <em>Configure Text</em>: <strong>bỏ tích toàn bộ các ô</strong> (<em>Name, Location, Foxit version, Distinguished name, Date, Reason, Labels</em>) để chữ thông tin không đè lên hình con dấu.</li>
+        <li>Bấm nút <strong>Browse</strong> để chọn file hình ảnh con dấu đỏ / logo cần chèn.</li>
+        <li>Nhấn <strong>OK</strong> để lưu lại mẫu giao diện vừa thiết lập.</li>
+      </ol>
+      <img src="assets/img/cks/ky-so-file/logo-pdf/logo-03-import-graphic-browse.png" alt="Chọn Image, bỏ tích Configure Text, Browse chọn con dấu và bấm OK" class="post-img-step">
+
+      <h3>Bước 3: Lưu file, nhập mã PIN &amp; Kiểm tra kết quả</h3>
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.4rem;">
+        <strong>3.1.</strong> Quay về cửa sổ <em>Sign Document</em>, kiểm tra phần xem trước đã hiện hình con dấu đúng ý → nhấn <strong>Sign</strong> và chọn nơi lưu tên file PDF mới:
+      </p>
+      <img src="assets/img/cks/ky-so-file/logo-pdf/logo-04-sign-luu-file.png" alt="Kiểm tra Signature Preview và bấm Sign để lưu file PDF" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>3.2.</strong> Nhập <strong>Mã PIN</strong> USB Token khi có yêu cầu → bấm <strong>Đăng nhập</strong>:
+      </p>
+      <img src="assets/img/cks/ky-so-file/logo-pdf/logo-05-nhap-pin-xac-nhan.png" alt="Nhập mã PIN USB Token để ký đóng dấu lên PDF" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.75rem 0 0.4rem;">
+        <strong>3.3.</strong> Mở lại file PDF vừa lưu để kiểm tra con dấu hiển thị rõ ràng; bấm trực tiếp vào con dấu để xem thông tin xác thực chữ ký số hợp lệ:
+      </p>
+      <img src="assets/img/cks/ky-so-file/logo-pdf/logo-06-ket-qua-dau-do-pdf.png" alt="Kết quả ký số kèm con dấu đỏ hiển thị trên file PDF" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.7;">
+        <strong>📌 Tài liệu cùng chủ đề Chữ ký số &amp; Kỹ thuật:</strong>
+        <br>• <a href="post.html?id=85" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file PDF (Foxit Reader &amp; Adobe PDF) ↗</a>
+        <br>• <a href="post.html?id=83" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file Excel ↗</a>
+        <br>• <a href="post.html?id=84" target="_blank" rel="noopener">Hướng dẫn ký Chữ ký số lên file Word ↗</a>
+        <br><em>Gặp lỗi không thấy tên chứng thư hoặc lỗi ký PDF cần hỗ trợ từ xa nhắn Zalo VinhND: <strong>0888 999 637</strong>.</em>
+      </div>
+    `
+  },
+  {
     id: 82,
     tieuDe: "Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn",
     chuDe: "Hải Quan",
