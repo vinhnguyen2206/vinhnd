@@ -12,6 +12,7 @@ const CHUYEN_MUC_BAI_VIET = [
   "Etax Mobile",
   "Chứng từ TNCN",
   "BHXH & Lao động",
+  "Dịch vụ công BHXH",
   "BHXH VNPT",
   "Hóa đơn điện tử",
   "Chữ ký số & Kỹ thuật"
@@ -2351,6 +2352,221 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 80,
+    tieuDe: "Hướng dẫn nộp tờ khai Tăng, Giảm, Điều chỉnh trên dvc BHXH (https://dichvucong.baohiemxahoi.gov.vn/)",
+    chuDe: "Dịch vụ công BHXH",
+    tags: ["Dịch vụ công BHXH", "BHXH & Lao động"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/dvc-tang-giam/cover-nop-to-khai-dvc-bhxh.jpg",
+    tomTat: "Hướng dẫn chi tiết 8 bước lập và nộp tờ khai Tăng, Giảm, Điều chỉnh BHXH (Thủ tục 600, 600a, 600b) trên Cổng Dịch vụ công BHXH Việt Nam (dichvucong.baohiemxahoi.gov.vn): chọn kỳ kê khai, chọn lao động, nhập bảng D02-TS/TK1-TS/D01-TS và ký số USB Token.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">📋 TỔNG QUAN &amp; PHẠM VI HƯỚNG DẪN</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Hướng dẫn doanh nghiệp kê khai và nộp hồ sơ điện tử trực tiếp trên <strong>Cổng Dịch vụ công BHXH Việt Nam</strong> (<a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener"><code>https://dichvucong.baohiemxahoi.gov.vn/</code></a>) đối với các nghiệp vụ báo <strong>Tăng lao động, Giảm lao động, Điều chỉnh mức đóng</strong> (Thủ tục <code>600</code>, <code>600a</code>, <code>600b</code>).
+        </p>
+      </div>
+
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 12px; padding: 13px 16px; margin-bottom: 1.15rem; font-size: 0.91rem; line-height: 1.65;">
+        <strong>💡 Điều kiện trước khi ký nộp:</strong> Máy tính đã cài ứng dụng nền VSS theo hướng dẫn <a href="post.html?id=26" target="_blank" rel="noopener"><strong>Cài đặt Ký số VSS (p/26.html) ↗</strong></a> và cập nhật Token mới nếu vừa gia hạn/đổi CKS (<a href="post.html?id=79" target="_blank" rel="noopener"><strong>Bài cập nhật CTS mới (p/79.html) ↗</strong></a>).
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh màn hình bên dưới để phóng to 100%!
+      </div>
+
+      <h3>8 bước lập &amp; nộp tờ khai Tăng, Giảm, Điều chỉnh BHXH</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>Bước 1 — Đăng nhập Cổng DVC BHXH:</strong> Truy cập <a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener"><strong>dichvucong.baohiemxahoi.gov.vn ↗</strong></a>, chọn đối tượng <strong>Tổ chức</strong> và đăng nhập bằng tài khoản đơn vị.
+      </p>
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 2 — Chọn thủ tục kê khai:</strong> Trên menu trái chọn <strong>Danh sách thủ tục</strong> → tìm đúng mã thủ tục cần làm rồi bấm biểu tượng trang giấy ở cột <strong>Kê khai</strong>:
+        <br>• <strong>Thủ tục <code>600</code>:</strong> Chọn được đủ loại kê khai (<em>Tăng lao động; Giảm lao động; Tăng tiền lương; Giảm tiền lương; Khác</em>).
+        <br>• <strong>Thủ tục <code>600a</code>:</strong> Báo giảm lao động; Giảm tiền lương.
+        <br>• <strong>Thủ tục <code>600b</code>:</strong> Điều chỉnh mức đóng (<em>Tăng tiền lương; Giảm tiền lương</em>).
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b2-danh-sach-thu-tuc.png" alt="Chọn Danh sách thủ tục 600, 600a, 600b và bấm icon cột Kê khai trên DVC BHXH" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 3 — Chọn kỳ kê khai:</strong> Hệ thống tự mặc định tháng/năm hiện tại và số lần kê khai (từ <code>1</code> đến <code>99</code>). Có thể sửa kỳ kê khai nếu chưa tồn tại trên hệ thống và nhỏ hơn hoặc bằng lần kê khai mới nhất → bấm <strong>Xác nhận</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b3-chon-ky-ke-khai.png" alt="Màn hình Chọn kỳ kê khai trên Dịch vụ công BHXH" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 4 — Chọn người lao động &amp; phân loại phương án:</strong>
+        <br>• Nhấn <strong>Chọn lao động</strong> (có thể lọc theo <em>Mã nhân viên, Họ tên, Phòng ban, Trạng thái</em>) → tích ô vuông trước tên người lao động cần kê khai:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b4-chon-lao-dong.png" alt="Tích chọn người lao động cần kê khai trong danh sách" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.45rem;">
+        • Chọn <strong>Phân loại kê khai</strong> ở góc trái phía dưới tương ứng với thủ tục đã chọn ở Bước 2 (<code>600</code> / <code>600a</code> / <code>600b</code>) rồi bấm <strong>Áp dụng</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b4a-phan-loai-600.png" alt="Chọn Phân loại kê khai cho Thủ tục 600" class="post-img-step">
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b4b-phan-loai-600a.png" alt="Chọn Phân loại kê khai cho Thủ tục 600a" class="post-img-step">
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b4c-phan-loai-600b.png" alt="Chọn Phân loại kê khai cho Thủ tục 600b" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.45rem;">
+        • <em>Lưu ý:</em> Nếu cần loại bỏ người lao động khỏi hồ sơ chưa gửi sang BHXH, chọn dòng đó và bấm <strong>Xóa</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b4d-ap-dung-xoa-ld.png" alt="Bấm Áp dụng hoặc Xóa người lao động khỏi hồ sơ kê khai" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5 — Nhập thông tin chi tiết trên các bảng <code>D02-TS</code>, <code>TK1-TS</code>, <code>D01-TS</code> &amp; Lưu hồ sơ:</strong>
+      </p>
+      <details style="background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 15px; margin-bottom: 0.9rem;">
+        <summary style="cursor: pointer; font-weight: 700; color: var(--brand-dark); font-size: 0.93rem;">
+          📑 Xem chi tiết các trường bắt buộc &amp; tùy chọn trên D02-TS, TK1-TS, D01-TS (Bấm để mở/thu gọn)
+        </summary>
+        <div style="margin-top: 10px; font-size: 0.89rem; line-height: 1.65; color: var(--text);">
+          <p style="margin: 0 0 6px;"><strong>1. Bảng D02-TS:</strong></p>
+          <ul style="margin: 0 0 10px; padding-left: 1.3rem;">
+            <li><strong>Bắt buộc:</strong> <em>Phương án</em> (chọn từ danh sách); <em>Họ và tên</em> (tối đa 100 ký tự); <em>Mã số BHXH</em> (10 ký tự); <em>Cấp bậc, chức vụ, chức danh nghề, nơi làm việc</em>; <em>Hệ số Mức lương</em>; <em>Từ tháng năm</em>; <em>Đến tháng năm</em>.</li>
+            <li><strong>Các trường khác:</strong> <em>Đã có sổ</em> (tích chọn); <em>Mức hưởng BHYT</em>; <em>Phòng ban</em>; <em>Mã vùng sinh sống</em>; <em>Mã vùng LTT</em>; <em>Phụ cấp chức vụ</em> (2,2); <em>Phụ cấp thâm niên VK (%)</em> (2 ký tự); <em>Phụ cấp thâm niên nghề</em> (2 ký tự); <em>Phụ cấp lương</em> (18 ký tự); <em>Phụ cấp các khoản bổ sung</em> (18 ký tự); <em>Tỷ lệ đóng</em> (2,1); <em>Tính lãi</em>; <em>Ghi chú</em>.</li>
+          </ul>
+          <p style="margin: 0 0 6px;"><strong>2. Bảng TK1-TS:</strong></p>
+          <ul style="margin: 0 0 10px; padding-left: 1.3rem;">
+            <li><strong>Bắt buộc:</strong> <em>Họ và tên</em> (tối đa 100 ký tự); <em>Ngày sinh</em> (<code>0</code>: ngày/tháng/năm, <code>1</code>: tháng/năm, <code>2</code>: năm); <em>Quốc tịch</em>; <em>Dân tộc</em>; <em>Nơi đăng ký giấy khai sinh</em>; <em>Địa chỉ nhận hồ sơ</em>; <em>Họ tên cha/mẹ/người giám hộ</em> (bắt buộc với trẻ dưới 6 tuổi); <em>Mức tiền đóng</em> (bắt buộc với BHXH tự nguyện).</li>
+            <li><strong>Các trường khác:</strong> <em>Mã số BHXH</em> (10 ký tự); <em>Giới tính</em>; <em>Số ĐT liên hệ</em>; <em>Số CMND/HC/CC</em>; <em>Sổ hộ gia đình</em>; <em>Nơi đăng ký KCB ban đầu</em>; <em>Phương thức đóng</em>; <em>Nội dung thay đổi yêu cầu</em>; <em>Hồ sơ kèm theo</em>.</li>
+          </ul>
+          <p style="margin: 0 0 6px;"><strong>3. Bảng D01-TS:</strong></p>
+          <ul style="margin: 0; padding-left: 1.3rem;">
+            <li><strong>Bắt buộc:</strong> <em>Tên bảng kê; Kèm theo; Họ và tên; Số hiệu văn bản</em> (50 ký tự); <em>Ngày ban hành; Cơ quan ban hành văn bản</em> (255 ký tự); <em>Trích yếu văn bản; Trích lược nội dung cần thẩm định</em>.</li>
+            <li><strong>Trường khác:</strong> <em>Mã số BHXH</em> (10 ký tự).</li>
+          </ul>
+        </div>
+      </details>
+
+      <ul style="line-height: 1.72; padding-left: 1.35rem; margin-bottom: 0.55rem;">
+        <li>Chọn <strong>Lưu</strong> để lưu tạm dữ liệu vừa nhập — trạng thái hồ sơ là <code>Đã lưu tạm</code> trong Lịch sử kê khai:</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b5a-luu-tam-ho-so.png" alt="Bấm Lưu để lưu tạm hồ sơ trên DVC BHXH" class="post-img-step">
+      <ul style="line-height: 1.72; padding-left: 1.35rem; margin: 0.7rem 0 0.55rem;">
+        <li>Chọn <strong>Kê khai</strong> để hệ thống kiểm tra dữ liệu bắt buộc — khi hợp lệ, trạng thái chuyển thành <code>Lưu</code> (đủ điều kiện gửi đi):</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b5b-ke-khai-chuyen-luu.png" alt="Bấm Kê khai để kiểm tra dữ liệu bắt buộc và chuyển trạng thái Lưu" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 6 — Gửi hồ sơ:</strong> Hồ sơ chỉ được phép gửi khi ở trạng thái <code>Lưu</code>. Khi bấm <strong>Kê khai</strong>, hộp thoại <em>Xác nhận nộp hồ sơ</em> hiện ra (có thể giữ dữ liệu đợt kê khai trước nếu cần) → bấm <strong>Xác nhận</strong> để chuyển sang màn hình ký số:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b6-xac-nhan-nop-ho-so.png" alt="Hộp thoại Xác nhận nộp hồ sơ trên Cổng Dịch vụ công BHXH" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 7 — Chọn chứng thư số doanh nghiệp:</strong> Trên hộp thoại <em>Vietnam Social Security</em>, kiểm tra đúng tên công ty (bấm <em>Click here to view certificate properties</em> nếu cần chọn lại CKS khác) → nhấn <strong>OK</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b7-chon-cks-ok.png" alt="Chọn chữ ký số doanh nghiệp và bấm OK" class="post-img-step" style="max-width: 440px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 8 — Nhập mã PIN USB Token &amp; hoàn tất:</strong> Nhập đúng <strong>Mã PIN</strong> chữ ký số → bấm <strong>OK</strong> để ký nộp hồ sơ lên cơ quan BHXH:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b8-nhap-ma-pin.png" alt="Nhập mã PIN chữ ký số USB Token để nộp hồ sơ BHXH" class="post-img-step" style="max-width: 380px; margin-left: auto; margin-right: auto;">
+
+      <h3>Lưu ý nộp lại từ Lịch sử kê khai &amp; tra cứu kết quả</h3>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.7rem;">
+        <li>Có thể vào <strong>Kê khai hồ sơ → Lịch sử kê khai</strong>, tìm dòng hồ sơ ở trạng thái <code>Lưu</code> rồi bấm biểu tượng mũi tên <code>&gt;</code> tại cột <strong>Nộp</strong> để ký số gửi sau:</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b9a-nop-tu-lich-su.png" alt="Gửi hồ sơ từ mục Lịch sử kê khai bằng mũi tên cột Nộp" class="post-img-step">
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin: 0.7rem 0 0.7rem;">
+        <li>Sau khi gửi thành công, hệ thống trả về <strong>Số hồ sơ</strong> và cột trạng thái chuyển thành <strong><code>Đã nộp</code></strong>:</li>
+      </ul>
+      <img src="assets/img/bhxh-vss/dvc-tang-giam/b9b-trang-thai-da-nop.png" alt="Kiểm tra Số hồ sơ và trạng thái Đã nộp trong Lịch sử kê khai" class="post-img-step">
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 15px 18px; margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand);">🛡️ CẦN KÊ KHAI NHANH HƠN BẰNG PHẦN MỀM BHXH ĐIỆN TỬ?</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.58;">
+            Xem <a href="post.html?id=36" target="_blank" rel="noopener"><strong>Bảng giá Phần mềm BHXH (Viettel vBHXH, VNPT, EFY) giảm 10%–15% ↗</strong></a> hoặc liên hệ Zalo VinhND <strong>0888 999 637</strong> hỗ trợ cài VSS, nhập liệu và ký nộp 24/7.
+          </p>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">💬 Nhắn Zalo: 0888 999 637 ↗</a>
+      </div>
+    `
+  },
+  {
+    id: 79,
+    tieuDe: "Hướng dẫn cập nhật chứng thư số mới lên hệ thống DVC BHXH (https://dichvucong.baohiemxahoi.gov.vn/)",
+    chuDe: "Dịch vụ công BHXH",
+    tags: ["Dịch vụ công BHXH", "BHXH & Lao động", "Chữ ký số & Kỹ thuật"],
+    ngayDang: "23/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/dvc-doi-cks/cover-doi-cks-dvc-bhxh.jpg",
+    tomTat: "Hướng dẫn cài đặt ứng dụng nền ký số VSS (p/26.html) và 6 bước cập nhật chứng thư số USB Token mới lên Cổng Dịch vụ công BHXH Việt Nam (dichvucong.baohiemxahoi.gov.vn) cho doanh nghiệp đang hoạt động.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.25rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">🔑 MỤC ĐÍCH &amp; TRƯỜNG HỢP ÁP DỤNG</p>
+        <p style="margin: 0; font-size: 0.94rem; line-height: 1.65;">
+          Áp dụng cho doanh nghiệp <strong>đang hoạt động và đã có tài khoản BHXH điện tử</strong> khi mới gia hạn, cấp bù hoặc đổi sang USB Token chữ ký số mới — cần cập nhật lại serial chứng thư số lên <strong>Cổng Dịch vụ công BHXH Việt Nam</strong> (<a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener"><code>https://dichvucong.baohiemxahoi.gov.vn/</code></a>) trước khi ký nộp hồ sơ.
+        </p>
+      </div>
+
+      <h3>1. Chuẩn bị &amp; Cài đặt ứng dụng nền ký số VSS</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        <strong>Bước 1:</strong> Cắm USB Token mới vào máy tính (đã cài Driver Token) và cài đầy đủ ứng dụng nền ký số <em>Vietnam Social Security Declaration (VSS)</em>, chứng chỉ SSL và mẫu chữ ký mặc định:
+      </p>
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 12px; padding: 14px 16px; margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.93rem;">👉 <strong>Xem hướng dẫn chi tiết cài đặt ứng dụng VSS (4 bước từ A–Z)</strong> tại:</span>
+        <a href="post.html?id=26" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">📖 Cài đặt Ký số VSS BHXH (p/26.html) ↗</a>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh màn hình bên dưới để phóng to 100%!
+      </div>
+
+      <h3>2. Các bước cập nhật chứng thư số mới trên DVC BHXH</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.45rem;">
+        <strong>Bước 2 — Đăng nhập Cổng DVC BHXH:</strong> Truy cập <a href="https://dichvucong.baohiemxahoi.gov.vn/" target="_blank" rel="noopener"><strong>https://dichvucong.baohiemxahoi.gov.vn/ ↗</strong></a>, chọn <strong>Tổ chức</strong>, nhập thông tin đăng nhập của doanh nghiệp và mã kiểm tra → bấm <strong>Đăng nhập</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b2-dang-nhap-dvc-bhxh.png" alt="Đăng nhập tài khoản tổ chức trên dichvucong.baohiemxahoi.gov.vn" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 3 — Thực hiện thay đổi thông tin chữ ký số:</strong>
+        <br>• Tại góc trên bên phải phần tên tài khoản, nhấn vào mũi tên xổ xuống và chọn <strong>Thay đổi thông tin</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b3-chon-thay-doi-thong-tin.png" alt="Nhấn vào mũi tên cạnh tên tài khoản góc trên bên phải chọn Thay đổi thông tin" class="post-img-step">
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.45rem;">
+        • Rà soát thông tin đơn vị (Email, SĐT, ngày đề nghị thay đổi), tích chọn <strong>☑ Cơ quan/tổ chức tôi cam kết hoàn toàn chịu trách nhiệm trước pháp luật...</strong> rồi nhấn nút xanh <strong>Đăng ký thay đổi thông tin</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b3b-tich-cam-ket-doi-cks.png" alt="Tích chọn cam kết và bấm Đăng ký thay đổi thông tin" class="post-img-step">
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b3c-dang-ky-thay-doi-tt.png" alt="Toàn bộ giao diện Thay đổi bổ sung thông tin giao dịch điện tử BHXH" class="post-img-step" style="max-width: 660px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 4 — Chọn đúng chứng thư số mới:</strong> Hộp thoại <em>Windows Security – Vietnam Social Security</em> bật lên, kiểm tra đúng tên công ty và thời hạn chứng thư số mới → nhấn <strong>OK</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b4-chon-cks-moi-ok.png" alt="Chọn đúng chứng thư số mới trên hộp thoại Vietnam Social Security và nhấn OK" class="post-img-step" style="max-width: 560px; margin-left: auto; margin-right: auto;">
+      <p style="line-height: 1.7; margin: 0.7rem 0 0.45rem;">
+        • <em>Trường hợp đang hiện chữ ký số cũ hoặc ký số từ xa:</em> Nếu đổi từ chữ ký số từ xa sang USB Token hãy nhấn nút <strong>USB Token</strong>; nếu đang hiển thị chứng thư số cũ thì bấm <strong>Click here to view certificate properties</strong> (hoặc <strong>More choices</strong>) để chọn lại đúng chứng thư số mới:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b4b-chon-usb-token-more-choices.jpg" alt="Chuyển sang chọn USB Token hoặc More choices để chọn lại chứng thư số mới" class="post-img-step" style="max-width: 520px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 5 — Nhập Mã PIN USB Token:</strong> Nhập chính xác mã PIN của USB Token chữ ký số mới → bấm <strong>OK</strong> để ký xác nhận gửi yêu cầu thay đổi:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b5-nhap-ma-pin-token.png" alt="Nhập mã PIN USB Token chữ ký số mới" class="post-img-step" style="max-width: 360px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.45rem;">
+        <strong>Bước 6 — Nhận thông báo kết quả qua Email:</strong> Cơ quan BHXH tiếp nhận yêu cầu và trả kết quả phản hồi vào Email đơn vị (thường trong vòng 1 giờ làm việc). Khi nhận được email báo thay đổi thành công, anh/chị đã có thể dùng chữ ký số mới để ký nộp <a href="post.html?id=80" target="_blank" rel="noopener"><strong>tờ khai Tăng, Giảm, Điều chỉnh BHXH (p/80.html) ↗</strong></a>:
+      </p>
+      <img src="assets/img/bhxh-vss/dvc-doi-cks/b6-ket-qua-qua-email.png" alt="Thông báo đã tiếp nhận yêu cầu thay đổi bổ sung thông tin và chờ kết quả qua email" class="post-img-step" style="max-width: 640px; margin-left: auto; margin-right: auto;">
+
+      <div style="background: rgba(245, 158, 11, 0.09); border: 1.5px solid rgba(245, 158, 11, 0.38); border-left: 4px solid #d97706; border-radius: 12px; padding: 14px 18px; margin-top: 1.25rem; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: #b45309;">⚠️ LƯU Ý QUAN TRỌNG TRÁNH LỖI KÝ SỐ</p>
+        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.93rem; line-height: 1.68;">
+          <li>Cổng DVC BHXH chỉ hỗ trợ công nghệ ký số mới trên máy <strong>Windows 10 từ phiên bản 1909 trở lên</strong> (hoặc Windows 11).</li>
+          <li>Bắt buộc phải cài đặt đủ <strong>ứng dụng nền VSS + chứng chỉ SSL + tạo mẫu chữ ký mặc định</strong> theo hướng dẫn tại <a href="post.html?id=26" target="_blank" rel="noopener"><strong>Cài đặt Ký số VSS (p/26.html) ↗</strong></a> thì bấm <em>Đăng ký thay đổi thông tin</em> mới bật hộp thoại Token.</li>
+        </ul>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-radius: 12px; padding: 15px 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0 0 4px; font-weight: 800; color: var(--brand);">🛠️ HỖ TRỢ CẬP NHẬT CHỮ KÝ SỐ &amp; CÀI VSS TỪ XA</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.55;">Cần gia hạn USB Token chiết khấu cao (<a href="post.html?id=19" target="_blank" rel="noopener"><strong>Bảng giá 11 nhà mạng ↗</strong></a>) hoặc sửa lỗi không bật cửa sổ Token trên BHXH, nhắn Zalo VinhND: <strong>0888 999 637</strong>.</p>
+        </div>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn-download-direct" style="flex: initial; text-decoration: none;">💬 Nhắn Zalo Vinh: 0888 999 637 ↗</a>
+      </div>
+    `
+  },
+  {
     id: 78,
     tieuDe: "Hướng dẫn tạo mẫu, phát hành chứng từ khấu trừ thuế TNCN Viettel - Sinvoice",
     chuDe: "Chứng từ TNCN",
@@ -4386,6 +4602,7 @@ const DANH_SACH_BAI_VIET = [
     id: 57,
     tieuDe: "Hướng dẫn đăng ký tài khoản dịch vụ công bảo hiểm xã hội Việt Nam (dichvucong.baohiemxahoi.gov.vn)",
     chuDe: "BHXH & Lao động",
+    tags: ["BHXH & Lao động", "Dịch vụ công BHXH"],
     ngayDang: "15/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/dvc-dang-ky/cover-dang-ky-dvc-bhxh.jpg",
@@ -7112,6 +7329,7 @@ Trân trọng cảm ơn TCHQ</pre>
     id: 26,
     tieuDe: "Hướng dẫn cài đặt ký số VSS & xử lý lỗi 'Không tìm thấy ứng dụng nền Vietnam Social Security Declaration' trên cổng BHXH Việt Nam",
     chuDe: "BHXH & Lao động",
+    tags: ["BHXH & Lao động", "Dịch vụ công BHXH"],
     ngayDang: "03/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/loi-vss.jpg",

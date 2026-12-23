@@ -939,7 +939,7 @@ html {
 
 .posts-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
   gap: 1.75rem;
 }
 
@@ -951,6 +951,8 @@ html {
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
   transition: var(--transition);
 }
 
@@ -989,6 +991,8 @@ html {
   color: #1e293b;
   margin-bottom: 0.75rem;
   cursor: pointer;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   transition: var(--transition);
 }
 
@@ -1002,6 +1006,8 @@ html {
   line-height: 1.6;
   margin-bottom: 1.25rem;
   flex-grow: 1;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .post-footer {
