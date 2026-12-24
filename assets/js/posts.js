@@ -2354,6 +2354,118 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 92,
+    seriId: "dvc-gdt",
+    seriOrder: 3,
+    seriRole: "Nộp & tra cứu tờ khai 01/GTGT",
+    tieuDe: "Hướng dẫn nộp, tra cứu tờ khai 01/GTGT tt89 trên dichvucong.gdt.gov.vn",
+    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    tags: ["Hướng dẫn dichvucong.gdt.gov.vn"],
+    ngayDang: "24/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/dvc-gdt/seri-b3-01gtgt/cover-seri-dvc-gdt-b3.jpg",
+    tomTat: "Hướng dẫn ngắn gọn, đi thẳng vào thao tác nộp tờ khai thuế GTGT Mẫu 01/GTGT (Thông tư 89/2026/TT-BTC) trên dichvucong.gdt.gov.vn theo Cách 1 (Thủ tục hành chính 1.007014) và cách tra cứu hồ sơ đã nộp.",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.09); border: 1px solid rgba(8, 127, 112, 0.28); border-left: 4px solid var(--brand); border-radius: 10px; padding: 13px 16px; margin-bottom: 1.15rem; font-size: 0.93rem; line-height: 1.65;">
+        <strong>🔧 Điều kiện bắt buộc trước khi nộp tờ khai:</strong>
+        <br>Máy tính cần cài đặt đầy đủ <strong>CT SigningHub, eSigner, iTaxViewer</strong> và kiểm tra USB Token hoạt động bình thường. Nếu máy mới cài lại Windows hoặc chưa ký được, vui lòng thực hiện trước tại:
+        <br>👉 <a href="post.html?id=58"><strong>Bài 1: Hướng dẫn tải, cài đặt &amp; kiểm tra phần mềm nộp tờ khai trên dichvucong.gdt.gov.vn ↗</strong></a>
+        <br><span style="font-size: 0.88rem; color: var(--text-muted);"><em>(Nếu mới gia hạn hoặc cấp bù chữ ký số, xem thêm <a href="post.html?id=59"><strong>cách cập nhật Serial CKS mới ↗</strong></a> trước khi ký nộp.)</em></span>
+      </div>
+
+      <h3>Phần 1: Hướng dẫn nộp tờ khai 01/GTGT trên dichvucong.gdt.gov.vn (Cách 1 — Thủ tục hành chính)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Trước khi thực hiện, kết xuất sẵn tệp tờ khai <strong>Mẫu <code>01/GTGT</code></strong> (Thông tư 89/2026/TT-BTC) định dạng <code>.xml</code> từ phần mềm HTKK hoặc phần mềm kế toán và cắm USB Token vào máy tính.
+      </p>
+
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        <strong>Bước 1: Đăng nhập hệ thống</strong><br>
+        Truy cập <a href="https://dichvucong.gdt.gov.vn/tthc/homelogin" target="_blank" rel="noopener"><strong>https://dichvucong.gdt.gov.vn/tthc/homelogin ↗</strong></a> → bấm <strong>Đăng nhập</strong> → chọn <strong>Đăng nhập bằng tài khoản Thuế điện tử</strong> (hoặc tài khoản <strong>Định danh điện tử</strong>):
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b2a-chon-tai-khoan.jpg" alt="Chọn đăng nhập bằng tài khoản Thuế điện tử hoặc Định danh điện tử trên dichvucong.gdt.gov.vn" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        Tại mục <em>Đối tượng đăng nhập</em>, chọn <strong>Doanh nghiệp</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b2b-doi-tuong-doanh-nghiep.jpg" alt="Chọn đối tượng đăng nhập là Doanh nghiệp" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        Nhập <strong>Tên đăng nhập</strong> (Mã số thuế), <strong>Mật khẩu</strong>, <strong>Mã captcha</strong> rồi bấm <strong>Đăng nhập</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b2c-nhap-thong-tin-dang-nhap.jpg" alt="Nhập tên đăng nhập, mật khẩu, mã captcha để đăng nhập Cổng DVC Thuế" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.55rem;">
+        <strong>Bước 2: Chọn Thủ tục hành chính &amp; Tờ khai 01/GTGT (TT89/2026) — Lưu ý chọn đúng trong CẢ 2 LẦN</strong><br>
+        • <strong>Lần chọn 1 (Màn hình Tra cứu TTHC):</strong> Vào tab <strong>THỦ TỤC HÀNH CHÍNH</strong> → gõ <code>01/gtgt</code> vào ô <em>Tờ khai</em> → chọn đúng dòng ở giữa <strong><code>01/GTGT - Tờ khai thuế giá trị gia tăng (TT89/2026)</code></strong> → bấm <strong>Tìm kiếm</strong> → tại dòng thủ tục <strong><code>1.007014</code></strong> (<em>Khai/hoàn thuế giá trị gia tăng đối với hoạt động sản xuất kinh doanh...</em>), bấm biểu tượng thư mục cột <strong>Nộp hồ sơ</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b3a-tthc-chon-nop-ho-so.jpg" alt="Lần chọn 1: Chọn đúng 01/GTGT - Tờ khai thuế giá trị gia tăng (TT89/2026), bấm Tìm kiếm và chọn Nộp hồ sơ dòng 1.007014" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • <strong>Lần chọn 2 (Hộp thoại Chọn tờ khai):</strong> Mở danh sách thả xuống → chọn lại cho đúng dòng <strong><code>01/GTGT _ Tờ khai thuế giá trị gia tăng (TT89/2026)</code></strong> (tránh chọn nhầm mẫu <code>TT80/2021</code>, mẫu cũ hoặc <code>05/GTGT</code>) → bấm <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b3a2-popup-chon-to-khai-tt89.jpg" alt="Lần chọn 2: Chọn đúng 01/GTGT Tờ khai thuế giá trị gia tăng (TT89/2026) trong hộp thoại Chọn tờ khai rồi bấm Tiếp tục" class="post-img-step">
+
+      <div style="background: rgba(220, 38, 38, 0.08); border-left: 4px solid #dc2626; padding: 11px 15px; border-radius: 8px; margin: 0.75rem 0 0.95rem; font-size: 0.92rem; line-height: 1.62;">
+        <strong>⚠️ Lưu ý rất hay nhầm:</strong> Trên Cổng Dịch vụ công Thuế hiện đang song song nhiều mẫu <code>01/GTGT</code> (mẫu cũ, <code>TT80/2021</code> và <code>TT89/2026</code>). Bạn <strong>bắt buộc phải chọn đúng dòng có chữ <code>(TT89/2026)</code> trong CẢ 2 LẦN CHỌN</strong> (lần lọc TTHC và lần popup chọn tờ khai) thì hệ thống mới mở đúng form nộp XML TT89/2026.
+      </div>
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        <strong>Bước 3: Chọn hình thức Nộp XML</strong><br>
+        Tích chọn <strong>Nộp XML</strong> → nhấn <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b3b-chon-nop-xml.jpg" alt="Chọn hình thức nộp hồ sơ là Nộp XML và nhấn Tiếp tục" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        <strong>Bước 4: Kiểm tra tiêu đề TT89/2026, chọn tệp XML &amp; Ký hồ sơ</strong><br>
+        Màn hình nộp file hiển thị đúng tiêu đề <strong><code>01/GTGT - Tờ khai thuế giá trị gia tăng (TT89/2026)</code></strong> → bấm <strong>Chọn tệp</strong> tải lên file <code>.xml</code> đã kết xuất → bấm <strong>Ký hồ sơ</strong> <em>(file lớn hơn 5MB ký offline bằng CT SigningHub trước khi nộp)</em>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b3c-chon-tep-ky-ho-so.jpg" alt="Màn hình Nộp XML hiển thị đúng 01/GTGT TT89/2026, chọn tệp và bấm Ký hồ sơ" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        <strong>Bước 5: Chọn chứng thư số, nhập PIN &amp; Hoàn tất</strong><br>
+        Nhập <strong>Mã captcha</strong> → bấm <strong>Tiếp tục</strong> → trong hộp thoại <em>Chọn chữ ký số</em>, tích chọn chứng thư số còn hạn → bấm <strong>Tiếp tục</strong>, nhập đúng <strong>Mã PIN USB Token</strong> và nhấn <strong>Chấp nhận</strong>. Sau khi báo ký điện tử thành công, nhấn <strong>Nộp tờ khai</strong> để gửi hồ sơ đến Cơ quan Thuế:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/b3d-chon-cks-nhap-pin.png" alt="Chọn chữ ký số USB Token, nhập mã captcha và mã PIN để ký nộp tờ khai" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+
+      <h3>Phần 2: Cách tra cứu tờ khai thuế GTGT đã nộp trên dịch vụ công</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.75rem;">
+        Sau khi nộp xong (hoặc muốn kiểm tra lại trạng thái CQT tiếp nhận/chấp nhận hồ sơ), thực hiện ngay trên <a href="https://dichvucong.gdt.gov.vn" target="_blank" rel="noopener"><strong>dichvucong.gdt.gov.vn ↗</strong></a> theo 3 bước:
+      </p>
+
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        <strong>Bước 1:</strong> Tại giao diện chính sau khi đăng nhập, đưa chuột vào menu <strong>TRA CỨU HỒ SƠ</strong> → chọn <strong>TRA CỨU HỒ SƠ ĐÃ NỘP</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/tc2-chon-tra-cuu-ho-so-da-nop.png" alt="Chọn TRA CỨU HỒ SƠ rồi chọn TRA CỨU HỒ SƠ ĐÃ NỘP" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        <strong>Bước 2: Thiết lập điều kiện tra cứu</strong><br>
+        Tại tab <strong>Tra cứu hồ sơ đã nộp trên DVC</strong>, điền các tiêu chí lọc:
+      </p>
+      <ul style="line-height: 1.75; padding-left: 1.35rem; margin-bottom: 0.75rem;">
+        <li><strong>Tờ khai:</strong> Chọn <code>01/GTGT</code> để lọc đúng tờ khai GTGT, hoặc giữ mặc định <code>---Tất cả---</code> để xem toàn bộ hồ sơ đã nộp.</li>
+        <li><strong>Mã hồ sơ / Mã giao dịch:</strong> Nhập mã trong email thông báo của Cơ quan Thuế <em>(không bắt buộc)</em>.</li>
+        <li><strong>Từ ngày – Đến ngày</strong> <em>(bắt buộc)</em>: Chọn khoảng thời gian đã nộp tờ khai.</li>
+      </ul>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/tc3-thiet-lap-dieu-kien.png" alt="Thiết lập điều kiện Tờ khai, Mã hồ sơ và Từ ngày - Đến ngày để tra cứu hồ sơ đã nộp" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        <strong>Bước 3: Xem kết quả tra cứu</strong><br>
+        Nhập mã xác nhận (nếu có) và nhấn <strong>Tìm kiếm</strong> → hệ thống hiển thị danh sách tờ khai đã nộp kèm Mã hồ sơ, Tên TTHC, Tờ khai và cột thao tác 👁 để xem chi tiết / tải lại thông báo:
+      </p>
+      <img src="assets/img/dvc-gdt/seri-b3-01gtgt/tc4-ket-qua-tra-cuu.png" alt="Nhấn Tìm kiếm để xem bảng kết quả hồ sơ và tờ khai đã nộp trên dichvucong.gdt.gov.vn" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+
+      <div style="background: rgba(217, 119, 6, 0.08); border-left: 4px solid #d97706; padding: 12px 16px; border-radius: 8px; margin-top: 1.15rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>📌 Lưu ý nhanh:</strong>
+        <br>• Chọn đúng <strong>Mã TTHC <code>1.007014</code></strong> và mẫu <strong><code>01/GTGT</code> (TT 89/2026)</strong>; nếu chọn sai kỳ hoặc sai mã TTHC hệ thống có thể từ chối tiếp nhận.
+        <br>• Trường hợp bấm ký không nhận USB Token hoặc báo lỗi phần mềm ký số, liên hệ Zalo <strong>0888 999 637 (VinhND)</strong> để được kiểm tra từ xa nhanh chóng.
+      </div>
+
+      <p style="font-size: 0.86rem; color: var(--text-muted); margin-top: 1.2rem;">
+        <em>Nguồn tham khảo: <a href="https://helpesign.misa.vn/knowledge-base/nop-to-khai-thue-tren-trang-cong-dich-vu-cong-thue-dichvucong-gdt-gov-vn/" target="_blank" rel="noopener">MISA eSign Help ↗</a> &amp; <a href="https://www.meinvoice.vn/tin-tuc/52393/cach-nop-to-khai-thue-gtgt-tren-dich-vu-cong/" target="_blank" rel="noopener">MISA meInvoice ↗</a></em>
+      </p>
+    `
+  },
+  {
     id: 87,
     tieuDe: "Hướng dẫn đăng ký sử dụng dịch vụ công Kho bạc nhà nước https://dvc.vst.mof.gov.vn/",
     chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
