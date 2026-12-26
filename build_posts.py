@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261223a"
+CACHE_VER = "20261226a"
 OUT_DIR = ROOT / "p"
 
 
@@ -323,6 +323,7 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-770ED9XBN8"></script>
   <script>
@@ -410,9 +411,6 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
       letter-spacing: -0.015em;
       overflow-wrap: anywhere;
       word-break: break-word;
-    }}
-    @media (prefers-color-scheme: dark) {{
-      .single-title {{ color: #f1f5f9; }}
     }}
     .single-meta-bar {{
       display: flex;

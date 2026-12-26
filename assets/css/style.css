@@ -4,6 +4,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light;
   --navy: #0b1a2b;
   --navy-light: #14283e;
   --brand: #087f70;
@@ -35,19 +36,6 @@
 
   --max-w: 1140px;
   --transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #09131d;
-    --paper: #0f1f30;
-    --paper-elevated: #162a40;
-    --text: #e2e8f0;
-    --text-muted: #8fa0b5;
-    --border: #1e3247;
-    --border-light: #152436;
-    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
-  }
 }
 
 *, *::before, *::after {
@@ -2180,24 +2168,6 @@ html {
   gap: 4px;
 }
 
-@media (prefers-color-scheme: dark) {
-  .post-title,
-  .modal-post-title,
-  .article-list-title,
-  .seri-step-title,
-  .software-list-title,
-  .software-title { color: #f1f5f9; }
-  .article-cat-thue { background: rgba(43, 212, 174, 0.14); color: #5eead4; border-color: rgba(43, 212, 174, 0.28); }
-  .article-cat-bhxh { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.28); }
-  .article-cat-hddt { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.28); }
-  .article-cat-cks { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; border-color: rgba(167, 139, 250, 0.3); }
-  .article-cat-hq { background: rgba(96, 165, 250, 0.16); color: #93c5fd; border-color: rgba(96, 165, 250, 0.3); }
-  .title-link-chip { background: rgba(56, 189, 248, 0.14); color: #38bdf8; border-color: rgba(56, 189, 248, 0.32); }
-  .article-list-title:hover .title-link-chip { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; }
-  .title-error-chip,
-  .title-key-hl { background: rgba(251, 146, 60, 0.14); color: #fdba74; border-color: rgba(251, 146, 60, 0.28); }
-}
-
 .article-list-actions {
   display: flex;
   align-items: center;
@@ -2865,11 +2835,6 @@ html {
   .library-toc-card.is-mobile-open {
     display: flex;
   }
-}
-
-@media (prefers-color-scheme: dark) {
-  .toc-section-btn { color: #5eead4; background: rgba(43, 212, 174, 0.12); }
-  .cross-software-hint { color: #7dd3fc; background: rgba(56, 189, 248, 0.12); }
 }
 
 /* ================= Compact Top Bar & 4-Card Seri Grid (PA 1) ================= */
