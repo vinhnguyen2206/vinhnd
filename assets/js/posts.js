@@ -5,18 +5,16 @@
 
 const CHUYEN_MUC_BAI_VIET = [
   "Tất cả",
-  "Hướng dẫn dichvucong.gov.vn",
-  "Hướng dẫn dichvucong.gdt.gov.vn",
-  "Hải Quan",
-  "ECUS5VNACCS",
-  "Thuế & Kê khai",
-  "Etax Mobile",
-  "Chứng từ TNCN",
-  "BHXH & Lao động",
-  "Dịch vụ công BHXH",
-  "BHXH VNPT",
+  "Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn",
+  "Dịch vụ công quốc gia dichvucong.gov.vn",
+  "Dịch vụ công Thuế dichvucong.gdt.gov.vn",
+  "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+  "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
   "Hóa đơn điện tử",
-  "Kho bạc nhà nước dvc.vst.mof.gov.vn",
+  "Chứng từ TNCN",
+  "Hải Quan",
+  "Etax Mobile",
+  "Phần mềm vnpt-bhxh",
   "Chữ ký số & Kỹ thuật"
 ];
 
@@ -2359,8 +2357,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 3,
     seriRole: "Nộp & tra cứu tờ khai 01/GTGT",
     tieuDe: "Hướng dẫn nộp, tra cứu tờ khai 01/GTGT tt89 trên dichvucong.gdt.gov.vn",
-    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
-    tags: ["Hướng dẫn dichvucong.gdt.gov.vn"],
+    chuDe: "Dịch vụ công Thuế dichvucong.gdt.gov.vn",
+    tags: ["Dịch vụ công Thuế dichvucong.gdt.gov.vn"],
     ngayDang: "24/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/dvc-gdt/seri-b3-01gtgt/cover-seri-dvc-gdt-b3.jpg",
@@ -2468,8 +2466,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 87,
     tieuDe: "Hướng dẫn đăng ký sử dụng dịch vụ công Kho bạc nhà nước https://dvc.vst.mof.gov.vn/",
-    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    chuDe: "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn"],
     seriOrder: 1,
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
@@ -2613,8 +2611,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 88,
     tieuDe: "Hướng dẫn thay đổi Chứng thư số Chủ tài khoản(CTK) - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    chuDe: "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn"],
     seriOrder: 2,
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
@@ -2734,8 +2732,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 89,
     tieuDe: "Hướng dẫn thay đổi Chứng thư số Kế toán trưởng(KTT) - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    chuDe: "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn"],
     seriOrder: 3,
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
@@ -2818,8 +2816,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 90,
     tieuDe: "Hướng dẫn thay đổi Chủ tài khoản(CTK) cũ sang Chủ tài khoản(CTK) mới - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    chuDe: "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn"],
     seriOrder: 4,
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
@@ -2935,8 +2933,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 91,
     tieuDe: "Hướng dẫn thay đổi Kế toán trưởng(KTT) cũ sang Kế toán trưởng(KTT) mới - dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    chuDe: "Kho bạc nhà nước dvc.vst.mof.gov.vn",
-    tags: ["Kho bạc nhà nước dvc.vst.mof.gov.vn"],
+    chuDe: "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn",
+    tags: ["Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn"],
     seriOrder: 5,
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
@@ -3381,7 +3379,7 @@ const DANH_SACH_BAI_VIET = [
     id: 82,
     tieuDe: "Hướng dẫn xử lý lỗi ECUS28 khi cài đặt phần mềm khai báo hải quan ECUS5VNACCS - thaison.vn",
     chuDe: "Hải Quan",
-    tags: ["Hải Quan", "ECUS5VNACCS"],
+    tags: ["Hải Quan"],
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/hai-quan/ecus28-fix/cover-xu-ly-loi-ecus28.jpg",
@@ -3465,7 +3463,7 @@ const DANH_SACH_BAI_VIET = [
     id: 81,
     tieuDe: "Hướng dẫn tải và cài đặt Ecus5vnaccs - thaison.vn",
     chuDe: "Hải Quan",
-    tags: ["Hải Quan", "ECUS5VNACCS"],
+    tags: ["Hải Quan"],
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/hai-quan/ecus5-cai-dat/cover-tai-cai-ecus5vnaccs.jpg",
@@ -3549,8 +3547,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 80,
     tieuDe: "Hướng dẫn nộp tờ khai Tăng, Giảm, Điều chỉnh trên dvc BHXH (https://dichvucong.baohiemxahoi.gov.vn/)",
-    chuDe: "Dịch vụ công BHXH",
-    tags: ["Dịch vụ công BHXH", "BHXH & Lao động"],
+    chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+    tags: ["Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn"],
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/dvc-tang-giam/cover-nop-to-khai-dvc-bhxh.jpg",
@@ -3680,8 +3678,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 79,
     tieuDe: "Hướng dẫn cập nhật chứng thư số mới lên hệ thống DVC BHXH (https://dichvucong.baohiemxahoi.gov.vn/)",
-    chuDe: "Dịch vụ công BHXH",
-    tags: ["Dịch vụ công BHXH", "BHXH & Lao động", "Chữ ký số & Kỹ thuật"],
+    chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+    tags: ["Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn", "Chữ ký số & Kỹ thuật"],
     ngayDang: "23/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/dvc-doi-cks/cover-doi-cks-dvc-bhxh.jpg",
@@ -3765,7 +3763,7 @@ const DANH_SACH_BAI_VIET = [
     id: 78,
     tieuDe: "Hướng dẫn tạo mẫu, phát hành chứng từ khấu trừ thuế TNCN Viettel - Sinvoice",
     chuDe: "Chứng từ TNCN",
-    tags: ["Chứng từ TNCN", "Thuế & Kê khai"],
+    tags: ["Chứng từ TNCN"],
     ngayDang: "22/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/viettel/cover-viettel-sinvoice-tncn.jpg",
@@ -3905,7 +3903,7 @@ const DANH_SACH_BAI_VIET = [
     id: 77,
     tieuDe: "Hướng dẫn cá nhân tự đăng ký người phụ thuộc trên Etax Mobile mới nhất 2026",
     chuDe: "Etax Mobile",
-    tags: ["Etax Mobile", "Thuế & Kê khai"],
+    tags: ["Etax Mobile"],
     ngayDang: "22/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/etax-mobile/cover-etax-mobile-npt-2026.jpg",
@@ -3970,8 +3968,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 76,
     tieuDe: "So sánh Chứng từ khấu trừ thuế TNCN trước và sau 01/07/2026 (NĐ 70/2025 & TT 32/2025 vs NĐ 254/2026 & TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-so-sanh-truoc-sau-01072026.jpg",
@@ -4102,8 +4100,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 75,
     tieuDe: "Hướng dẫn lập Thông báo chứng từ sai sót Mẫu 04/SS-CTĐT trên M-Invoice (NĐ 254/2026 & TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-7.jpg",
@@ -4223,8 +4221,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 74,
     tieuDe: "Hướng dẫn điều chỉnh chứng từ khấu trừ thuế TNCN có sai sót trên M-Invoice (TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-6.jpg",
@@ -4281,8 +4279,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 73,
     tieuDe: "Hướng dẫn thay thế chứng từ khấu trừ thuế TNCN có sai sót trên M-Invoice (TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-5.jpg",
@@ -4396,8 +4394,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 72,
     tieuDe: "Hướng dẫn nhập Excel hàng loạt chứng từ khấu trừ thuế TNCN trên M-Invoice (2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-4.jpg",
@@ -4467,8 +4465,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 71,
     tieuDe: "Hướng dẫn lập, sửa, xóa & phát hành chứng từ khấu trừ thuế TNCN trên M-Invoice",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-3.jpg",
@@ -4546,8 +4544,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 70,
     tieuDe: "Hướng dẫn tạo ký hiệu chứng từ khấu trừ thuế TNCN M-Invoice (NĐ 254/2026 & TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-2.jpg",
@@ -4604,8 +4602,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 69,
     tieuDe: "Hướng dẫn đăng ký tờ khai 01/ĐKTĐ-CTĐT & cập nhật Chữ ký số trên M-Invoice (2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "21/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-minvoice-1.jpg",
@@ -4672,8 +4670,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 68,
     tieuDe: "Xử lý chứng từ khấu trừ thuế TNCN lập sai trên Cyberbill 2026 (Thay thế, Điều chỉnh & Mẫu 04/SS-CTĐT)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-cyberbill-2.jpg",
@@ -4853,8 +4851,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 67,
     tieuDe: "Hướng dẫn lập, phát hành chứng từ khấu trừ thuế TNCN Cyberbill (NĐ 254/2026 & TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-cyberbill-1.jpg",
@@ -4955,8 +4953,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 6,
     seriRole: "Mẫu cam kết 08/CK-TNCN (186tr/năm)",
     tieuDe: "Hướng dẫn Mẫu cam kết 08/CK-TNCN mới (ngưỡng 186 triệu/năm) & Tải file Word chuẩn 2026–2027",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-seri-ctkt-6.jpg",
@@ -5051,8 +5049,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 5,
     seriRole: "Xử lý chứng từ lập sai (MISA)",
     tieuDe: "Cách xử lý Chứng từ khấu trừ thuế TNCN đã lập sai trên MISA AMIS (Điều 20 Thông tư 91/2026/TT-BTC)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-seri-ctkt-5.jpg",
@@ -5182,8 +5180,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 4,
     seriRole: "Lập & phát hành trên MISA",
     tieuDe: "Hướng dẫn lập, phát hành & gửi email Chứng từ khấu trừ thuế TNCN trên MISA AMIS (2026–2027)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-seri-ctkt-4.jpg",
@@ -5268,8 +5266,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 3,
     seriRole: "Khởi tạo mẫu trên MISA",
     tieuDe: "Hướng dẫn khởi tạo & thiết lập mẫu Chứng từ khấu trừ thuế TNCN trên MISA AMIS (NĐ 254/2026 & TT 91/2026)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-seri-ctkt-3.jpg",
@@ -5339,8 +5337,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 2,
     seriRole: "Mẫu tờ khai 01/ĐKTĐ-CTĐT",
     tieuDe: "Mẫu Tờ khai đăng ký sử dụng Chứng từ khấu trừ thuế TNCN điện tử (01/ĐKTĐ-CTĐT) & Thủ tục nộp",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-seri-ctkt-2.jpg",
@@ -5392,8 +5390,8 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 1,
     seriRole: "Quy định mới NĐ 254 & TT 91",
     tieuDe: "Quy định mới về Chứng từ khấu trừ thuế TNCN điện tử (Nghị định 254/2026/NĐ-CP & Thông tư 91/2026/TT-BTC)",
-    chuDe: "Thuế & Kê khai",
-    tags: ["Thuế & Kê khai", "Chứng từ TNCN"],
+    chuDe: "Chứng từ TNCN",
+    tags: ["Chứng từ TNCN"],
     ngayDang: "20/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/ctkt-tncn/cover-seri-ctkt-1.jpg",
@@ -5517,8 +5515,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 60,
     tieuDe: "Hướng dẫn cập nhật mã BHXH mới trên phần mềm VNPT BHXH phiên bản web https://kekhai.vnpt-bhxh.vn/",
-    chuDe: "BHXH & Lao động",
-    tags: ["BHXH & Lao động", "BHXH VNPT"],
+    chuDe: "Phần mềm vnpt-bhxh",
+    tags: ["Phần mềm vnpt-bhxh"],
     ngayDang: "18/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/vnpt-ma-moi/cover-vnpt-cap-nhat-ma-bhxh.jpg",
@@ -5658,7 +5656,7 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 2,
     seriRole: "Cập nhật Serial CKS mới",
     tieuDe: "Hướng dẫn cập nhật serial chứng thư số mới lên hệ thống thuedientu.gdt.gov.vn và dichvucong.gdt.gov.vn",
-    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    chuDe: "Dịch vụ công Thuế dichvucong.gdt.gov.vn",
     ngayDang: "18/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/dvc-gdt/seri-b2/cover-seri-dvc-gdt-b2.jpg",
@@ -5733,7 +5731,7 @@ const DANH_SACH_BAI_VIET = [
     seriOrder: 1,
     seriRole: "Cài đặt phần mềm & Kiểm tra CKS",
     tieuDe: "Hướng dẫn tải, cài đặt, kiểm tra các phần mềm cần thiết để nộp tờ khai, nộp tiền thuế trên dichvucong.gdt.gov.vn",
-    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    chuDe: "Dịch vụ công Thuế dichvucong.gdt.gov.vn",
     ngayDang: "17/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/dvc-gdt/seri-b1/cover-seri-dvc-gdt-b1.jpg",
@@ -5830,8 +5828,8 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 57,
     tieuDe: "Hướng dẫn đăng ký tài khoản dịch vụ công bảo hiểm xã hội Việt Nam (dichvucong.baohiemxahoi.gov.vn)",
-    chuDe: "BHXH & Lao động",
-    tags: ["BHXH & Lao động", "Dịch vụ công BHXH"],
+    chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+    tags: ["Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn"],
     ngayDang: "15/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/dvc-dang-ky/cover-dang-ky-dvc-bhxh.jpg",
@@ -6189,7 +6187,7 @@ const DANH_SACH_BAI_VIET = [
   {
     id: 54,
     tieuDe: "Cách tra cứu Thông báo nghĩa vụ thuế 01/NVT trên dichvucong.gdt.gov.vn",
-    chuDe: "Hướng dẫn dichvucong.gdt.gov.vn",
+    chuDe: "Dịch vụ công Thuế dichvucong.gdt.gov.vn",
     ngayDang: "15/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/dvc-gdt/01-nvt/cover-tra-cuu-01-nvt.jpg",
@@ -7726,7 +7724,7 @@ Trân trọng cảm ơn TCHQ</pre>
   {
     id: 30,
     tieuDe: "Hướng dẫn nộp hồ sơ Đăng ký thuế theo Thông tư 90/2026/TT-BTC trên Cổng Dịch vụ công Quốc gia",
-    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
     ngayDang: "07/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/tt90-dkt/cover.jpg",
@@ -8138,7 +8136,8 @@ Trân trọng cảm ơn TCHQ</pre>
   {
     id: 29,
     tieuDe: "Hướng dẫn thủ tục giải thể Doanh Nghiệp trên cổng thông tin quốc gia về đăng ký doanh nghiệp Mới nhất 2026",
-    chuDe: "Thuế & Kê khai",
+    chuDe: "Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn",
+    tags: ["Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn"],
     ngayDang: "07/12/2026",
     tacGia: "VinhND (Nguồn: Phương Vũ)",
     anh: "assets/img/giai-the-dn/cover.jpg",
@@ -8290,7 +8289,7 @@ Trân trọng cảm ơn TCHQ</pre>
   {
     id: 28,
     tieuDe: "Hướng dẫn chi tiết cách kê khai 05-QTT-TNCN trên cổng DVCQG dichvucong.gov.vn Mới nhất 2026",
-    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
     ngayDang: "06/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/05-qtt-tncn/cover.jpg",
@@ -8399,7 +8398,7 @@ Trân trọng cảm ơn TCHQ</pre>
   {
     id: 27,
     tieuDe: "HƯỚNG DẪN CHỦ NHÀ ĐĂNG KÝ MST CHO THUÊ BĐS TRÊN TRANG DVC QUỐC GIA dichvucong.gov.vn MỚI NHẤT",
-    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
     ngayDang: "06/12/2026",
     tacGia: "VinhND (Nguồn: Mộc Lan)",
     anh: "assets/img/thue-bds/cover.jpg",
@@ -8557,8 +8556,8 @@ Trân trọng cảm ơn TCHQ</pre>
   {
     id: 26,
     tieuDe: "Hướng dẫn cài đặt ký số VSS & xử lý lỗi 'Không tìm thấy ứng dụng nền Vietnam Social Security Declaration' trên cổng BHXH Việt Nam",
-    chuDe: "BHXH & Lao động",
-    tags: ["BHXH & Lao động", "Dịch vụ công BHXH"],
+    chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+    tags: ["Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn"],
     ngayDang: "03/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/bhxh-vss/loi-vss.jpg",
@@ -8782,7 +8781,7 @@ Trân trọng cảm ơn TCHQ</pre>
     seriOrder: 1,
     seriRole: "Giám đốc / Người đại diện PL",
     tieuDe: "Hướng dẫn Giám đốc đăng ký Định danh tổ chức trên VNeID (Ngắn gọn trong 6 bước)",
-    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
     ngayDang: "01/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/seri-dvc-tncn/bai1/b1_step1.jpg",
@@ -8851,7 +8850,7 @@ Trân trọng cảm ơn TCHQ</pre>
     seriOrder: 2,
     seriRole: "Giám đốc & Kế toán",
     tieuDe: "Hướng dẫn phân quyền cho Kế toán trên VNeID để kê khai & nộp tờ khai thuế TNCN",
-    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
     ngayDang: "01/12/2026",
     tacGia: "VinhND",
     anh: "assets/img/seri-dvc-tncn/bai2/b2_step2.jpg",
@@ -8938,7 +8937,7 @@ Trân trọng cảm ơn TCHQ</pre>
     seriOrder: 4,
     seriRole: "Kế toán",
     tieuDe: "Hướng dẫn nộp Quyết toán thuế TNCN theo Thông tư 89 trên Cổng Dịch vụ công Quốc gia (Nguồn: Cao Thừa)",
-    chuDe: "Hướng dẫn dichvucong.gov.vn",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
     ngayDang: "01/12/2026",
     tacGia: "VinhND (Nguồn: Cao Thừa)",
     anh: "assets/img/seri-dvc-tncn/bai4/b4_step1.jpg",
@@ -9064,121 +9063,13 @@ Trân trọng cảm ơn TCHQ</pre>
     `
   },
   {
-    id: 20,
-    tieuDe: "Hướng dẫn cá nhân tự đăng ký Người phụ thuộc trên ứng dụng eTax Mobile mới nhất 2026",
-    chuDe: "Thuế & Kê khai",
-    ngayDang: "30/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/etax/step1.jpg",
-    tomTat: "Bộ tài liệu hướng dẫn trực quan từng bước giúp cá nhân tự kê khai và nộp hồ sơ đăng ký người phụ thuộc (Mẫu 20-ĐK-TCT, Mã TTHC 1.008499) trực tiếp trên điện thoại qua app eTax Mobile mới nhất 2026 theo hướng dẫn của Cơ quan Thuế.",
-    noiDungChiTiet: `
-      <div style="background: rgba(8, 127, 112, 0.08); padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--brand);">
-        <p style="margin: 0; font-weight: 700; color: var(--brand);">📱 ĐIỂM MỚI NỔI BẬT NĂM 2026 DÀNH CHO NGƯỜI NỘP THUẾ:</p>
-        <p style="margin: 6px 0 0; font-size: 0.95rem; line-height: 1.6;">Cá nhân có thu nhập từ tiền lương, tiền công hiện nay hoàn toàn có thể <strong>tự đăng ký người phụ thuộc (NPT) trực tiếp với Cơ quan Thuế</strong> ngay trên điện thoại thông minh qua ứng dụng <strong>eTax Mobile</strong> mà không cần phải chờ cơ quan chi trả thu nhập nộp hộ hay trực tiếp đến bộ phận một cửa.</p>
-      </div>
-
-      <p>Dưới đây là bộ infographic hướng dẫn chi tiết từng thao tác đăng ký NPT trực tuyến qua app eTax Mobile theo chuẩn hướng dẫn mới nhất 2026 của Cơ quan Thuế (Thuế cơ sở 10 tỉnh Thanh Hóa) do <strong>VinhND</strong> tổng hợp và biên soạn:</p>
-
-      <h3>I. Điều kiện & Hồ sơ cần chuẩn bị trước khi thực hiện</h3>
-      <ul>
-        <li><strong>Tài khoản giao dịch thuế điện tử:</strong> Cài đặt app <em>eTax Mobile</em> trên điện thoại và đăng nhập bằng Mã số thuế cá nhân hoặc liên thông tài khoản định danh điện tử <em>VNeID mức độ 2</em>.</li>
-        <li><strong>Thông tin người phụ thuộc:</strong>
-          <ul>
-            <li><em>Người phụ thuộc là công dân Việt Nam:</em> Cần chuẩn bị <strong>Số định danh cá nhân (CCCD 12 số)</strong>, họ tên và ngày tháng năm sinh theo đúng dữ liệu căn cước.</li>
-            <li><em>Người phụ thuộc là người nước ngoài hoặc người Việt Nam sống ở nước ngoài chưa có số định danh cá nhân:</em> Chuẩn bị ảnh chụp hoặc tệp PDF <strong>Hộ chiếu (Passport)</strong> còn hiệu lực.</li>
-          </ul>
-        </li>
-        <li><strong>Quy định tệp đính kèm:</strong> Định dạng tệp là dạng <code>PDF</code> hoặc ảnh (<code>JPG</code>, <code>JPEG</code>, <code>PNG</code>), dung lượng <strong>tối đa không quá 2 MB mỗi tệp</strong>.</li>
-        <li><strong>Biểu mẫu & Mã thủ tục áp dụng:</strong> <strong>Tờ khai 20-ĐK-TCT</strong> theo Mã TTHC <strong>1.008499</strong> (Dịch vụ công toàn trình).</li>
-      </ul>
-
-      <h3>II. Hướng dẫn chi tiết qua 5 cụm thao tác (Kèm ảnh chụp màn hình eTax Mobile 2026)</h3>
-
-      <h4>Phần 1: Đăng nhập ứng dụng & Vào chức năng Kê khai hồ sơ đăng ký thuế</h4>
-      <ul>
-        <li><strong>Bước 1:</strong> Mở ứng dụng <strong>eTax Mobile</strong> trên điện thoại. Đăng nhập bằng Mã số thuế cá nhân và mật khẩu (hoặc xác thực khuôn mặt / vân tay / VNeID). Tại màn hình chính, tìm đến mục <em>Danh sách nhóm dịch vụ</em> và bấm chọn <strong>"Đăng ký thuế"</strong>.</li>
-        <li><strong>Bước 2:</strong> Tại menu Đăng ký thuế, tiếp tục bấm chọn <strong>"Kê khai hồ sơ đăng ký thuế"</strong>. <em>(Chức năng này dành cho cá nhân tự đăng ký trực tiếp với cơ quan thuế).</em></li>
-      </ul>
-      <img src="assets/img/etax/step1.jpg" alt="Phần 1: Mở ứng dụng eTax Mobile, chọn Đăng ký thuế và Kê khai hồ sơ đăng ký thuế" class="post-img-step">
-      <p class="img-caption">Hình 1: Đăng nhập ứng dụng eTax Mobile → Chọn "Đăng ký thuế" → Chọn "Kê khai hồ sơ đăng ký thuế"</p>
-
-      <h4>Phần 2: Chọn thủ tục Mã 1.008499 & Kiểm tra điều kiện giấy tờ</h4>
-      <ul>
-        <li><strong>Bước 3:</strong> Kéo xuống danh sách thủ tục, tìm đúng:
-          <ul>
-            <li><strong>Mã TTHC:</strong> <code>1.008499</code></li>
-            <li><strong>Tên thủ tục:</strong> <em>"Đăng ký thuế lần đầu cho người phụ thuộc để giảm trừ gia cảnh của người nộp thuế thu nhập cá nhân – Trường hợp cá nhân đăng ký thuế trực tiếp với cơ quan thuế"</em></li>
-            <li>Bấm vào nút <strong>"Nộp hồ sơ"</strong> ngay dưới mã thủ tục.</li>
-          </ul>
-        </li>
-        <li><strong>Bước 4:</strong> Hệ thống xuất hiện bảng hộp thoại <em>"Thông báo – Thông tin các hồ sơ cần chuẩn bị trước khi nộp hồ sơ"</em> (nhắc nhở chuẩn bị Hộ chiếu nếu NPT là người nước ngoài, tệp đính kèm tối đa 2MB). Bạn đọc kỹ rồi bấm <strong>"Đồng ý"</strong>.</li>
-      </ul>
-      <img src="assets/img/etax/step2.jpg" alt="Phần 2: Chọn thủ tục 1.008499 và xác nhận thông báo chuẩn bị giấy tờ" class="post-img-step">
-      <p class="img-caption">Hình 2: Chọn thủ tục 1.008499 → Bấm "Nộp hồ sơ" → Đọc thông báo giấy tờ đính kèm và chọn "Đồng ý"</p>
-
-      <h4>Phần 3: Thiết lập loại hồ sơ & Chọn Cơ quan thuế quản lý (Mẫu 20-ĐK-TCT)</h4>
-      <ul>
-        <li><strong>Bước 5 — Chọn loại hồ sơ trên Mẫu 20-ĐK-TCT:</strong>
-          <ul>
-            <li>Tích chọn <strong>"Đăng ký thuế"</strong>: Nếu đăng ký mới người phụ thuộc lần đầu (chưa có MST).</li>
-            <li>Tích chọn <strong>"Thay đổi thông tin đăng ký thuế"</strong>: Nếu người phụ thuộc đã từng có MST và bạn cần cập nhật thông tin hoặc mốc thời gian giảm trừ.</li>
-          </ul>
-        </li>
-        <li><strong>Bước 6 — Chọn nơi đăng ký giảm trừ:</strong>
-          <ul>
-            <li>Chọn <strong>"CQT theo địa chỉ thường trú"</strong> (hoặc <strong>"CQT theo địa chỉ tạm trú"</strong> nếu phù hợp).</li>
-            <li><strong>Điểm mới cập nhật 2026:</strong> Ứng dụng áp dụng mô hình phân cấp hành chính 2 cấp gồm <strong>Tỉnh/Thành phố *</strong> và <strong>Xã/phường/đặc khu *</strong>. Hệ thống sẽ tự động định tuyến cơ quan thuế trực tiếp thụ lý tại mục <em>"Đăng ký tại cơ quan thuế"</em> (ví dụ: Thuế cơ sở tỉnh/thành phố).</li>
-            <li>Nếu có đơn vị trả thu nhập hiện tại, điền mã số thuế của công ty vào ô: <em>"Mã số thuế của tổ chức, cá nhân trả thu nhập (nếu có)"</em>.</li>
-          </ul>
-        </li>
-      </ul>
-      <img src="assets/img/etax/step3.jpg" alt="Phần 3: Chọn loại hồ sơ Mẫu 20-ĐK-TCT và cơ quan thuế quản lý 2 cấp mới 2026" class="post-img-step">
-      <p class="img-caption">Hình 3: Thiết lập Mẫu 20-ĐK-TCT, chọn loại hồ sơ và Cơ quan thuế quản lý theo địa chỉ 2 cấp mới 2026</p>
-
-      <h4>Phần 4: Khai thông tin nhân thân & Thiết lập tháng bắt đầu giảm trừ gia cảnh</h4>
-      <ul>
-        <li><strong>Bước 7 — Thêm người phụ thuộc & Chọn quốc tịch:</strong>
-          <ul>
-            <li>Bấm nút <strong>"Thêm mới người phụ thuộc"</strong>.</li>
-            <li>Tại hộp thoại <em>"Chọn quốc tịch người phụ thuộc"</em>, tích chọn 1 trong 3 nhóm: <strong>Việt Nam</strong>; <strong>Việt Nam (sống ở nước ngoài không có số định danh cá nhân)</strong>; hoặc <strong>Nước ngoài</strong> → Bấm <strong>"Đồng ý"</strong>.</li>
-          </ul>
-        </li>
-        <li><strong>Bước 8 — Điền chi tiết thông tin:</strong>
-          <ul>
-            <li>Nhập chính xác: Họ và tên, Ngày tháng năm sinh, Số định danh cá nhân (CCCD 12 số).</li>
-            <li>Chọn <strong>"Quan hệ với người nộp thuế *"</strong> (Ví dụ: <em>Con, Vợ/chồng, Cha đẻ, Mẹ đẻ...</em>).</li>
-            <li><strong>Thời điểm bắt đầu tính giảm trừ (tháng/năm) *:</strong> Nhập định dạng <code>MM/YYYY</code> (Ví dụ: <code>01/2026</code>) khi đăng ký mới.</li>
-            <li><strong>Thời điểm kết thúc tính giảm trừ (tháng/năm):</strong> Nhập thêm khi muốn cắt giảm người phụ thuộc.</li>
-            <li>Điền đúng <strong>Mã xác nhận (CAPTCHA) *</strong> hiển thị trên màn hình → Bấm nút đỏ <strong>"Thêm mới"</strong>.</li>
-          </ul>
-        </li>
-      </ul>
-      <img src="assets/img/etax/step4.jpg" alt="Phần 4: Khai quốc tịch, thông tin người phụ thuộc và tháng giảm trừ" class="post-img-step">
-      <p class="img-caption">Hình 4: Chọn quốc tịch → Điền thông tin nhân thân, mốc tháng giảm trừ và nhập mã xác nhận → Bấm "Thêm mới"</p>
-
-      <h4>Phần 5: Ký nộp hồ sơ bằng OTP & Tra cứu kết quả phê duyệt</h4>
-      <ul>
-        <li><strong>Bước 9 — Kiểm tra và Ký nộp hồ sơ:</strong> Rà soát lại toàn bộ tờ khai tổng hợp. Bấm <strong>"Tiếp tục"</strong>. Hệ thống sẽ gửi một <strong>Mã xác thực OTP (6 chữ số)</strong> về số điện thoại hoặc email đã đăng ký của bạn. Nhập mã OTP và bấm nút đỏ <strong>"Xác nhận"</strong>. Màn hình sẽ hiển thị thông báo tiếp nhận hồ sơ thành công.</li>
-        <li><strong>Tra cứu tiến độ xử lý:</strong> Sau khi gửi, hồ sơ sẽ được Cơ quan Thuế đối soát tự động với Cơ sở Dữ liệu Quốc gia về Dân cư. Để kiểm tra kết quả, từ trang chủ bạn vào mục: <strong>"Đăng ký thuế"</strong> → chọn <strong>"Tra cứu thông tin người phụ thuộc"</strong>. Thời gian trả kết quả thường từ 1 - 3 ngày làm việc.</li>
-      </ul>
-      <img src="assets/img/etax/step5.jpg" alt="Phần 5: Xác nhận mã OTP để ký nộp và tra cứu thông tin người phụ thuộc" class="post-img-step">
-      <p class="img-caption">Hình 5: Nhập mã OTP xác nhận gửi hồ sơ → Theo dõi kết quả tại "Tra cứu thông tin người phụ thuộc"</p>
-
-      <blockquote>
-        <strong>💡 Kinh nghiệm từ Vinh:</strong><br>
-        1. <strong>Quy tắc giảm trừ:</strong> Mỗi người phụ thuộc chỉ được tính giảm trừ gia cảnh cho <strong>01 người nộp thuế duy nhất</strong> trong cùng kỳ tính thuế.<br>
-        2. <strong>Chuẩn xác số CCCD:</strong> Do hệ thống liên thông trực tiếp với Cơ sở dữ liệu quốc gia về dân cư, nếu nhập sai dù chỉ 1 số CCCD hoặc sai ngày sinh thì hồ sơ sẽ bị từ chối tự động. Bạn nên kiểm tra kỹ thẻ CCCD trước khi nhấn gửi.<br>
-        3. <strong>Hỗ trợ kỹ thuật:</strong> Nếu bạn gặp vướng mắc về hồ sơ chứng minh, tài khoản thuế điện tử bị khóa, hoặc cần tư vấn quyết toán thuế TNCN: Đừng ngần ngại liên hệ <strong>VinhND - Hotline / Zalo: 0888 999 637</strong> để được hỗ trợ tận tình!
-      </blockquote>
-    `
-  },
-  {
     id: 7,
     seriId: "dvc-tncn",
     seriOrder: 5,
     seriRole: "Kế toán",
     tieuDe: "Hướng dẫn Doanh nghiệp & Kế toán đăng ký Người phụ thuộc (Mẫu 20-ĐKT-TH) qua Cổng Dịch vụ công Quốc gia 2026",
-    chuDe: "Thuế & Kê khai",
+    chuDe: "Dịch vụ công quốc gia dichvucong.gov.vn",
+    tags: ["Dịch vụ công quốc gia dichvucong.gov.vn"],
     ngayDang: "30/11/2026",
     tacGia: "VinhND",
     anh: "assets/img/dvc/step1.png",
@@ -9284,174 +9175,6 @@ Trân trọng cảm ơn TCHQ</pre>
       </blockquote>
     `
   },
-  {
-    id: 6,
-    tieuDe: "Tổng hợp các nhà mạng Chữ ký số uy tín tại Việt Nam & Hướng dẫn cấp mới, gia hạn tối ưu chi phí",
-    chuDe: "Chữ ký số & Kỹ thuật",
-    ngayDang: "29/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/covers/post-6-chon-nha-mang-cks.jpg",
-    tomTat: "So sánh các thương hiệu Chữ ký số Viettel, VNPT, FPT, BKAV, EasyCA, FastCA, NewCA... và giải pháp chữ ký số HSM/Cloud CA cho doanh nghiệp và kế toán.",
-    noiDungChiTiet: `
-      <p>Hiện nay trên thị trường Việt Nam có nhiều đơn vị cung cấp dịch vụ chứng thực chữ ký số công cộng (CA). Mỗi nhà mạng đều có thế mạnh riêng về độ ổn định, hạ tầng máy chủ và chính sách hỗ trợ kỹ thuật.</p>
-
-      <h3>1. Các nhà mạng Chữ ký số phổ biến nhất hiện nay</h3>
-      <ul>
-        <li><strong>Nhóm nhà mạng lớn:</strong> Viettel-CA, VNPT-CA, FPT-CA, BKAV-CA — Độ uy tín cao, hệ thống máy chủ mạnh, tích hợp sâu với các dịch vụ viễn thông.</li>
-        <li><strong>Nhóm tối ưu chi phí & thủ tục nhanh:</strong> EasyCA, FastCA, NewCA, Vina-CA (Smartsign), EFY-CA, I-CA, NC-CA, TrustCA — Chiết khấu hấp dẫn, thủ tục kích hoạt nhanh trong 15-30 phút.</li>
-        <li><strong>Chữ ký số tích hợp phần mềm:</strong> MISA eSign — Phù hợp cho doanh nghiệp đang sử dụng hệ sinh thái kế toán và hóa đơn của MISA.</li>
-      </ul>
-
-      <h3>2. Phân biệt USB Token và Chữ ký số từ xa (Cloud CA / HSM)</h3>
-      <ul>
-        <li><strong>USB Token:</strong> Thiết bị phần cứng cắm vào cổng USB máy tính. Thích hợp cho kế toán viên quản lý trực tiếp, tính bảo mật vật lý cao.</li>
-        <li><strong>Cloud CA / HSM:</strong> Ký số trực tiếp trên điện thoại, máy tính bảng hoặc máy chủ đám mây mà không cần mang theo thiết bị USB. Rất tiện lợi cho giám đốc thường xuyên đi công tác ký duyệt hóa đơn và chứng từ mọi lúc mọi nơi.</li>
-      </ul>
-
-      <blockquote>
-        <strong>Tư vấn & Báo giá chiết khấu tốt nhất:</strong> VinhND là đại lý cấp 1 phân phối chữ ký số tất cả các nhà mạng nêu trên. Hỗ trợ kích hoạt nhanh, xuất hóa đơn VAT đầy đủ và bảo hành thiết bị Token trong suốt thời gian sử dụng. Hotline / Zalo: <strong>0888 999 637</strong>.
-      </blockquote>
-    `
-  },
-  {
-    id: 1,
-    tieuDe: "Hướng dẫn xử lý lỗi Java thường gặp khi ký số tờ khai trên cổng Thuế điện tử eTax",
-    chuDe: "Thuế & Kê khai",
-    ngayDang: "28/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/covers/post-1-loi-java-etax.jpg",
-    tomTat: "Tổng hợp các lỗi Java không nhận chứng thư số, không hiện nút 'Ký điện tử' hoặc đứng màn hình khi nộp tờ khai qua eTax và cách cấu hình chuẩn xác.",
-    noiDungChiTiet: `
-      <p>Trong các kỳ nộp tờ khai thuế môn bài, thuế GTGT hay quyết toán thuế, lỗi Java và chữ ký số là trở ngại lớn nhất khiến kế toán không nộp được tờ khai đúng hạn.</p>
-      
-      <h3>1. Lỗi không hiển thị nút "Ký và nộp tờ khai"</h3>
-      <p><strong>Nguyên nhân:</strong> Do trình duyệt chưa tải được tiện ích mở rộng <em>eTax Plugin</em> hoặc dịch vụ ký số nền (Signer Service) bị dừng.</p>
-      <p><strong>Cách khắc phục:</strong></p>
-      <ul>
-        <li>Tải và cài đặt lại bộ công cụ <strong>eTaxSigner</strong> mới nhất do Tổng cục Thuế phát hành.</li>
-        <li>Bấm phím <code>Windows + R</code>, gõ <code>services.msc</code>, tìm dịch vụ có tên <strong>eTaxSigner</strong> và chọn <strong>Restart</strong>.</li>
-        <li>Nên sử dụng trình duyệt Google Chrome hoặc Microsoft Edge phiên bản 64-bit chuẩn.</li>
-      </ul>
-
-      <h3>2. Lỗi "Không tìm thấy chứng thư số" dù đã cắm USB Token</h3>
-      <p><strong>Nguyên nhân:</strong> Máy tính chưa cài đặt Driver của hãng Token (Viettel, VNPT, BKAV, FastCA, EasyCA...) hoặc chân cắm USB tiếp xúc kém.</p>
-      <p><strong>Cách khắc phục:</strong></p>
-      <ul>
-        <li>Vào <em>This PC</em>, mở ổ đĩa ảo của USB Token và chạy file <code>setup.exe</code> để cài đặt hoặc cập nhật Driver.</li>
-        <li>Kiểm tra xem chứng thư số đã hết hạn chưa bằng cách mở phần mềm quản lý Token và xem ngày hết hạn (Valid to).</li>
-      </ul>
-
-      <blockquote>
-        <strong>Hỗ trợ kỹ thuật:</strong> Nếu đã thử các bước trên nhưng vẫn chưa ký được, bạn có thể liên hệ trực tiếp <strong>VinhND - 0888 999 637</strong> để được hỗ trợ cấu hình máy từ xa qua UltraViewer / TeamViewer.
-      </blockquote>
-    `
-  },
-  {
-    id: 2,
-    tieuDe: "Quy trình phân loại và kiểm soát rủi ro hóa đơn điện tử đầu vào cho doanh nghiệp",
-    chuDe: "Hóa đơn điện tử",
-    ngayDang: "25/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/covers/post-2-kiem-soat-rui-ro-hddt.jpg",
-    tomTat: "Phương pháp kiểm tra doanh nghiệp bỏ trốn, ngừng hoạt động, kiểm tra tính hợp lệ của tệp XML hóa đơn gốc và cách lưu trữ hóa đơn điện tử chuẩn quy định.",
-    noiDungChiTiet: `
-      <p>Việc doanh nghiệp nhận phải hóa đơn của các nhà cung cấp thuộc diện ngừng hoạt động, bỏ trốn hoặc có dấu hiệu mua bán hóa đơn bất hợp pháp có thể dẫn đến việc bị truy thu thuế GTGT và chi phí được trừ khi tính thuế TNDN.</p>
-      
-      <h3>1. Những điểm bắt buộc phải kiểm tra trên hóa đơn điện tử</h3>
-      <ul>
-        <li><strong>Tệp gốc có giá trị pháp lý là XML:</strong> Bản PDF chỉ là bản hiển thị. Cơ quan Thuế và kiểm toán chỉ kiểm tra chữ ký số trên tệp XML gốc.</li>
-        <li><strong>Thời điểm ký và thời điểm lập:</strong> Đối chiếu ngày lập và ngày ký số của bên bán có chênh lệch bất thường hay không.</li>
-        <li><strong>Mã của cơ quan thuế:</strong> Kiểm tra hóa đơn đã được cấp mã thành công trên hệ thống hoadondientu.gdt.gov.vn chưa.</li>
-      </ul>
-
-      <h3>2. Giải pháp phân loại hóa đơn tự động</h3>
-      <p>Thay vì tải thủ công từng hóa đơn, kế toán nên sử dụng các công cụ đọc và phân loại tự động:</p>
-      <ul>
-        <li>Tự động đọc mã số thuế bên mua, bên bán từ XML.</li>
-        <li>Tự động sắp xếp vào các thư mục <code>Mua_vao</code> và <code>Ban_ra</code> theo từng tháng/quý.</li>
-        <li>Xuất bảng kê chi tiết mặt hàng ra Excel để đối soát với phần mềm kế toán.</li>
-      </ul>
-      <p><em>Bạn có thể sử dụng công cụ Phân loại hóa đơn XML tích hợp ngay trên trang web này để xử lý an toàn offline trên máy tính.</em></p>
-    `
-  },
-  {
-    id: 3,
-    tieuDe: "Hướng dẫn lập hồ sơ báo tăng, báo giảm và điều chỉnh mức đóng BHXH điện tử",
-    chuDe: "BHXH & Lao động",
-    ngayDang: "20/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/covers/post-3-ho-so-tang-giam-bhxh.jpg",
-    tomTat: "Chi tiết các bước lập hồ sơ điện tử theo mẫu D02-LT, thời hạn nộp hồ sơ báo giảm để không bị phát sinh BHYT tháng sau và lưu ý khi điều chỉnh lương đóng BHXH.",
-    noiDungChiTiet: `
-      <p>Quản lý hồ sơ BHXH đúng quy định giúp doanh nghiệp tránh bị phạt hành chính và đảm bảo đầy đủ quyền lợi thai sản, ốm đau, thất nghiệp cho người lao động.</p>
-
-      <h3>1. Thời điểm vàng để nộp hồ sơ Báo giảm lao động</h3>
-      <p>Khi người lao động nghỉ việc, doanh nghiệp phải nộp hồ sơ báo giảm kịp thời:</p>
-      <ul>
-        <li>Nên nộp trước ngày cuối cùng của tháng nghỉ việc. Nếu nộp sang tháng sau, doanh nghiệp sẽ phải đóng tiền Bảo hiểm Y tế (BHYT) của cả tháng sau đó.</li>
-        <li>Kê khai đầy đủ số sổ BHXH, mã số BHXH và ngày bắt đầu giảm theo đúng hợp đồng chấm dứt lao động.</li>
-      </ul>
-
-      <h3>2. Hồ sơ điều chỉnh mức đóng BHXH khi tăng lương tối thiểu vùng</h3>
-      <ul>
-        <li>Mẫu biểu sử dụng: <strong>Mẫu D02-LT</strong> (Báo cáo tình hình sử dụng lao động và danh sách tham gia BHXH, BHYT, BHTN).</li>
-        <li>Kèm theo: Quyết định tăng lương hoặc Phụ lục hợp đồng lao động ký giữa người sử dụng lao động và người lao động.</li>
-      </ul>
-
-      <blockquote>
-        <strong>Tư vấn trọn gói:</strong> VinhND nhận hỗ trợ giải quyết các ca khó về BHXH (chốt sổ người lao động đã nghỉ lâu năm, gộp sổ trùng mã số BHXH, hồ sơ hưởng chế độ thai sản/tai nạn lao động). Hotline: <strong>0888 999 637</strong>.
-      </blockquote>
-    `
-  },
-  {
-    id: 4,
-    tieuDe: "Quy trình đối soát hóa đơn điện tử với sao kê ngân hàng và sổ phụ tiền gửi",
-    chuDe: "Hóa đơn điện tử",
-    ngayDang: "12/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/covers/post-4-doi-soat-hddt-ngan-hang.jpg",
-    tomTat: "Hướng dẫn kỹ năng khớp lệnh chuyển khoản trên 20 triệu với hóa đơn tương ứng để đảm bảo điều kiện khấu trừ thuế GTGT đầu vào hợp lệ.",
-    noiDungChiTiet: `
-      <p>Theo quy định của Luật Thuế GTGT, các hóa đơn mua vào từng lần có giá trị từ 20 triệu đồng trở lên (đã bao gồm thuế) bắt buộc phải có chứng từ thanh toán không dùng tiền mặt (chuyển khoản từ tài khoản công ty mua sang tài khoản công ty bán đăng ký với cơ quan thuế).</p>
-
-      <h3>1. Các rủi ro thường gặp khi thanh toán hóa đơn</h3>
-      <ul>
-        <li>Chuyển tiền vào tài khoản cá nhân của giám đốc bên bán (không được chấp nhận khấu trừ).</li>
-        <li>Thanh toán tiền mặt trong cùng một ngày cho nhiều hóa đơn của cùng một nhà cung cấp có tổng giá trị trên 20 triệu đồng.</li>
-        <li>Ủy nhiệm chi không khớp nội dung hoặc số tài khoản bên bán không đăng ký mẫu 08/MST.</li>
-      </ul>
-
-      <h3>2. Cách lập bảng đối chiếu tự động</h3>
-      <p>Kế toán nên lập bảng ma trận so khớp: Cột số hóa đơn, ngày hóa đơn, số tiền, ngày ủy nhiệm chi, số bút toán ngân hàng. Việc đối soát định kỳ hàng tháng sẽ tránh tình trạng dồn ứ đến cuối năm mới phát hiện hóa đơn thiếu chứng từ thanh toán.</p>
-    `
-  },
-  {
-    id: 5,
-    tieuDe: "Các mốc thời hạn nộp tờ khai và tiền thuế quan trọng trong năm doanh nghiệp cần nhớ",
-    chuDe: "Thuế & Kê khai",
-    ngayDang: "05/11/2026",
-    tacGia: "VinhND",
-    anh: "assets/img/covers/post-5-han-nop-to-khai-thue-2026.jpg",
-    tomTat: "Lịch nộp tờ khai thuế GTGT, TNCN, TNDN tạm tính theo tháng/quý và thời hạn nộp Báo cáo tài chính, quyết toán năm để không bị xử phạt chậm nộp.",
-    noiDungChiTiet: `
-      <p>Nắm vững lịch nộp tờ khai giúp kế toán chủ động sắp xếp chứng từ và nhắc nhở ban giám đốc nộp tiền thuế đúng hạn, tránh tiền phạt chậm nộp 0.03%/ngày.</p>
-
-      <h3>1. Kê khai theo tháng</h3>
-      <p>Hạn chót là ngày <strong>20 của tháng tiếp theo</strong> đối với tờ khai thuế GTGT và thuế TNCN (nếu thuộc diện khai tháng).</p>
-
-      <h3>2. Kê khai theo quý</h3>
-      <p>Hạn chót là ngày <strong>cuối cùng của tháng đầu tiên quý tiếp theo</strong>:</p>
-      <ul>
-        <li>Quý 1: Hạn chót ngày 30/04.</li>
-        <li>Quý 2: Hạn chót ngày 31/07.</li>
-        <li>Quý 3: Hạn chót ngày 31/10.</li>
-        <li>Quý 4: Hạn chót ngày 31/01 năm sau.</li>
-      </ul>
-
-      <h3>3. Quyết toán thuế năm và Báo cáo tài chính</h3>
-      <p>Hạn chót là ngày <strong>cuối cùng của tháng thứ 3</strong> kể từ ngày kết thúc năm dương lịch (thường là ngày 31/03 hàng năm).</p>
-    `
-  }
 ];
 
 // Tổng hợp tất cả bài viết dùng chung cho modal & trang post.html

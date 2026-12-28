@@ -2651,11 +2651,13 @@ html {
 }
 
 .toc-group-label {
-  display: flex;
-  align-items: center;
-  gap: 5px;
+  display: block;
+  flex: 1;
   min-width: 0;
+  text-align: left;
   line-height: 1.35;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .toc-group-right {

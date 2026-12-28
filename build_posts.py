@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261226a"
+CACHE_VER = "20261228c"
 OUT_DIR = ROOT / "p"
 
 
@@ -929,6 +929,10 @@ def main():
     seri_map = data["seriMap"]
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    valid_files = {f'{post["id"]}.html' for post in all_posts}
+    for old_file in OUT_DIR.glob("*.html"):
+        if old_file.stem.isdigit() and old_file.name not in valid_files:
+            old_file.unlink()
     for post in all_posts:
         out_file = OUT_DIR / f'{post["id"]}.html'
         out_file.write_text(render_post_page(post, guide_posts, seri_map), encoding="utf-8")

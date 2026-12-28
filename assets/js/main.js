@@ -438,7 +438,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (cat === "Tất cả") return true;
       return post.chuDe === cat ||
         (Array.isArray(post.tags) && post.tags.includes(cat)) ||
-        (cat === "Hướng dẫn dichvucong.gov.vn" && post.seriId === "dvc-tncn") ||
+        (cat === "Dịch vụ công quốc gia dichvucong.gov.vn" && post.seriId === "dvc-tncn") ||
         (cat === "Hải Quan" && post.seriId === "hai-quan");
     }
 
@@ -494,8 +494,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // Helper for category badge classes
     function getCategoryBadgeClass(category) {
       if (category.includes("Hải Quan") || category.includes("ECUS5")) return "article-cat-hq";
-      if (category.includes("Kho bạc") || category.includes("Thuế") || category.includes("dichvucong")) return "article-cat-thue";
-      if (category.includes("BHXH")) return "article-cat-bhxh";
+      if (category.toLowerCase().includes("bhxh")) return "article-cat-bhxh";
+      if (category.includes("Kho bạc") || category.includes("Thuế") || category.includes("dichvucong") || category.includes("Đăng ký kinh doanh")) return "article-cat-thue";
       if (category.includes("Hóa đơn")) return "article-cat-hddt";
       return "article-cat-cks";
     }
@@ -503,10 +503,11 @@ document.addEventListener("DOMContentLoaded", () => {
     function getCategoryIcon(category) {
       if (category.includes("Hải Quan") || category.includes("ECUS5")) return "🚢";
       if (category.includes("Kho bạc")) return "🏦";
+      if (category.includes("Đăng ký kinh doanh")) return "🏢";
+      if (category.toLowerCase().includes("bhxh")) return "🛡️";
       if (category.includes("dichvucong")) return "🌐";
       if (category.includes("Chứng từ")) return "🧾";
       if (category.includes("Thuế")) return "🏛️";
-      if (category.includes("BHXH")) return "🛡️";
       if (category.includes("Hóa đơn")) return "🧾";
       return "🔑";
     }
@@ -623,7 +624,7 @@ document.addEventListener("DOMContentLoaded", () => {
         filtered.sort((a, b) => a.id - b.id);
       } else if (postSortMode === "title-az") {
         filtered.sort((a, b) => a.tieuDe.localeCompare(b.tieuDe, "vi"));
-      } else if (postCurrentCategory === "Hải Quan" || postCurrentCategory === "Hướng dẫn dichvucong.gov.vn" || postCurrentCategory === "Chứng từ TNCN" || postCurrentCategory === "Kho bạc nhà nước dvc.vst.mof.gov.vn") {
+      } else if (postCurrentCategory === "Hải Quan" || postCurrentCategory === "Dịch vụ công quốc gia dichvucong.gov.vn" || postCurrentCategory === "Dịch vụ công Thuế dichvucong.gdt.gov.vn" || postCurrentCategory === "Chứng từ TNCN" || postCurrentCategory === "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn") {
         filtered.sort((a, b) => (a.seriOrder || a.id) - (b.seriOrder || b.id));
       }
 
@@ -664,10 +665,14 @@ document.addEventListener("DOMContentLoaded", () => {
         const seriBadgeHtml = post.seriOrder
           ? `<span class="article-type-pill" style="color:var(--brand); font-weight:700; border-color:rgba(8,127,112,0.28);">${seriIcon} ${seriLabel}</span>`
           : "";
-        const postCats = Array.isArray(post.tags) && post.tags.length ? post.tags : [post.chuDe];
-        const catBadgesHtml = postCats.map(cat =>
-          `<button type="button" class="article-meta-tag" data-inline-cat="${escapeHtmlText(cat)}" title="Lọc nhanh theo tag ${escapeHtmlText(cat)}">${escapeHtmlText(cat)}</button>`
-        ).join("<span>·</span>");
+        const postCats = Array.isArray(post.tags)
+          ? post.tags.filter(Boolean)
+          : (post.chuDe && post.chuDe !== "Chưa phân loại" ? [post.chuDe] : []);
+        const catBadgesHtml = postCats.length
+          ? postCats.map(cat =>
+              `<button type="button" class="article-meta-tag" data-inline-cat="${escapeHtmlText(cat)}" title="Lọc nhanh theo tag ${escapeHtmlText(cat)}">${escapeHtmlText(cat)}</button>`
+            ).join("<span>·</span>")
+          : `<span class="article-meta-tag" style="background: rgba(245, 158, 11, 0.14); color: #b45309; border-color: rgba(245, 158, 11, 0.35);">Chưa gắn tag</span>`;
         const newBadgeHtml = newestPostIds.has(post.id)
           ? `<span class="article-new-pill">🔥 Mới</span>`
           : "";
@@ -785,7 +790,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const tagGroups = (typeof CHUYEN_MUC_BAI_VIET !== "undefined" ? CHUYEN_MUC_BAI_VIET.slice(1) : []).map(tag => {
         const items = DANH_SACH_BAI_VIET.filter(p => postMatchesCategory(p, tag));
-        if (tag === "Hải Quan" || tag === "Hướng dẫn dichvucong.gov.vn" || tag === "Hướng dẫn dichvucong.gdt.gov.vn" || tag === "Chứng từ TNCN" || tag === "Kho bạc nhà nước dvc.vst.mof.gov.vn") {
+        if (tag === "Hải Quan" || tag === "Dịch vụ công quốc gia dichvucong.gov.vn" || tag === "Dịch vụ công Thuế dichvucong.gdt.gov.vn" || tag === "Chứng từ TNCN" || tag === "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn") {
           items.sort((a, b) => (a.seriOrder || 999) - (b.seriOrder || 999) || a.id - b.id);
         }
         return { label: tag, filterCat: tag, items };

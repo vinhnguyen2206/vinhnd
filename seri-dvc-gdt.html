@@ -341,16 +341,16 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/posts.js?v=20261220b"></script>
+  <script src="assets/js/posts.js?v=20261228a"></script>
   <script src="assets/js/software.js?v=20261214b"></script>
-  <script src="assets/js/main.js?v=20261220b"></script>
+  <script src="assets/js/main.js?v=20261228a"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       const container = document.getElementById("seri-roadmap-container");
       if (container && typeof getSeriDvcGdtPosts === "function") {
         const seriPosts = getSeriDvcGdtPosts();
         container.innerHTML = seriPosts.map(post => {
-          const roleText = post.seriRole || "Hướng dẫn dichvucong.gdt.gov.vn";
+          const roleText = post.seriRole || "Dịch vụ công Thuế dichvucong.gdt.gov.vn";
           const paddedOrder = post.seriOrder < 10 ? `0${post.seriOrder}` : `${post.seriOrder}`;
           return `
             <article class="seri-step-card">
