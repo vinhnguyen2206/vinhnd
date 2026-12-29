@@ -2352,6 +2352,252 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 95,
+    tieuDe: "Hướng dẫn đăng ký thủ tục Tạm ngừng kinh doanh trên Cổng ĐKDN quốc gia (dangkyquamang.dkkd.gov.vn)",
+    chuDe: "Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn",
+    tags: ["Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn"],
+    ngayDang: "29/12/2026",
+    tacGia: "VinhND (Nguồn: Phương Vũ)",
+    anh: "assets/img/dkkd-tam-ngung-2026/cover-tam-ngung-kinh-doanh-2026.jpg",
+    tomTat: "Hướng dẫn chi tiết 8 bước làm hồ sơ Tạm ngừng hoạt động/kinh doanh online tại dangkyquamang.dkkd.gov.vn bằng VNeID: khai ngày tạm ngừng & lý do, lưu ý Email/SĐT xác thực hoạt động trở lại, sửa lỗi CSDL dân cư (Giới tính, Ngày hết hạn CCCD), đính kèm 3 file PDF và nộp Phòng ĐKKD.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(8, 127, 112, 0.1) 0%, rgba(2, 132, 199, 0.08) 100%); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: var(--brand); font-size: 1rem;">🗂️ THÔNG TIN NHANH &amp; MỤC LỤC BÀI VIẾT</p>
+        <ul style="margin: 0 0 10px; padding-left: 20px; font-size: 0.92rem; line-height: 1.65;">
+          <li><strong>Cổng nộp hồ sơ:</strong> <a href="https://dangkyquamang.dkkd.gov.vn/" target="_blank" rel="noopener"><strong>https://dangkyquamang.dkkd.gov.vn/ ↗</strong></a> (đăng nhập bằng <strong>VNeID</strong>)</li>
+          <li><strong>Thời hạn &amp; lưu ý quy định:</strong> Mỗi lần thông báo tạm ngừng kinh doanh tối đa <strong>01 năm</strong> (nên nộp hồ sơ trước thời điểm dự kiến tạm ngừng ít nhất <strong>03 ngày làm việc</strong>).</li>
+        </ul>
+        <div style="background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(8, 127, 112, 0.22); border-radius: 8px; padding: 10px 14px; font-size: 0.89rem; line-height: 1.7;">
+          <strong>📌 Mục lục thao tác:</strong><br>
+          <a href="#tn-chuan-bi">Chuẩn bị 3 file PDF</a> ·
+          <a href="#tn-buoc-1">1. Đăng nhập VNeID &amp; Chọn Thay đổi ĐKDN</a> ·
+          <a href="#tn-buoc-2">2. Tìm MST &amp; Vai trò ĐDPL</a> ·
+          <a href="#tn-buoc-3">3. Chọn Tạm ngừng hoạt động</a> ·
+          <a href="#tn-buoc-4">4. Khai ngày, lý do &amp; Email/SĐT ĐDPL</a> ·
+          <a href="#tn-buoc-5">5. Xử lý lỗi CSDL Dân cư</a> ·
+          <a href="#tn-buoc-6">6. Người nộp hồ sơ</a> ·
+          <a href="#tn-buoc-7">7. Đính kèm 3 file PDF</a> ·
+          <a href="#tn-buoc-8">8. Chuẩn bị &amp; Nộp Phòng ĐKKD</a>
+        </div>
+      </div>
+
+      <div id="tn-chuan-bi" style="background: rgba(15, 23, 42, 0.04); border: 1px solid var(--border); padding: 14px 18px; border-radius: 10px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 700; color: var(--text);">📋 Chuẩn bị trước khi nộp hồ sơ Tạm ngừng kinh doanh:</p>
+        <ol style="margin: 0; padding-left: 20px; font-size: 0.92rem; line-height: 1.65;">
+          <li>Tài khoản định danh điện tử <strong>VNeID</strong> của người đại diện pháp luật hoặc người được ủy quyền.</li>
+          <li><strong>Thông tin Người đại diện pháp luật:</strong> Số CCCD, Ngày hết hạn CCCD, Số điện thoại và Email chính chủ.</li>
+          <li><strong>3 file PDF đã ký &amp; đóng dấu doanh nghiệp</strong> (ví dụ Công ty TNHH 1TV): (1) <em>Thông báo tạm ngừng kinh doanh</em>, (2) <em>Quyết định của chủ sở hữu công ty</em> <em>(công ty TNHH 2TV/Cổ phần dùng Nghị quyết &amp; Biên bản họp)</em>, (3) <em>Giấy ủy quyền</em> (nếu nộp hộ).</li>
+        </ol>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.2rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh nét căng: Bấm trực tiếp vào từng ảnh chụp màn hình bên dưới để phóng to 100%!
+      </div>
+
+      <h3 id="tn-buoc-1">Bước 1: Đăng nhập VNeID &amp; Chọn “Đăng ký thay đổi nội dung ĐKDN”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Truy cập <a href="https://dangkyquamang.dkkd.gov.vn/" target="_blank" rel="noopener"><strong>https://dangkyquamang.dkkd.gov.vn/ ↗</strong></a> và đăng nhập bằng <strong>VNeID</strong>.<br>
+        Vào menu <strong>ĐĂNG KÝ DOANH NGHIỆP</strong> → tích mục số 3: <strong><code>Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc</code></strong> → bấm <strong>Tiếp theo</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b1-chon-thay-doi-dkdn.jpg" alt="Chọn Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc rồi bấm Tiếp theo" class="post-img-step">
+
+      <h3 id="tn-buoc-2">Bước 2: Nhập Mã số doanh nghiệp &amp; Vai trò người nộp hồ sơ</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Gõ <strong>Mã số doanh nghiệp (Mã số thuế)</strong> → bấm <strong>Tìm kiếm</strong> → kiểm tra đúng thông tin doanh nghiệp hiển thị bên dưới → bấm <strong>Tiếp theo</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b2-tim-mst-doanh-nghiep.jpg" alt="Nhập MST công ty, bấm Tìm kiếm và Tiếp theo" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Tích chọn vai trò <strong>Người được ủy quyền</strong> (nếu người làm hồ sơ không phải ĐDPL) → điền đầy đủ <strong>Số CCCD</strong>, <strong>Số điện thoại</strong> và <strong>Email</strong> của Người đại diện pháp luật → bấm <strong>Tiếp theo</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b3-vai-tro-nddpl.jpg" alt="Tích Người được ủy quyền và điền CCCD, SĐT, Email Người đại diện pháp luật" class="post-img-step">
+
+      <h3 id="tn-buoc-3">Bước 3: Chọn loại đăng ký thay đổi “Tạm ngừng hoạt động”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Tại màn hình <em>Chọn loại đăng ký thay đổi</em>, tích chọn mục cuối cùng: <strong><code>Tạm ngừng hoạt động</code></strong> → bấm <strong>Tiếp theo</strong> → kiểm tra màn hình xác nhận và bấm <strong>Bắt đầu</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b4-chon-tam-ngung-hoat-dong.jpg" alt="Chọn Tạm ngừng hoạt động trên màn hình Chọn loại đăng ký thay đổi" class="post-img-step">
+
+      <h3 id="tn-buoc-4">Bước 4: Khai thời gian, lý do tạm ngừng &amp; Email/SĐT xác thực ĐDPL</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Trong <em>Khối dữ liệu</em>, mở mục <strong>Tạm ngừng kinh doanh</strong> và điền:
+        <br>1. <strong>Ngày bắt đầu</strong> &amp; <strong>Ngày kết thúc tạm ngừng kinh doanh</strong> (mỗi lần thông báo tối đa 1 năm, ví dụ <code>18/12/2026</code> – <code>17/12/2027</code>).
+        <br>2. <strong>Lý do tạm ngừng kinh doanh:</strong> Ví dụ <em>“Hoạt động không hiệu quả”</em> hoặc <em>“Tái cơ cấu doanh nghiệp”</em>.
+        <br>3. Kiểm tra kỹ <strong>Email và Số điện thoại của Người đại diện pháp luật</strong> bên dưới (cổng thông báo: <em>thông tin này dùng để xác thực người đại diện khi làm thủ tục Hoạt động trở lại</em>) → bấm <strong>Lưu</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b5-khai-ngay-ly-do-tam-ngung.jpg" alt="Nhập ngày bắt đầu, ngày kết thúc, lý do tạm ngừng, kiểm tra Email/SĐT ĐDPL và bấm Lưu" class="post-img-step">
+
+      <h3 id="tn-buoc-5">Bước 5: Đối chiếu CSDL Quốc gia về dân cư (Mục Thông tin Ủy quyền)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Mở mục <strong>Thông tin Ủy quyền</strong> → kéo xuống bấm <strong><code>Đối chiếu với CSDLQG về dân cư</code></strong>. Nếu hệ thống báo đỏ <em>“Không khớp với CSDLQG về dân cư”</em>:
+        <br>• Tích vào <strong><code>Sửa đổi dữ liệu</code></strong>.
+        <br>• Kiểm tra kỹ <strong>Giới tính</strong> (lỗi hay gặp nhất) và bổ sung đầy đủ <strong>Ngày hết hạn CCCD</strong>.
+        <br>• Tích <strong>Tôi không phải là người máy</strong> → bấm lại <strong>Đối chiếu với CSDLQG về dân cư</strong> cho tới khi khớp xanh → bấm <strong>Lưu</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b6-sua-csdl-dan-cu.jpg" alt="Tích Sửa đổi dữ liệu, chọn lại Giới tính, điền Ngày hết hạn CCCD và đối chiếu CSDLQG về dân cư" class="post-img-step">
+
+      <h3 id="tn-buoc-6">Bước 6: Hoàn thiện mục “Người nộp hồ sơ”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Vào mục <strong>Người nộp hồ sơ</strong> → bấm <strong><code>Sao chép thông tin đăng ký tài khoản</code></strong> → kiểm tra mục <strong>Địa chỉ liên lạc</strong> (chọn đúng địa giới 2 cấp Tỉnh/Thành phố – Xã/Phường/Đặc khu; tích <em>Sửa đổi dữ liệu</em> nếu cần chỉnh lại) → bấm <strong>Lưu</strong> để hiện tích xanh:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b7-nguoi-nop-ho-so.jpg" alt="Bấm Sao chép thông tin đăng ký tài khoản và kiểm tra Địa chỉ liên lạc trong Người nộp hồ sơ" class="post-img-step">
+
+      <h3 id="tn-buoc-7">Bước 7: Tạo danh mục &amp; Tải lên đủ 3 file PDF đính kèm</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Bấm biểu tượng dấu <strong><code>+</code></strong> ở mục <strong>VĂN BẢN ĐÍNH KÈM</strong> → thêm lần lượt 3 loại tài liệu: (1) Loại <em>Khác</em> (mô tả <code>Giấy ủy quyền</code>), (2) <em>Thông báo tạm ngừng kinh doanh</em>, (3) <em>Quyết định của chủ sở hữu công ty TNHH 1TV</em> → mỗi loại bấm <strong>Lưu</strong>, xong cả 3 bấm <strong>Đóng</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b8a-them-3-van-ban.jpg" alt="Thêm đủ 3 đầu mục văn bản đính kèm gồm Giấy ủy quyền, Thông báo tạm ngừng và Quyết định" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Bấm chọn từng đầu mục vừa tạo ở cột trái → bấm <strong>Chọn tệp</strong> (file PDF đã ký đóng dấu) → bấm <strong>Tải lên</strong> (ở góc phải bảng) → tại cột <em>Loại đính kèm</em> chọn đúng loại văn bản tương ứng → bấm <strong>Lưu</strong> làm đủ cho cả 3 mục → bấm <strong>Trở về</strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b8b-tai-len-loai-dinh-kem.jpg" alt="Chọn tệp PDF, tải lên, chọn đúng Loại đính kèm và bấm Lưu cho đủ 3 văn bản" class="post-img-step">
+
+      <h3 id="tn-buoc-8">Bước 8: Kiểm tra tích xanh, bấm “Chuẩn bị” &amp; Nộp vào Phòng ĐKKD</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Khi cả 3 khối dữ liệu và 3 văn bản đính kèm đều hiện <strong>tích xanh</strong>, bấm <strong><code>Chuẩn bị</code></strong>:
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b9a-tich-xanh-chuan-bi.jpg" alt="Kiểm tra đủ tích xanh 6 mục bên trái và bấm Chuẩn bị" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Tại <em>Trang xác nhận</em>, kiểm tra Phòng Đăng ký kinh doanh tự động nhận hồ sơ → bấm <strong><code>Nộp hồ sơ vào Phòng ĐKKD</code></strong> để hoàn tất gửi hồ sơ trực tuyến (nếu có ủy quyền, ĐDPL xác nhận trên VNeID nếu hệ thống yêu cầu trước khi nộp):
+      </p>
+      <img src="assets/img/dkkd-tam-ngung-2026/b9b-nop-ho-so-phong-dkkd.jpg" alt="Kiểm tra Phòng ĐKKD tại Trang xác nhận và bấm Nộp hồ sơ vào Phòng ĐKKD" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px 16px; margin-top: 1.25rem; font-size: 0.9rem; line-height: 1.65; color: #334155;">
+        <strong>📌 Bài viết liên quan cùng chuyên mục:</strong><br>
+        • <a href="post.html?id=94" target="_blank" rel="noopener"><strong>Hướng dẫn thay đổi địa chỉ doanh nghiệp sau sáp nhập địa giới hành chính trên dangkyquamang.dkkd.gov.vn ↗</strong></a><br>
+        • <a href="post.html?id=29" target="_blank" rel="noopener"><strong>Hướng dẫn thủ tục giải thể Doanh nghiệp online tại dangkyquamang.dkkd.gov.vn ↗</strong></a><br>
+        • Cần hỗ trợ xử lý lỗi hồ sơ ĐKDN, khóa MST hoặc Chữ ký số? Liên hệ <strong>VinhND — Zalo: 0888 999 637</strong>.<br>
+        <span style="font-size: 0.84rem; color: #64748b;"><em>Nguồn video hướng dẫn thực tế: Phương Vũ.</em></span>
+      </div>
+    `
+  },
+  {
+    id: 94,
+    tieuDe: "Hướng dẫn thay đổi địa chỉ doanh nghiệp trên Cổng ĐKDN quốc gia sau sáp nhập địa giới hành chính mới (dangkyquamang.dkkd.gov.vn)",
+    chuDe: "Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn",
+    tags: ["Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn"],
+    ngayDang: "29/12/2026",
+    tacGia: "VinhND (Nguồn: Phương Vũ)",
+    anh: "assets/img/dkkd-dia-chi-2026/cover-doi-dia-chi-dghc-2026.jpg",
+    tomTat: "Hướng dẫn chi tiết 8 bước cập nhật địa chỉ doanh nghiệp sau sáp nhập địa giới hành chính trực tuyến tại dangkyquamang.dkkd.gov.vn bằng VNeID: tích 'Chỉ thực hiện thay đổi địa giới hành chính', xử lý lỗi không khớp CSDL quốc gia về dân cư, đính kèm 3 file PDF và xác thực VNeID.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(8, 127, 112, 0.1) 0%, rgba(2, 132, 199, 0.08) 100%); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: var(--brand); font-size: 1rem;">🗂️ THÔNG TIN NHANH &amp; MỤC LỤC BÀI VIẾT</p>
+        <ul style="margin: 0 0 10px; padding-left: 20px; font-size: 0.92rem; line-height: 1.65;">
+          <li><strong>Cổng thực hiện:</strong> <a href="https://dangkyquamang.dkkd.gov.vn/auth/Public/LogOn.aspx?ReturnUrl=%2fonline%2fdefault.aspx" target="_blank" rel="noopener"><strong>https://dangkyquamang.dkkd.gov.vn/ ↗</strong></a> (đăng nhập bằng <strong>VNeID</strong>)</li>
+          <li><strong>Tải bộ mẫu biểu đính kèm (Thông báo, Quyết định CSH, Giấy ủy quyền):</strong> <a href="https://drive.google.com/drive/folders/15VZaQXm9HXWJYGzmljpdw4D9_4rokCDF" target="_blank" rel="noopener"><strong>Tải mẫu tại Google Drive ↗</strong></a></li>
+        </ul>
+        <div style="background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(8, 127, 112, 0.22); border-radius: 8px; padding: 10px 14px; font-size: 0.89rem; line-height: 1.7;">
+          <strong>📌 Mục lục thao tác:</strong><br>
+          <a href="#muc-chuan-bi">Chuẩn bị hồ sơ</a> ·
+          <a href="#buoc-1-dang-nhap">1. Đăng nhập VNeID &amp; Chọn loại ĐKDN</a> ·
+          <a href="#buoc-2-tim-dn">2. Nhập MST &amp; Vai trò ĐDPL</a> ·
+          <a href="#buoc-3-chon-dghc">3. Tích Địa giới hành chính</a> ·
+          <a href="#buoc-4-xac-nhan-dia-chi">4. Tích chọn Địa chỉ mới</a> ·
+          <a href="#buoc-5-sua-csdl-dan-cu">5. Xử lý lỗi CSDL Dân cư &amp; Xác thực</a> ·
+          <a href="#buoc-6-nguoi-nop">6. Người nộp hồ sơ</a> ·
+          <a href="#buoc-7-dinh-kem">7. Đính kèm 3 file PDF</a> ·
+          <a href="#buoc-8-xac-thuc-vneid">8. Chuẩn bị, Xác thực VNeID &amp; Nộp</a>
+        </div>
+      </div>
+
+      <div id="muc-chuan-bi" style="background: rgba(15, 23, 42, 0.04); border: 1px solid var(--border); padding: 14px 18px; border-radius: 10px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 6px; font-weight: 700; color: var(--text);">📋 Cần chuẩn bị trước khi kê khai (bộ 3 file PDF ký đóng dấu):</p>
+        <ol style="margin: 0; padding-left: 20px; font-size: 0.92rem; line-height: 1.65;">
+          <li>Tài khoản định danh điện tử <strong>VNeID</strong> của người được ủy quyền và của Người đại diện pháp luật (để xác thực ủy quyền cuối hồ sơ).</li>
+          <li><strong>Thông tin Người đại diện pháp luật:</strong> Số CCCD, Số điện thoại, Email.</li>
+          <li><strong>3 file PDF đã ký &amp; đóng dấu doanh nghiệp:</strong> (1) <em>Thông báo thay đổi nội dung ĐKDN</em>, (2) <em>Quyết định của chủ sở hữu công ty</em> (hoặc Nghị quyết/Biên bản theo loại hình DN), (3) <em>Giấy ủy quyền</em> (<a href="https://drive.google.com/drive/folders/15VZaQXm9HXWJYGzmljpdw4D9_4rokCDF" target="_blank" rel="noopener">tải bộ mẫu biểu tại đây ↗</a>).</li>
+        </ol>
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.2rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh nét căng: Bấm trực tiếp vào từng ảnh chụp màn hình bên dưới để phóng to 100%!
+      </div>
+
+      <h3 id="buoc-1-dang-nhap">Bước 1: Đăng nhập VNeID &amp; Chọn “Đăng ký thay đổi nội dung ĐKDN”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Truy cập <a href="https://dangkyquamang.dkkd.gov.vn/auth/Public/LogOn.aspx?ReturnUrl=%2fonline%2fdefault.aspx" target="_blank" rel="noopener"><strong>https://dangkyquamang.dkkd.gov.vn/ ↗</strong></a> → đăng nhập bằng tài khoản <strong>VNeID</strong> của Người đại diện pháp luật hoặc Người được ủy quyền.<br>
+        Tại thanh menu chọn <strong>Đăng ký doanh nghiệp</strong> → tích chọn mục số 3: <strong><code>Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc</code></strong> → bấm <strong>Tiếp theo</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b1-chon-thay-doi-dkdn.jpg" alt="Chọn Đăng ký thay đổi nội dung đăng ký doanh nghiệp/đơn vị trực thuộc rồi bấm Tiếp theo" class="post-img-step">
+
+      <h3 id="buoc-2-tim-dn">Bước 2: Nhập Mã số doanh nghiệp &amp; Khai vai trò người nộp</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Nhập <strong>Mã số doanh nghiệp (Mã số thuế)</strong> → bấm <strong>Tìm kiếm</strong> → kiểm tra đúng Tên doanh nghiệp hiển thị bên dưới → bấm <strong>Tiếp theo</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b2-nhap-mst-tim-kiem.jpg" alt="Nhập mã số doanh nghiệp, bấm Tìm kiếm và Tiếp theo" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Ở mục <em>Vai trò người nộp hồ sơ</em>, tích chọn <strong>Người được ủy quyền</strong> (nếu nộp hộ ĐDPL). Kéo xuống mục <em>Thông tin về Người đại diện pháp luật</em>, nhập đầy đủ <strong>Số giấy tờ pháp lý (CCCD)</strong>, <strong>Số điện thoại</strong> và <strong>Email</strong> của Người đại diện pháp luật → bấm <strong>Tiếp theo</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b3-vai-tro-nddpl.jpg" alt="Chọn Người được ủy quyền và nhập CCCD, SĐT, Email Người đại diện pháp luật" class="post-img-step">
+
+      <h3 id="buoc-3-chon-dghc">Bước 3: Tích “Chỉ thực hiện thay đổi địa giới hành chính?”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Tại màn hình <em>Chọn loại đăng ký thay đổi</em>:
+        <br>1. Cột bên trái tích <strong>Thay đổi nội dung ĐKDN</strong>.
+        <br>2. Cột bên phải <strong>BẮT BUỘC tích ô vuông <code>Chỉ thực hiện thay đổi địa giới hành chính?</code></strong>.
+        <br>3. Dòng <em>Thay đổi tên doanh nghiệp</em> giữ mặc định <strong>Không</strong> (nếu không đổi tên công ty) → bấm <strong>Tiếp theo</strong> → bấm <strong>Bắt đầu</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b4-chi-thay-doi-dghc.jpg" alt="Tích Thay đổi nội dung ĐKDN và ô Chỉ thực hiện thay đổi địa giới hành chính bên phải" class="post-img-step">
+
+      <h3 id="buoc-4-xac-nhan-dia-chi">Bước 4: Rà soát &amp; Tích chọn toàn bộ cột “Địa chỉ mới”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Hệ thống tự động đối chiếu <strong>Địa chỉ cũ</strong> sang <strong>Địa chỉ mới</strong> theo đơn vị hành chính sau sáp nhập (bao gồm <em>Địa chỉ trụ sở chính</em>, <em>Địa chỉ liên lạc</em> và <em>Địa chỉ thường trú của Người đại diện pháp luật</em>). Bạn kiểm tra lại độ chính xác rồi <strong>tích chọn hết các ô tròn ở cột Chọn</strong> bên phải để cập nhật đồng loạt → bấm <strong>Xác nhận</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b5-xac-nhan-dia-chi-moi.jpg" alt="Tích chọn toàn bộ các ô Địa chỉ mới sau sáp nhập và bấm Xác nhận" class="post-img-step">
+
+      <h3 id="buoc-5-sua-csdl-dan-cu">Bước 5: Xử lý lỗi CSDL Quốc gia về dân cư &amp; Gửi yêu cầu xác thực ủy quyền</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Tại màn hình <em>Khối dữ liệu</em> bên trái, các mục <em>Địa chỉ, Thông tin về chủ sở hữu, Người đại diện theo pháp luật, Thông tin về thuế</em> sẽ tự động tích xanh. Bấm vào mục <strong>Thông tin Ủy quyền</strong> và nhấn <strong>Đối chiếu với CSDLQG về dân cư</strong>.
+      </p>
+      <p style="line-height: 1.7; margin: 0.5rem 0 0.55rem;">
+        • <strong>Nếu báo lỗi đỏ <code>“Không khớp với CSDLQG về dân cư”</code>:</strong> Tích vào ô <strong><code>Sửa đổi dữ liệu</code></strong> → kiểm tra kỹ từng trường (lỗi gặp nhiều nhất là hệ thống mặc định sai <strong>Giới tính</strong> Nam/Nữ) → tích <strong>Tôi không phải là người máy</strong> → bấm lại <strong>Đối chiếu với CSDLQG về dân cư</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b6a-sua-gioi-tinh-csdl.jpg" alt="Sửa lỗi không khớp CSDLQG về dân cư bằng cách tích Sửa đổi dữ liệu và chỉnh lại Giới tính" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Khi hệ thống báo xanh khớp CSDLQG về dân cư, bấm <strong>Lưu</strong> rồi bấm nút <strong><code>Gửi yêu cầu xác thực ủy quyền</code></strong> (để Người đại diện pháp luật nhận yêu cầu trên VNeID):
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b6b-gui-yeu-cau-xac-thuc.jpg" alt="Bấm Lưu và Gửi yêu cầu xác thực ủy quyền sau khi đối chiếu CSDLQG thành công" class="post-img-step">
+
+      <h3 id="buoc-6-nguoi-nop">Bước 6: Hoàn thiện khối “Người nộp hồ sơ”</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Ở menu trái chọn <strong>Người nộp hồ sơ</strong> → bấm <strong><code>Sao chép thông tin đăng ký tài khoản</code></strong> → kéo xuống chọn lại <strong>Địa chỉ liên lạc</strong> đầy đủ (không cần điền địa chỉ nhận bưu điện nếu nhận kết quả điện tử) → bấm <strong>Lưu</strong> để hiện tích xanh:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b7-nguoi-nop-ho-so.jpg" alt="Bấm Sao chép thông tin đăng ký tài khoản trong khối Người nộp hồ sơ và bấm Lưu" class="post-img-step">
+
+      <h3 id="buoc-7-dinh-kem">Bước 7: Tạo danh mục &amp; Đính kèm đủ 3 văn bản PDF</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Bấm biểu tượng dấu <strong><code>+</code></strong> ở mục <strong>VĂN BẢN ĐÍNH KÈM</strong> bên trái để tạo lần lượt 3 đầu mục: <em>Thông báo thay đổi nội dung ĐKDN</em>, <em>Quyết định của chủ sở hữu công ty</em>, và loại <em>Khác</em> (nhập mô tả <code>Giấy ủy quyền</code>) → mỗi lần bấm <strong>Lưu</strong>, xong hết bấm <strong>Đóng</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b8a-tao-muc-uy-quyen.jpg" alt="Thêm loại tài liệu Khác và nhập mô tả Giấy ủy quyền rồi bấm Lưu" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Lần lượt bấm từng mục văn bản vừa tạo ở cột trái → bấm <strong>Chọn tệp</strong> (chọn file PDF đã in ký đóng dấu) → bấm <strong>Tải lên</strong> → tại cột <em>Loại đính kèm</em> trong bảng chọn đúng loại tương ứng → bấm <strong>Lưu</strong> → <strong>Trở về</strong>:
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b8b-tai-len-chon-loai.jpg" alt="Chọn tệp PDF, bấm Tải lên, chọn đúng Loại đính kèm và bấm Lưu" class="post-img-step">
+
+      <h3 id="buoc-8-xac-thuc-vneid">Bước 8: Bấm “Chuẩn bị”, Xác thực VNeID &amp; Nộp hồ sơ</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Khi cả <em>Khối dữ liệu</em> lẫn <em>Văn bản đính kèm</em> bên trái đều đã hiện <strong>tích xanh</strong>, bấm <strong><code>Chuẩn bị</code></strong>. Nếu thấy cảnh báo đỏ như <em>“[Ủy quyền] Chưa gửi yêu cầu xác thực cho người ủy quyền”</em> hoặc ngày hết hạn CCCD của Chủ sở hữu đã quá hạn, cần xử lý lại trước khi nộp.
+      </p>
+      <p style="line-height: 1.7; margin: 0.5rem 0 0.55rem;">
+        Sau khi bấm <strong>Chuẩn bị</strong> thành công, nhắc <strong>Người đại diện pháp luật đăng nhập vào ứng dụng VNeID</strong> để bấm <strong>Chấp nhận xác thực ủy quyền</strong> → quay lại cổng nhấn <strong>Nộp hồ sơ</strong>, tải Giấy biên nhận và theo dõi email thông báo tình trạng hồ sơ.
+      </p>
+      <img src="assets/img/dkkd-dia-chi-2026/b9-chuan-bi-xac-thuc.jpg" alt="Kiểm tra tích xanh, thông báo kiểm tra hợp lệ và bấm Chuẩn bị để gửi xác thực VNeID trước khi nộp" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px 16px; margin-top: 1.25rem; font-size: 0.9rem; line-height: 1.65; color: #334155;">
+        <strong>📌 Xem thêm &amp; Hỗ trợ:</strong><br>
+        • Tham khảo thêm: <a href="post.html?id=29" target="_blank" rel="noopener"><strong>Hướng dẫn thủ tục giải thể Doanh nghiệp online tại dangkyquamang.dkkd.gov.vn ↗</strong></a><br>
+        • Cần hỗ trợ xử lý lỗi CSDL dân cư, gia hạn Chữ ký số hoặc nộp hồ sơ ĐKDN? Liên hệ <strong>VinhND — Zalo: 0888 999 637</strong>.<br>
+        <span style="font-size: 0.84rem; color: #64748b;"><em>Nguồn video hướng dẫn thực tế: Phương Vũ (06/12/2026).</em></span>
+      </div>
+    `
+  },
+  {
     id: 93,
     tieuDe: "Hướng dẫn điều chỉnh mức đóng BHXH theo lương tối thiểu vùng từ 01/2027",
     chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
