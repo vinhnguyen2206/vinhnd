@@ -2352,6 +2352,88 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 93,
+    tieuDe: "Hướng dẫn điều chỉnh mức đóng BHXH theo lương tối thiểu vùng từ 01/2027",
+    chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+    tags: ["Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn"],
+    ngayDang: "29/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/dieu-chinh-luong-2027/cover-dieu-chinh-luong-2027.jpg",
+    tomTat: "Hướng dẫn nhanh 3 bước điều chỉnh tăng mức đóng BHXH theo lương tối thiểu vùng mới từ 01/01/2027 (Nghị định 399/2026/NĐ-CP) trực tiếp trên Cổng DVC BHXH (Thủ tục 600 — Chọn Tăng tiền lương / Phương án DC - Điều chỉnh lương).",
+    noiDungChiTiet: `
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.2rem;">
+        <p style="margin: 0 0 6px; font-weight: 800; color: var(--brand); font-size: 1rem;">📋 MỨC LƯƠNG TỐI THIỂU VÙNG TỪ 01/01/2027 (NGHỊ ĐỊNH 399/2026/NĐ-CP)</p>
+        <p style="margin: 0 0 10px; font-size: 0.93rem; line-height: 1.62;">
+          Từ ngày <strong>01/01/2027</strong>, doanh nghiệp có người lao động đang đóng BHXH thấp hơn mức lương tối thiểu vùng mới theo <strong>Nghị định 399/2026/NĐ-CP</strong> cần thực hiện hồ sơ điều chỉnh tăng tiền lương đóng BHXH trên Cổng Dịch vụ công BHXH (<a href="https://dichvucong.baohiemxahoi.gov.vn/#/index" target="_blank" rel="noopener"><code>dichvucong.baohiemxahoi.gov.vn</code></a>):
+        </p>
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.92rem; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);">
+          <thead>
+            <tr style="background: rgba(8, 127, 112, 0.14); color: #0f172a; text-align: left;">
+              <th style="padding: 9px 12px; border-bottom: 1px solid rgba(8, 127, 112, 0.25);">Vùng áp dụng</th>
+              <th style="padding: 9px 12px; border-bottom: 1px solid rgba(8, 127, 112, 0.25); text-align: right;">Mức lương tối thiểu tháng (từ 01/01/2027)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0;"><strong>Vùng I</strong></td>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #0f766e;">5.700.000đ</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0;"><strong>Vùng II</strong></td>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #0f766e;">5.080.000đ</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0;"><strong>Vùng III</strong></td>
+              <td style="padding: 8px 12px; border-bottom: 1px solid #e2e8f0; text-align: right; font-weight: 700; color: #0f766e;">4.450.000đ</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 12px;"><strong>Vùng IV</strong></td>
+              <td style="padding: 8px 12px; text-align: right; font-weight: 700; color: #0f766e;">4.040.000đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.32); border-radius: 12px; padding: 13px 16px; margin-bottom: 1.15rem; font-size: 0.91rem; line-height: 1.65;">
+        <strong>💡 Chuẩn bị trước khi thao tác:</strong> Máy tính cần cắm USB Token và đã cài ứng dụng nền ký số VSS theo <a href="post.html?id=26" target="_blank" rel="noopener"><strong>Hướng dẫn cài đặt ký số VSS ↗</strong></a>. Nếu muốn xem hướng dẫn đầy đủ cả các trường hợp Tăng/Giảm/Điều chỉnh, xem thêm <a href="post.html?id=80" target="_blank" rel="noopener"><strong>Bài nộp tờ khai Tăng, Giảm, Điều chỉnh trên DVC BHXH ↗</strong></a>.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.15rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh rõ nét: Bấm trực tiếp vào từng ảnh màn hình bên dưới để phóng to 100%!
+      </div>
+
+      <h3>3 bước điều chỉnh mức đóng BHXH trên Cổng Dịch vụ công BHXH</h3>
+
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        <strong>Bước 1 — Đăng nhập Cổng Dịch vụ công BHXH:</strong><br>
+        Truy cập <a href="https://dichvucong.baohiemxahoi.gov.vn/#/index" target="_blank" rel="noopener"><strong>https://dichvucong.baohiemxahoi.gov.vn/#/index ↗</strong></a> và đăng nhập bằng tài khoản <strong>Tổ chức / Đơn vị</strong> của doanh nghiệp.
+      </p>
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        <strong>Bước 2 — Chọn thủ tục Mã <code>600</code>:</strong><br>
+        Trên thanh menu trái, chọn <strong>Kê khai hồ sơ</strong> → chọn <strong>Danh sách thủ tục</strong> → tại dòng STT <code>1</code> (<strong><code>Báo tăng, báo giảm, điều chỉnh đóng BHXH, BHYT, BHTN, BHTNLĐ, BNN</code></strong> — Mã thủ tục <strong><code>600</code></strong>), bấm biểu tượng ở cột <strong>Kê khai</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dieu-chinh-luong-2027/b1-dang-nhap-dvc-bhxh.jpg" alt="Vào Kê khai hồ sơ, Danh sách thủ tục và chọn Thủ tục mã 600 trên Cổng DVC BHXH" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.9rem 0 0.55rem;">
+        <strong>Bước 3 — Chọn lao động tăng lương, chọn phương án <code>DC</code> &amp; bấm <code>KÊ KHAI</code>:</strong><br>
+        • Bấm <strong>Chọn lao động</strong> → tích chọn các nhân sự cần điều chỉnh mức lương từ 01/2027 → ở ô phân loại phía dưới chọn <strong><code>Tăng tiền lương</code></strong> → bấm <strong>Áp dụng</strong>:
+      </p>
+      <img src="assets/img/bhxh-vss/dieu-chinh-luong-2027/b2-chon-thu-tuc-600.jpg" alt="Chọn lao động và chọn phân loại Tăng tiền lương rồi bấm Áp dụng" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Tại bảng kê khai chi tiết, kiểm tra cột <em>(B) Phương án</em> đang là <strong><code>DC</code></strong> (<em>DC - Điều chỉnh lương</em>), nhập <strong>mức lương mới</strong> (tối thiểu bằng mức lương tối thiểu vùng 2027 tương ứng của doanh nghiệp) và điền thông tin từ tháng <code>01/2027</code> → kiểm tra lại số liệu và bấm <strong><code>KÊ KHAI</code></strong> (ký số USB Token) để nộp hồ sơ sang cơ quan BHXH:
+      </p>
+      <img src="assets/img/bhxh-vss/dieu-chinh-luong-2027/b3-chon-ld-tang-luong-dc-ke-khai.jpg" alt="Kiểm tra phương án DC Điều chỉnh lương, điền mức lương mới và bấm Kê khai để nộp hồ sơ" class="post-img-step">
+
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px 16px; margin-top: 1.25rem; font-size: 0.9rem; line-height: 1.65; color: #334155;">
+        <strong>📌 Lưu ý &amp; Giải pháp hỗ trợ:</strong><br>
+        • Doanh nghiệp có nhiều lao động hoặc muốn quản lý, nhắc hạn và nộp hồ sơ BHXH nhanh hơn bằng phần mềm chuyên dụng (Viettel vBHXH, EFY-eBHXH, VNPT-BHXH...) có thể tham khảo <a href="post.html?id=36" target="_blank" rel="noopener"><strong>Bảng báo giá Phần mềm BHXH điện tử ↗</strong></a> hoặc liên hệ <strong>Zalo: 0888 999 637</strong> để được hỗ trợ trực tiếp.<br>
+        <span style="font-size: 0.84rem; color: #64748b;"><em>Nguồn tham khảo thao tác &amp; hình ảnh thực tế: Admit Trần — Cộng đồng Kế toán.</em></span>
+      </div>
+    `
+  },
+  {
     id: 92,
     seriId: "dvc-gdt",
     seriOrder: 3,
