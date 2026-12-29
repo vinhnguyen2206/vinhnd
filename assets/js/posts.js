@@ -8669,10 +8669,25 @@ Trân trọng cảm ơn TCHQ</pre>
 
       <h3>I. Cài Plugin CKS & Đăng nhập Tài khoản Quản trị (Bước 1 – 3)</h3>
 
-      <h4>Bước 1: Truy cập cổng Hải quan, tải Plugin CKS & Chọn Đăng nhập</h4>
-      <p>Mở link <a href="https://dksd.customs.gov.vn/client/external" target="_blank" rel="noopener"><strong>dksd.customs.gov.vn/client/external</strong></a> ➔ Đầu tiên bấm tải và cài đặt <strong>Plugin CKS</strong> ở góc dưới, sau đó nhấn nút <strong>“Đăng nhập”</strong> <em>(Dành cho đơn vị: Bộ/Ban ngành/Doanh nghiệp...)</em>.</p>
+      <h4>Bước 1: Truy cập cổng Hải quan, tải &amp; mở Plugin CKS → Kiểm tra nhận Chứng thư số → Đăng nhập</h4>
+      <p>Mở link <a href="https://dksd.customs.gov.vn/client/external" target="_blank" rel="noopener"><strong>dksd.customs.gov.vn/client/external</strong></a> ➔ Đầu tiên bấm tải <strong>Plugin CKS</strong> ở góc dưới, sau đó thực hiện đủ 3 thao tác bên dưới trước khi bấm nút <strong>“Đăng nhập”</strong> <em>(Dành cho đơn vị: Bộ/Ban ngành/Doanh nghiệp...)</em>:</p>
       <img src="assets/img/hai-quan/step01.jpg" alt="Bước 1: Tải Plugin CKS và bấm Đăng nhập tại dksd.customs.gov.vn" class="post-img-step">
-      <p class="img-caption">Hình 1: Tải Plugin CKS cài đặt vào máy, sau đó bấm Đăng nhập</p>
+      <p class="img-caption">Hình 1a: Tải Plugin CKS tại cổng dksd.customs.gov.vn rồi sau đó mới bấm Đăng nhập</p>
+      <ul>
+        <li><strong>1.1. Tải về &amp; giải nén Plugin:</strong> Chuột phải vào tệp vừa tải (<code>eSign_v...zip</code>) ➔ chọn <strong>Extract to eSign_v...\</strong> để giải nén ra thư mục:</li>
+      </ul>
+      <img src="assets/img/hai-quan/step01-plugin-1-giai-nen.jpg" alt="Tải Plugin eSign về máy và chuột phải Extract giải nén" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Hình 1b: Tải tệp nén eSign về máy và giải nén</p>
+      <ul>
+        <li><strong>1.2. Mở thư mục <code>Esign</code> &amp; chạy file <code>CertCA</code>:</strong> Mở thư mục vừa giải nén ➔ vào thư mục con <strong><code>Esign</code></strong> ➔ bấm đúp mở ứng dụng <strong><code>CertCA</code></strong>:</li>
+      </ul>
+      <img src="assets/img/hai-quan/step01-plugin-2-mo-certca.png" alt="Vào thư mục Esign và bấm chạy ứng dụng CertCA" class="post-img-step" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Hình 1c: Vào thư mục Esign chọn mở ứng dụng CertCA</p>
+      <ul>
+        <li><strong>1.3. Kiểm tra Token Manager đã nhận Chứng thư số:</strong> Cắm sẵn USB Token vào máy tính. Cửa sổ <strong>Token Manager</strong> bật lên báo <strong>Trạng thái: <code>Đang mở kết nối</code></strong> và hiển thị đầy đủ <em>Tên chứng thư, Số serial, Ngày hiệu lực, Trạng thái: <code>Khả dụng</code></em> như hình dưới mới là cài đặt Plugin thành công (sau đó giữ nguyên cửa sổ chạy nền rồi quay lại web bấm <strong>Đăng nhập</strong>):</li>
+      </ul>
+      <img src="assets/img/hai-quan/step01-plugin-3-hien-thi-ok.png" alt="Token Manager hiển thị Đang mở kết nối và chứng thư số Khả dụng" class="post-img-step" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+      <p class="img-caption">Hình 1d: Phần mềm Token Manager hiển thị chứng thư số Khả dụng → cài đặt Plugin thành công</p>
 
       <h4>Bước 2: Đăng nhập bằng tài khoản Hải quan VNACCS</h4>
       <p>Nhập <strong>Tên đăng nhập</strong> và <strong>Mật khẩu</strong> tài khoản Quản trị Hải quan VNACCS của doanh nghiệp ➔ Nhấn <strong>“Đăng nhập”</strong>.</p>
