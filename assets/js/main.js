@@ -413,13 +413,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const urlParams = new URLSearchParams(window.location.search);
     const validCats = new Set(typeof CHUYEN_MUC_BAI_VIET !== "undefined" ? CHUYEN_MUC_BAI_VIET : ["Tất cả"]);
     const initialCatParam = urlParams.get("cat");
+    const initialSubParam = (urlParams.get("sub") || "").trim();
     let postCurrentCategory = (initialCatParam && validCats.has(initialCatParam)) ? initialCatParam : "Tất cả";
+    let postCurrentSubCategory = initialSubParam || "Tất cả";
     let postSearchQuery = (urlParams.get("q") || "").trim();
     let postSortMode = "default";
     let postCurrentPage = 1;
 
     const pillsContainer = document.getElementById("category-pills");
     const catSelect = document.getElementById("post-category-select");
+    const subtagBar = document.getElementById("post-subtag-bar");
     const postsContainer = document.getElementById("posts-container");
     const searchInput = document.getElementById("post-search-input");
     const postCountIndicator = document.getElementById("post-count-indicator");
@@ -434,12 +437,69 @@ document.addEventListener("DOMContentLoaded", () => {
       searchInput.value = postSearchQuery;
     }
 
+    const SUB_MENU_CONFIG = {
+      "Chứng từ TNCN": [
+        { label: "Quy định & Biểu mẫu chung", match: p => [61, 62, 66, 76].includes(p.id) },
+        { label: "Chứng từ MISA AMIS", match: p => [63, 64, 65].includes(p.id) },
+        { label: "Chứng từ Cyberbill", match: p => [67, 68].includes(p.id) },
+        { label: "Chứng từ M-Invoice", match: p => [69, 70, 71, 72, 73, 74, 75].includes(p.id) },
+        { label: "Chứng từ Viettel S-Invoice", match: p => [78].includes(p.id) }
+      ],
+      "Hải Quan": [
+        { label: "Đăng ký, Reset & Làm sạch (customs / dksd)", match: p => [47, 46, 45, 25, 44, 49].includes(p.id) },
+        { label: "Thanh toán ePayment 24/7 & User ID", match: p => [50, 51, 53].includes(p.id) },
+        { label: "Phần mềm ECUS5VNACCS Thái Sơn", match: p => [81, 82].includes(p.id) }
+      ],
+      "Chữ ký số & Kỹ thuật": [
+        { label: "Ký số file Excel, Word, PDF", match: p => [83, 84, 85, 86].includes(p.id) },
+        { label: "Cấp bù Chứng thư số (HILO, I-CA, VIN-CA)", match: p => [55, 56].includes(p.id) },
+        { label: "Sửa lỗi kỹ thuật & Ký số cổng DVC", match: p => [52, 21, 79].includes(p.id) }
+      ],
+      "Dịch vụ công quốc gia dichvucong.gov.vn": [
+        { label: "VNeID, Quyết toán TNCN & Người phụ thuộc", match: p => [22, 23, 21, 24, 7, 28].includes(p.id) },
+        { label: "Đăng ký thuế TT 90 & MST cho thuê BĐS", match: p => [30, 27].includes(p.id) }
+      ]
+    };
+
+    function sortCategoryItems(cat, items) {
+      const list = [...items];
+      if (cat === "Hải Quan" || cat === "Dịch vụ công quốc gia dichvucong.gov.vn" || cat === "Dịch vụ công Thuế dichvucong.gdt.gov.vn" || cat === "Chứng từ TNCN" || cat === "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn") {
+        list.sort((a, b) => (a.seriOrder || 999) - (b.seriOrder || 999) || a.id - b.id);
+      }
+      return list;
+    }
+
+    function getPostSubgroups(cat) {
+      const defs = SUB_MENU_CONFIG[cat];
+      if (!defs || !defs.length) return [];
+      const catItems = sortCategoryItems(cat, DANH_SACH_BAI_VIET.filter(p => postMatchesCategory(p, cat)));
+      const matchedIds = new Set();
+      const subgroups = defs.map(def => {
+        const subItems = catItems.filter(p => def.match(p));
+        subItems.forEach(p => matchedIds.add(p.id));
+        return { label: def.label, items: subItems };
+      }).filter(g => g.items.length > 0);
+      const rest = catItems.filter(p => !matchedIds.has(p.id));
+      if (rest.length > 0) {
+        subgroups.push({ label: "Hướng dẫn khác", items: rest });
+      }
+      return subgroups;
+    }
+
     function postMatchesCategory(post, cat) {
       if (cat === "Tất cả") return true;
       return post.chuDe === cat ||
         (Array.isArray(post.tags) && post.tags.includes(cat)) ||
         (cat === "Dịch vụ công quốc gia dichvucong.gov.vn" && post.seriId === "dvc-tncn") ||
         (cat === "Hải Quan" && post.seriId === "hai-quan");
+    }
+
+    function postMatchesSubCategory(post, cat, subCat) {
+      if (!subCat || subCat === "Tất cả") return true;
+      const subgroups = getPostSubgroups(cat);
+      const target = subgroups.find(g => g.label === subCat);
+      if (!target) return true;
+      return target.items.some(p => p.id === post.id);
     }
 
     function setActiveCategoryPill(cat) {
@@ -449,14 +509,71 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
 
-    function selectCategory(cat) {
+    function renderSubtagBar() {
+      if (!subtagBar) return;
+      const subgroups = getPostSubgroups(postCurrentCategory);
+      if (!subgroups.length) {
+        subtagBar.classList.remove("is-visible");
+        subtagBar.innerHTML = "";
+        return;
+      }
+      const totalCat = subgroups.reduce((acc, g) => acc + g.items.length, 0);
+      const validSubs = new Set(subgroups.map(g => g.label));
+      if (postCurrentSubCategory !== "Tất cả" && !validSubs.has(postCurrentSubCategory)) {
+        postCurrentSubCategory = "Tất cả";
+      }
+      const allBtn = `<button type="button" class="post-subtag-pill ${postCurrentSubCategory === "Tất cả" ? "is-active" : ""}" data-sub-cat="Tất cả"><span>Tất cả</span><span class="subtag-pill-count">${totalCat}</span></button>`;
+      const subBtns = subgroups.map(g =>
+        `<button type="button" class="post-subtag-pill ${postCurrentSubCategory === g.label ? "is-active" : ""}" data-sub-cat="${escapeHtmlText(g.label)}"><span>${escapeHtmlText(g.label)}</span><span class="subtag-pill-count">${g.items.length}</span></button>`
+      ).join("");
+      const resetBtn = postCurrentSubCategory !== "Tất cả"
+        ? `<button type="button" class="post-subtag-reset" id="post-subtag-reset-btn">✕ Xem toàn bộ ${escapeHtmlText(postCurrentCategory)}</button>`
+        : "";
+      subtagBar.innerHTML = `
+        <div class="post-subtag-head">
+          <span class="post-subtag-label">📂 ${escapeHtmlText(postCurrentCategory)} · Chọn nhanh nhóm con:</span>
+          ${resetBtn}
+        </div>
+        <div class="post-subtag-pills-wrap">${allBtn}${subBtns}</div>
+      `;
+      subtagBar.classList.add("is-visible");
+
+      subtagBar.querySelectorAll(".post-subtag-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectCategory(postCurrentCategory, btn.getAttribute("data-sub-cat") || "Tất cả");
+        });
+      });
+      document.getElementById("post-subtag-reset-btn")?.addEventListener("click", () => {
+        selectCategory(postCurrentCategory, "Tất cả");
+      });
+    }
+
+    function selectCategory(cat, subCat = "Tất cả", opts = {}) {
+      const syncTocExpand = opts.syncTocExpand !== false;
       postCurrentCategory = cat;
+      postCurrentSubCategory = subCat || "Tất cả";
       postCurrentPage = 1;
       setActiveCategoryPill(cat);
       if (catSelect) catSelect.value = cat;
       document.querySelectorAll("#library-toc-tree .toc-group-btn[data-filter-cat]").forEach(btn => {
-        btn.classList.toggle("is-active", btn.getAttribute("data-filter-cat") === cat);
+        const isCat = btn.getAttribute("data-filter-cat") === cat;
+        btn.classList.toggle("is-active", isCat);
+        if (syncTocExpand && isCat && postCurrentSubCategory !== "Tất cả") {
+          const grpKey = btn.getAttribute("data-toc-group");
+          btn.setAttribute("aria-expanded", "true");
+          document.getElementById("toc-sub-" + grpKey)?.classList.add("is-open");
+        }
       });
+      document.querySelectorAll("#library-toc-tree .toc-subgroup-btn").forEach(btn => {
+        const isSub = btn.getAttribute("data-parent-cat") === cat && btn.getAttribute("data-sub-cat") === postCurrentSubCategory;
+        btn.classList.toggle("is-active", isSub);
+        if (syncTocExpand && isSub) {
+          const subKey = btn.getAttribute("data-toc-subgroup");
+          btn.setAttribute("aria-expanded", "true");
+          document.getElementById("toc-sub-lvl2-" + subKey)?.classList.add("is-open");
+        }
+      });
+      renderSubtagBar();
       renderPosts();
     }
 
@@ -613,9 +730,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const filtered = DANH_SACH_BAI_VIET.filter(post => {
         const matchCat = postMatchesCategory(post, postCurrentCategory);
+        const matchSub = postMatchesSubCategory(post, postCurrentCategory, postCurrentSubCategory);
         const tagsList = Array.isArray(post.tags) ? post.tags : [post.chuDe];
         const matchSearch = matchesSearchVN([post.tieuDe, post.tomTat, post.chuDe, ...tagsList], postSearchQuery);
-        return matchCat && matchSearch;
+        return matchCat && matchSub && matchSearch;
       });
 
       if (postSortMode === "newest") {
@@ -789,11 +907,9 @@ document.addEventListener("DOMContentLoaded", () => {
       ];
 
       const tagGroups = (typeof CHUYEN_MUC_BAI_VIET !== "undefined" ? CHUYEN_MUC_BAI_VIET.slice(1) : []).map(tag => {
-        const items = DANH_SACH_BAI_VIET.filter(p => postMatchesCategory(p, tag));
-        if (tag === "Hải Quan" || tag === "Dịch vụ công quốc gia dichvucong.gov.vn" || tag === "Dịch vụ công Thuế dichvucong.gdt.gov.vn" || tag === "Chứng từ TNCN" || tag === "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn") {
-          items.sort((a, b) => (a.seriOrder || 999) - (b.seriOrder || 999) || a.id - b.id);
-        }
-        return { label: tag, filterCat: tag, items };
+        const items = sortCategoryItems(tag, DANH_SACH_BAI_VIET.filter(p => postMatchesCategory(p, tag)));
+        const subgroups = getPostSubgroups(tag);
+        return { label: tag, filterCat: tag, items, subgroups };
       });
 
       const swCategories = (typeof DANH_MUC_PHAN_MEM !== "undefined" && typeof DANH_SACH_PHAN_MEM !== "undefined")
@@ -806,12 +922,41 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const TOC_CHEVRON_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>`;
 
-      function buildGroupHtml(grp, idx, sectionKey) {
-        const itemsHtml = grp.items.map(item => `
+      function buildArticleLinksHtml(items) {
+        return items.map(item => `
           <li data-toc-text="${escapeHtmlText(normalizeSearchVN(item.tieuDe))}">
             <a href="p/${item.id}.html" target="_blank" rel="noopener" class="toc-sublink" title="${escapeHtmlText(item.tieuDe)}">${escapeHtmlText(item.tieuDe)}</a>
           </li>
         `).join("");
+      }
+
+      function buildGroupHtml(grp, idx, sectionKey) {
+        const hasSubgroups = Array.isArray(grp.subgroups) && grp.subgroups.length > 0;
+        const innerHtml = hasSubgroups
+          ? `<div class="toc-subgroups-wrap">
+              ${grp.subgroups.map((sg, sIdx) => {
+                const subKey = `${sectionKey}-${idx}-${sIdx}`;
+                return `
+                  <div class="toc-subgroup" data-subgroup-text="${escapeHtmlText(normalizeSearchVN(sg.label))}">
+                    <button type="button" class="toc-subgroup-btn" aria-expanded="false" data-toc-subgroup="${subKey}" data-parent-cat="${escapeHtmlText(grp.filterCat || "")}" data-sub-cat="${escapeHtmlText(sg.label)}">
+                      <span class="toc-sub-dot" aria-hidden="true"></span>
+                      <span class="toc-subgroup-label">${escapeHtmlText(sg.label)}</span>
+                      <span class="toc-group-right">
+                        <span class="toc-count">${sg.items.length}</span>
+                        <span class="toc-chevron">${TOC_CHEVRON_SVG}</span>
+                      </span>
+                    </button>
+                    <div class="toc-collapse" id="toc-sub-lvl2-${subKey}">
+                      <div class="toc-collapse-inner">
+                        <ul class="toc-sublist">${buildArticleLinksHtml(sg.items)}</ul>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>`
+          : `<ul class="toc-sublist">${buildArticleLinksHtml(grp.items)}</ul>`;
+
         const filterAttr = grp.filterCat ? `data-filter-cat="${escapeHtmlText(grp.filterCat)}"` : "";
         return `
           <div class="toc-group" data-group-text="${escapeHtmlText(normalizeSearchVN(grp.label))}">
@@ -824,7 +969,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </button>
             <div class="toc-collapse" id="toc-sub-${sectionKey}-${idx}">
               <div class="toc-collapse-inner">
-                <ul class="toc-sublist">${itemsHtml}</ul>
+                ${innerHtml}
               </div>
             </div>
           </div>
@@ -895,18 +1040,73 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       });
 
-      // Tag/Quote group expand/collapse (GitBook smooth slide + filter right panel for article tags)
+      // Tag/Quote group expand/collapse with Auto-Accordion (expanding 1 closes sibling groups)
       tocTreeEl.querySelectorAll(".toc-group-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           const grpKey = btn.getAttribute("data-toc-group");
           const sublistWrap = document.getElementById("toc-sub-" + grpKey);
-          const expanded = btn.getAttribute("aria-expanded") === "true";
-          btn.setAttribute("aria-expanded", String(!expanded));
-          sublistWrap?.classList.toggle("is-open", !expanded);
+          const nextExpanded = btn.getAttribute("aria-expanded") !== "true";
+
+          // Auto-Accordion: collapse sibling Level-1 groups in the same TOC section when opening
+          if (nextExpanded) {
+            const parentSection = btn.closest(".toc-section-groups");
+            parentSection?.querySelectorAll(":scope > .toc-group > .toc-group-btn").forEach(otherBtn => {
+              if (otherBtn === btn) return;
+              otherBtn.setAttribute("aria-expanded", "false");
+              const otherKey = otherBtn.getAttribute("data-toc-group");
+              const otherWrap = document.getElementById("toc-sub-" + otherKey);
+              otherWrap?.classList.remove("is-open");
+              otherWrap?.querySelectorAll(".toc-subgroup-btn").forEach(sgBtn => {
+                sgBtn.setAttribute("aria-expanded", "false");
+                const sgKey = sgBtn.getAttribute("data-toc-subgroup");
+                document.getElementById("toc-sub-lvl2-" + sgKey)?.classList.remove("is-open");
+              });
+            });
+          }
+
+          btn.setAttribute("aria-expanded", String(nextExpanded));
+          sublistWrap?.classList.toggle("is-open", nextExpanded);
+          if (!nextExpanded && sublistWrap) {
+            sublistWrap.querySelectorAll(".toc-subgroup-btn").forEach(sgBtn => {
+              sgBtn.setAttribute("aria-expanded", "false");
+              const sgKey = sgBtn.getAttribute("data-toc-subgroup");
+              document.getElementById("toc-sub-lvl2-" + sgKey)?.classList.remove("is-open");
+            });
+          }
 
           const filterCat = btn.getAttribute("data-filter-cat");
           if (filterCat) {
-            selectCategory(filterCat);
+            selectCategory(filterCat, "Tất cả", { syncTocExpand: false });
+          }
+        });
+      });
+
+      // Level-2 Subgroup expand/collapse with Auto-Accordion (expanding 1 closes sibling Level-2 items)
+      tocTreeEl.querySelectorAll(".toc-subgroup-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const subKey = btn.getAttribute("data-toc-subgroup");
+          const subWrap = document.getElementById("toc-sub-lvl2-" + subKey);
+          const nextExpanded = btn.getAttribute("aria-expanded") !== "true";
+
+          // Auto-Accordion: collapse sibling Level-2 subgroups inside the same parent Level-1 group
+          if (nextExpanded) {
+            const parentSubWrap = btn.closest(".toc-subgroups-wrap");
+            parentSubWrap?.querySelectorAll(":scope > .toc-subgroup > .toc-subgroup-btn").forEach(otherBtn => {
+              if (otherBtn === btn) return;
+              otherBtn.setAttribute("aria-expanded", "false");
+              const otherSubKey = otherBtn.getAttribute("data-toc-subgroup");
+              document.getElementById("toc-sub-lvl2-" + otherSubKey)?.classList.remove("is-open");
+            });
+          }
+
+          btn.setAttribute("aria-expanded", String(nextExpanded));
+          subWrap?.classList.toggle("is-open", nextExpanded);
+
+          const parentCat = btn.getAttribute("data-parent-cat");
+          const subCat = btn.getAttribute("data-sub-cat");
+          if (parentCat) {
+            selectCategory(parentCat, subCat || "Tất cả", { syncTocExpand: false });
           }
         });
       });
@@ -921,23 +1121,55 @@ document.addEventListener("DOMContentLoaded", () => {
           btn.setAttribute("aria-expanded", String(allExpanded));
           sublistWrap?.classList.toggle("is-open", allExpanded);
         });
+        tocTreeEl.querySelectorAll(".toc-subgroup-btn").forEach(btn => {
+          const subKey = btn.getAttribute("data-toc-subgroup");
+          const subWrap = document.getElementById("toc-sub-lvl2-" + subKey);
+          btn.setAttribute("aria-expanded", String(allExpanded));
+          subWrap?.classList.toggle("is-open", allExpanded);
+        });
         tocToggleAllEl.textContent = allExpanded ? "Thu gọn hết" : "Mở rộng hết";
       });
       if (tocToggleAllEl) tocToggleAllEl.textContent = "Mở rộng hết";
 
-      // Quick filter inside Left TOC
+      // Quick filter inside Left TOC (Level 1 + Level 2 + Level 3 articles)
       tocSearchEl?.addEventListener("input", (e) => {
         const q = normalizeSearchVN(e.target.value.trim());
         tocTreeEl.querySelectorAll(".toc-group").forEach(grpEl => {
           const btn = grpEl.querySelector(".toc-group-btn");
           const sublistWrap = grpEl.querySelector(".toc-collapse");
           const grpMatches = q && (grpEl.getAttribute("data-group-text") || "").includes(q);
+          const subGroups = grpEl.querySelectorAll(".toc-subgroup");
           let visibleCount = 0;
-          grpEl.querySelectorAll("li").forEach(li => {
-            const match = !q || grpMatches || (li.getAttribute("data-toc-text") || "").includes(q);
-            li.style.display = match ? "" : "none";
-            if (match) visibleCount++;
-          });
+
+          if (subGroups.length > 0) {
+            subGroups.forEach(sgEl => {
+              const sgBtn = sgEl.querySelector(".toc-subgroup-btn");
+              const sgWrap = sgEl.querySelector(".toc-collapse");
+              const sgMatches = q && ((sgEl.getAttribute("data-subgroup-text") || "").includes(q) || grpMatches);
+              let sgVisible = 0;
+              sgEl.querySelectorAll("li").forEach(li => {
+                const match = !q || sgMatches || (li.getAttribute("data-toc-text") || "").includes(q);
+                li.style.display = match ? "" : "none";
+                if (match) sgVisible++;
+              });
+              sgEl.style.display = sgVisible > 0 ? "" : "none";
+              visibleCount += sgVisible;
+              if (q && sgVisible > 0) {
+                sgBtn?.setAttribute("aria-expanded", "true");
+                sgWrap?.classList.add("is-open");
+              } else if (!q) {
+                sgBtn?.setAttribute("aria-expanded", "false");
+                sgWrap?.classList.remove("is-open");
+              }
+            });
+          } else {
+            grpEl.querySelectorAll("li").forEach(li => {
+              const match = !q || grpMatches || (li.getAttribute("data-toc-text") || "").includes(q);
+              li.style.display = match ? "" : "none";
+              if (match) visibleCount++;
+            });
+          }
+
           grpEl.style.display = visibleCount > 0 ? "" : "none";
           if (q && visibleCount > 0) {
             btn?.setAttribute("aria-expanded", "true");
@@ -951,9 +1183,250 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Initial Render
+    if (document.getElementById("library-toc-tree")) {
+      window.__vinhndSelectCategory = selectCategory;
+    }
     syncQuickChips();
-    renderPosts();
+    if (postCurrentCategory !== "Tất cả") {
+      selectCategory(postCurrentCategory, postCurrentSubCategory);
+    } else {
+      renderSubtagBar();
+      renderPosts();
+    }
   }
+
+  // 5.3. 2-Column Articles Mega Menu on Top Header ("📚 Bài Viết ▾")
+  (function initArticlesMegaMenu() {
+    const hdrActions = document.querySelector(".hdr-actions");
+    if (!hdrActions || document.getElementById("articles-mega-dropdown")) return;
+    const rawLink = Array.from(hdrActions.children).find(
+      el => el.tagName === "A" && (el.getAttribute("href") || "").endsWith("bai-viet.html")
+    );
+    if (!rawLink) return;
+
+    const baseHref = rawLink.getAttribute("href") || "bai-viet.html";
+    const prefix = baseHref.startsWith("../") ? "../" : "";
+    const esc = str => String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+
+    const FALLBACK_CATS = [
+      { label: "Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn", count: 1, sub: [] },
+      { label: "Dịch vụ công quốc gia dichvucong.gov.vn", count: 8, sub: [
+        { label: "VNeID, Quyết toán TNCN & Người phụ thuộc", count: 6 },
+        { label: "Đăng ký thuế TT 90 & MST cho thuê BĐS", count: 2 }
+      ]},
+      { label: "Dịch vụ công Thuế dichvucong.gdt.gov.vn", count: 4, sub: [] },
+      { label: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn", count: 4, sub: [] },
+      { label: "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn", count: 5, sub: [] },
+      { label: "Hóa đơn điện tử", count: 1, sub: [] },
+      { label: "Chứng từ TNCN", count: 17, sub: [
+        { label: "Quy định & Biểu mẫu chung", count: 4 },
+        { label: "Chứng từ MISA AMIS", count: 3 },
+        { label: "Chứng từ Cyberbill", count: 2 },
+        { label: "Chứng từ M-Invoice", count: 7 },
+        { label: "Chứng từ Viettel S-Invoice", count: 1 }
+      ]},
+      { label: "Hải Quan", count: 11, sub: [
+        { label: "Đăng ký, Reset & Làm sạch (customs / dksd)", count: 6 },
+        { label: "Thanh toán ePayment 24/7 & User ID", count: 3 },
+        { label: "Phần mềm ECUS5VNACCS Thái Sơn", count: 2 }
+      ]},
+      { label: "Etax Mobile", count: 1, sub: [] },
+      { label: "Phần mềm vnpt-bhxh", count: 1, sub: [] },
+      { label: "Chữ ký số & Kỹ thuật", count: 9, sub: [
+        { label: "Ký số file Excel, Word, PDF", count: 4 },
+        { label: "Cấp bù Chứng thư số (HILO, I-CA, VIN-CA)", count: 2 },
+        { label: "Sửa lỗi kỹ thuật & Ký số cổng DVC", count: 3 }
+      ]}
+    ];
+
+    const SUB_DEFS = {
+      "Chứng từ TNCN": [
+        { label: "Quy định & Biểu mẫu chung", ids: [61, 62, 66, 76] },
+        { label: "Chứng từ MISA AMIS", ids: [63, 64, 65] },
+        { label: "Chứng từ Cyberbill", ids: [67, 68] },
+        { label: "Chứng từ M-Invoice", ids: [69, 70, 71, 72, 73, 74, 75] },
+        { label: "Chứng từ Viettel S-Invoice", ids: [78] }
+      ],
+      "Hải Quan": [
+        { label: "Đăng ký, Reset & Làm sạch (customs / dksd)", ids: [47, 46, 45, 25, 44, 49] },
+        { label: "Thanh toán ePayment 24/7 & User ID", ids: [50, 51, 53] },
+        { label: "Phần mềm ECUS5VNACCS Thái Sơn", ids: [81, 82] }
+      ],
+      "Chữ ký số & Kỹ thuật": [
+        { label: "Ký số file Excel, Word, PDF", ids: [83, 84, 85, 86] },
+        { label: "Cấp bù Chứng thư số (HILO, I-CA, VIN-CA)", ids: [55, 56] },
+        { label: "Sửa lỗi kỹ thuật & Ký số cổng DVC", ids: [52, 21, 79] }
+      ],
+      "Dịch vụ công quốc gia dichvucong.gov.vn": [
+        { label: "VNeID, Quyết toán TNCN & Người phụ thuộc", ids: [22, 23, 21, 24, 7, 28] },
+        { label: "Đăng ký thuế TT 90 & MST cho thuê BĐS", ids: [30, 27] }
+      ]
+    };
+
+    function getCatIcon(cat) {
+      if (cat.includes("Hải Quan")) return "🚢";
+      if (cat.includes("Kho bạc")) return "🏦";
+      if (cat.includes("Đăng ký kinh doanh")) return "🏢";
+      if (cat.toLowerCase().includes("bhxh")) return "🛡️";
+      if (cat.includes("dichvucong")) return "🌐";
+      if (cat.includes("Chứng từ")) return "🧾";
+      if (cat.includes("Etax")) return "📱";
+      if (cat.includes("Hóa đơn")) return "🧾";
+      return "🔑";
+    }
+
+    const hasLivePosts = typeof CHUYEN_MUC_BAI_VIET !== "undefined" && typeof DANH_SACH_BAI_VIET !== "undefined";
+    const categories = hasLivePosts
+      ? CHUYEN_MUC_BAI_VIET.slice(1).map(cat => {
+          const items = DANH_SACH_BAI_VIET.filter(p =>
+            p.chuDe === cat ||
+            (Array.isArray(p.tags) && p.tags.includes(cat)) ||
+            (cat === "Dịch vụ công quốc gia dichvucong.gov.vn" && p.seriId === "dvc-tncn") ||
+            (cat === "Hải Quan" && p.seriId === "hai-quan")
+          );
+          if (cat === "Hải Quan" || cat === "Dịch vụ công quốc gia dichvucong.gov.vn" || cat === "Dịch vụ công Thuế dichvucong.gdt.gov.vn" || cat === "Chứng từ TNCN" || cat === "Dịch vụ công Kho bạc nhà nước dvc.vst.mof.gov.vn") {
+            items.sort((a, b) => (a.seriOrder || 999) - (b.seriOrder || 999) || a.id - b.id);
+          }
+          const defs = SUB_DEFS[cat];
+          let sub = [];
+          if (defs) {
+            const matched = new Set();
+            sub = defs.map(d => {
+              const sItems = items.filter(p => d.ids.includes(p.id));
+              sItems.forEach(p => matched.add(p.id));
+              return { label: d.label, count: sItems.length, items: sItems };
+            }).filter(s => s.count > 0);
+            const rest = items.filter(p => !matched.has(p.id));
+            if (rest.length) sub.push({ label: "Hướng dẫn khác", count: rest.length, items: rest });
+          }
+          return { label: cat, count: items.length, sub, items };
+        })
+      : FALLBACK_CATS.map(c => ({ ...c, items: [] }));
+
+    const totalPostsCount = hasLivePosts ? DANH_SACH_BAI_VIET.length : 60;
+    const defaultActiveCat = categories.find(c => c.label === "Chứng từ TNCN")?.label || categories[0]?.label || "";
+
+    const wrapper = document.createElement("div");
+    wrapper.className = "hdr-dropdown";
+    wrapper.id = "articles-mega-dropdown";
+
+    const btnClone = rawLink.cloneNode(true);
+    btnClone.classList.add("hdr-dropdown-btn");
+    btnClone.setAttribute("aria-expanded", "false");
+    const spanEl = btnClone.querySelector("span");
+    if (spanEl) spanEl.textContent = "📚 Bài Viết ▾";
+
+    const menuEl = document.createElement("div");
+    menuEl.className = "hdr-dropdown-menu hdr-mega-menu";
+    menuEl.id = "articles-mega-menu";
+
+    const leftRowsHtml = categories.map(c => `
+      <a href="${baseHref}?cat=${encodeURIComponent(c.label)}" class="hdr-mega-cat ${c.label === defaultActiveCat ? "is-active" : ""}" data-mega-cat="${esc(c.label)}">
+        <span class="hdr-mega-cat-main"><span>${getCatIcon(c.label)}</span><span>${esc(c.label)}</span></span>
+        <span class="hdr-mega-cat-meta">
+          <span class="hdr-mega-cat-count">${c.count}</span>
+          <span class="hdr-mega-cat-arrow">${c.sub.length ? "›" : ""}</span>
+        </span>
+      </a>
+    `).join("");
+
+    menuEl.innerHTML = `
+      <div class="hdr-dropdown-header">
+        <span>📚 Danh Mục Bài Viết 2 Cấp (${totalPostsCount} bài)</span>
+        <a href="${baseHref}" class="hdr-dropdown-link-all">Xem tất cả (${totalPostsCount}) →</a>
+      </div>
+      <div class="hdr-mega-grid">
+        <div class="hdr-mega-col-left">${leftRowsHtml}</div>
+        <div class="hdr-mega-col-right" id="hdr-mega-right"></div>
+      </div>
+      <div class="hdr-mega-footer">
+        <div class="hdr-mega-seri-links">
+          <a href="${prefix}seri-ctkt-tncn.html" class="hdr-mega-seri-pill">🧾 Seri CTKT TNCN</a>
+          <a href="${prefix}seri-dvc-gdt.html" class="hdr-mega-seri-pill">🏛️ Seri DVC Thuế</a>
+          <a href="${prefix}seri-hai-quan.html" class="hdr-mega-seri-pill">🚢 Seri Hải Quan</a>
+          <a href="${prefix}seri-dvc-tncn.html" class="hdr-mega-seri-pill">📂 Seri DVCQG TNCN</a>
+        </div>
+      </div>
+    `;
+
+    wrapper.appendChild(btnClone);
+    wrapper.appendChild(menuEl);
+    rawLink.replaceWith(wrapper);
+
+    const rightPane = menuEl.querySelector("#hdr-mega-right");
+    function renderMegaRight(catLabel) {
+      const catObj = categories.find(c => c.label === catLabel) || categories[0];
+      if (!catObj || !rightPane) return;
+      menuEl.querySelectorAll(".hdr-mega-cat").forEach(el => {
+        el.classList.toggle("is-active", el.getAttribute("data-mega-cat") === catObj.label);
+      });
+
+      const subHtml = catObj.sub.length
+        ? `<div class="hdr-mega-subcards">
+            ${catObj.sub.map(sg => `
+              <a href="${baseHref}?cat=${encodeURIComponent(catObj.label)}&sub=${encodeURIComponent(sg.label)}" class="hdr-mega-subcard" data-mega-filter-cat="${esc(catObj.label)}" data-mega-filter-sub="${esc(sg.label)}">
+                <span class="hdr-mega-subcard-name">${esc(sg.label)}</span>
+                <span class="hdr-mega-subcard-count">${sg.count} bài viết →</span>
+              </a>
+            `).join("")}
+          </div>`
+        : "";
+
+      const quickPosts = catObj.items.slice(0, catObj.sub.length ? 4 : 8);
+      const postsHtml = quickPosts.length
+        ? `<div class="hdr-mega-posts-label">${catObj.sub.length ? "Bài viết nổi bật trong chuyên mục" : "Danh sách bài viết"}</div>
+           <div class="hdr-mega-posts-list">
+             ${quickPosts.map(p => `
+               <a href="${prefix}p/${p.id}.html" target="_blank" rel="noopener" class="hdr-mega-postlink">
+                 <span>📄</span>
+                 <span>${esc(p.tieuDe)}</span>
+               </a>
+             `).join("")}
+           </div>`
+        : `<p style="font-size:0.79rem; color:#94a3b8; margin:4px 0 0;">Bấm “Xem chuyên mục (${catObj.count})” để mở danh sách bài viết chi tiết.</p>`;
+
+      rightPane.innerHTML = `
+        <div class="hdr-mega-right-head">
+          <span class="hdr-mega-right-title">${getCatIcon(catObj.label)} ${esc(catObj.label)}</span>
+          <a href="${baseHref}?cat=${encodeURIComponent(catObj.label)}" class="hdr-mega-right-all" data-mega-filter-cat="${esc(catObj.label)}" data-mega-filter-sub="Tất cả">Xem tất cả (${catObj.count}) →</a>
+        </div>
+        ${subHtml}
+        ${postsHtml}
+      `;
+
+      // Bind instant SPA filter when already on bai-viet.html
+      if (typeof window.__vinhndSelectCategory === "function") {
+        rightPane.querySelectorAll("[data-mega-filter-cat]").forEach(link => {
+          link.addEventListener("click", (ev) => {
+            ev.preventDefault();
+            const fCat = link.getAttribute("data-mega-filter-cat");
+            const fSub = link.getAttribute("data-mega-filter-sub") || "Tất cả";
+            window.__vinhndSelectCategory(fCat, fSub);
+            wrapper.classList.remove("open");
+          });
+        });
+      }
+    }
+
+    renderMegaRight(defaultActiveCat);
+
+    menuEl.querySelectorAll(".hdr-mega-cat").forEach(el => {
+      const cat = el.getAttribute("data-mega-cat");
+      el.addEventListener("mouseenter", () => renderMegaRight(cat));
+      el.addEventListener("focus", () => renderMegaRight(cat));
+      if (typeof window.__vinhndSelectCategory === "function") {
+        el.addEventListener("click", (ev) => {
+          ev.preventDefault();
+          window.__vinhndSelectCategory(cat, "Tất cả");
+          wrapper.classList.remove("open");
+        });
+      }
+    });
+  })();
 
   // 6. Dynamic Software & Driver Library (Compact List View & Sorted A-Z)
   if (typeof DANH_SACH_PHAN_MEM !== "undefined") {
