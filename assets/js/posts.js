@@ -2352,6 +2352,102 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 96,
+    tieuDe: "Hướng dẫn nộp online thủ tục Chấm dứt hiệu lực MST của HKD / CNKD theo Thông tư 90/2026/TT-BTC trên dichvucong.gdt.gov.vn",
+    chuDe: "Dịch vụ công Thuế dichvucong.gdt.gov.vn",
+    tags: ["Dịch vụ công Thuế dichvucong.gdt.gov.vn"],
+    ngayDang: "29/12/2026",
+    tacGia: "VinhND (Nguồn: Phương Vũ)",
+    anh: "assets/img/dvc-gdt/24-dkt-tt90/cover-cham-dut-mst-24dkt-tt90.jpg",
+    tomTat: "Hướng dẫn chi tiết 5 bước nộp online Văn bản đề nghị chấm dứt hiệu lực mã số thuế Mẫu 24/ĐKT (Thông tư 90/2026/TT-BTC, mã thủ tục 1.007607) cho Hộ kinh doanh & Cá nhân kinh doanh trên dichvucong.gdt.gov.vn bằng VNeID và OTP Email.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(8, 127, 112, 0.1) 0%, rgba(2, 132, 199, 0.08) 100%); border: 1.5px solid rgba(8, 127, 112, 0.35); border-left: 4px solid var(--brand); border-radius: 12px; padding: 15px 18px; margin-bottom: 1.15rem;">
+        <p style="margin: 0 0 8px; font-weight: 800; color: var(--brand); font-size: 1rem;">🔄 ĐIỂM MỚI QUAN TRỌNG THEO THÔNG TƯ 90/2026/TT-BTC</p>
+        <p style="margin: 0 0 10px; font-size: 0.92rem; line-height: 1.65;">
+          Trước đây, thủ tục chấm dứt hiệu lực MST dùng mẫu <strong><code>24/ĐK-TCT</code></strong> (Thông tư <code>86/2024/TT-BTC</code>). Hiện nay theo <strong>Thông tư <code>90/2026/TT-BTC</code></strong> (ban hành ngày <code>30/06/2026</code>), Hộ kinh doanh (HKD) và Cá nhân kinh doanh (CNKD) sử dụng mẫu mới <strong><code>24/ĐKT</code></strong> trên cổng <a href="https://dichvucong.gdt.gov.vn/tthc/homelogin" target="_blank" rel="noopener"><strong>https://dichvucong.gdt.gov.vn/ ↗</strong></a> (mã thủ tục <strong><code>1.007607</code></strong>).
+        </p>
+        <div style="background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(8, 127, 112, 0.22); border-radius: 8px; padding: 10px 14px; font-size: 0.89rem; line-height: 1.7;">
+          <strong>📌 Mục lục thao tác:</strong><br>
+          <a href="#cdhl-dieu-kien">Điều kiện trước khi nộp</a> ·
+          <a href="#cdhl-buoc-1">1. Đăng nhập VNeID (Cá nhân)</a> ·
+          <a href="#cdhl-buoc-2">2. Chọn 24/ĐKT &amp; Mã 1.007607</a> ·
+          <a href="#cdhl-buoc-3">3. Chọn Lý do &amp; Nơi lưu trữ</a> ·
+          <a href="#cdhl-buoc-4">4. Kiểm tra Mẫu 24/ĐKT &amp; Captcha</a> ·
+          <a href="#cdhl-buoc-5">5. Nhập OTP Email &amp; Bước hủy ĐKKD</a>
+        </div>
+      </div>
+
+      <div id="cdhl-dieu-kien" style="background: rgba(245, 158, 11, 0.1); border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 10px; margin-bottom: 1.15rem; font-size: 0.92rem; line-height: 1.65;">
+        <strong>⚠️ Điều kiện cần làm trước khi gửi hồ sơ:</strong>
+        <br>• Đã <strong>chốt các nghĩa vụ thuế, nộp đầy đủ báo cáo thuế và không còn nợ thuế</strong> với Cơ quan Thuế quản lý.
+        <br>• Chủ hộ kinh doanh / Cá nhân kinh doanh có tài khoản <strong>VNeID mức độ 2</strong> và email còn sử dụng được để nhận <strong>mã OTP</strong>.
+      </div>
+
+      <div style="background: rgba(8, 127, 112, 0.08); border: 1px solid rgba(8, 127, 112, 0.25); border-radius: 10px; padding: 10px 14px; margin-bottom: 1.2rem; font-size: 0.88rem; color: var(--brand-dark); font-weight: 700;">
+        🔍 Mẹo xem ảnh nét căng: Bấm trực tiếp vào từng ảnh chụp màn hình bên dưới để phóng to 100%!
+      </div>
+
+      <h3 id="cdhl-buoc-1">Bước 1: Đăng nhập dichvucong.gdt.gov.vn bằng VNeID (Đối tượng Cá nhân)</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Truy cập <a href="https://dichvucong.gdt.gov.vn/tthc/homelogin" target="_blank" rel="noopener"><strong>https://dichvucong.gdt.gov.vn/tthc/homelogin ↗</strong></a> → chọn <strong>Đăng nhập bằng tài khoản Định danh điện tử</strong> → tại mục <em>Đối tượng đăng nhập</em> chọn <strong>Cá nhân</strong> (dùng VNeID của chủ HKD / CNKD):
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b1-dang-nhap-dvc-gdt-vneid.jpg" alt="Truy cập dichvucong.gdt.gov.vn và chọn Đăng nhập bằng tài khoản Định danh điện tử" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Nhập số CCCD &amp; mật khẩu VNeID (hoặc quét QR trên app VNeID) → nhập mã xác nhận gửi về ứng dụng VNeID / tin nhắn SMS → bấm <strong>Xác nhận</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b2-xac-nhan-vneid.jpg" alt="Nhập mã xác nhận gửi về VNeID hoặc SMS rồi bấm Xác nhận" class="post-img-step">
+
+      <h3 id="cdhl-buoc-2">Bước 2: Chọn Mẫu 24/ĐKT (TT90/2026) &amp; Thủ tục mã 1.007607</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Trên thanh menu chọn tab <strong>THỦ TỤC HÀNH CHÍNH</strong> → bấm vào ô <em>Tờ khai</em>, gõ <code>24/</code> và chọn đúng dòng <strong><code>24/ĐKT - Văn bản đề nghị chấm dứt hiệu lực mã số thuế (TT90/2026)</code></strong> → bấm <strong>Tìm kiếm</strong>.<br>
+        Tại kết quả dòng thủ tục mã <strong><code>1.007607</code></strong> (<em>Chấm dứt hiệu lực mã số thuế</em>), bấm biểu tượng ở cột <strong>Nộp hồ sơ</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b3-chon-24dkt-tt90-tim-kiem.jpg" alt="Chọn tờ khai 24/ĐKT TT90/2026, bấm Tìm kiếm và bấm Nộp hồ sơ dòng mã 1.007607" class="post-img-step">
+
+      <h3 id="cdhl-buoc-3">Bước 3: Chọn Lý do chấm dứt hiệu lực MST &amp; Nơi lưu trữ tài liệu</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Hệ thống tự điền sẵn <em>Tên người nộp thuế, Mã số thuế, Địa chỉ trụ sở</em>. Bạn chọn tiếp 2 mục sau:
+        <br>1. <strong>Lý do chấm dứt hiệu lực mã số thuế:</strong>
+        <br>&nbsp;&nbsp;&nbsp;• Chọn <strong><em>“Là tổ chức khác, hộ kinh doanh, cá nhân kinh doanh chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế”</em></strong> (trường hợp HKD/CNKD thông thường xin chấm dứt hoạt động); hoặc
+        <br>&nbsp;&nbsp;&nbsp;• Chọn <em>“Người nộp thuế không hoạt động tại địa chỉ đã đăng ký và có hồ sơ chấm dứt hiệu lực MST”</em> (nếu đúng trường hợp tương ứng).
+        <br>2. <strong>Nơi lưu trữ tài liệu kế toán:</strong> Tích <em>Theo địa chỉ trụ sở</em> (hoặc <em>Khác địa chỉ trụ sở</em> / <em>Không thực hiện chế độ kế toán theo quy định</em>) → bấm <strong>Tiếp tục</strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b4-ly-do-noi-luu-tru.jpg" alt="Chọn Lý do chấm dứt hiệu lực MST, Nơi lưu trữ tài liệu kế toán và bấm Tiếp tục" class="post-img-step">
+
+      <h3 id="cdhl-buoc-4">Bước 4: Kiểm tra Mẫu 24/ĐKT (TT 90/2026) &amp; Nhập Mã captcha</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        • Hệ thống tự xuất bản xem trước đúng <strong><code>Mẫu số: 24/ĐKT</code></strong> (<em>Kèm theo Thông tư số 90/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính</em>). Rà soát lại tên NNT, MST, địa chỉ, lý do và Cơ quan Thuế tiếp nhận (nếu sai bấm <em>Quay lại</em> sửa):
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b5-kiem-tra-mau-24dkt-tt90.jpg" alt="Kiểm tra đúng Mẫu số 24/ĐKT ban hành kèm Thông tư 90/2026/TT-BTC" class="post-img-step">
+
+      <p style="line-height: 1.7; margin: 0.85rem 0 0.55rem;">
+        • Kéo xuống cuối tờ khai, nhập chính xác <strong>Mã captcha</strong> → bấm <strong><code>Nộp tờ khai</code></strong>:
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b6-nhap-captcha-nop-to-khai.jpg" alt="Nhập mã captcha và bấm Nộp tờ khai" class="post-img-step">
+
+      <h3 id="cdhl-buoc-5">Bước 5: Nhập mã OTP Email hoàn tất &amp; Lưu ý hủy Giấy phép HKD</h3>
+      <p style="line-height: 1.7; margin-bottom: 0.55rem;">
+        Hệ thống gửi <strong>mã OTP về địa chỉ Email</strong> (hiệu lực <code>120s</code>). Bạn mở email lấy mã, nhập vào ô <em>Nhập mã xác nhận</em> rồi bấm <strong><code>Nộp hồ sơ</code></strong> để gửi thành công đến Cơ quan Thuế:
+      </p>
+      <img src="assets/img/dvc-gdt/24-dkt-tt90/b7-nhap-otp-email-nop-ho-so.jpg" alt="Nhập mã OTP gửi về Email và bấm Nộp hồ sơ hoàn tất" class="post-img-step">
+
+      <div style="background: rgba(220, 38, 38, 0.08); border-left: 4px solid #dc2626; padding: 13px 16px; border-radius: 10px; margin: 1.2rem 0; font-size: 0.92rem; line-height: 1.65;">
+        <strong>📌 LƯU Ý BẮT BUỘC SAU KHI NỘP MẪU 24/ĐKT (ĐỐI VỚI HỘ KINH DOANH):</strong>
+        <br>• Chờ Cơ quan Thuế kiểm tra nghĩa vụ thuế và ban hành <strong>Thông báo đã hoàn tất toàn bộ nghĩa vụ thuế / chấm dứt hiệu lực MST</strong>.
+        <br>• Sau khi có thông báo của Thuế, <strong>Hộ kinh doanh bắt buộc phải nộp thêm <em>Thông báo chấm dứt hoạt động</em> tại Cơ quan đăng ký kinh doanh cấp xã/phường</strong> (bước hủy Giấy chứng nhận ĐKHKD — có thể nộp trực tiếp hoặc trực tuyến) mới hoàn tất đóng hộ kinh doanh!
+      </div>
+
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px 16px; margin-top: 1.15rem; font-size: 0.9rem; line-height: 1.65; color: #334155;">
+        <strong>📎 Xem thêm:</strong><br>
+        • <a href="post.html?id=30" target="_blank" rel="noopener"><strong>Hướng dẫn nộp hồ sơ Đăng ký thuế theo Thông tư 90/2026/TT-BTC trên DVCQG ↗</strong></a><br>
+        • <a href="post.html?id=48" target="_blank" rel="noopener"><strong>Hướng dẫn tra cứu &amp; tải Thông báo nghĩa vụ thuế 01/NVT trên dichvucong.gdt.gov.vn ↗</strong></a><br>
+        • Cần hỗ trợ rà soát nợ thuế, nộp Mẫu <code>24/ĐKT</code> hoặc thủ tục ĐKDN/HKD? Liên hệ <strong>VinhND — Zalo: 0888 999 637</strong>.<br>
+        <span style="font-size: 0.84rem; color: #64748b;"><em>Nguồn video hướng dẫn thực tế: Phương Vũ (26/12/2026).</em></span>
+      </div>
+    `
+  },
+  {
     id: 95,
     tieuDe: "Hướng dẫn đăng ký thủ tục Tạm ngừng kinh doanh trên Cổng ĐKDN quốc gia (dangkyquamang.dkkd.gov.vn)",
     chuDe: "Đăng ký kinh doanh dangkyquamang.dkkd.gov.vn",
