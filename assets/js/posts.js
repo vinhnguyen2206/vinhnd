@@ -2352,6 +2352,56 @@ const DANH_SACH_BAO_GIA_CTKT = [
 // ================= THƯ VIỆN BÀI VIẾT HƯỚNG DẪN NGHIỆP VỤ =================
 const DANH_SACH_BAI_VIET = [
   {
+    id: 97,
+    tieuDe: "Tiện ích Tra cứu Địa bàn Sáp nhập Tỉnh/Xã & Cơ quan BHXH Trước Sáp Nhập (63 ↔ 34 Tỉnh/TP)",
+    chuDe: "Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn",
+    tags: ["Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn"],
+    ngayDang: "30/12/2026",
+    tacGia: "VinhND",
+    anh: "assets/img/bhxh-vss/cover-tra-cuu-sap-nhap-bhxh.jpg",
+    tomTat: "Công cụ tra cứu offline toàn bộ 63 Tỉnh/TP cũ ↔ 34 Tỉnh/TP mới, hỗ trợ tra xuôi, tra ngược, tự cắt chuỗi địa chỉ và gợi ý chính xác Tỉnh thành & Cơ quan BHXH trước sáp nhập để tra mã đơn vị tại baohiemxahoi.gov.vn.",
+    noiDungChiTiet: `
+      <div style="background: linear-gradient(135deg, rgba(8, 127, 112, 0.08) 0%, rgba(2, 132, 199, 0.06) 100%); border: 1px solid rgba(8, 127, 112, 0.3); border-left: 4px solid var(--brand); border-radius: 12px; padding: 16px 18px; margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-weight: 400;">
+        <div style="flex: 1; min-width: 240px;">
+          <p style="margin: 0 0 6px; font-weight: 600; color: var(--brand); font-size: 1rem;">Tiện ích Tra cứu Địa bàn Sáp nhập &amp; Cơ quan BHXH (63 ↔ 34 Tỉnh/TP)</p>
+          <p style="margin: 0; font-size: 0.92rem; line-height: 1.65; color: #334155;">
+            Dữ liệu lưu sẵn trên web gồm 63 Tỉnh/TP cũ, 34 Tỉnh/TP mới, 700 Cơ quan BHXH, 10.936 Xã/Phường cũ và 3.321 Xã/Phường mới. Hỗ trợ Tự cắt địa chỉ, Tra xuôi &amp; Tra ngược toàn quốc.
+          </p>
+        </div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="tra-cuu-sap-nhap-bhxh.html" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 8px; background: var(--brand); color: #ffffff; font-weight: 600; font-size: 0.85rem; text-decoration: none; white-space: nowrap;">
+            <span>Mở Tiện Ích Tra Cứu ↗</span>
+          </a>
+          <a href="https://baohiemxahoi.gov.vn/tracuu/Pages/don-vi-tham-gia-bhxh.aspx" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 8px; background: #1d4ed8; color: #ffffff; font-weight: 500; font-size: 0.85rem; text-decoration: none; white-space: nowrap;">
+            <span>Trang Tra Mã BHXH ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <h3 style="font-weight: 600;">1. Vì sao cần tra địa bàn Trước sáp nhập khi tra mã đơn vị BHXH?</h3>
+      <p style="line-height: 1.72; margin-bottom: 0.85rem; font-weight: 400;">
+        Khi tra cứu mã đơn vị tham gia bảo hiểm xã hội tại cổng chính thức <a href="https://baohiemxahoi.gov.vn/tracuu/Pages/don-vi-tham-gia-bhxh.aspx" target="_blank" rel="noopener">https://baohiemxahoi.gov.vn/tracuu/Pages/don-vi-tham-gia-bhxh.aspx ↗</a>, hệ thống BHXH hiện vẫn phân lọc danh mục theo 63 Tỉnh thành và Cơ quan BHXH cấp Quận/Huyện trước sáp nhập (ví dụ: <em>TP Hà Nội → Bảo hiểm Xã hội quận Ba Đình</em>, <em>Tỉnh Hà Nam → Bảo hiểm Xã hội huyện Bình Lục</em>...).
+      </p>
+      <p style="line-height: 1.72; margin-bottom: 1rem; font-weight: 400;">
+        Nếu bạn chỉ đang có địa chỉ mới sau sáp nhập (ví dụ: <em>Phường Hồng Hà, Hà Nội</em> hoặc <em>Xã Bình Giang, Tỉnh Ninh Bình</em>), việc xác định đúng Tỉnh/TP và Cơ quan BHXH quận/huyện trước sáp nhập giúp bạn chọn trúng ngay mục cần tìm mà không mất công dò thử nhiều nơi.
+      </p>
+
+      <h3 style="font-weight: 600;">2. Ba chế độ tra cứu trên tiện ích mới</h3>
+      <ul style="line-height: 1.75; margin-bottom: 1.1rem; font-weight: 400;">
+        <li><span style="font-weight: 600; color: #0f172a;">Nhập toàn bộ địa chỉ → Tự cắt &amp; Tra cứu:</span> Dán cả chuỗi địa chỉ có số nhà, tên đường (chấp nhận có dấu/không dấu, viết tắt <code>P.</code>, <code>Q.</code>, <code>H.</code>, <code>TP.HCM</code>) — hệ thống tự tách phần số nhà/đường phố, nhận diện cả địa chỉ cũ lẫn địa chỉ mới và hiển thị ngay Cơ quan BHXH tương ứng.</li>
+        <li><span style="font-weight: 600; color: #0f172a;">Tra xuôi (Trước sáp nhập → Sau sáp nhập):</span> Gõ hoặc chọn <code>Tỉnh/TP cũ (63)</code> → gõ chọn <code>Quận/Huyện cũ</code> → gõ chọn <code>Phường/Xã cũ</code> để biết tên Phường/Xã mới, Tỉnh/TP mới và Cơ quan BHXH quản lý.<br><em>Ví dụ:</em> Chọn <code>Hà Nội</code> → <code>Quận Ba Đình</code> → <code>Phường Phúc Xá</code> → ra Phường Hồng Hà, Thành phố Hà Nội &amp; gợi ý chọn <code>Bảo hiểm Xã hội quận Ba Đình</code>.</li>
+        <li><span style="font-weight: 600; color: #0f172a;">Tra ngược (Sau sáp nhập → Trước sáp nhập):</span> Gõ hoặc chọn <code>Tỉnh/TP mới (34)</code> → gõ chọn <code>Phường/Xã/Đặc khu mới</code> để liệt kê toàn bộ các Phường/Xã &amp; Quận/Huyện trước sáp nhập kèm bảng đối chiếu từng Cơ quan BHXH cần kiểm tra.<br><em>Ví dụ:</em> Chọn <code>Hà Nội</code> → <code>Hồng Hà (Phường)</code> → hiện đầy đủ các phường cũ thuộc 5 quận (<em>Hoàn Kiếm, Ba Đình, Tây Hồ, Hai Bà Trưng, Long Biên</em>) cùng tên Cơ quan BHXH từng quận.</li>
+      </ul>
+
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 13px 16px; margin-top: 1.2rem; font-size: 0.9rem; line-height: 1.7; color: #334155; font-weight: 400;">
+        <div style="font-weight: 600; margin-bottom: 4px;">Xem thêm hướng dẫn Dịch vụ công BHXH:</div>
+        • <a href="post.html?id=93" target="_blank" rel="noopener">Hướng dẫn điều chỉnh mức đóng BHXH theo lương tối thiểu vùng từ 01/2027 ↗</a><br>
+        • <a href="post.html?id=26" target="_blank" rel="noopener">Cài đặt ứng dụng ký số VSS trên dichvucong.baohiemxahoi.gov.vn ↗</a><br>
+        • <a href="post.html?id=36" target="_blank" rel="noopener">Báo giá Phần mềm BHXH điện tử (Viettel, EFY, VNPT) ↗</a> · Hỗ trợ: Zalo 0888 999 637.
+      </div>
+    `
+  },
+  {
     id: 96,
     tieuDe: "Hướng dẫn nộp online thủ tục Chấm dứt hiệu lực MST của HKD / CNKD theo Thông tư 90/2026/TT-BTC trên dichvucong.gdt.gov.vn",
     chuDe: "Dịch vụ công Thuế dichvucong.gdt.gov.vn",

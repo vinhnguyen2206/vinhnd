@@ -4428,11 +4428,149 @@ dialog.vinhnd-lightbox::backdrop {
   cursor: zoom-out;
 }
 
+/* ================= Floating Tools Bubble (All Pages) ================= */
+.vtools-bubble {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  font-family: var(--font-title);
+}
 
+.vtools-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 9999px;
+  background: rgba(11, 26, 43, 0.95);
+  color: #ffffff;
+  border: 1.5px solid rgba(43, 212, 174, 0.5);
+  box-shadow: 0 10px 28px rgba(11, 26, 43, 0.28);
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
 
+.vtools-fab:hover {
+  background: #087f70;
+  border-color: #2bd4ae;
+  transform: translateY(-2px);
+}
 
+.vtools-fab-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2bd4ae;
+  box-shadow: 0 0 8px #2bd4ae;
+}
 
+.vtools-fab-caret {
+  font-size: 0.72rem;
+  opacity: 0.85;
+}
 
+.vtools-menu {
+  display: none;
+  width: 268px;
+  max-width: calc(100vw - 24px);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(11, 26, 43, 0.2);
+  padding: 8px;
+}
 
+.vtools-bubble.is-open .vtools-menu {
+  display: block;
+}
 
+.vtools-menu-hdr {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 8px 6px;
+}
+
+.vtools-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.vtools-item:hover,
+.vtools-item.is-current {
+  background: #f0fdfa;
+}
+
+.vtools-item + .vtools-item {
+  margin-top: 4px;
+}
+
+.vtools-item-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: rgba(8, 127, 112, 0.12);
+  color: #087f70;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.vtools-item.is-current .vtools-item-num {
+  background: #087f70;
+  color: #ffffff;
+}
+
+.vtools-item-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.vtools-item-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #0f172a;
+  line-height: 1.3;
+}
+
+.vtools-item-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+@media (max-width: 768px) {
+  .vtools-bubble {
+    left: auto;
+    right: 12px;
+    bottom: 140px;
+    align-items: flex-end;
+  }
+}
+
+@media print {
+  .vtools-bubble {
+    display: none !important;
+  }
+}
 

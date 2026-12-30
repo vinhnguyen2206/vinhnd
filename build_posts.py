@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 SITE_URL = "https://vinhnguyen2206.github.io/vinhnd"
-CACHE_VER = "20261228c"
+CACHE_VER = "20261230a"
 OUT_DIR = ROOT / "p"
 
 
@@ -103,7 +103,7 @@ def rewrite_relative_paths(content_html: str) -> str:
         out,
     )
     # Rewrite top-level page links
-    for page in ["index.html", "bai-viet.html", "phan-mem.html", "tinh-thue-tncn.html", "seri-ctkt-tncn.html", "seri-dvc-gdt.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
+    for page in ["index.html", "bai-viet.html", "phan-mem.html", "tinh-thue-tncn.html", "tra-cuu-sap-nhap-bhxh.html", "seri-ctkt-tncn.html", "seri-dvc-gdt.html", "seri-dvc-tncn.html", "seri-hai-quan.html"]:
         out = out.replace(f'href="{page}', f'href="../{page}')
     return out
 
@@ -839,6 +839,7 @@ def render_post_page(post: dict, guide_posts: list, seri_map: dict) -> str:
     }});
   </script>
   <script src="../assets/js/img-zoom.js?v={CACHE_VER}"></script>
+  <script src="../assets/js/tools-bubble.js?v={CACHE_VER}"></script>
 </body>
 </html>
 """
@@ -852,6 +853,7 @@ def generate_sitemap_and_robots(all_posts: list):
         ("bai-viet.html", today, "weekly", "0.9"),
         ("phan-mem.html", today, "weekly", "0.9"),
         ("tinh-thue-tncn.html", today, "weekly", "0.9"),
+        ("tra-cuu-sap-nhap-bhxh.html", today, "weekly", "0.9"),
         ("seri-ctkt-tncn.html", today, "weekly", "0.85"),
         ("seri-dvc-gdt.html", today, "weekly", "0.85"),
         ("seri-dvc-tncn.html", today, "monthly", "0.85"),

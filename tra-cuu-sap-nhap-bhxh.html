@@ -1,0 +1,1639 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-770ED9XBN8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-770ED9XBN8');
+  </script>
+  <title>Tra Cứu Địa Bàn Sáp Nhập Tỉnh/Xã &amp; Cơ Quan BHXH Trước Sáp Nhập · VinhND</title>
+  <meta name="description" content="Tiện ích tra cứu sáp nhập 63 Tỉnh/TP cũ ↔ 34 Tỉnh/TP mới toàn quốc, hỗ trợ tra xuôi, tra ngược, tự cắt địa chỉ và gợi ý đúng Cơ quan BHXH để tra mã đơn vị tại baohiemxahoi.gov.vn.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="VinhND Tax &amp; BHXH">
+  <meta property="og:url" content="https://vinhnguyen2206.github.io/vinhnd/tra-cuu-sap-nhap-bhxh.html">
+  <meta property="og:title" content="Tra Cứu Địa Bàn Sáp Nhập Tỉnh/Xã &amp; Cơ Quan BHXH Trước Sáp Nhập">
+  <meta property="og:description" content="Tra xuôi, tra ngược, tự động cắt chuỗi địa chỉ toàn quốc (63 ↔ 34 Tỉnh/TP) và gợi ý chính xác Tỉnh thành &amp; Cơ quan BHXH tra cứu mã đơn vị tham gia BHXH.">
+  <meta property="og:image" content="https://vinhnguyen2206.github.io/vinhnd/assets/img/bhxh-vss/cover-tra-cuu-sap-nhap-bhxh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="canonical" href="https://vinhnguyen2206.github.io/vinhnd/tra-cuu-sap-nhap-bhxh.html">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261230a">
+  <style>
+    .sn-wrapper {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.75rem 1rem 4.5rem;
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+      font-weight: 400;
+    }
+
+    .sn-hero {
+      background: linear-gradient(135deg, #0b1a2b 0%, #102b46 58%, #0c4d48 100%);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 1.65rem 1.9rem;
+      margin-bottom: 1.35rem;
+      border: 1px solid rgba(43, 212, 174, 0.35);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .sn-hero h1 {
+      font-size: clamp(1.36rem, 2.7vw, 1.92rem);
+      font-weight: 600;
+      line-height: 1.34;
+      margin: 0.55rem 0 0.6rem;
+      color: #fff;
+      letter-spacing: -0.01em;
+    }
+
+    .sn-hero-sub {
+      color: #cbd5e1;
+      font-size: 0.93rem;
+      max-width: 860px;
+      line-height: 1.65;
+      margin-bottom: 0.95rem;
+      font-weight: 400;
+    }
+
+    .sn-hero-sub strong {
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .sn-hero-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .sn-chip {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(43, 212, 174, 0.35);
+      padding: 4px 11px;
+      border-radius: var(--radius-full);
+    }
+
+    .sn-portal-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #2bd4ae;
+      color: #0b1a2b;
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .sn-portal-cta:hover {
+      background: #5eead4;
+      transform: translateY(-1px);
+    }
+
+    .sn-tabs {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 1.1rem;
+    }
+
+    .sn-tab-btn {
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: #1e293b;
+      font-family: inherit;
+      font-weight: 500;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .sn-tab-btn:hover {
+      border-color: var(--brand);
+      color: #065f53;
+      background: #f0fdfa;
+    }
+
+    .sn-tab-btn.active {
+      background: #087f70;
+      color: #ffffff;
+      border-color: #087f70;
+      font-weight: 600;
+      box-shadow: 0 3px 10px rgba(8, 127, 112, 0.22);
+    }
+
+    .sn-panel {
+      display: none;
+    }
+
+    .sn-panel.active {
+      display: block;
+    }
+
+    .sn-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.15rem;
+    }
+
+    .sn-card-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #1e293b;
+      margin: 0 0 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .sn-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .sn-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .sn-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .sn-label {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: #334155;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sn-label-hint {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .sn-input {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #0f172a;
+      font-size: 0.91rem;
+      font-weight: 400;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+
+    .sn-input:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(8, 127, 112, 0.12);
+    }
+
+    /* Searchable Combobox */
+    .sn-combo-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .sn-combo-input {
+      padding-right: 34px;
+      cursor: text;
+    }
+
+    .sn-combo-toggle {
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: #64748b;
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sn-combo-toggle:hover {
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    .sn-combo-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      max-height: 260px;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.15);
+      z-index: 600;
+      padding: 4px;
+    }
+
+    .sn-combo-wrap.is-open .sn-combo-menu {
+      display: block;
+    }
+
+    .sn-combo-opt {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 7px 10px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: #1e293b;
+      font-family: inherit;
+      font-size: 0.87rem;
+      font-weight: 400;
+      cursor: pointer;
+      line-height: 1.4;
+    }
+
+    .sn-combo-opt:hover,
+    .sn-combo-opt.is-highlighted {
+      background: #f0fdfa;
+      color: #0f766e;
+    }
+
+    .sn-combo-opt.is-selected {
+      background: rgba(8, 127, 112, 0.12);
+      color: #065f53;
+      font-weight: 600;
+    }
+
+    .sn-combo-empty {
+      padding: 10px;
+      font-size: 0.84rem;
+      color: #64748b;
+      text-align: center;
+    }
+
+    .sn-addr-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .sn-addr-row .sn-input {
+      flex: 1;
+      font-size: 0.92rem;
+      padding: 9px 12px;
+    }
+
+    .sn-btn-primary {
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: none;
+      background: var(--brand);
+      color: #fff;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: var(--transition);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sn-btn-primary:hover {
+      background: #065f53;
+    }
+
+    .sn-btn-soft {
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(8, 127, 112, 0.35);
+      background: rgba(8, 127, 112, 0.06);
+      color: #065f53;
+      font-family: inherit;
+      font-weight: 500;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+    }
+
+    .sn-btn-soft:hover {
+      background: var(--brand);
+      color: #fff;
+    }
+
+    .sn-parsed-bar {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 11px 14px;
+      margin-bottom: 1rem;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    .sn-parsed-title {
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    .sn-parsed-tokens {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 6px;
+    }
+
+    .sn-token-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      color: #1e293b;
+    }
+
+    .sn-result-box {
+      background: #ffffff;
+      border: 1px solid rgba(8, 127, 112, 0.35);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sn-compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .sn-side-box {
+      background: #f8fafc;
+      border: 1px solid #dbe3ec;
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+
+    .sn-side-box.is-new {
+      border-color: rgba(8, 127, 112, 0.45);
+      background: #f0fdfa;
+    }
+
+    .sn-side-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 2px 8px;
+      border-radius: 5px;
+      margin-bottom: 6px;
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    .sn-side-box.is-new .sn-side-badge {
+      background: var(--brand);
+      color: #fff;
+    }
+
+    .sn-bhxh-box {
+      background: #eff6ff;
+      border: 1px solid rgba(37, 99, 235, 0.28);
+      border-left: 4px solid #2563eb;
+      border-radius: 10px;
+      padding: 11px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .sn-table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .sn-table {
+      width: 100%;
+      min-width: 580px;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      font-weight: 400;
+    }
+
+    .sn-table th {
+      background: #0f2740;
+      color: #fff;
+      text-align: left;
+      padding: 9px 11px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .sn-table td {
+      padding: 9px 11px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+
+    .sn-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .sn-guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.15rem;
+    }
+
+    .sn-guide-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+    }
+
+    .sn-guide-card h3 {
+      margin: 0 0 8px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--brand);
+    }
+
+    .sn-guide-card p,
+    .sn-guide-card li {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.62;
+      font-weight: 400;
+    }
+
+    #toast-msg {
+      position: fixed;
+      bottom: 84px;
+      right: 20px;
+      background: #0b1a2b;
+      color: #fff;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: all 0.25s ease;
+      z-index: 9999;
+      border: 1px solid rgba(43, 212, 174, 0.45);
+    }
+
+    #toast-msg.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 820px) {
+      .sn-grid-2,
+      .sn-grid-3,
+      .sn-compare-grid,
+      .sn-guide-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .sn-addr-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .sn-hero {
+        padding: 1.25rem 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="pbar"></div>
+
+  <!-- Sticky Header -->
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo.svg" alt="VinhND Tax Logo" class="brand-logo">
+        <span>VinhND Tax &amp; BHXH</span>
+        <span class="brand-badge">Hotline: 0888 999 637</span>
+      </a>
+
+      <div class="hdr-actions">
+        <a href="index.html" class="btn btn-outline">
+          <span>← Trang chủ</span>
+        </a>
+        <div class="hdr-dropdown" id="quotes-dropdown">
+          <a href="index.html#bao-gia-cks" class="btn btn-outline hdr-dropdown-btn" style="border-color: var(--mint); color: var(--mint);">
+            <span>🏷️ Báo Giá ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" style="width: 320px;">
+            <div class="hdr-dropdown-header">
+              <span>Bảng Giá Dịch Vụ 2026</span>
+              <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="hdr-dropdown-link-all">Chat Zalo ↗</a>
+            </div>
+            <div class="hdr-dropdown-list" style="max-height: none;">
+              <a href="p/19.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🏷️ Báo Giá Chữ Ký Số (11 Nhà Mạng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="p/31.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🧾 Báo Giá Hóa Đơn Điện Tử (4 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="p/36.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">🛡️ Báo Giá Phần Mềm BHXH (3 Hãng)</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+              <a href="p/40.html" target="_blank" rel="noopener" class="hdr-dropdown-item" style="text-decoration:none;">
+                <div class="hdr-dropdown-item-left"><span class="hdr-dropdown-item-name">📄 Báo Giá Chứng Từ Khấu Trừ TNCN</span></div>
+                <span class="hdr-dropdown-item-dl">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="bai-viet.html" class="btn btn-outline" style="border-color: #a78bfa; color: #a78bfa;">
+          <span>📚 Bài Viết</span>
+        </a>
+        <div class="hdr-dropdown" id="software-dropdown">
+          <a href="phan-mem.html" class="btn btn-outline hdr-dropdown-btn" id="software-dropdown-btn" style="border-color: #38bdf8; color: #38bdf8;">
+            <span>💾 Phần Mềm ▾</span>
+          </a>
+          <div class="hdr-dropdown-menu" id="software-dropdown-menu">
+            <div class="hdr-dropdown-header">
+              <span>Kho 52 Bộ Cài Đặt (A-Z)</span>
+              <a href="phan-mem.html" class="hdr-dropdown-link-all">Xem trang riêng ↗</a>
+            </div>
+            <div class="hdr-dropdown-search">
+              <input type="search" id="hdr-software-search" placeholder="Tìm nhanh phần mềm (A-Z)..." aria-label="Tìm nhanh phần mềm">
+            </div>
+            <div class="hdr-dropdown-list" id="hdr-software-list"></div>
+          </div>
+        </div>
+        <a href="tao-ho-so.html" target="_blank" rel="noopener" class="btn btn-outline" style="border-color: #fbbf24; color: #fbbf24;">
+          <span>📝 Tạo Hồ Sơ</span>
+        </a>
+        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-brand">
+          <span>Nhắn Zalo ↗</span>
+        </a>
+        <button id="btn-menu-open" class="btn btn-menu" aria-label="Mở Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-over Drawer Navigation -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="drawer" class="drawer">
+    <div class="drawer-header">
+      <div class="brand">
+        <img src="assets/img/logo.svg" alt="Logo" class="brand-logo">
+        <span>VinhND Tax &amp; BHXH</span>
+      </div>
+      <button id="btn-menu-close" class="drawer-close" aria-label="Đóng Menu">✕</button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="index.html" class="drawer-link"><span>Trang chủ</span> <span>→</span></a></li>
+      <li><a href="tra-cuu-sap-nhap-bhxh.html" class="drawer-link" style="color: #2bd4ae; font-weight: 600;"><span>Tra cứu Sáp nhập &amp; Mã BHXH</span> <span>→</span></a></li>
+      <li><a href="tinh-thue-tncn.html" class="drawer-link" style="color: #2bd4ae; font-weight: 600;"><span>Tính Thuế TNCN Chuẩn 2027</span> <span>→</span></a></li>
+      <li><a href="bai-viet.html?cat=D%E1%BB%8Bch%20v%E1%BB%A5%20c%C3%B4ng%20BHXH%20dichvucong.baohiemxahoi.gov.vn" class="drawer-link" style="color: #38bdf8; font-weight: 600;"><span>Chuyên mục DVC BHXH</span> <span>→</span></a></li>
+      <li><a href="p/36.html" target="_blank" rel="noopener" class="drawer-link" style="color: #34d399; font-weight: 600;"><span>Báo Giá Phần Mềm BHXH</span> <span>↗</span></a></li>
+      <li><a href="bai-viet.html" class="drawer-link" style="color: #a78bfa; font-weight: 600;"><span>Thư Viện Bài Viết Hướng Dẫn</span> <span>→</span></a></li>
+      <li><a href="phan-mem.html" class="drawer-link" style="color: #38bdf8; font-weight: 600;"><span>Phần Mềm &amp; Driver (52 File)</span> <span>→</span></a></li>
+      <li><a href="tao-ho-so.html" target="_blank" rel="noopener" class="drawer-link" style="color: #fbbf24; font-weight: 600;"><span>Auto Tạo Hồ Sơ CKS &amp; BHXH</span> <span>↗</span></a></li>
+    </ul>
+
+    <div class="drawer-card">
+      <p style="font-size:0.9rem; font-weight:600; color:#fff; margin-bottom:4px;">Đồng hành: VinhND</p>
+      <p style="font-size:0.85rem; color:#94a3b8; margin-bottom:12px;">Tư vấn Thuế · Kế toán · BHXH</p>
+      <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="width:100%; margin-bottom:8px;">Chat Zalo: 0888 999 637 ↗</a>
+      <a href="tel:0888999637" class="btn btn-outline" style="width:100%;">Gọi điện trực tiếp</a>
+    </div>
+  </aside>
+
+  <main class="sn-wrapper">
+    <nav class="single-breadcrumb" style="margin-bottom: 1.15rem;">
+      <a href="index.html">Trang chủ</a>
+      <span>/</span>
+      <a href="bai-viet.html?cat=D%E1%BB%8Bch%20v%E1%BB%A5%20c%C3%B4ng%20BHXH%20dichvucong.baohiemxahoi.gov.vn">Dịch vụ công BHXH dichvucong.baohiemxahoi.gov.vn</a>
+      <span>/</span>
+      <span style="color: var(--brand); font-weight: 600;">Tra cứu Sáp nhập &amp; Cơ quan BHXH</span>
+    </nav>
+
+    <!-- Hero -->
+    <section class="sn-hero">
+      <span class="seri-page-badge" style="margin-bottom: 0; font-weight: 500;">Tiện ích Dịch vụ công BHXH · Cơ sở dữ liệu toàn quốc</span>
+      <h1>Tra Cứu Địa Bàn Sáp Nhập Tỉnh / Xã &amp; Cơ Quan BHXH Trước Sáp Nhập</h1>
+      <p class="sn-hero-sub">
+        Khi tra cứu mã đơn vị tham gia BHXH tại cổng <strong>baohiemxahoi.gov.vn</strong>, hệ thống vẫn yêu cầu chọn đúng <strong>Tỉnh/TP và Cơ quan BHXH cấp quận/huyện trước sáp nhập</strong>. Tiện ích này lưu sẵn toàn bộ dữ liệu <strong>63 Tỉnh/TP cũ ↔ 34 Tỉnh/TP mới</strong> và <strong>700 Cơ quan BHXH</strong> để bạn tra xuôi, tra ngược hoặc dán cả địa chỉ cho hệ thống tự cắt tức thì.
+      </p>
+      <div class="sn-hero-chips">
+        <span class="sn-chip">63 Tỉnh/TP cũ ↔ 34 Tỉnh/TP mới</span>
+        <span class="sn-chip">10.936 Xã/Phường cũ ↔ 3.321 Xã/Phường mới</span>
+        <span class="sn-chip">Gợi ý đúng Cơ quan BHXH</span>
+        <a href="https://baohiemxahoi.gov.vn/tracuu/Pages/don-vi-tham-gia-bhxh.aspx" target="_blank" rel="noopener" class="sn-portal-cta">
+          <span>Mở trang tra cứu mã đơn vị BHXH ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3 Search Mode Tabs -->
+    <div class="sn-tabs" role="tablist" aria-label="Chế độ tra cứu sáp nhập">
+      <button type="button" class="sn-tab-btn active" data-sn-tab="smart" role="tab" aria-selected="true">
+        <span>Nhập toàn bộ địa chỉ (Tự cắt)</span>
+      </button>
+      <button type="button" class="sn-tab-btn" data-sn-tab="forward" role="tab" aria-selected="false">
+        <span>Tra xuôi (Trước → Sau sáp nhập)</span>
+      </button>
+      <button type="button" class="sn-tab-btn" data-sn-tab="reverse" role="tab" aria-selected="false">
+        <span>Tra ngược (Phường mới → Phường/Quận cũ)</span>
+      </button>
+    </div>
+
+    <!-- PANEL 1: SMART ADDRESS PARSER -->
+    <section id="panel-smart" class="sn-panel active">
+      <div class="sn-card">
+        <div class="sn-card-title">
+          <span>Dán hoặc gõ nguyên chuỗi địa chỉ doanh nghiệp / người lao động</span>
+          <button type="button" id="smart-clear-btn" class="sn-btn-soft">Xóa ô</button>
+        </div>
+        <div class="sn-addr-row">
+          <input type="text" id="smart-addr-input" class="sn-input" value="Số 15 đường Hồng Hà, Phường Phúc Xá, Quận Ba Đình, Hà Nội" placeholder="Ví dụ: Số 15 đường Hồng Hà, Phường Phúc Xá, Quận Ba Đình, Hà Nội (hoặc Phường Hồng Hà, Hà Nội)">
+          <button type="button" id="smart-search-btn" class="sn-btn-primary">Tự cắt &amp; Tra cứu</button>
+        </div>
+      </div>
+
+      <div id="smart-output"></div>
+    </section>
+
+    <!-- PANEL 2: FORWARD LOOKUP (TRƯỚC -> SAU) -->
+    <section id="panel-forward" class="sn-panel">
+      <div class="sn-card">
+        <div class="sn-card-title">
+          <span>Tra xuôi: Gõ hoặc chọn Tỉnh/TP cũ &rarr; Quận/Huyện cũ &rarr; Phường/Xã cũ</span>
+          <span class="sn-label-hint" id="fwd-stat-hint">Đang tải...</span>
+        </div>
+        <div class="sn-grid-3">
+          <div class="sn-field">
+            <label class="sn-label" for="fwd-prov-input"><span>1. Tỉnh / TP trước sáp nhập (63)</span></label>
+            <div class="sn-combo-wrap" id="fwd-prov-combo">
+              <input type="text" id="fwd-prov-input" class="sn-input sn-combo-input" autocomplete="off" placeholder="Gõ tên tỉnh (vd: Hà Nội)...">
+              <button type="button" class="sn-combo-toggle" aria-label="Mở danh sách Tỉnh/TP cũ">▾</button>
+              <div class="sn-combo-menu" role="listbox"></div>
+            </div>
+          </div>
+          <div class="sn-field">
+            <label class="sn-label" for="fwd-dist-input"><span>2. Quận / Huyện / TX cũ</span></label>
+            <div class="sn-combo-wrap" id="fwd-dist-combo">
+              <input type="text" id="fwd-dist-input" class="sn-input sn-combo-input" autocomplete="off" placeholder="Gõ Quận/Huyện (vd: Ba Đình)...">
+              <button type="button" class="sn-combo-toggle" aria-label="Mở danh sách Quận/Huyện cũ">▾</button>
+              <div class="sn-combo-menu" role="listbox"></div>
+            </div>
+          </div>
+          <div class="sn-field">
+            <label class="sn-label" for="fwd-ward-input"><span>3. Phường / Xã cũ</span></label>
+            <div class="sn-combo-wrap" id="fwd-ward-combo">
+              <input type="text" id="fwd-ward-input" class="sn-input sn-combo-input" autocomplete="off" placeholder="Gõ tên phường/xã (vd: Phúc Xá)...">
+              <button type="button" class="sn-combo-toggle" aria-label="Mở danh sách Phường/Xã cũ">▾</button>
+              <div class="sn-combo-menu" role="listbox"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="fwd-output"></div>
+    </section>
+
+    <!-- PANEL 3: REVERSE LOOKUP (SAU -> TRƯỚC) -->
+    <section id="panel-reverse" class="sn-panel">
+      <div class="sn-card">
+        <div class="sn-card-title">
+          <span>Tra ngược: Gõ hoặc chọn Tỉnh/TP mới &amp; Phường/Xã mới &rarr; Ra tất cả Phường, Quận cũ</span>
+          <span class="sn-label-hint" id="rev-stat-hint">Đang tải...</span>
+        </div>
+        <div class="sn-grid-2">
+          <div class="sn-field">
+            <label class="sn-label" for="rev-prov-input"><span>1. Tỉnh / TP sau sáp nhập (34)</span></label>
+            <div class="sn-combo-wrap" id="rev-prov-combo">
+              <input type="text" id="rev-prov-input" class="sn-input sn-combo-input" autocomplete="off" placeholder="Gõ tên tỉnh mới (vd: Hà Nội, Ninh Bình)...">
+              <button type="button" class="sn-combo-toggle" aria-label="Mở danh sách Tỉnh/TP mới">▾</button>
+              <div class="sn-combo-menu" role="listbox"></div>
+            </div>
+          </div>
+          <div class="sn-field">
+            <label class="sn-label" for="rev-ward-input"><span>2. Chọn Phường / Xã / Đặc khu mới</span></label>
+            <div class="sn-combo-wrap" id="rev-ward-combo">
+              <input type="text" id="rev-ward-input" class="sn-input sn-combo-input" autocomplete="off" placeholder="Gõ tên phường mới (vd: Hồng Hà, Phú Xuyên)...">
+              <button type="button" class="sn-combo-toggle" aria-label="Mở danh sách Phường/Xã mới">▾</button>
+              <div class="sn-combo-menu" role="listbox"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="rev-output"></div>
+    </section>
+
+    <!-- Quick Guide & Cross Links -->
+    <section class="sn-guide-grid" aria-label="Hướng dẫn sử dụng &amp; liên kết BHXH">
+      <div class="sn-guide-card">
+        <h3>1. Cách tra mã đơn vị BHXH</h3>
+        <ol style="margin:0; padding-left:18px;">
+          <li>Dán địa chỉ hoặc chọn địa bàn ở công cụ trên để lấy đúng Tỉnh thành &amp; Cơ quan BHXH trước sáp nhập.</li>
+          <li>Mở <a href="https://baohiemxahoi.gov.vn/tracuu/Pages/don-vi-tham-gia-bhxh.aspx" target="_blank" rel="noopener">Trang tra cứu BHXH ↗</a>.</li>
+          <li>Chọn đúng <em>Tỉnh thành *</em>, <em>Cơ quan BHXH *</em>, nhập Tên công ty/MST &amp; mã xác nhận để xem mã đơn vị.</li>
+        </ol>
+      </div>
+      <div class="sn-guide-card">
+        <h3>2. Khi nào nên dùng Tra xuôi vs Tra ngược?</h3>
+        <p style="margin:0;">
+          • Có địa chỉ trên GPKD cũ → dùng <strong>Tra xuôi</strong> hoặc <strong>Tự cắt địa chỉ</strong> để xem phường mới &amp; cơ quan BHXH.<br>
+          • Chỉ có địa chỉ mới sau sáp nhập → dùng <strong>Tra ngược</strong> chọn phường mới để biết hết các quận/huyện cũ có thể đang quản lý mã BHXH của đơn vị.
+        </p>
+      </div>
+      <div class="sn-guide-card">
+        <h3>3. Bài viết &amp; Bảng giá BHXH</h3>
+        <p style="margin:0; line-height:1.8;">
+          • <a href="p/93.html" target="_blank" rel="noopener">Điều chỉnh lương tối thiểu vùng 01/2027 ↗</a><br>
+          • <a href="p/26.html" target="_blank" rel="noopener">Cài đặt ký số VSS trên DVC BHXH ↗</a><br>
+          • <a href="p/36.html" target="_blank" rel="noopener">Báo giá Phần mềm BHXH điện tử ↗</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast-msg">Đã sao chép!</div>
+
+  <div id="dock">
+    <img src="assets/img/logo.svg" alt="Icon" width="24" height="24">
+    <span class="dock-text">VinhND: 0888 999 637</span>
+    <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="padding:0.4rem 0.9rem; font-size:0.85rem;">Chat Zalo</a>
+  </div>
+
+  <footer class="ftr">
+    <div class="ftr-inner">
+      <p style="font-weight:600; color:#fff; font-size:1.1rem; margin-bottom: 6px;">VinhND · Chuyên Cung Cấp &amp; Hỗ Trợ Chữ Ký Số, BHXH, Hóa Đơn Điện Tử</p>
+      <p style="margin: 6px 0; color: #cbd5e1;">Phụ trách chuyên môn: <strong>VinhND</strong> · Hotline / Zalo: <strong>0888 999 637</strong></p>
+      <p style="font-size:0.8rem; margin-top:1.25rem; opacity:0.75;">© 2026 VinhND. Xuất bản và phân phối trực tiếp qua GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/software.js?v=20261214b"></script>
+  <script src="assets/js/main.js?v=20261229d"></script>
+  <script src="assets/js/tools-bubble.js?v=20261230a"></script>
+  <script src="assets/js/sap-nhap-data.js?v=20261230b"></script>
+  <script>
+    (function () {
+      const DB = window.SAP_NHAP_DB;
+      if (!DB) return;
+
+      const BHXH_URL = "https://baohiemxahoi.gov.vn/tracuu/Pages/don-vi-tham-gia-bhxh.aspx";
+      const oldProvs = DB.oldProvs;
+      const newProvs = DB.newProvs;
+      const agencies = DB.agencies;
+
+      const oldWardMap = new Map();
+      const newWardMap = new Map();
+      const oldWardsByProv = new Map();
+      const newWardsByProv = new Map();
+
+      function esc(s) {
+        return String(s || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function normVN(s) {
+        return String(s || "")
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .replace(/đ/g, "d")
+          .replace(/Đ/g, "D")
+          .toLowerCase()
+          .replace(/[′’`']/g, "'")
+          .replace(/\s*'\s*/g, "'")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function exactVN(s) {
+        return String(s || "")
+          .normalize("NFC")
+          .toLowerCase()
+          .replace(/oà/g, "òa").replace(/oá/g, "óa").replace(/oả/g, "ỏa").replace(/oã/g, "õa").replace(/oạ/g, "ọa")
+          .replace(/uỳ/g, "ùy").replace(/uý/g, "úy").replace(/uỷ/g, "ủy").replace(/uỹ/g, "ũy").replace(/uỵ/g, "ụy")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function stripAdminPrefix(s) {
+        return String(s || "")
+          .replace(/^(?:thanh pho|thi xa|tinh|quan|huyen|phuong|xa|thi tran|dac khu|tp\.?|tx\.?|p\.?|x\.?|q\.?|h\.?|tt\.?)\s+/i, "")
+          .replace(/^(?:Thành phố|Thị xã|Tỉnh|Quận|Huyện|Phường|Xã|Thị trấn|Đặc khu)\s+/i, "")
+          .trim();
+      }
+
+      const oldWardObjs = DB.oldWards.map(r => {
+        const obj = {
+          id: r[0],
+          op: r[1],
+          d: r[2],
+          w: r[3],
+          nids: r[4] || [],
+          agIdx: r[5],
+          syn: Boolean(r[6]),
+          wExact: exactVN(r[3]),
+          wNorm: normVN(r[3]),
+          wShortNorm: normVN(stripAdminPrefix(r[3])),
+          dNorm: normVN(r[2]),
+          dShortNorm: normVN(stripAdminPrefix(r[2]))
+        };
+        oldWardMap.set(obj.id, obj);
+        if (!oldWardsByProv.has(obj.op)) oldWardsByProv.set(obj.op, []);
+        oldWardsByProv.get(obj.op).push(obj);
+        return obj;
+      });
+
+      const newWardObjs = DB.newWards.map(r => {
+        const obj = {
+          id: r[0],
+          np: r[1],
+          disp: r[2],
+          f: r[3],
+          raw: r[4],
+          oids: r[5] || [],
+          fExact: exactVN(r[3]),
+          fNorm: normVN(r[3]),
+          fShortNorm: normVN(stripAdminPrefix(r[3]))
+        };
+        newWardMap.set(obj.id, obj);
+        if (!newWardsByProv.has(obj.np)) newWardsByProv.set(obj.np, []);
+        newWardsByProv.get(obj.np).push(obj);
+        return obj;
+      });
+
+      // Toast helper
+      const toastEl = document.getElementById("toast-msg");
+      let toastTimer = null;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+      }
+
+      document.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-copy-text]");
+        if (!btn) return;
+        const txt = btn.getAttribute("data-copy-text") || "";
+        if (navigator.clipboard && txt) {
+          navigator.clipboard.writeText(txt).then(() => showToast("Đã sao chép: " + txt));
+        }
+      });
+
+      // Searchable Combobox helper (type freely without accents, instant match & select)
+      function createSearchCombo(wrapId, onChange) {
+        const wrap = document.getElementById(wrapId);
+        const input = wrap.querySelector(".sn-combo-input");
+        const toggleBtn = wrap.querySelector(".sn-combo-toggle");
+        const menu = wrap.querySelector(".sn-combo-menu");
+
+        let items = [];       // [{ value, label, searchNorm }]
+        let selectedVal = "";
+        let filtered = [];
+        let hlIdx = -1;
+        let isEditing = false;
+
+        function getSelectedItem() {
+          return items.find(it => it.value === selectedVal) || items[0] || null;
+        }
+
+        function renderMenu(filterText) {
+          const q = normVN(filterText || "");
+          filtered = q
+            ? items.filter(it => it.searchNorm.includes(q))
+            : items.slice();
+          const MAX_SHOW = 250;
+          const visible = filtered.slice(0, MAX_SHOW);
+          if (!visible.length) {
+            menu.innerHTML = `<div class="sn-combo-empty">Không khớp mục nào — thử gõ ngắn hơn</div>`;
+            hlIdx = -1;
+            return;
+          }
+          if (hlIdx >= visible.length) hlIdx = 0;
+          menu.innerHTML = visible.map((it, i) => `
+            <button type="button" class="sn-combo-opt ${it.value === selectedVal ? "is-selected" : ""} ${i === hlIdx ? "is-highlighted" : ""}" data-combo-val="${esc(it.value)}">${esc(it.label)}</button>
+          `).join("") + (filtered.length > MAX_SHOW ? `<div class="sn-combo-empty">Còn ${filtered.length - MAX_SHOW} mục khác — gõ thêm để thu hẹp</div>` : "");
+        }
+
+        function openMenu(showAll) {
+          document.querySelectorAll(".sn-combo-wrap.is-open").forEach(el => {
+            if (el !== wrap) el.classList.remove("is-open");
+          });
+          renderMenu(showAll ? "" : input.value);
+          wrap.classList.add("is-open");
+        }
+
+        function closeMenu(restore) {
+          wrap.classList.remove("is-open");
+          isEditing = false;
+          if (restore) {
+            const cur = getSelectedItem();
+            input.value = cur ? cur.label : "";
+          }
+        }
+
+        function pickValue(val, triggerCallback) {
+          const target = items.find(it => it.value === val);
+          if (!target) return;
+          selectedVal = target.value;
+          input.value = target.label;
+          closeMenu(false);
+          if (triggerCallback && typeof onChange === "function") {
+            onChange(selectedVal);
+          }
+        }
+
+        input.addEventListener("focus", () => {
+          isEditing = false;
+          input.select();
+          openMenu(true);
+        });
+
+        input.addEventListener("input", () => {
+          isEditing = true;
+          hlIdx = 0;
+          openMenu(false);
+        });
+
+        input.addEventListener("keydown", (e) => {
+          if (!wrap.classList.contains("is-open")) {
+            if (e.key === "ArrowDown") {
+              e.preventDefault();
+              openMenu(true);
+            }
+            return;
+          }
+          const visibleCount = Math.min(filtered.length, 250);
+          if (e.key === "ArrowDown") {
+            e.preventDefault();
+            if (visibleCount > 0) {
+              hlIdx = (hlIdx + 1) % visibleCount;
+              renderMenu(isEditing ? input.value : "");
+              menu.querySelector(".is-highlighted")?.scrollIntoView({ block: "nearest" });
+            }
+          } else if (e.key === "ArrowUp") {
+            e.preventDefault();
+            if (visibleCount > 0) {
+              hlIdx = (hlIdx - 1 + visibleCount) % visibleCount;
+              renderMenu(isEditing ? input.value : "");
+              menu.querySelector(".is-highlighted")?.scrollIntoView({ block: "nearest" });
+            }
+          } else if (e.key === "Enter") {
+            e.preventDefault();
+            const pick = (hlIdx >= 0 && filtered[hlIdx]) || filtered[0];
+            if (pick) pickValue(pick.value, true);
+          } else if (e.key === "Escape") {
+            closeMenu(true);
+          }
+        });
+
+        toggleBtn.addEventListener("mousedown", (e) => {
+          e.preventDefault();
+          if (wrap.classList.contains("is-open")) {
+            closeMenu(true);
+          } else {
+            input.focus();
+            openMenu(true);
+          }
+        });
+
+        menu.addEventListener("mousedown", (e) => {
+          const optBtn = e.target.closest("[data-combo-val]");
+          if (!optBtn) return;
+          e.preventDefault();
+          pickValue(optBtn.getAttribute("data-combo-val"), true);
+        });
+
+        input.addEventListener("blur", () => {
+          setTimeout(() => {
+            if (!wrap.contains(document.activeElement)) {
+              closeMenu(true);
+            }
+          }, 120);
+        });
+
+        return {
+          setOptions(list, preferVal) {
+            items = list.map(it => ({
+              value: String(it.value),
+              label: it.label,
+              searchNorm: normVN(it.search || it.label)
+            }));
+            const found = items.find(it => it.value === String(preferVal));
+            selectedVal = found ? found.value : (items[0] ? items[0].value : "");
+            const cur = getSelectedItem();
+            input.value = cur ? cur.label : "";
+            hlIdx = -1;
+          },
+          getValue() {
+            return selectedVal;
+          }
+        };
+      }
+
+      // Tab switching
+      const tabBtns = document.querySelectorAll("[data-sn-tab]");
+      function switchTab(tabName) {
+        tabBtns.forEach(b => {
+          const active = b.getAttribute("data-sn-tab") === tabName;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        });
+        document.querySelectorAll(".sn-panel").forEach(p => {
+          p.classList.toggle("active", p.id === "panel-" + tabName);
+        });
+      }
+      tabBtns.forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.getAttribute("data-sn-tab")));
+      });
+
+      function renderBhxhSuggestionCard(bhxhProv, agencyNames) {
+        const cleanNames = Array.from(new Set(agencyNames.filter(Boolean)));
+        const firstCopy = cleanNames[0] || bhxhProv;
+        const pills = cleanNames.length
+          ? cleanNames.map(n => `
+              <span style="display:inline-flex; align-items:center; gap:6px; background:#fff; border:1px solid rgba(37,99,235,0.3); padding:3px 9px; border-radius:6px; font-weight:500; color:#1d4ed8; font-size:0.84rem;">
+                <span>${esc(n)}</span>
+                <button type="button" class="sn-btn-soft" style="padding:2px 7px; font-size:0.74rem;" data-copy-text="${esc(n)}" title="Sao chép tên Cơ quan BHXH">Copy</button>
+              </span>
+            `).join(" ")
+          : `<span style="color:#475569; font-size:0.85rem;">Chọn Văn phòng BHXH tỉnh/TP tương ứng</span>`;
+
+        return `
+          <div class="sn-bhxh-box">
+            <div style="flex:1; min-width:220px;">
+              <div style="font-size:0.78rem; font-weight:600; color:#1e40af; text-transform:uppercase; margin-bottom:4px;">
+                Gợi ý điền trên trang tra cứu mã đơn vị BHXH (trước sáp nhập)
+              </div>
+              <div style="font-size:0.88rem; color:#0f172a; line-height:1.6;">
+                Tỉnh thành *: <code>${esc(bhxhProv || "Theo tỉnh trước sáp nhập")}</code><br>
+                Cơ quan BHXH *:
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-top:6px;">${pills}</div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:6px; flex-shrink:0;">
+              <a href="${BHXH_URL}" target="_blank" rel="noopener" class="sn-btn-primary" style="background:#1d4ed8;">
+                Mở trang tra cứu BHXH ↗
+              </a>
+              ${firstCopy ? `<button type="button" class="sn-btn-soft" data-copy-text="${esc(firstCopy)}" style="justify-content:center;">Copy: ${esc(firstCopy.replace(/^Bảo hiểm Xã hội\s+/i, ""))}</button>` : ""}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderOldWardResult(ow, streetPrefix) {
+        const op = oldProvs[ow.op];
+        const np = newProvs[op[2]];
+        const agName = ow.agIdx >= 0 ? agencies[ow.agIdx] : "";
+        const prefixText = streetPrefix ? `${esc(streetPrefix)}, ` : "";
+        const oldFullAddr = `${prefixText}${esc(ow.w)}${ow.d ? ", " + esc(ow.d) : ""}, ${esc(op[1])}`;
+        const mappedNews = ow.nids.map(nid => newWardMap.get(nid)).filter(Boolean);
+
+        let newHtml = "";
+        if (mappedNews.length) {
+          newHtml = mappedNews.map(nw => `
+            <div style="margin-bottom:6px;">
+              <div style="font-size:1rem; font-weight:600; color:#0f766e;">${esc(nw.f)}, ${esc(np[1])}</div>
+              ${streetPrefix ? `<div style="font-size:0.85rem; color:#334155; margin-top:2px;">Địa chỉ đầy đủ mới: <span style="font-weight:500;">${esc(streetPrefix)}, ${esc(nw.f)}, ${esc(np[1])}</span></div>` : ""}
+              <div style="font-size:0.81rem; color:#475569; margin-top:3px;">Hợp nhất từ: ${esc(nw.raw)}</div>
+            </div>
+          `).join("");
+        } else {
+          newHtml = `
+            <div style="font-size:0.93rem; font-weight:600; color:#b45309;">Đơn vị hành chính cấp xã đã sáp nhập nội bộ từ cuối 2024 (trước đợt 2025)</div>
+            <div style="font-size:0.84rem; color:#475569; margin-top:4px;">Tỉnh/TP sau sáp nhập: ${esc(np[1])}${op[3] ? ` (${esc(op[3])})` : ""}. Bạn vẫn dùng ${esc(ow.d)} / ${esc(op[4])} bên dưới để tra mã đơn vị BHXH bình thường.</div>
+          `;
+        }
+
+        return `
+          <div class="sn-result-box">
+            <div class="sn-compare-grid">
+              <div class="sn-side-box">
+                <span class="sn-side-badge">Trước sáp nhập (63 Tỉnh)</span>
+                <div style="font-size:0.95rem; font-weight:600; color:#0f172a; line-height:1.5;">${oldFullAddr}</div>
+                <div style="font-size:0.81rem; color:#64748b; margin-top:4px;">
+                  Tỉnh cũ: ${esc(op[0])}${ow.d ? ` · Quận/Huyện cũ: ${esc(ow.d)}` : ""}${ow.syn ? " · (ĐVHC từ cuối 2024)" : ""}
+                </div>
+              </div>
+              <div class="sn-side-box is-new">
+                <span class="sn-side-badge">Sau sáp nhập (34 Tỉnh)</span>
+                ${newHtml}
+              </div>
+            </div>
+            ${renderBhxhSuggestionCard(op[4], [agName])}
+          </div>
+        `;
+      }
+
+      function renderNewWardResult(nw, streetPrefix) {
+        const np = newProvs[nw.np];
+        const oids = nw.oids.map(oid => oldWardMap.get(oid)).filter(Boolean);
+        const bhxhProvsSet = new Set();
+        const agencyListSet = new Set();
+
+        const rowsHtml = oids.length
+          ? oids.map((ow, idx) => {
+              const op = oldProvs[ow.op];
+              const ag = ow.agIdx >= 0 ? agencies[ow.agIdx] : "";
+              if (op && op[4]) bhxhProvsSet.add(op[4]);
+              if (ag) agencyListSet.add(ag);
+              return `
+                <tr>
+                  <td style="text-align:center;">${idx + 1}</td>
+                  <td style="font-weight:500;">${esc(ow.w)}</td>
+                  <td>${esc(ow.d || "— (Sáp nhập 2024)")}</td>
+                  <td>${esc(op ? op[1] : "")}</td>
+                  <td style="color:#1d4ed8; font-weight:500;">${esc(ag || "VP BHXH tỉnh/TP")}</td>
+                </tr>
+              `;
+            }).join("")
+          : `<tr><td colspan="5">${esc(nw.raw)}</td></tr>`;
+
+        const bhxhProvDisp = Array.from(bhxhProvsSet).join(" / ") || np[2].map(opCode => oldProvs[opCode]?.[4]).filter(Boolean).join(" / ");
+        const prefixDisp = streetPrefix ? `${esc(streetPrefix)}, ` : "";
+
+        return `
+          <div class="sn-result-box">
+            <div style="margin-bottom:0.8rem;">
+              <span class="sn-side-badge" style="background:var(--brand); color:#fff;">Phường / Xã sau sáp nhập</span>
+              <div style="font-size:1.06rem; font-weight:600; color:#0f766e;">${prefixDisp}${esc(nw.f)}, ${esc(np[1])}</div>
+              <div style="font-size:0.84rem; color:#475569; margin-top:3px;">
+                Hình thành từ ${oids.length || "các"} đơn vị cũ: ${esc(nw.raw)}
+              </div>
+            </div>
+
+            <div class="sn-table-wrap" style="margin-bottom:0.85rem;">
+              <table class="sn-table">
+                <thead>
+                  <tr>
+                    <th style="width:46px; text-align:center;">STT</th>
+                    <th>Phường / Xã cũ</th>
+                    <th>Quận / Huyện cũ</th>
+                    <th>Tỉnh / TP cũ</th>
+                    <th>Cơ quan BHXH tương ứng</th>
+                  </tr>
+                </thead>
+                <tbody>${rowsHtml}</tbody>
+              </table>
+            </div>
+
+            ${renderBhxhSuggestionCard(bhxhProvDisp, Array.from(agencyListSet))}
+          </div>
+        `;
+      }
+
+      // ================= MODE 2: FORWARD LOOKUP (SEARCHABLE COMBOBOXES) =================
+      const elFwdOut = document.getElementById("fwd-output");
+      const elFwdStat = document.getElementById("fwd-stat-hint");
+
+      const fwdProvCombo = createSearchCombo("fwd-prov-combo", () => populateFwdDistricts());
+      const fwdDistCombo = createSearchCombo("fwd-dist-combo", () => populateFwdWards());
+      const fwdWardCombo = createSearchCombo("fwd-ward-combo", () => renderFwdSelected());
+
+      const sortedOldProvCodes = Object.keys(oldProvs).sort((a, b) => oldProvs[a][0].localeCompare(oldProvs[b][0], "vi"));
+      fwdProvCombo.setOptions(
+        sortedOldProvCodes.map(c => ({ value: c, label: `${oldProvs[c][0]} (${c})` })),
+        "01"
+      );
+
+      function populateFwdDistricts() {
+        const opCode = fwdProvCombo.getValue();
+        const wards = oldWardsByProv.get(opCode) || [];
+        const dists = Array.from(new Set(wards.map(w => w.d).filter(Boolean))).sort((a, b) => a.localeCompare(b, "vi"));
+        const opts = [{ value: "", label: `Tất cả Quận/Huyện (${dists.length})` }]
+          .concat(dists.map(d => ({ value: d, label: d })));
+        fwdDistCombo.setOptions(opts, "");
+        populateFwdWards();
+      }
+
+      function populateFwdWards() {
+        const opCode = fwdProvCombo.getValue();
+        const distVal = fwdDistCombo.getValue();
+        const list = (oldWardsByProv.get(opCode) || []).filter(w => !distVal || w.d === distVal);
+        elFwdStat.textContent = `${list.length} phường/xã`;
+        if (!list.length) {
+          fwdWardCombo.setOptions([], "");
+          elFwdOut.innerHTML = `<div class="sn-card" style="color:#64748b;">Không có phường/xã trong lựa chọn này.</div>`;
+          return;
+        }
+        fwdWardCombo.setOptions(
+          list.map(w => ({
+            value: w.id,
+            label: w.d ? `${w.w} (${w.d})` : w.w,
+            search: `${w.w} ${w.d}`
+          })),
+          list[0].id
+        );
+        renderFwdSelected();
+      }
+
+      function renderFwdSelected() {
+        const ow = oldWardMap.get(fwdWardCombo.getValue());
+        if (ow) elFwdOut.innerHTML = renderOldWardResult(ow, "");
+      }
+
+      populateFwdDistricts();
+
+      // ================= MODE 3: REVERSE LOOKUP (SEARCHABLE COMBOBOXES) =================
+      const elRevOut = document.getElementById("rev-output");
+      const elRevStat = document.getElementById("rev-stat-hint");
+
+      const revProvCombo = createSearchCombo("rev-prov-combo", () => populateRevWards());
+      const revWardCombo = createSearchCombo("rev-ward-combo", () => renderRevSelected());
+
+      const sortedNewProvCodes = Object.keys(newProvs).sort((a, b) => newProvs[a][0].localeCompare(newProvs[b][0], "vi"));
+      revProvCombo.setOptions(
+        sortedNewProvCodes.map(c => ({ value: c, label: `${newProvs[c][0]} (${c})` })),
+        "01"
+      );
+
+      function populateRevWards() {
+        const npCode = revProvCombo.getValue();
+        const list = newWardsByProv.get(npCode) || [];
+        elRevStat.textContent = `${list.length} đơn vị mới`;
+        if (!list.length) {
+          revWardCombo.setOptions([], "");
+          elRevOut.innerHTML = `<div class="sn-card" style="color:#64748b;">Không có phường/xã mới trong tỉnh này.</div>`;
+          return;
+        }
+        revWardCombo.setOptions(
+          list.map(w => ({
+            value: w.id,
+            label: w.disp,
+            search: `${w.f} ${w.disp} ${w.raw}`
+          })),
+          list[0].id
+        );
+        renderRevSelected();
+      }
+
+      function renderRevSelected() {
+        const nw = newWardMap.get(revWardCombo.getValue());
+        if (nw) elRevOut.innerHTML = renderNewWardResult(nw, "");
+      }
+
+      populateRevWards();
+
+      // ================= MODE 1: SMART ADDRESS PARSER =================
+      const elSmartInput = document.getElementById("smart-addr-input");
+      const elSmartBtn = document.getElementById("smart-search-btn");
+      const elSmartClear = document.getElementById("smart-clear-btn");
+      const elSmartOut = document.getElementById("smart-output");
+
+      const PROV_ALIASES = {
+        "hcm": "79", "tphcm": "79", "tp hcm": "79", "sai gon": "79", "tp.hcm": "79",
+        "hn": "01", "ha noi": "01",
+        "dn": "48", "da nang": "48",
+        "hp": "31", "hai phong": "31",
+        "ct": "92", "can tho": "92",
+        "hue": "46", "thua thien hue": "46",
+        "brvt": "77", "ba ria vung tau": "77", "ba ria - vung tau": "77"
+      };
+
+      const provMatchers = [];
+      for (const [c, v] of Object.entries(oldProvs)) {
+        provMatchers.push({ norm: normVN(v[0]), type: "old", code: c, label: v[1] });
+        provMatchers.push({ norm: normVN(v[1]), type: "old", code: c, label: v[1] });
+      }
+      for (const [c, v] of Object.entries(newProvs)) {
+        provMatchers.push({ norm: normVN(v[0]), type: "new", code: c, label: v[1] });
+        provMatchers.push({ norm: normVN(v[1]), type: "new", code: c, label: v[1] });
+      }
+
+      function expandAbbreviations(str) {
+        return String(str || "")
+          .replace(/\bTP\.?\s*HCM\b/gi, "Thành phố Hồ Chí Minh")
+          .replace(/\bTPHCM\b/gi, "Thành phố Hồ Chí Minh")
+          .replace(/(^|[,\s])P\.(?=\s*[A-ZÀ-Ỹ0-9])/gi, "$1Phường ")
+          .replace(/(^|[,\s])P(?=\s+[A-ZÀ-Ỹ0-9])/g, "$1Phường ")
+          .replace(/(^|[,\s])Q\.(?=\s*[A-ZÀ-Ỹ0-9])/gi, "$1Quận ")
+          .replace(/(^|[,\s])Q(?=\d+\b)/gi, "$1Quận ")
+          .replace(/(^|[,\s])Q(?=\s+[A-ZÀ-Ỹ0-9])/g, "$1Quận ")
+          .replace(/(^|[,\s])H\.(?=\s*[A-ZÀ-Ỹ])/gi, "$1Huyện ")
+          .replace(/(^|[,\s])X\.(?=\s*[A-ZÀ-Ỹ])/gi, "$1Xã ")
+          .replace(/(^|[,\s])TT\.(?=\s*[A-ZÀ-Ỹ])/gi, "$1Thị trấn ")
+          .replace(/(^|[,\s])TX\.(?=\s*[A-ZÀ-Ỹ])/gi, "$1Thị xã ")
+          .replace(/(^|[,\s])TP\.?(?=\s+[A-ZÀ-Ỹ])/gi, "$1Thành phố ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function detectProvinceInToken(rawTok) {
+        let tNorm = normVN(rawTok);
+        if (PROV_ALIASES[tNorm]) {
+          const code = PROV_ALIASES[tNorm];
+          return {
+            matchedOldCode: oldProvs[code] ? code : null,
+            matchedNewCode: newProvs[code] ? code : (oldProvs[code] ? oldProvs[code][2] : null),
+            display: (oldProvs[code] && oldProvs[code][1]) || (newProvs[code] && newProvs[code][1])
+          };
+        }
+        tNorm = tNorm.replace(/^(?:tinh|thanh pho|tp\.?)\s+/, "").trim();
+        if (PROV_ALIASES[tNorm]) {
+          const code = PROV_ALIASES[tNorm];
+          return {
+            matchedOldCode: oldProvs[code] ? code : null,
+            matchedNewCode: newProvs[code] ? code : (oldProvs[code] ? oldProvs[code][2] : null),
+            display: (oldProvs[code] && oldProvs[code][1]) || (newProvs[code] && newProvs[code][1])
+          };
+        }
+        let oldCode = null, newCode = null, disp = "";
+        for (const m of provMatchers) {
+          if (m.norm === tNorm || normVN(stripAdminPrefix(m.label)) === tNorm) {
+            if (m.type === "old") oldCode = m.code;
+            if (m.type === "new") newCode = m.code;
+            if (!disp) disp = m.label;
+          }
+        }
+        if (oldCode || newCode) {
+          if (!newCode && oldCode) newCode = oldProvs[oldCode][2];
+          return { matchedOldCode: oldCode, matchedNewCode: newCode, display: disp };
+        }
+        return null;
+      }
+
+      function parseAndSearchSmart() {
+        const rawInput = (elSmartInput.value || "").trim();
+        if (!rawInput) {
+          elSmartOut.innerHTML = `<div class="sn-card" style="color:#64748b;">Nhập địa chỉ bất kỳ (có số nhà, tên đường, phường/xã, quận/huyện, tỉnh/TP) để hệ thống tự động tách và tra cứu.</div>`;
+          return;
+        }
+
+        const expanded = expandAbbreviations(rawInput);
+        let rawParts = expanded.split(/[,;]+/).map(s => s.trim()).filter(Boolean);
+        if (rawParts.length === 1 && /\s+[-–]\s+/.test(expanded)) {
+          rawParts = expanded.split(/\s+[-–]\s+/).map(s => s.trim()).filter(Boolean);
+        }
+
+        const refinedParts = [];
+        for (const part of rawParts) {
+          const splitPart = part
+            .replace(/\s+(?=(?:Phường|Thị trấn|Đặc khu|Quận|Huyện|Thị xã)\s+[A-ZÀ-Ỹ0-9])/g, "|||")
+            .replace(/(?<!Thị)\s+(?=Xã\s+[A-ZÀ-Ỹ0-9])/g, "|||");
+          for (const seg of splitPart.split("|||")) {
+            const s = seg.trim();
+            if (s) refinedParts.push(s);
+          }
+        }
+        rawParts = refinedParts;
+
+        if (rawParts.length > 1 && /^(?:viet nam|vietnam)$/i.test(normVN(rawParts[rawParts.length - 1]))) {
+          rawParts.pop();
+        }
+
+        let provIdx = -1;
+        let provInfo = null;
+        for (let i = rawParts.length - 1; i >= 0; i--) {
+          const hit = detectProvinceInToken(rawParts[i]);
+          if (hit) {
+            provIdx = i;
+            provInfo = hit;
+            break;
+          }
+        }
+
+        let distIdx = -1;
+        let matchedDistrictName = "";
+        const allowedOldProvs = provInfo
+          ? (provInfo.matchedOldCode ? [provInfo.matchedOldCode] : (newProvs[provInfo.matchedNewCode]?.[2] || []))
+          : null;
+
+        const candidatePoolOld = allowedOldProvs
+          ? allowedOldProvs.flatMap(op => oldWardsByProv.get(op) || [])
+          : oldWardObjs;
+
+        const endIdxForDist = provIdx !== -1 ? provIdx - 1 : rawParts.length - 1;
+        for (let i = endIdxForDist; i >= 0; i--) {
+          const tok = rawParts[i];
+          const tokNorm = normVN(tok);
+          const tokShort = normVN(stripAdminPrefix(tok));
+          if (/^(?:phuong|xa|thi tran|dac khu|so |ngo |hem |duong |pho |thon |to )\b/i.test(tokNorm)) continue;
+          const isExplicitDist = /^(?:quan|huyen|thi xa|thanh pho|tp|q|h|tx)\b/i.test(tokNorm);
+          const hitWard = candidatePoolOld.find(ow => ow.d && (ow.dNorm === tokNorm || (tokShort.length >= 2 && ow.dShortNorm === tokShort)));
+          if (hitWard && (isExplicitDist || i === endIdxForDist)) {
+            distIdx = i;
+            matchedDistrictName = hitWard.d;
+            break;
+          }
+        }
+
+        let wardIdx = -1;
+        let matchedOldWards = [];
+        let matchedNewWards = [];
+
+        const endIdxForWard = distIdx !== -1 ? distIdx - 1 : (provIdx !== -1 ? provIdx - 1 : rawParts.length - 1);
+        const candidatePoolNew = provInfo && provInfo.matchedNewCode
+          ? (newWardsByProv.get(provInfo.matchedNewCode) || [])
+          : newWardObjs;
+
+        for (let i = endIdxForWard; i >= 0; i--) {
+          const tok = rawParts[i];
+          const tExact = exactVN(tok);
+          const tNorm = normVN(tok);
+          const tShort = normVN(stripAdminPrefix(tok));
+          if (!tShort || (/^(?:viet nam|so \d+|ngo \d+|hem \d+|duong )/i.test(tNorm) && !/^(?:phuong|xa|thi tran)\b/i.test(tNorm))) continue;
+
+          const hasWardPrefix = /^(?:phuong|xa|thi tran|dac khu)\b/i.test(tNorm);
+
+          let poolO = matchedDistrictName
+            ? candidatePoolOld.filter(ow => ow.d === matchedDistrictName)
+            : candidatePoolOld;
+
+          let hitsO = poolO.filter(ow => ow.wExact === tExact);
+          if (!hitsO.length) hitsO = poolO.filter(ow => ow.wNorm === tNorm);
+          if (!hitsO.length) hitsO = poolO.filter(ow => ow.wShortNorm === tShort && (!hasWardPrefix || ow.wNorm.startsWith(tNorm.split(" ")[0])));
+          if (!hitsO.length && !hasWardPrefix) hitsO = poolO.filter(ow => ow.wShortNorm === tShort);
+
+          let hitsN = [];
+          if (!matchedDistrictName) {
+            hitsN = candidatePoolNew.filter(nw => nw.fExact === tExact);
+            if (!hitsN.length) hitsN = candidatePoolNew.filter(nw => nw.fNorm === tNorm);
+            if (!hitsN.length) hitsN = candidatePoolNew.filter(nw => nw.fShortNorm === tShort && (!hasWardPrefix || nw.fNorm.startsWith(tNorm.split(" ")[0])));
+            if (!hitsN.length && !hasWardPrefix) hitsN = candidatePoolNew.filter(nw => nw.fShortNorm === tShort);
+          }
+
+          if (hitsO.length || hitsN.length) {
+            wardIdx = i;
+            matchedOldWards = hitsO;
+            matchedNewWards = hitsN;
+            break;
+          }
+        }
+
+        const cutBoundary = wardIdx !== -1 ? wardIdx : (distIdx !== -1 ? distIdx : provIdx);
+        const streetPrefix = cutBoundary > 0 ? rawParts.slice(0, cutBoundary).join(", ") : "";
+
+        const parsedBarHtml = `
+          <div class="sn-parsed-bar">
+            <span class="sn-parsed-title">Kết quả phân tách tự động từ địa chỉ nhập</span>
+            <div class="sn-parsed-tokens">
+              ${streetPrefix ? `<span class="sn-token-pill">Số nhà / Đường: ${esc(streetPrefix)}</span>` : ""}
+              ${wardIdx !== -1 ? `<span class="sn-token-pill" style="border-color:#0d9488; color:#0f766e;">Phường/Xã: ${esc(rawParts[wardIdx])}</span>` : ""}
+              ${matchedDistrictName ? `<span class="sn-token-pill">Quận/Huyện cũ: ${esc(matchedDistrictName)}</span>` : ""}
+              ${provInfo ? `<span class="sn-token-pill" style="border-color:#2563eb; color:#1d4ed8;">Tỉnh/TP: ${esc(provInfo.display)}</span>` : ""}
+            </div>
+          </div>
+        `;
+
+        let resultsHtml = "";
+
+        if (matchedNewWards.length && !matchedDistrictName) {
+          resultsHtml += matchedNewWards.slice(0, 5).map(nw => renderNewWardResult(nw, streetPrefix)).join("");
+        }
+
+        if (matchedOldWards.length) {
+          const seenKeys = new Set();
+          const uniqueOld = [];
+          for (const ow of matchedOldWards) {
+            const k = `${ow.op}|${ow.d}|${ow.wNorm}`;
+            if (!seenKeys.has(k)) {
+              seenKeys.add(k);
+              uniqueOld.push(ow);
+            }
+          }
+          if (!matchedNewWards.length || matchedDistrictName || uniqueOld.some(ow => ow.wNorm !== matchedNewWards[0]?.fNorm)) {
+            resultsHtml += uniqueOld.slice(0, 6).map(ow => renderOldWardResult(ow, streetPrefix)).join("");
+          }
+        }
+
+        if (!resultsHtml && matchedDistrictName && candidatePoolOld.length) {
+          const distOw = candidatePoolOld.find(ow => ow.d === matchedDistrictName);
+          if (distOw) {
+            const op = oldProvs[distOw.op];
+            const agName = distOw.agIdx >= 0 ? agencies[distOw.agIdx] : "";
+            resultsHtml = `
+              <div class="sn-result-box">
+                <div style="font-size:0.93rem; font-weight:600; color:#b45309; margin-bottom:8px;">
+                  Chưa nhận diện được Phường/Xã cụ thể — đã xác định Quận/Huyện cũ ${esc(matchedDistrictName)}, ${esc(op[1])}:
+                </div>
+                ${renderBhxhSuggestionCard(op[4], [agName])}
+              </div>
+            `;
+          }
+        } else if (!resultsHtml && provInfo) {
+          const ops = allowedOldProvs || [];
+          resultsHtml = `
+            <div class="sn-result-box">
+              <div style="font-size:0.92rem; font-weight:600; color:#b45309; margin-bottom:8px;">
+                Chưa tìm thấy Phường/Xã khớp chính xác trong ${esc(provInfo.display)}. Kiểm tra lại chính tả hoặc gõ chọn trực tiếp ở tab Tra xuôi / Tra ngược.
+              </div>
+              <div style="font-size:0.86rem; color:#334155;">
+                Tỉnh thành BHXH (trước sáp nhập): ${ops.map(op => esc(oldProvs[op]?.[4])).filter(Boolean).join(" / ")}
+              </div>
+            </div>
+          `;
+        } else if (!resultsHtml) {
+          resultsHtml = `
+            <div class="sn-card" style="border-color:#fca5a5; background:#fef2f2; color:#991b1b;">
+              Không tách được đơn vị hành chính từ chuỗi này. Hãy nhập rõ Phường/Xã, Quận/Huyện (nếu có) và Tỉnh/TP (ví dụ: <code>Phường Phúc Xá, Ba Đình, Hà Nội</code> hoặc <code>Phường Hồng Hà, Hà Nội</code>).
+            </div>
+          `;
+        }
+
+        elSmartOut.innerHTML = parsedBarHtml + resultsHtml;
+      }
+
+      elSmartBtn.addEventListener("click", parseAndSearchSmart);
+      elSmartInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          parseAndSearchSmart();
+        }
+      });
+      elSmartClear.addEventListener("click", () => {
+        elSmartInput.value = "";
+        elSmartInput.focus();
+        parseAndSearchSmart();
+      });
+
+      parseAndSearchSmart();
+    })();
+  </script>
+</body>
+</html>
