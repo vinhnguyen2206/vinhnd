@@ -27,113 +27,99 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=20261230a">
   <style>
-    .software-page-wrapper {
-      max-width: 1140px;
+    .article-page-wrapper {
+      max-width: 1260px;
       margin: 2rem auto 5rem;
       padding: 0 1.25rem;
     }
 
-    .software-page-hero {
-      background: linear-gradient(135deg, #0e2744 0%, #087f70 100%);
-      border-radius: var(--radius-lg);
-      padding: 3rem 2.5rem;
-      color: #ffffff;
-      margin-bottom: 2.5rem;
-      box-shadow: var(--shadow-lg);
-      position: relative;
-      overflow: hidden;
+    .toc-section-btn.is-active {
+      background: linear-gradient(90deg, rgba(8, 127, 112, 0.14) 0%, rgba(8, 127, 112, 0.05) 100%);
+      color: var(--brand-dark);
+      box-shadow: inset 3px 0 0 var(--brand);
+      font-weight: 700;
     }
 
-    .software-page-hero::after {
-      content: "";
-      position: absolute;
-      top: -50px;
-      right: -50px;
-      width: 250px;
-      height: 250px;
-      background: radial-gradient(circle, rgba(43, 212, 174, 0.25) 0%, transparent 70%);
-      pointer-events: none;
+    .library-main-col .software-list-item {
+      grid-template-columns: 1fr auto;
+      border-left: 4px solid var(--border);
+      padding: 0.78rem 1.2rem;
     }
 
-    .software-page-badge {
+    .library-main-col .software-list-item:hover {
+      border-left-color: var(--brand);
+    }
+
+    .library-main-col .software-list-main {
+      gap: 5px;
+    }
+
+    .sw-inline-search {
+      min-width: 195px;
+      max-width: 245px;
+      cursor: text;
+      outline: none;
+    }
+
+    .sw-inline-search:focus {
+      border-color: var(--brand);
+      box-shadow: 0 0 0 2px rgba(8, 127, 112, 0.14);
+    }
+
+    .btn-copy-sw-link {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 4px 12px;
-      border-radius: var(--radius-full);
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      font-size: 0.82rem;
+      justify-content: center;
+      gap: 4px;
+      padding: 8px 10px;
+      font-size: 0.79rem;
       font-weight: 600;
-      color: var(--mint);
-      margin-bottom: 1.25rem;
-      backdrop-filter: blur(8px);
-    }
-
-    .software-page-title {
-      font-family: var(--font-title);
-      font-size: clamp(1.75rem, 3.6vw, 2.45rem);
-      font-weight: 600;
-      line-height: 1.3;
-      margin-bottom: 1rem;
-      color: #ffffff;
-      letter-spacing: -0.015em;
-    }
-
-    .software-page-desc {
-      font-size: 1.05rem;
-      color: #cbd5e1;
-      max-width: 780px;
-      line-height: 1.6;
-      margin-bottom: 1.5rem;
-    }
-
-    .software-guide-card {
+      font-family: inherit;
+      border-radius: var(--radius-sm);
       background: var(--paper);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem;
-      margin-top: 3.5rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .guide-title {
-      font-family: var(--font-title);
-      font-size: 1.3rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 1.25rem;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .guide-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .guide-item {
-      background: var(--bg);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-sm);
-      padding: 1.25rem;
-    }
-
-    .guide-item h4 {
-      font-family: var(--font-title);
-      font-size: 0.98rem;
-      font-weight: 600;
-      color: var(--brand);
-      margin-bottom: 6px;
-    }
-
-    .guide-item p {
-      font-size: 0.86rem;
       color: var(--text-muted);
-      line-height: 1.5;
-      margin: 0;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-copy-sw-link:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+      background: var(--bg);
+    }
+
+    .btn-copy-sw-link.is-copied {
+      border-color: #10b981;
+      background: rgba(16, 185, 129, 0.11);
+      color: #047857;
+    }
+
+    @media (max-width: 820px) {
+      .library-main-col .software-list-item {
+        grid-template-columns: 1fr;
+        padding: 0.95rem 1rem;
+      }
+
+      .library-main-col .software-list-actions {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .library-main-col .software-list-actions .btn-download-direct {
+        flex: 1 1 100%;
+      }
+
+      .library-main-col .software-list-actions .btn-drive-view,
+      .library-main-col .software-list-actions .btn-copy-sw-link {
+        flex: 1 1 calc(50% - 4px);
+      }
+
+      .sw-inline-search {
+        flex: 1 1 100%;
+        max-width: 100%;
+      }
     }
   </style>
 </head>
@@ -239,88 +225,76 @@
     </div>
   </aside>
 
-  <!-- Page Main Content Wrapper -->
-  <main class="software-page-wrapper">
+  <!-- Page Main Content Wrapper (Unified with Library Layout) -->
+  <main class="article-page-wrapper">
     <!-- Breadcrumb -->
     <nav class="single-breadcrumb" style="margin-bottom: 1.5rem;">
       <a href="index.html">Trang chủ</a>
       <span>/</span>
-      <span style="color: var(--brand); font-weight: 600;">Kho Phần Mềm & Driver Kỹ Thuật</span>
+      <span style="color: var(--brand); font-weight: 600;">Kho Phần Mềm</span>
     </nav>
 
-    <!-- Page Hero Banner -->
-    <div class="software-page-hero">
-      <div class="software-page-badge">
-        <span>☁️ Kho Lưu Trữ Google Drive Chính Chủ · 52 Bộ Cài Đặt Chuẩn</span>
+    <!-- Ultra-Minimal Compact Top Bar -->
+    <div class="compact-top-bar" style="padding: 0.9rem 1.4rem;">
+      <div>
+        <h1 class="compact-top-title" style="margin: 0;">Kho Phần Mềm</h1>
       </div>
-      <h1 class="software-page-title">
-        Kho Phần Mềm, Driver Chữ Ký Số & Plugin Kê Khai Thuế, BHXH
-      </h1>
-      <p class="software-page-desc">
-        Tổng hợp toàn bộ trình điều khiển Token các nhà mạng, môi trường Java, Microsoft .NET Framework, plugin dịch vụ công và ứng dụng đọc ký PDF. Tải trực tiếp 1-click tốc độ cao, hoàn toàn miễn phí và không có quảng cáo.
-      </p>
-      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-        <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint">
-          <span>💬 Hỗ trợ cài đặt UltraViewer: 0888 999 637 ↗</span>
-        </a>
-        <a href="https://drive.google.com/drive/folders/1mC4n2yBsW5drHzrzbdTHtBo1wsGCSn0p?usp=sharing" target="_blank" rel="noopener" class="btn btn-outline" style="border-color: rgba(255,255,255,0.4); color: #fff;">
-          <span>📁 Xem thư mục gốc trên Google Drive ↗</span>
+      <div class="compact-top-cta">
+        <a href="https://drive.google.com/drive/folders/1mC4n2yBsW5drHzrzbdTHtBo1wsGCSn0p?usp=sharing" target="_blank" rel="noopener" class="btn btn-mint">
+          <span>📁 Xem thư mục gốc ↗</span>
         </a>
       </div>
     </div>
 
-    <!-- Filters & Search -->
-    <div class="software-filters">
-      <div class="search-box">
-        <span class="search-icon">🔍</span>
-        <input type="search" id="software-search-input" class="post-search-input" placeholder="Tìm kiếm theo tên phần mềm, nhà mạng, loại file (ví dụ: Viettel, eSigner, Java 8, Win 11, vSign, .exe)...">
-      </div>
-
-      <!-- Software Category Pills -->
-      <div id="software-category-pills" class="category-pills"></div>
-    </div>
-
-    <!-- Software View Controls & Indicator -->
-    <div class="software-view-header">
-      <span id="software-count-indicator" class="software-count-indicator">Hiển thị 52 / 52 phần mềm (A-Z)</span>
-      <div class="software-view-toggle">
-        <button id="btn-view-list" class="btn-view-toggle active" title="Dạng danh sách gọn gàng">
-          <span>☰ Danh sách gọn</span>
+    <!-- 2-Column Software Library: Left Collapsible TOC + Right Filterable Downloads -->
+    <div class="library-layout">
+      <aside class="library-sidebar" aria-label="Mục lục Kho Phần Mềm theo Nhóm">
+        <button type="button" id="sw-toc-mobile-toggle" class="toc-mobile-toggle" aria-expanded="false">
+          <span>📑 Mở Mục lục &amp; Tìm nhanh Phần mềm</span>
+          <span>▾</span>
         </button>
-        <button id="btn-view-grid" class="btn-view-toggle" title="Dạng thẻ lưới">
-          <span>⊞ Dạng thẻ</span>
-        </button>
-      </div>
-    </div>
+        <div id="sw-library-toc-card" class="library-toc-card">
+          <div class="toc-header">
+            <div class="toc-header-top">
+              <h2 class="toc-header-title">📑 Nhóm phần mềm</h2>
+              <button type="button" id="sw-toc-toggle-all" class="toc-collapse-all">Mở rộng hết</button>
+            </div>
+            <input type="search" id="sw-toc-search-input" class="toc-search-input" placeholder="Tìm nhanh phần mềm (không dấu OK)..." aria-label="Tìm nhanh phần mềm">
+          </div>
+          <div id="sw-library-toc-tree" class="toc-tree-body"></div>
+        </div>
+      </aside>
 
-    <!-- Software List / Grid Container (Rendered Dynamically via main.js & software.js) -->
-    <div id="software-container" class="software-list"></div>
+      <div class="library-main-col" style="min-width: 0;">
+        <!-- View Controls, Category Dropdown, Compact Search & Page Size -->
+        <div class="post-controls-bar">
+          <span id="software-count-indicator" class="software-count-indicator">Hiển thị phần mềm...</span>
+          <div class="post-sort-controls">
+            <select id="software-category-select" class="post-select" aria-label="Lọc theo danh mục phần mềm"></select>
+            <input type="search" id="software-search-input" class="post-select sw-inline-search" placeholder="Tìm nhanh phần mềm..." aria-label="Tìm nhanh phần mềm">
+            <select id="software-page-size-select" class="post-select" aria-label="Số phần mềm mỗi trang">
+              <option value="10">10 mục / trang</option>
+              <option value="15" selected>15 mục / trang</option>
+              <option value="20">20 mục / trang</option>
+              <option value="50">50 mục / trang</option>
+              <option value="100">Xem tất cả</option>
+            </select>
+            <div class="software-view-toggle">
+              <button id="btn-view-list" class="btn-view-toggle active" title="Dạng danh sách gọn gàng">
+                <span>☰ Danh sách</span>
+              </button>
+              <button id="btn-view-grid" class="btn-view-toggle" title="Dạng thẻ lưới">
+                <span>⊞ Dạng thẻ</span>
+              </button>
+            </div>
+          </div>
+        </div>
 
-    <!-- Pagination Controls (Trang 1-2-3-4...) -->
-    <nav id="software-pagination" class="software-pagination" aria-label="Phân trang phần mềm"></nav>
+        <!-- Software List / Grid Container (Rendered Dynamically via main.js & software.js) -->
+        <div id="software-container" class="software-list"></div>
 
-    <!-- Installation & Troubleshooting Guide -->
-    <div class="software-guide-card">
-      <h3 class="guide-title">
-        <span>🛠️ Hướng Dẫn Kỹ Thuật & Khắc Phục Lỗi Cài Đặt Thường Gặp</span>
-      </h3>
-      <div class="guide-list">
-        <div class="guide-item">
-          <h4>1. Máy tính không nhận USB Token</h4>
-          <p>Tải đúng Driver nhà mạng tương ứng bên trên, cài đặt dưới quyền Administrator (Run as Administrator) và khởi động lại máy tính.</p>
-        </div>
-        <div class="guide-item">
-          <h4>2. Lỗi Java eSigner trên Thuế điện tử</h4>
-          <p>Gỡ các phiên bản Java lỗi bằng Java Uninstall Tool, cài đặt Java 8 Update 231 hoặc 251 và chạy bộ cài eSigner 1.0.9 chính thống.</p>
-        </div>
-        <div class="guide-item">
-          <h4>3. Kích hoạt .NET Framework 3.5 Win 10 & 11</h4>
-          <p>Tải gói cài đặt offline tương ứng với phiên bản Windows của bạn hoặc chạy NetFxRepairTool nếu gặp mã lỗi 0x800F0950.</p>
-        </div>
-        <div class="guide-item">
-          <h4>4. Ký số PDF không hợp lệ</h4>
-          <p>Sử dụng ứng dụng vSignPDF hoặc Foxit Reader 12, cấu hình TimeStamp Server và kiểm tra chứng thư số trong USB Token còn hạn sử dụng.</p>
-        </div>
+        <!-- Pagination Controls (Trang 1-2-3-4...) -->
+        <nav id="software-pagination" class="software-pagination" aria-label="Phân trang phần mềm"></nav>
       </div>
     </div>
   </main>
@@ -353,8 +327,8 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/software.js?v=20261214b"></script>
-  <script src="assets/js/main.js?v=20261229d"></script>
+  <script src="assets/js/software.js?v=20270101a"></script>
+  <script src="assets/js/main.js?v=20270101a"></script>
   <script src="assets/js/tools-bubble.js?v=20261230a"></script>
 </body>
 </html>

@@ -190,51 +190,57 @@ const DANH_SACH_PHAN_MEM = [
   // ================= 2. PLUGIN THUẾ, DVC & NGHIỆP VỤ (9 files) =================
   {
     id: 20,
+    pinnedOrder: 1,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "Bộ cài eSigner 1.0.9 (Cổng Thuế điện tử eTax)",
+    tenHienThi: "eSigner 1.0.9",
     tenFile: "thuedientu_eSigner_1.0.9_setup.exe",
     loaiFile: "exe",
-    moTa: "Ứng dụng ký điện tử bắt buộc của Tổng cục Thuế để ký nộp tờ khai và nộp tiền thuế trên Chrome, Edge, Cốc Cốc.",
+    moTa: "Bộ cài eSigner 1.0.9 (Cổng Thuế điện tử eTax) - Ứng dụng ký điện tử bắt buộc của Tổng cục Thuế để ký nộp tờ khai và nộp tiền thuế trên Chrome, Edge, Cốc Cốc.",
     idDrive: "15sEsKk-G-qpG-F-FaswpzAy6r9er6ISs"
   },
   {
     id: 21,
+    pinnedOrder: 6,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "Plugin Ký số Hóa đơn điện tử",
+    tenHienThi: "Ký số hoadondientu.gdt.gov.vn",
     tenFile: "Hoadondientu_Plugin-Setup.exe",
     loaiFile: "exe",
-    moTa: "Plugin hỗ trợ ký số trên các hệ thống phát hành và tra cứu hóa đơn điện tử.",
+    moTa: "Plugin Ký số Hóa đơn điện tử hỗ trợ ký số trên hệ thống hoadondientu.gdt.gov.vn.",
     idDrive: "1XgOECIIBWfam3cUfyQ-g4lESrNOz8NZk"
   },
   {
     id: 22,
+    pinnedOrder: 3,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "Plugin CTSigningHub v1.2 (Cổng Dịch vụ công Quốc gia)",
+    tenHienThi: "CTSigningHub v1.2 Cổng DVC thuế",
     tenFile: "dichvucong_CTSigningHub_signed_1.2.rar",
     loaiFile: "rar",
-    moTa: "Plugin ký số chứng thực trên Cổng DVC Quốc gia (dichvucong.gov.vn) định dạng nén RAR.",
+    moTa: "Plugin CTSigningHub v1.2 ký số chứng thực trên Cổng Dịch vụ công Thuế định dạng nén RAR.",
     idDrive: "15-uarrmj8To50Jx5VwJGyiKTzI4SjfyE"
   },
   {
     id: 23,
+    pinnedOrder: 4,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "Plugin CTSigningHub x86 (File cài đặt .EXE)",
+    tenHienThi: "CTSigningHub x86 Cổng DVC thuế",
     tenFile: "dichvucong_CTSigningHub_x86.exe",
     loaiFile: "exe",
-    moTa: "Bộ cài đặt trực tiếp Plugin ký số Cổng Dịch vụ công Quốc gia bản x86 cho Windows 32-bit & 64-bit.",
+    moTa: "Bộ cài đặt trực tiếp Plugin CTSigningHub x86 Cổng Dịch vụ công Thuế (.EXE) cho Windows 32-bit & 64-bit.",
     idDrive: "1oXTdvPboiQ4aILx9oNNORnhwUlXzxkPl"
   },
   {
     id: 24,
+    pinnedOrder: 5,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "Plugin Ký số DVC Kho Bạc Nhà Nước",
+    tenHienThi: "Ký số DVC Kho Bạc Nhà Nước",
     tenFile: "KhoBac_plugin.rar",
     loaiFile: "rar",
-    moTa: "Tiện ích ký số thực hiện các giao dịch kiểm soát chi và ủy nhiệm chi trên Cổng DVC Kho bạc Nhà nước.",
+    moTa: "Plugin Ký số DVC Kho Bạc Nhà Nước thực hiện giao dịch kiểm soát chi và ủy nhiệm chi trên dvc.vst.mof.gov.vn.",
     idDrive: "1EyIY1eQPBc_tL4qTdS5ZTf4XtIhujPD1"
   },
   {
     id: 25,
+    pinnedOrder: 8,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
     tenHienThi: "VNeGP Client Agent 2.1 (Đấu thầu qua mạng 64-bit)",
     tenFile: "muasamcong_VNeGP Client Agent 2.1-64bit.rar",
@@ -244,6 +250,7 @@ const DANH_SACH_PHAN_MEM = [
   },
   {
     id: 26,
+    pinnedOrder: 7,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
     tenHienThi: "VNeGP Client Agent 2.1 (Đấu thầu qua mạng 32-bit)",
     tenFile: "muasamcong_VNeGP Client Agent 2.1-32bit.rar",
@@ -253,49 +260,54 @@ const DANH_SACH_PHAN_MEM = [
   },
   {
     id: 27,
+    pinnedOrder: 9,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "VNPT-CA Plugin ký văn bản Office (Word / Excel)",
+    tenHienThi: "VNPT-CA Plugin",
     tenFile: "VNPT-CA Plugin_Office_Setup.exe",
     loaiFile: "exe",
-    moTa: "Tiện ích tích hợp chứng thư số ký văn bản trực tiếp trên bộ ứng dụng Microsoft Office.",
+    moTa: "VNPT-CA Plugin ký văn bản Office (Word / Excel) và tích hợp chứng thư số trên trình duyệt.",
     idDrive: "1U2huF02PZmSQPZiRtw-HZ0zj2t7CRyzz"
   },
   {
     id: 48,
+    pinnedOrder: 2,
     danhMuc: "Plugin Thuế, DVC & Ký Số",
-    tenHienThi: "Phần mềm Ký số MbfsPdfSigner (Cổng DVC Quốc gia dichvucong.gov.vn)",
+    tenHienThi: "MbfsPdfSigner Cổng DVC Quốc gia",
     tenFile: "dichvucong.gov.vn_MbfsPDFSigner.zip",
     loaiFile: "zip",
-    moTa: "Phần mềm ký số bắt buộc khi nộp hồ sơ bằng USB Token trên Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn), khắc phục triệt để lỗi 'Chưa kết nối được phần mềm Ký số (MbfsPdfSigner)'.",
+    moTa: "Phần mềm Ký số MbfsPdfSigner bắt buộc khi nộp hồ sơ bằng USB Token trên Cổng Dịch vụ công Quốc gia (dichvucong.gov.vn).",
     idDrive: "1bLrdIwzHk5Vf-ty6TSa4LgJX7p8CJEio"
   },
 
   // ================= 6. HẢI QUAN ĐIỆN TỬ & EPAYMENT (4 files + Java 7u3) =================
   {
     id: 49,
+    pinnedOrder: 13,
     danhMuc: "Hải Quan",
-    tenHienThi: "Bộ cài ký số Epaymen đa trình duyệt 1.5.0.4",
+    tenHienThi: "Epaymen 1.5.0.4 ký epayment.customs.gov.vn",
     tenFile: "Digital Signature Plugin Setup 1.5.0.4.exe",
     loaiFile: "exe",
-    moTa: "Plugin ký số Hải quan ePayment phiên bản 1.5.0.4 (1504) hỗ trợ ký nộp thuế 24/7 trên trình duyệt Google Chrome 8.0 và Cốc Cốc 8.0.",
+    moTa: "Bộ cài ký số Epaymen đa trình duyệt 1.5.0.4 hỗ trợ ký nộp thuế Hải quan 24/7 (epayment.customs.gov.vn) trên Google Chrome 8.0 và Cốc Cốc 8.0.",
     idDrive: "1AU7-TZBZkW5DbkFrxmaMXZznAt0i4YIe"
   },
   {
     id: 50,
+    pinnedOrder: 15,
     danhMuc: "Hải Quan",
-    tenHienThi: "Trình duyệt Google Chrome 8.0",
+    tenHienThi: "Google Chrome 8.0",
     tenFile: "GoogleChrome_8.0.rar",
     loaiFile: "rar",
-    moTa: "Phiên bản trình duyệt Google Chrome 8.0 (bản 80) tương thích Plugin ký số Hải quan ePayment 1.5.0.4 (giải nén trước khi cài đặt).",
+    moTa: "Trình duyệt Google Chrome 8.0 (bản 80) tương thích Plugin ký số Hải quan ePayment 1.5.0.4 (giải nén trước khi cài đặt).",
     idDrive: "1gkQ9rsBMBLLnAqckuG02sv5WFCWmlW6_"
   },
   {
     id: 51,
+    pinnedOrder: 14,
     danhMuc: "Hải Quan",
-    tenHienThi: "Trình duyệt Cốc Cốc 8.0",
+    tenHienThi: "Cốc Cốc 8.0",
     tenFile: "Cốc Cốc_80.exe",
     loaiFile: "exe",
-    moTa: "Phiên bản trình duyệt Cốc Cốc 8.0 (bản 80) tương thích Plugin ký số Hải quan ePayment 1.5.0.4 và các cổng dịch vụ công.",
+    moTa: "Trình duyệt Cốc Cốc 8.0 (bản 80) tương thích Plugin ký số Hải quan ePayment 1.5.0.4 và các cổng dịch vụ công.",
     idDrive: "1q__6mlcmZTSoUFRtiCwKhnYrWUX_rq-L"
   },
   {
@@ -365,12 +377,13 @@ const DANH_SACH_PHAN_MEM = [
   },
   {
     id: 34,
+    pinnedOrder: 10,
     danhMuc: "Môi Trường Java",
     tags: ["Hải Quan"],
-    tenHienThi: "Java 7 Update 3 (Bản 32-bit)",
+    tenHienThi: "Java 7up3",
     tenFile: "java_7u3-windows-x86.rar",
     loaiFile: "rar",
-    moTa: "Java 7u3 dùng đăng ký/cập nhật chữ ký số trên cổng Hải quan (customs.gov.vn) và các phần mềm kê khai phiên bản cũ.",
+    moTa: "Java 7 Update 3 (Bản 32-bit) dùng đăng ký/cập nhật chữ ký số trên cổng Hải quan (customs.gov.vn) và các phần mềm kê khai phiên bản cũ.",
     idDrive: "1YtSgTsQtn7t4uw8TmHeETFMsqN6Rw1Of"
   },
   {
@@ -469,11 +482,12 @@ const DANH_SACH_PHAN_MEM = [
   // ================= 5. ỨNG DỤNG ĐỌC & KÝ FILE PDF (3 files) =================
   {
     id: 45,
+    pinnedOrder: 11,
     danhMuc: "Ứng Dụng Đọc & Ký PDF",
-    tenHienThi: "Foxit PDF Reader (Bản 12.0.2 ổn định)",
+    tenHienThi: "Foxit PDF Reader 12.0.2",
     tenFile: "Foxit_reader_1202.exe",
     loaiFile: "exe",
-    moTa: "Phần mềm đọc, xem và ký chữ ký số trên hóa đơn điện tử, hợp đồng và tờ khai PDF phổ biến nhất.",
+    moTa: "Foxit PDF Reader (Bản 12.0.2 ổn định) đọc, xem và ký chữ ký số trên hóa đơn điện tử, hợp đồng và tờ khai PDF phổ biến nhất.",
     idDrive: "1w6S4QqIKhYnydvkiaL5hB5xQfnyWv4mn"
   },
   {
@@ -487,17 +501,25 @@ const DANH_SACH_PHAN_MEM = [
   },
   {
     id: 47,
+    pinnedOrder: 12,
     danhMuc: "Ứng Dụng Đọc & Ký PDF",
-    tenHienThi: "Phần mềm ký số vSignPDF",
+    tenHienThi: "vSignPDF",
     tenFile: "vSignPDF.zip",
     loaiFile: "zip",
-    moTa: "Ứng dụng ký số chuyên dụng cho tài liệu, hợp đồng và hóa đơn PDF bằng USB Token.",
+    moTa: "Phần mềm ký số vSignPDF chuyên dụng cho tài liệu, hợp đồng và hóa đơn PDF bằng USB Token.",
     idDrive: "17TCP8kOTE91Ova3ek8OWvSi7aqmCQt1m"
   }
 ];
 
-// Tự động sắp xếp theo tên phần mềm (A-Z) chuẩn tiếng Việt
-DANH_SACH_PHAN_MEM.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, 'vi'));
+// Ưu tiên phần mềm ghim (pinnedOrder 1..15) lên đầu, phần còn lại sắp xếp A-Z chuẩn tiếng Việt
+function compareSoftwareItems(a, b) {
+  const pa = typeof a.pinnedOrder === "number" ? a.pinnedOrder : Infinity;
+  const pb = typeof b.pinnedOrder === "number" ? b.pinnedOrder : Infinity;
+  if (pa !== pb) return pa - pb;
+  return a.tenHienThi.localeCompare(b.tenHienThi, "vi");
+}
+
+DANH_SACH_PHAN_MEM.sort(compareSoftwareItems);
 
 // Helper functions for direct download and drive links
 function getDirectDownloadLink(idDrive) {

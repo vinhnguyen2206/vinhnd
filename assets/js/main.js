@@ -25,6 +25,14 @@ document.addEventListener("DOMContentLoaded", () => {
     return fields.some(f => f && normalizeSearchVN(f).includes(q));
   }
 
+  function escapeHtmlText(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
   // 1. Scroll Progress Bar (#pbar) & Floating Dock (#dock)
   const pbar = document.getElementById("pbar");
   const dock = document.getElementById("dock");
@@ -627,14 +635,6 @@ document.addEventListener("DOMContentLoaded", () => {
       if (category.includes("Thuế")) return "🏛️";
       if (category.includes("Hóa đơn")) return "🧾";
       return "🔑";
-    }
-
-    function escapeHtmlText(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
     }
 
     function normalizeAllCapsTitle(title) {
@@ -1433,14 +1433,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const swParams = new URLSearchParams(window.location.search);
     const swInitCat = swParams.get("cat");
     const swInitQ = (swParams.get("q") || "").trim();
+    const swInitExt = (swParams.get("ext") || "all").trim().toLowerCase();
     let currentSoftwareCategory = (swInitCat && typeof DANH_MUC_PHAN_MEM !== "undefined" && DANH_MUC_PHAN_MEM.includes(swInitCat)) ? swInitCat : "Tất cả";
     let softwareSearchQuery = swInitQ;
+    let currentSoftwareExt = swInitExt || "all";
     let softwareViewMode = "list"; // Default: Compact List View
 
-    // Numbered Pagination Config (Homepage strictly 5 tools per page)
+    // Numbered Pagination Config (Homepage strictly 5 tools per page; phan-mem.html shows 15 pinned on Page 1)
     let softwareCurrentPage = 1;
     const isPhanMemPage = window.location.pathname.endsWith("phan-mem.html");
-    const ITEMS_PER_PAGE = isPhanMemPage ? 10 : 5; // Homepage: 5 items per page!
+    let softwareItemsPerPage = isPhanMemPage ? 15 : 5;
 
     const softwarePills = document.getElementById("software-category-pills");
     const softwareContainer = document.getElementById("software-container");
@@ -1453,21 +1455,80 @@ document.addEventListener("DOMContentLoaded", () => {
     const btnToggleGrid = document.getElementById("btn-view-grid");
     const paginationContainer = document.getElementById("software-pagination");
 
+    // Library-style controls on phan-mem.html
+    const softwareCatSelect = document.getElementById("software-category-select");
+    const softwareExtSelect = document.getElementById("software-ext-select");
+    const softwarePageSizeSelect = document.getElementById("software-page-size-select");
+    const softwareQuickChips = document.getElementById("software-quick-chips");
+    const swTocTreeEl = document.getElementById("sw-library-toc-tree");
+    const swTocSearchEl = document.getElementById("sw-toc-search-input");
+    if (swTocSearchEl && softwareSearchQuery) {
+      swTocSearchEl.value = softwareSearchQuery;
+    }
+    const swTocToggleAllEl = document.getElementById("sw-toc-toggle-all");
+    const swTocMobileToggleEl = document.getElementById("sw-toc-mobile-toggle");
+    const swTocCardEl = document.getElementById("sw-library-toc-card");
+
     // Header Dropdown elements
     const hdrDropdown = document.getElementById("software-dropdown");
     const hdrDropdownBtn = document.getElementById("software-dropdown-btn");
     const hdrSoftwareList = document.getElementById("hdr-software-list");
     const hdrSoftwareSearch = document.getElementById("hdr-software-search");
 
-    // Ensure array is sorted A-Z by name
-    DANH_SACH_PHAN_MEM.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, "vi"));
+    // Ensure array is sorted with pinned items first, then A-Z by name
+    const sortSwFn = typeof compareSoftwareItems === "function"
+      ? compareSoftwareItems
+      : (a, b) => {
+          const pa = typeof a.pinnedOrder === "number" ? a.pinnedOrder : Infinity;
+          const pb = typeof b.pinnedOrder === "number" ? b.pinnedOrder : Infinity;
+          if (pa !== pb) return pa - pb;
+          return a.tenHienThi.localeCompare(b.tenHienThi, "vi");
+        };
+    DANH_SACH_PHAN_MEM.sort(sortSwFn);
 
     const softwareMatchesCat = (item, cat) =>
       cat === "Tất cả" ||
       item.danhMuc === cat ||
       (Array.isArray(item.tags) && item.tags.includes(cat));
 
-    // Render Category Pills with File Counts
+    function syncSwQuickChips() {
+      if (!softwareQuickChips) return;
+      const curNorm = normalizeSearchVN(softwareSearchQuery);
+      softwareQuickChips.querySelectorAll(".quick-search-chip").forEach(btn => {
+        const chipQ = normalizeSearchVN(btn.getAttribute("data-q") || "");
+        btn.classList.toggle("is-active", Boolean(curNorm) && curNorm === chipQ);
+      });
+    }
+
+    function selectSoftwareCategory(cat, opts = { syncTocExpand: true }) {
+      currentSoftwareCategory = cat || "Tất cả";
+      softwareCurrentPage = 1;
+
+      if (softwarePills) {
+        softwarePills.querySelectorAll(".cat-pill").forEach(p => {
+          p.classList.toggle("active", p.getAttribute("data-cat") === currentSoftwareCategory);
+        });
+      }
+      if (softwareCatSelect) {
+        softwareCatSelect.value = currentSoftwareCategory;
+      }
+      if (swTocTreeEl) {
+        swTocTreeEl.querySelectorAll("[data-sw-cat]").forEach(btn => {
+          const isMatch = btn.getAttribute("data-sw-cat") === currentSoftwareCategory;
+          btn.classList.toggle("is-active", isMatch);
+          if (opts.syncTocExpand !== false && btn.classList.contains("toc-group-btn")) {
+            const grpKey = btn.getAttribute("data-toc-group");
+            const wrap = document.getElementById("sw-toc-sub-" + grpKey);
+            btn.setAttribute("aria-expanded", String(isMatch));
+            wrap?.classList.toggle("is-open", isMatch);
+          }
+        });
+      }
+
+      renderSoftwareList();
+    }
+
+    // Render Category Pills with File Counts (index.html & fallback)
     if (softwarePills && typeof DANH_MUC_PHAN_MEM !== "undefined") {
       softwarePills.innerHTML = DANH_MUC_PHAN_MEM.map(cat => {
         const count = DANH_SACH_PHAN_MEM.filter(item => softwareMatchesCat(item, cat)).length;
@@ -1480,12 +1541,204 @@ document.addEventListener("DOMContentLoaded", () => {
 
       softwarePills.querySelectorAll(".cat-pill").forEach(pill => {
         pill.addEventListener("click", () => {
-          softwarePills.querySelectorAll(".cat-pill").forEach(p => p.classList.remove("active"));
-          pill.classList.add("active");
-          currentSoftwareCategory = pill.getAttribute("data-cat");
-          softwareCurrentPage = 1; // Reset to page 1 on category change
+          selectSoftwareCategory(pill.getAttribute("data-cat"));
+        });
+      });
+    }
+
+    // Category Dropdown (phan-mem.html)
+    if (softwareCatSelect && typeof DANH_MUC_PHAN_MEM !== "undefined") {
+      softwareCatSelect.innerHTML = DANH_MUC_PHAN_MEM.map(cat => {
+        const count = DANH_SACH_PHAN_MEM.filter(item => softwareMatchesCat(item, cat)).length;
+        return `<option value="${escapeHtmlText(cat)}">${escapeHtmlText(cat)} (${count})</option>`;
+      }).join("");
+      softwareCatSelect.value = currentSoftwareCategory;
+      softwareCatSelect.addEventListener("change", () => {
+        selectSoftwareCategory(softwareCatSelect.value);
+      });
+    }
+
+    // File Format Dropdown (phan-mem.html)
+    if (softwareExtSelect) {
+      const extCounts = new Map();
+      DANH_SACH_PHAN_MEM.forEach(item => {
+        const ext = (item.loaiFile || "").toLowerCase();
+        if (ext) extCounts.set(ext, (extCounts.get(ext) || 0) + 1);
+      });
+      const extOptionsHtml = [`<option value="all">Mọi định dạng (${DANH_SACH_PHAN_MEM.length})</option>`];
+      Array.from(extCounts.entries())
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .forEach(([ext, cnt]) => {
+          extOptionsHtml.push(`<option value="${escapeHtmlText(ext)}">.${escapeHtmlText(ext.toUpperCase())} (${cnt})</option>`);
+        });
+      softwareExtSelect.innerHTML = extOptionsHtml.join("");
+      softwareExtSelect.value = extCounts.has(currentSoftwareExt) ? currentSoftwareExt : "all";
+      currentSoftwareExt = softwareExtSelect.value;
+      softwareExtSelect.addEventListener("change", () => {
+        currentSoftwareExt = softwareExtSelect.value;
+        softwareCurrentPage = 1;
+        renderSoftwareList();
+      });
+    }
+
+    // Page Size Selector (phan-mem.html)
+    if (softwarePageSizeSelect) {
+      softwareItemsPerPage = parseInt(softwarePageSizeSelect.value, 10) || 10;
+      softwarePageSizeSelect.addEventListener("change", () => {
+        softwareItemsPerPage = parseInt(softwarePageSizeSelect.value, 10) || 10;
+        softwareCurrentPage = 1;
+        renderSoftwareList();
+      });
+    }
+
+    // Quick Keyword Chips (phan-mem.html)
+    if (softwareQuickChips) {
+      syncSwQuickChips();
+      softwareQuickChips.querySelectorAll(".quick-search-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          const val = chip.getAttribute("data-q") || "";
+          const sameActive = normalizeSearchVN(softwareSearchQuery) === normalizeSearchVN(val);
+          softwareSearchQuery = sameActive ? "" : val;
+          if (softwareSearch) softwareSearch.value = softwareSearchQuery;
+          softwareCurrentPage = 1;
+          syncSwQuickChips();
           renderSoftwareList();
         });
+      });
+    }
+
+    // Mobile TOC toggle (phan-mem.html)
+    if (swTocMobileToggleEl && swTocCardEl) {
+      swTocMobileToggleEl.addEventListener("click", () => {
+        const isOpen = swTocCardEl.classList.toggle("is-mobile-open");
+        swTocMobileToggleEl.setAttribute("aria-expanded", String(isOpen));
+        const arrow = swTocMobileToggleEl.querySelector("span:last-child");
+        if (arrow) arrow.textContent = isOpen ? "▴" : "▾";
+      });
+    }
+
+    // Build Left Collapsible Software TOC Tree (phan-mem.html)
+    if (swTocTreeEl && typeof DANH_MUC_PHAN_MEM !== "undefined") {
+      const SW_CHEVRON_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>`;
+      const swCategoriesList = DANH_MUC_PHAN_MEM.slice(1);
+
+      const groupsHtml = swCategoriesList.map((cat, idx) => {
+        const items = DANH_SACH_PHAN_MEM.filter(item => softwareMatchesCat(item, cat));
+        const isActive = cat === currentSoftwareCategory;
+        const listHtml = items.map(item => `
+          <li data-toc-text="${escapeHtmlText(normalizeSearchVN(`${item.tenHienThi} ${item.tenFile} ${item.danhMuc}`))}">
+            <a href="${getDirectDownloadLink(item.idDrive)}" target="_blank" rel="noopener" class="toc-sublink" title="Tải trực tiếp: ${escapeHtmlText(item.tenFile)}">💾 ${escapeHtmlText(item.tenHienThi)}</a>
+          </li>
+        `).join("");
+
+        return `
+          <div class="toc-group" data-group-text="${escapeHtmlText(normalizeSearchVN(cat))}">
+            <button type="button" class="toc-group-btn ${isActive ? "is-active" : ""}" aria-expanded="${isActive ? "true" : "false"}" data-sw-cat="${escapeHtmlText(cat)}" data-toc-group="${idx}">
+              <span class="toc-group-label">${escapeHtmlText(cat)}</span>
+              <span class="toc-group-right">
+                <span class="toc-count">${items.length}</span>
+                <span class="toc-chevron">${SW_CHEVRON_SVG}</span>
+              </span>
+            </button>
+            <div class="toc-collapse ${isActive ? "is-open" : ""}" id="sw-toc-sub-${idx}">
+              <div class="toc-collapse-inner">
+                <ul class="toc-sublist">${listHtml}</ul>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      swTocTreeEl.innerHTML = `
+        <div class="toc-section">
+          <button type="button" class="toc-section-btn ${currentSoftwareCategory === "Tất cả" ? "is-active" : ""}" data-sw-cat="Tất cả">
+            <span>📦 Tất cả phần mềm</span>
+            <span class="toc-count">${DANH_SACH_PHAN_MEM.length}</span>
+          </button>
+          <div class="toc-section-groups">
+            ${groupsHtml}
+          </div>
+        </div>
+      `;
+
+      // "Tất cả" reset button in TOC
+      swTocTreeEl.querySelector('.toc-section-btn[data-sw-cat="Tất cả"]')?.addEventListener("click", () => {
+        selectSoftwareCategory("Tất cả");
+      });
+
+      // Auto-Accordion Group click in TOC
+      swTocTreeEl.querySelectorAll(".toc-group-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const grpKey = btn.getAttribute("data-toc-group");
+          const wrap = document.getElementById("sw-toc-sub-" + grpKey);
+          const nextExpanded = btn.getAttribute("aria-expanded") !== "true";
+
+          if (nextExpanded) {
+            swTocTreeEl.querySelectorAll(".toc-group-btn").forEach(otherBtn => {
+              if (otherBtn === btn) return;
+              otherBtn.setAttribute("aria-expanded", "false");
+              document.getElementById("sw-toc-sub-" + otherBtn.getAttribute("data-toc-group"))?.classList.remove("is-open");
+            });
+          }
+
+          btn.setAttribute("aria-expanded", String(nextExpanded));
+          wrap?.classList.toggle("is-open", nextExpanded);
+          selectSoftwareCategory(btn.getAttribute("data-sw-cat") || "Tất cả", { syncTocExpand: false });
+        });
+      });
+
+      // Expand / Collapse all toggle button
+      let swAllExpanded = false;
+      swTocToggleAllEl?.addEventListener("click", () => {
+        swAllExpanded = !swAllExpanded;
+        swTocTreeEl.querySelectorAll(".toc-group-btn").forEach(btn => {
+          const grpKey = btn.getAttribute("data-toc-group");
+          btn.setAttribute("aria-expanded", String(swAllExpanded));
+          document.getElementById("sw-toc-sub-" + grpKey)?.classList.toggle("is-open", swAllExpanded);
+        });
+        swTocToggleAllEl.textContent = swAllExpanded ? "Thu gọn hết" : "Mở rộng hết";
+      });
+      if (swTocToggleAllEl) swTocToggleAllEl.textContent = "Mở rộng hết";
+
+      // Live filter inside Left Software TOC + sync main Software List
+      function applySwTocFilter(rawQuery) {
+        const q = normalizeSearchVN(rawQuery);
+        swTocTreeEl.querySelectorAll(".toc-group").forEach(grpEl => {
+          const btn = grpEl.querySelector(".toc-group-btn");
+          const wrap = grpEl.querySelector(".toc-collapse");
+          const grpMatches = q && (grpEl.getAttribute("data-group-text") || "").includes(q);
+          let visibleCount = 0;
+
+          grpEl.querySelectorAll("li").forEach(li => {
+            const match = !q || grpMatches || (li.getAttribute("data-toc-text") || "").includes(q);
+            li.style.display = match ? "" : "none";
+            if (match) visibleCount++;
+          });
+
+          grpEl.style.display = visibleCount > 0 ? "" : "none";
+          if (q && visibleCount > 0) {
+            btn?.setAttribute("aria-expanded", "true");
+            wrap?.classList.add("is-open");
+          } else if (!q) {
+            const keepOpen = btn?.getAttribute("data-sw-cat") === currentSoftwareCategory;
+            btn?.setAttribute("aria-expanded", String(Boolean(keepOpen)));
+            wrap?.classList.toggle("is-open", Boolean(keepOpen));
+          }
+        });
+      }
+
+      if (softwareSearchQuery) {
+        applySwTocFilter(softwareSearchQuery);
+      }
+
+      swTocSearchEl?.addEventListener("input", (e) => {
+        const val = e.target.value.trim();
+        applySwTocFilter(val);
+        softwareSearchQuery = val;
+        if (softwareSearch) softwareSearch.value = val;
+        softwareCurrentPage = 1;
+        syncSwQuickChips();
+        renderSoftwareList();
       });
     }
 
@@ -1510,38 +1763,51 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const filtered = DANH_SACH_PHAN_MEM.filter(item => {
         const matchCat = softwareMatchesCat(item, currentSoftwareCategory);
+        const matchExt = currentSoftwareExt === "all" || (item.loaiFile || "").toLowerCase() === currentSoftwareExt;
         const tagsList = Array.isArray(item.tags) ? item.tags : [];
-        return matchCat && matchesSearchVN([item.tenHienThi, item.tenFile, item.moTa, item.danhMuc, ...tagsList], softwareSearchQuery);
+        return matchCat && matchExt && matchesSearchVN([item.tenHienThi, item.tenFile, item.moTa, item.danhMuc, ...tagsList], softwareSearchQuery);
       });
 
-      // Always sort filtered items alphabetically by Vietnamese title
-      filtered.sort((a, b) => a.tenHienThi.localeCompare(b.tenHienThi, "vi"));
+      // Sort filtered items: pinned items (1..15) first, then alphabetically A-Z
+      filtered.sort(sortSwFn);
 
       const totalItems = filtered.length;
-      const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
+      const totalPages = Math.ceil(totalItems / softwareItemsPerPage);
 
       if (softwareCurrentPage > totalPages) {
         softwareCurrentPage = Math.max(1, totalPages);
       }
 
-      const startIndex = (softwareCurrentPage - 1) * ITEMS_PER_PAGE;
-      const pagedItems = filtered.slice(startIndex, startIndex + ITEMS_PER_PAGE);
+      const startIndex = (softwareCurrentPage - 1) * softwareItemsPerPage;
+      const pagedItems = filtered.slice(startIndex, startIndex + softwareItemsPerPage);
 
       if (viewCountIndicator) {
         const startDisplay = totalItems > 0 ? startIndex + 1 : 0;
-        const endDisplay = Math.min(startIndex + ITEMS_PER_PAGE, totalItems);
+        const endDisplay = Math.min(startIndex + softwareItemsPerPage, totalItems);
         viewCountIndicator.textContent = `Hiển thị ${startDisplay}-${endDisplay} trong ${totalItems} phần mềm (Trang ${softwareCurrentPage}/${totalPages || 1})`;
       }
 
       if (totalItems === 0) {
         softwareContainer.className = "software-list";
         softwareContainer.innerHTML = `
-          <div style="text-align: center; padding: 3rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
-            <p style="font-size: 1.15rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy phần mềm phù hợp với "${softwareSearchQuery}".</p>
-            <p style="font-size: 0.9rem; margin-bottom: 16px;">Vui lòng thử tìm từ khóa khác (ví dụ: Viettel, FPT, eSigner, Java, .NET, PDF)...</p>
-            <a href="https://zalo.me/0888999637" target="_blank" rel="noopener" class="btn btn-mint" style="display: inline-flex; font-size: 0.85rem;">Liên hệ VinhND gửi link trực tiếp ↗</a>
+          <div style="text-align: center; padding: 2.5rem 1rem; color: var(--text-muted); background: var(--paper); border-radius: var(--radius); border: 1px dashed var(--border);">
+            <p style="font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 8px;">Không tìm thấy phần mềm phù hợp${softwareSearchQuery ? ` với "${escapeHtmlText(softwareSearchQuery)}"` : ""}.</p>
+            <p style="font-size: 0.88rem; margin-bottom: 14px;">Thử tìm từ khóa khác (Viettel, FPT, eSigner, Java, .NET, PDF) hoặc xóa bộ lọc hiện tại.</p>
+            <button type="button" id="sw-reset-filters-btn" class="btn btn-mint" style="display: inline-flex; font-size: 0.85rem;">↺ Xem tất cả phần mềm</button>
           </div>
         `;
+        document.getElementById("sw-reset-filters-btn")?.addEventListener("click", () => {
+          softwareSearchQuery = "";
+          currentSoftwareExt = "all";
+          if (softwareSearch) softwareSearch.value = "";
+          if (swTocSearchEl) {
+            swTocSearchEl.value = "";
+            swTocSearchEl.dispatchEvent(new Event("input"));
+          }
+          if (softwareExtSelect) softwareExtSelect.value = "all";
+          syncSwQuickChips();
+          selectSoftwareCategory("Tất cả");
+        });
         if (paginationContainer) {
           paginationContainer.innerHTML = "";
           paginationContainer.style.display = "none";
@@ -1560,6 +1826,35 @@ document.addEventListener("DOMContentLoaded", () => {
           const extraTagsHtml = Array.isArray(item.tags)
             ? item.tags.map(t => `<span class="software-cat-tag">${t}</span>`).join("")
             : "";
+
+          if (isPhanMemPage) {
+            return `
+              <article class="software-list-item">
+                <div class="software-list-main">
+                  <h3 class="software-list-title">${item.tenHienThi}</h3>
+                  <div>
+                    <span class="software-filename-tag" title="Tên tệp gốc: ${item.tenFile}">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+                      ${item.tenFile}
+                    </span>
+                  </div>
+                </div>
+                <div class="software-list-actions">
+                  <a href="${directLink}" target="_blank" rel="noopener" class="btn-download-direct" title="Tải trực tiếp về máy tính">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Tải trực tiếp</span>
+                  </a>
+                  <a href="${driveLink}" target="_blank" rel="noopener" class="btn-drive-view" title="Xem trên Google Drive">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+                    <span>Drive ↗</span>
+                  </a>
+                  <button type="button" class="btn-copy-sw-link" data-copy-url="${directLink}" title="Sao chép link tải trực tiếp để gửi Zalo">
+                    <span>📋 Copy link</span>
+                  </button>
+                </div>
+              </article>
+            `;
+          }
 
           return `
             <article class="software-list-item">
@@ -1600,13 +1895,18 @@ document.addEventListener("DOMContentLoaded", () => {
           const extraTagsHtml = Array.isArray(item.tags)
             ? item.tags.map(t => `<span class="software-cat-tag">${t}</span>`).join("")
             : "";
-
-          return `
-            <article class="software-card">
+          const cardTopHtml = isPhanMemPage
+            ? ""
+            : `
               <div class="software-card-top">
                 <div style="display:flex; gap:6px; flex-wrap:wrap;"><span class="software-cat-tag">${item.danhMuc}</span>${extraTagsHtml}</div>
                 <span class="file-badge ${badgeClass}">.${item.loaiFile.toUpperCase()}</span>
               </div>
+            `;
+
+          return `
+            <article class="software-card">
+              ${cardTopHtml}
               <h3 class="software-title">${item.tenHienThi}</h3>
               <div class="software-filename-box" title="Tên file gốc: ${item.tenFile}">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
@@ -1619,8 +1919,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 </a>
                 <a href="${driveLink}" target="_blank" rel="noopener" class="btn-drive-view" title="Xem trên Google Drive">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
-                  <span>Mở Drive ↗</span>
+                  <span>${isPhanMemPage ? "Drive ↗" : "Mở Drive ↗"}</span>
                 </a>
+                ${isPhanMemPage ? `
+                <button type="button" class="btn-copy-sw-link" data-copy-url="${directLink}" title="Sao chép link tải trực tiếp để gửi Zalo">
+                  <span>📋 Copy link</span>
+                </button>` : ""}
               </div>
             </article>
           `;
@@ -1634,11 +1938,76 @@ document.addEventListener("DOMContentLoaded", () => {
       }, "software-container");
     }
 
-    // Live Search on Software Input
+    // Live Search on Software Input (synced 2-way with left TOC search if present)
     softwareSearch?.addEventListener("input", (e) => {
       softwareSearchQuery = e.target.value.trim();
       softwareCurrentPage = 1; // Reset to page 1 on search
+      if (swTocSearchEl && swTocSearchEl.value !== e.target.value) {
+        swTocSearchEl.value = e.target.value;
+        if (swTocTreeEl) {
+          const q = normalizeSearchVN(softwareSearchQuery);
+          swTocTreeEl.querySelectorAll(".toc-group").forEach(grpEl => {
+            const btn = grpEl.querySelector(".toc-group-btn");
+            const wrap = grpEl.querySelector(".toc-collapse");
+            const grpMatches = q && (grpEl.getAttribute("data-group-text") || "").includes(q);
+            let visibleCount = 0;
+            grpEl.querySelectorAll("li").forEach(li => {
+              const match = !q || grpMatches || (li.getAttribute("data-toc-text") || "").includes(q);
+              li.style.display = match ? "" : "none";
+              if (match) visibleCount++;
+            });
+            grpEl.style.display = visibleCount > 0 ? "" : "none";
+            if (q && visibleCount > 0) {
+              btn?.setAttribute("aria-expanded", "true");
+              wrap?.classList.add("is-open");
+            } else if (!q) {
+              const keepOpen = btn?.getAttribute("data-sw-cat") === currentSoftwareCategory;
+              btn?.setAttribute("aria-expanded", String(Boolean(keepOpen)));
+              wrap?.classList.toggle("is-open", Boolean(keepOpen));
+            }
+          });
+        }
+      }
+      syncSwQuickChips();
       renderSoftwareList();
+    });
+
+    // 1-Click Copy Direct Download Link handler
+    softwareContainer?.addEventListener("click", (e) => {
+      const copyBtn = e.target.closest(".btn-copy-sw-link");
+      if (!copyBtn) return;
+      const url = copyBtn.getAttribute("data-copy-url");
+      if (!url) return;
+
+      const markCopied = () => {
+        const labelEl = copyBtn.querySelector("span");
+        copyBtn.classList.add("is-copied");
+        if (labelEl) labelEl.textContent = "✅ Đã copy";
+        clearTimeout(copyBtn.__copyTimer);
+        copyBtn.__copyTimer = setTimeout(() => {
+          copyBtn.classList.remove("is-copied");
+          if (labelEl) labelEl.textContent = "📋 Copy link";
+        }, 1600);
+      };
+
+      const fallbackCopy = () => {
+        const ta = document.createElement("textarea");
+        ta.value = url;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        markCopied();
+      };
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        navigator.clipboard.writeText(url).then(markCopied).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
     });
 
     // Initial render of software list
